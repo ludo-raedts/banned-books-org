@@ -29,6 +29,7 @@ import {
   selectWithLanguageDiversity,
 } from '@/lib/homepage-rotation'
 
+import ChristmasCallout from '@/components/home/ChristmasCallout'
 import HeroSection, { type HeroCallout } from '@/components/home/HeroSection'
 import {
   getBBWConfig,
@@ -564,6 +565,11 @@ export default async function HomePage() {
           {bookOfDay && (
             <div className="lg:col-start-1 lg:row-start-1">
               <BookOfDaySection book={bookOfDay} bare />
+            </div>
+          )}
+          {callout.kind === 'christmas' && (
+            <div className="lg:hidden">
+              <ChristmasCallout compact />
             </div>
           )}
           <div className="lg:col-start-2 lg:row-start-1 lg:row-span-2">

@@ -189,9 +189,11 @@ export default function HeroSection({
               reach phones too. */}
           <div
             className={
-              callout.kind === 'bbw' || callout.kind === 'christmas'
+              callout.kind === 'bbw'
                 ? 'mt-8 max-w-[420px] lg:max-w-none'
-                : 'hidden lg:mt-8 lg:block'
+                : // Christmas: full card only in the rail (lg+); below lg a slim
+                  // strip sits under the book of the day (see page.tsx).
+                  'hidden lg:mt-8 lg:block'
             }
           >
             {callout.kind === 'bbw' ? (

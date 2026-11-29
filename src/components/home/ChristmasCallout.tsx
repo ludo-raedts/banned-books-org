@@ -7,7 +7,33 @@ import Link from '@/components/link'
  * no DB config or content block, because the copy is static and every number
  * on the target page is read live there.
  */
-export default function ChristmasCallout() {
+export default function ChristmasCallout({ compact = false }: { compact?: boolean }) {
+  // Compact variant: a slim strip for phone/tablet, placed under the book of
+  // the day so the hero keeps a book above the fold.
+  if (compact) {
+    return (
+      <Link
+        href="/christmas-banned-books"
+        className="group flex items-center gap-4 rounded-lg border border-[#e9c46a]/60 bg-[#143626] px-4 py-3 text-white shadow-[0_1px_3px_rgba(20,54,38,0.25)]"
+      >
+        <div className="min-w-0 flex-1">
+          <p className="text-[10px] font-semibold uppercase tracking-wider text-[#e9c46a]">
+            <span aria-hidden="true">❄</span> Seasonal list
+          </p>
+          <p className="mt-0.5 font-serif text-lg font-semibold leading-tight">Banned Christmas Books</p>
+          <p className="mt-0.5 text-xs leading-snug text-white/80">
+            40 Christmas books pulled from school libraries, plus the history.
+          </p>
+        </div>
+        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#e9c46a] px-3 py-1.5 text-xs font-semibold text-[#143626]">
+          See the list
+          <span aria-hidden="true" className="transition-transform group-hover:translate-x-0.5">
+            →
+          </span>
+        </span>
+      </Link>
+    )
+  }
   return (
     <Link
       href="/christmas-banned-books"
