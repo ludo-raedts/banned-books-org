@@ -440,6 +440,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['berlin.de/verbannte-buecher'],
       },
       {
+        name: 'Kai Ekholm — Kielletyt kirjat 1944–1946 (University of Jyväskylä)',
+        url: 'https://jyx.jyu.fi/handle/123456789/107681',
+        description:
+          'Open-access study of the books withdrawn from Finnish public libraries in 1944–46 on the orders of the Allied Control Commission and at the initiative of the Ministry of Justice, with an appendix listing all 1,783 withdrawn titles and the number of communities (of 403) that withdrew each. No official list was ever given to libraries, so selections varied. Our Finnish records cover the individual books whose author could be established; periodicals, regulations and anonymous or partly attributed entries are held out, and no per-title year is recorded (the campaign year, 1944, is used).',
+        match: ['jyx.jyu.fi/handle/123456789/107681'],
+      },
+      {
         name: 'South African History Archive — Banned books in South Africa',
         url: 'https://www.sahistory.org.za/article/banned-books-south-africa',
         description:
