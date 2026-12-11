@@ -28,10 +28,10 @@ import { newPgClient } from '../src/lib/wikipedia/importer'
 import { matchExistingBook } from '../src/lib/imports/verifier'
 import { slugify } from '../src/lib/imports/slugify'
 import { commitParsedRow, commitNewBanForBook, type AuthorInput } from '../src/lib/imports/review-commit'
-import { isApply } from './lib/cli'
+import { isApply, flagValue } from './lib/cli'
 
 const APPLY = isApply()
-const SEED = 'data/bbw-quickwins-2026-11-03.json'
+const SEED = flagValue('seed') ?? 'data/bbw-quickwins-2026-11-03.json'
 
 interface Row {
   key: string

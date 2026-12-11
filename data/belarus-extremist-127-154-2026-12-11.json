@@ -1,0 +1,601 @@
+{
+ "built": "2026-12-11",
+ "note": "PEN Belarus extremist list #127-154",
+ "rows": [
+  {
+   "key": "BY-extremist-127",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Accents of Freedom",
+   "authors": [
+    {
+     "display_name": "Jury Drakachrust"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-128",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Belarus Without Borders",
+   "authors": [
+    {
+     "display_name": "Hanna Surmač"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-129",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Belarus at the Crossroads: Notes of a Diplomat and Politician",
+   "authors": [
+    {
+     "display_name": "Piotr Kraŭčanka"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-130",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Spring of a Nation: Essays 1991–2007",
+   "authors": [
+    {
+     "display_name": "Aleś Kudrycki"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-131",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "History of Belarus from the Mid-18th Century to the Beginning of the 21st Century",
+   "authors": [
+    {
+     "display_name": "Aleh Łatyšonak"
+    },
+    {
+     "display_name": "Jaŭhien Miranovič"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-132",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Punctuation Marks",
+   "authors": [
+    {
+     "display_name": "Uładzimir Niaklajeŭ"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-133",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Kalinoŭski on Radio Liberty",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-134",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Kurapaty: A Collection of Materials",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-135",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Letters from the Forest",
+   "authors": [
+    {
+     "display_name": "Pavieł Sieviaryniec"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-136",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Belarus in the Pages of Niva, 1989–2005 (Selected Writings)",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-137",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "National Values",
+   "authors": [
+    {
+     "display_name": "Zianon Paźniak"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-138",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Under the White-Red-White Flag (Memento patriam)",
+   "authors": [
+    {
+     "display_name": "Aleś Aleknich"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-139",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Partisan Warfare in Belarus, 1941–1944",
+   "authors": [
+    {
+     "display_name": "Mark Bartuška"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-140",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Jogging Along the Shore of Lake Geneva",
+   "authors": [
+    {
+     "display_name": "Ales Bialiatski"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-141",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Bialiatski Case",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-142",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "One Hundred Addresses of Freedom",
+   "authors": [
+    {
+     "display_name": "Viačasłaŭ Rakicki"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-143",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Trial at Christmas",
+   "authors": [
+    {
+     "display_name": "Aleś Kudrycki"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-144",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Evacuation of the Opposition",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-07. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-145",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Seven Years of Revival, or Fragments of Contemporary Belarusian History (1988–1995)",
+   "authors": [
+    {
+     "display_name": "Siarhiej Navumčyk"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-27. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-146",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "They Called Them Holy Belarus: On the 100th Anniversary of the All-Belarusian Congress of 1917",
+   "authors": [
+    {
+     "display_name": "S. Rudovič"
+    },
+    {
+     "display_name": "V. Herasimaŭ"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-29. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-147",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "BELARUS: Memories of the Future, or a Call for Change",
+   "authors": [
+    {
+     "display_name": "I. Antashkevich"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-10-29. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-148",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Chronicle of State Villainy: What Happened to General Yuri Zakharenko, How and Why",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-06. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-149",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Sociotechnics: The Basics",
+   "authors": [
+    {
+     "display_name": "Mikhail Volchak"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-06. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-150",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Political History of the Belarusian Language up to 1996",
+   "authors": [
+    {
+     "display_name": "Ihar Slučak"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-09. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-151",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Breadcrumbs: A Collection of Prison Poems and Writings",
+   "authors": [
+    {
+     "display_name": "Yevgeny Rubashko"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-09. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": true
+  },
+  {
+   "key": "BY-extremist-152",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "A European Makeover for Belarus: Conversations with Count Alexander Prushinsky",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-11. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-153",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Belarus: Reform Scenarios",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-16. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false
+  },
+  {
+   "key": "BY-extremist-154",
+   "country_code": "BY",
+   "year": 2026,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "A European Makeover for Belarus: Conversations with Count Alexander Prushinsky. Issue 2",
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "description_ban": "Banned in Belarus by addition to the Official List of Extremist Materials (court-ordered). Decision: 2026-11-25. Documented by PEN Belarus.",
+   "source_url": "https://bannedbooks.penbelarus.org/en/extremist_list_en/",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "author_check": false,
+   "force_create": true
+  }
+ ]
+}
