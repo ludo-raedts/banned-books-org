@@ -447,6 +447,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['jyx.jyu.fi/handle/123456789/107681'],
       },
       {
+        name: 'Ōtsuka Nanae — Catalogue of banned books in the Imperial Library (National Diet Library, Japan)',
+        url: 'https://dl.ndl.go.jp/pid/10205753',
+        description:
+          'Transcription of the Home Ministry’s pre-war ban registers (public-order and public-morals series, 1923–1945) as held by the Imperial Library, published in 参考書誌研究 77 (2016). Titles are listed with their ban date; romanisations and English titles are our own.',
+        match: ['dl.ndl.go.jp/pid/10205753'],
+      },
+      {
         name: 'South African History Archive — Banned books in South Africa',
         url: 'https://www.sahistory.org.za/article/banned-books-south-africa',
         description:
