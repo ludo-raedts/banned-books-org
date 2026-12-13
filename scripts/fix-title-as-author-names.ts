@@ -10,7 +10,7 @@
 //
 //   npx tsx --env-file=.env.local scripts/fix-title-as-author-names.ts [--apply]
 import { adminClient } from '../src/lib/supabase'
-import { slugify } from '../src/lib/imports/slugify'
+import { slugifyMaybeCyrillic as slugify } from '../src/lib/imports/transliterate-cyrillic' // plain slugify() returns '' for Cyrillic
 import { isApply } from './lib/cli'
 
 const WRITE = isApply()
