@@ -1,3 +1,4 @@
+import ChristmasGarland from '@/components/christmas-garland'
 import SupportCornerCard from "@/components/support-corner-card";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Source_Serif_4 } from "next/font/google";
@@ -102,6 +103,7 @@ export default function RootLayout({
             </nav>
             <MobileNav />
           </div>
+          <ChristmasGarland />
         </header>
         {/* id target for the skip link. Stays a <div>, not <main>: individual
             pages render their own <main> landmark, so a <main> here would nest. */}
