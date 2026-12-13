@@ -223,6 +223,46 @@ export const BAN_CONTEXTS: BanContext[] = [
     hasHub: false,
     match: { sourceUrlIncludes: ['fldoe.org/file/5574/2526-sdrps'] },
   },
+  {
+    // Source: Kai Ekholm, "Kielletyt kirjat 1944–1946" (University of Jyväskylä), Liite 5.
+    slug: 'finland-library-withdrawals-1944-46',
+    title: 'Finnish public-library withdrawals (1944–46)',
+    badge: 'Finland · 1944–46',
+    short:
+      'This title was among the books withdrawn from Finnish public libraries in 1944–46, after the armistice with the Soviet Union, on the orders of the Allied Control Commission and at the initiative of the Ministry of Justice. Its presence records the withdrawal, not a judgement of the book.',
+    hasHub: false,
+    match: { sourceUrlIncludes: ['jyx.jyu.fi/handle/123456789/107681'] },
+  },
+  {
+    // Source: "Beslaglagte bøker", annex to Nasjonal samling Propaganda Message no. 8 (1944), National Library of Norway.
+    slug: 'norway-beslaglagte-boker-1944',
+    title: 'Confiscated books under the German occupation of Norway (1944)',
+    badge: 'Occupied Norway · 1944',
+    short:
+      'This title was on “Beslaglagte bøker”, a 1944 list issued by Nasjonal samling, the collaborationist party under the German occupation of Norway, ordering copies removed from public book collections and bookshops. Its presence marks the book as a target of occupation-era censorship.',
+    hasHub: false,
+    match: { sourceUrlIncludes: ['urn.nb.no/urn:nbn:no-nb_digibok_2021032348574'] },
+  },
+  {
+    // Source: Ōtsuka Nanae, 参考書誌研究 77 (2016), National Diet Library — transcription of the Imperial Library's ban register.
+    slug: 'japan-home-ministry-bans-1923-45',
+    title: 'Japanese Home Ministry publication bans (1923–1945)',
+    badge: 'Imperial Japan · 1923–45',
+    short:
+      'This title was banned by Japan’s Home Ministry under the Publishing Law and recorded in the Imperial Library’s register, either as a threat to public order (political) or to public morals (sexual content). The ban date is the one given in that register.',
+    hasHub: false,
+    match: { sourceUrlIncludes: ['dl.ndl.go.jp/pid/10205753'] },
+  },
+  {
+    // Source: PEN Belarus, bannedbooks.penbelarus.org — transcription of the two official Belarusian lists.
+    slug: 'belarus-official-lists',
+    title: 'Belarus’s official lists of banned publications',
+    badge: 'Belarus · ongoing',
+    short:
+      'This title is on one of Belarus’s official lists: the Republican List of Extremist Materials (court-ordered) or the list of publications harmful to national interests (Ministry of Information). Distributing it in Belarus is illegal.',
+    hasHub: false,
+    match: { sourceUrlIncludes: ['bannedbooks.penbelarus.org'] },
+  },
 ]
 
 export function getBanContext(slug: string): BanContext | undefined {
