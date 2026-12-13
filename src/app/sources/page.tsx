@@ -447,6 +447,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['jyx.jyu.fi/handle/123456789/107681'],
       },
       {
+        name: 'Beslaglagte bøker — annex to Nasjonal samling Propaganda Message no. 8 (Norway, 1944; National Library of Norway)',
+        url: 'https://urn.nb.no/URN:NBN:no-nb_digibok_2021032348574',
+        description:
+          'The occupation-era list of books confiscated in Norway, digitised by the National Library of Norway (public domain). We use its title-level section; the lists of authors and publishers whose entire output was banned are not imported as individual books.',
+        match: ['urn.nb.no/urn:nbn:no-nb_digibok_2021032348574'],
+      },
+      {
         name: 'Ōtsuka Nanae — Catalogue of banned books in the Imperial Library (National Diet Library, Japan)',
         url: 'https://dl.ndl.go.jp/pid/10205753',
         description:

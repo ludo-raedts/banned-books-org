@@ -1,0 +1,5499 @@
+# Cross-language same-work dupes — 2026-12-13
+
+Read-only worklist from `scripts/_audit_cross_language_dupes.ts` (author-sibling
+method). NOTHING here is merged automatically: confirmed pairs are added as a
+numbered case to `scripts/merge-cross-language-dupes.ts` and applied there.
+
+- **STRONG** (47): title/TEM-identical after normalisation, no year conflict — merge candidates.
+- **WEAK** (1776): partial title overlap or year conflict — review per pair.
+- **WARNING** (4): same subject, different work (title cites another author's work) — NEVER merge; see the Mein-Kampf-critique doctrine in merge-cross-language-dupes.ts Case D.
+
+## STRONG (auto-merge candidates — still verify each pair)
+
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2)
+  - KEEP #7627 "Dragon Ball Z" [dragon-ball-z] lang=en tem=∅ yr=2002 isbn=y desc=y bans=1
+  - DROP #27146 "Dragon Ball #11" [dragon-ball-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2)
+  - KEEP #7627 "Dragon Ball Z" [dragon-ball-z] lang=en tem=∅ yr=2002 isbn=y desc=y bans=1
+  - DROP #27147 "Dragon Ball #12" [dragon-ball-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2)
+  - KEEP #7627 "Dragon Ball Z" [dragon-ball-z] lang=en tem=∅ yr=2002 isbn=y desc=y bans=1
+  - DROP #27148 "Dragon Ball #13" [dragon-ball-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2)
+  - KEEP #7627 "Dragon Ball Z" [dragon-ball-z] lang=en tem=∅ yr=2002 isbn=y desc=y bans=1
+  - DROP #27149 "Dragon Ball #15" [dragon-ball-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2)
+  - KEEP #7627 "Dragon Ball Z" [dragon-ball-z] lang=en tem=∅ yr=2002 isbn=y desc=y bans=1
+  - DROP #27150 "Dragon Ball #16" [dragon-ball-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #26532 "Dragonball" [dragonball] lang=∅ tem=∅ yr=1984 isbn=y desc=y bans=1
+  - DROP #27146 "Dragon Ball #11" [dragon-ball-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #26532 "Dragonball" [dragonball] lang=∅ tem=∅ yr=1984 isbn=y desc=y bans=1
+  - DROP #27147 "Dragon Ball #12" [dragon-ball-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #26532 "Dragonball" [dragonball] lang=∅ tem=∅ yr=1984 isbn=y desc=y bans=1
+  - DROP #27148 "Dragon Ball #13" [dragon-ball-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #26532 "Dragonball" [dragonball] lang=∅ tem=∅ yr=1984 isbn=y desc=y bans=1
+  - DROP #27149 "Dragon Ball #15" [dragon-ball-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #26532 "Dragonball" [dragonball] lang=∅ tem=∅ yr=1984 isbn=y desc=y bans=1
+  - DROP #27150 "Dragon Ball #16" [dragon-ball-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Eric Burnham** (author #21684) — title near-identical spelling (edit distance 2)
+  - KEEP #27241 "Ghostbusters Vol. 1, Part 4" [ghostbusters-vol-1-part-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #27238 "Ghosbusters Vol. 1, Part 3" [ghosbusters-vol-1-part-3] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Gloria Naylor** (author #6760) — title near-identical spelling (edit distance 2); year match (1998 vs 1999)
+  - KEEP #9423 "The Men of Brewster Place" [the-men-of-brewster-place] lang=en tem=∅ yr=1998 isbn=y desc=y bans=1
+  - DROP #26380 "The Women of Brewster Place" [the-women-of-brewster-place] lang=∅ tem=∅ yr=1999 isbn=∅ desc=y bans=1
+- **Henry Valloton** (author #28741) — title near-identical spelling (edit distance 1); both original_language NULL (language unconfirmed)
+  - KEEP #34225 "Finland 1940" [finland-1940] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #34825 "Finlande 1940" [finlande-1940] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Hirohiki Araki** (author #20221) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #25781 "Diramond is Unbreakable Part 7" [diramond-is-unbreakable-part-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #25779 "Diamond is Unbreakable Part 4" [diamond-is-unbreakable-part-4] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Klaus Mehnert** (author #13541) — title near-identical spelling (edit distance 1)
+  - KEEP #20685 "Die Jugend in Sowjetrussland" [die-jugend-in-sowjetrussland] lang=de tem=∅ yr=1932 isbn=∅ desc=y bans=1
+  - DROP #36494 "Die Jugend in Sovjetrussland" [die-jugend-in-sovjetrussland] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Nikolai Bukharin and Yevgeni Preobrazhensky** (author #29494) — title spaceless-identical; title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #34969 "Kyōsan shugi no ABC" [kyosan-shugi-no-abc] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #34985 "Kyōsan shugi no A.B.C" [kyosan-shugi-no-a-b-c] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+- **Nikolai Bukharin and Yevgeni Preobrazhensky** (author #29494) — title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #34969 "Kyōsan shugi no ABC" [kyosan-shugi-no-abc] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #35142 "ABC zen'yaku shakaishugi nyūmon" [abc-zenyaku-shakaishugi-nyumon] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+- **Nikolai Bukharin and Yevgeni Preobrazhensky** (author #29494) — title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #34969 "Kyōsan shugi no ABC" [kyosan-shugi-no-abc] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #35177 "Kyōsanshugi kyōkasho" [kyosanshugi-kyokasho] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+- **Nikolai Bukharin and Yevgeni Preobrazhensky** (author #29494) — title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #34985 "Kyōsan shugi no A.B.C" [kyosan-shugi-no-a-b-c] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #35142 "ABC zen'yaku shakaishugi nyūmon" [abc-zenyaku-shakaishugi-nyumon] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+- **Nikolai Bukharin and Yevgeni Preobrazhensky** (author #29494) — title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #34985 "Kyōsan shugi no A.B.C" [kyosan-shugi-no-a-b-c] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #35177 "Kyōsanshugi kyōkasho" [kyosanshugi-kyokasho] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+- **Nikolai Bukharin and Yevgeni Preobrazhensky** (author #29494) — title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #35142 "ABC zen'yaku shakaishugi nyūmon" [abc-zenyaku-shakaishugi-nyumon] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+  - DROP #35177 "Kyōsanshugi kyōkasho" [kyosanshugi-kyokasho] lang=∅ tem="The ABC of Communism" yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - DROP #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - DROP #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - DROP #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27323 "InuYasha ani-manga Vol.4. Vol. 4" [inuyasha-ani-manga-vol-4-vol-4] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - DROP #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - DROP #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - DROP #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - DROP #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2); both original_language NULL (language unconfirmed)
+  - KEEP #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - DROP #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27321 "InuYasha ani-manga Vol. 7. Vol. 7" [inuyasha-ani-manga-vol-7-vol-7] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - DROP #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - DROP #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - DROP #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - DROP #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - DROP #27320 "InuYasha ani-manga Vol. 5. Vol. 5" [inuyasha-ani-manga-vol-5-vol-5] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - DROP #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - DROP #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2)
+  - KEEP #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - DROP #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - DROP #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - DROP #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - DROP #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - DROP #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - DROP #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - DROP #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - DROP #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - DROP #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 1)
+  - KEEP #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - DROP #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Vatsyayana** (author #11898) — title_english_meaningful match; both original_language NULL (language unconfirmed)
+  - KEEP #22983 "O Kama Sutra" [o-kama-sutra] lang=∅ tem="Kama Sutra" yr=∅ isbn=y desc=∅ bans=1
+  - DROP #35908 "Indo koten Kāma Sūtora" [indo-koten-kama-sutora] lang=∅ tem="Kama Sutra" yr=∅ isbn=∅ desc=∅ bans=1
+
+## WEAK (review only)
+
+- **Akira Toriyama** (author #2215) — title near-identical spelling (edit distance 1); ⚠ YEAR CONFLICT (2002 vs 1984)
+  - #7627 "Dragon Ball Z" [dragon-ball-z] lang=en tem=∅ yr=2002 isbn=y desc=y bans=1
+  - #26532 "Dragonball" [dragonball] lang=∅ tem=∅ yr=1984 isbn=y desc=y bans=1
+- **Alexander Lernet-Holenia** (author #13361) — shorter title contained in longer
+  - #19127 "Jo und der Herr zu Pferde" [jo-und-der-herr-zu-pferde] lang=de tem=∅ yr=1933 isbn=∅ desc=∅ bans=1
+  - #36463 "Jo und der Herr zu Pferde. Berlin" [jo-und-der-herr-zu-pferde-berlin] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Alexis Patton** (author #18620) — token jaccard 0.67; both original_language NULL (language unconfirmed)
+  - #24186 "The Few Who Bear Death" [the-few-who-bear-death] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #24187 "The Few Who Bear Darkness" [the-few-who-bear-darkness] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Alfred Rosenberg** (author #4812) — shorter title contained in longer; year match (1930 vs 1930)
+  - #16468 "The Myth of the Twentieth Century" [the-myth-of-the-twentieth-century] lang=∅ tem=∅ yr=1930 isbn=y desc=y bans=2
+  - #6656 "The Myth of the Twentieth Century (1934) On the Dark Men of Our Times" [the-myth-of-the-twentieth-century-1934-on-the-dark-men-of-our-times] lang=en tem=∅ yr=1930 isbn=∅ desc=y bans=1
+- **Allen Ginsberg** (author #91) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1988 vs 2006)
+  - #1366 "Collected Poems 1947-1980" [collected-poems-1947-1980] lang=en tem=∅ yr=1988 isbn=y desc=y bans=9
+  - #24485 "Collected Poems, 1947-1997" [collected-poems-1947-1997] lang=∅ tem=∅ yr=2006 isbn=∅ desc=y bans=1
+- **Anne McCaffrey** (author #6362) — token jaccard 0.60; ⚠ YEAR CONFLICT (1989 vs 2001)
+  - #8712 "The Renegades of Pern" [the-renegades-of-pern] lang=en tem=∅ yr=1989 isbn=y desc=y bans=1
+  - #26352 "The skies of Pern" [the-skies-of-pern] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Anthony Horowitz** (author #302) — shorter title contained in longer; year match (1988 vs 1990)
+  - #27484 "Return to Groosham Grange: the unholy grail" [return-to-groosham-grange-the-unholy-grail] lang=en tem=∅ yr=1990 isbn=y desc=y bans=1
+  - #27253 "Groosham Grange" [groosham-grange] lang=∅ tem=∅ yr=1988 isbn=y desc=y bans=1
+- **Armas J. Pulla** (author #28556) — token jaccard 0.67; both original_language NULL (language unconfirmed)
+  - #34682 "Ryhmy och Romppainen i Fjärrkarelen" [ryhmy-och-romppainen-i-fjarrkarelen] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34683 "Ryhmy och Romppainen i Sordavala" [ryhmy-och-romppainen-i-sordavala] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26046 "No. 6 #1" [no-6-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26047 "No. 6 #2" [no-6-2] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26048 "No. 6 #3" [no-6-3] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26049 "No. 6 #4" [no-6-4] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26050 "No. 6 #5" [no-6-5] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26052 "No. 6 #7" [no-6-7] lang=de tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26053 "No. 6 #8" [no-6-8] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Atsuko Asano** (author #20489) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26051 "No. 6 #6" [no-6-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26054 "No. 6 #9" [no-6-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Atsushi Ohkubo** (author #389) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1411 "Fire Force, Vol. 1" [fire-force-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=6
+  - #24029 "Fire Force, Vol 2" [fire-force-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Bernhard Kellermann** (author #16629) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #22395 "Der 9. November" [der-9-november] lang=de tem=∅ yr=1922 isbn=y desc=y bans=1
+  - #36420 "Der 9. November 1922" [der-9-november-1922] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Bree Despain** (author #19646) — shorter title contained in longer
+  - #27637 "The dark Divine" [the-dark-divine] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27682 "The Lost Saint: A Dark Divine Novel" [the-lost-saint-a-dark-divine-novel] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Brian K. Vaughan** (author #987) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016)
+  - #25422 "Paper Girls Vol. 1" [paper-girls-vol-1] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #7608 "Paper Girls" [paper-girls] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016)
+  - #7608 "Paper Girls" [paper-girls] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26085 "Paper Girls Vol. 2" [paper-girls-vol-2] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017)
+  - #7608 "Paper Girls" [paper-girls] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26086 "Paper Girls Vol. 3" [paper-girls-vol-3] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018)
+  - #7608 "Paper Girls" [paper-girls] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26087 "Paper Girls Vol. 4" [paper-girls-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018)
+  - #7608 "Paper Girls" [paper-girls] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26088 "Paper Girls Vol. 5" [paper-girls-vol-5] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019)
+  - #7608 "Paper Girls" [paper-girls] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26089 "Paper Girls Vol. 6" [paper-girls-vol-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016); both original_language NULL (language unconfirmed)
+  - #25422 "Paper Girls Vol. 1" [paper-girls-vol-1] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #26085 "Paper Girls Vol. 2" [paper-girls-vol-2] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25422 "Paper Girls Vol. 1" [paper-girls-vol-1] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #26086 "Paper Girls Vol. 3" [paper-girls-vol-3] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #25422 "Paper Girls Vol. 1" [paper-girls-vol-1] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #26087 "Paper Girls Vol. 4" [paper-girls-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #25422 "Paper Girls Vol. 1" [paper-girls-vol-1] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #26088 "Paper Girls Vol. 5" [paper-girls-vol-5] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019); both original_language NULL (language unconfirmed)
+  - #25422 "Paper Girls Vol. 1" [paper-girls-vol-1] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #26089 "Paper Girls Vol. 6" [paper-girls-vol-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #26085 "Paper Girls Vol. 2" [paper-girls-vol-2] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26086 "Paper Girls Vol. 3" [paper-girls-vol-3] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #26085 "Paper Girls Vol. 2" [paper-girls-vol-2] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26087 "Paper Girls Vol. 4" [paper-girls-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #26085 "Paper Girls Vol. 2" [paper-girls-vol-2] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26088 "Paper Girls Vol. 5" [paper-girls-vol-5] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019); both original_language NULL (language unconfirmed)
+  - #26085 "Paper Girls Vol. 2" [paper-girls-vol-2] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26089 "Paper Girls Vol. 6" [paper-girls-vol-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26086 "Paper Girls Vol. 3" [paper-girls-vol-3] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26087 "Paper Girls Vol. 4" [paper-girls-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26086 "Paper Girls Vol. 3" [paper-girls-vol-3] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26088 "Paper Girls Vol. 5" [paper-girls-vol-5] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26086 "Paper Girls Vol. 3" [paper-girls-vol-3] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26089 "Paper Girls Vol. 6" [paper-girls-vol-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #26087 "Paper Girls Vol. 4" [paper-girls-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26088 "Paper Girls Vol. 5" [paper-girls-vol-5] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26087 "Paper Girls Vol. 4" [paper-girls-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26089 "Paper Girls Vol. 6" [paper-girls-vol-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Brian K. Vaughan** (author #987) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26088 "Paper Girls Vol. 5" [paper-girls-vol-5] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26089 "Paper Girls Vol. 6" [paper-girls-vol-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Charles Silverstein** (author #4498) — shorter title contained in longer
+  - #6423 "The Joy of Gay Sex" [the-joy-of-gay-sex] lang=en tem=∅ yr=1977 isbn=y desc=y bans=1
+  - #6430 "The New Joy of Gay Sex" [the-new-joy-of-gay-sex] lang=de tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Danielle Vega** (author #2221) — shorter title contained in longer; ⚠ YEAR CONFLICT (2014 vs 2017)
+  - #3408 "The Merciless" [the-merciless] lang=en tem=∅ yr=2014 isbn=y desc=y bans=3
+  - #24752 "The merciless II: the exorcism of Sofia Flores" [the-merciless-ii-the-exorcism-of-sofia-flores] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Darren Shan** (author #3724) — shorter title contained in longer; ⚠ YEAR CONFLICT (2008 vs 2000)
+  - #5488 "Cirque du Freak: The Manga, Vol. 1" [cirque-du-freak-the-manga-vol-1] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25317 "Cirque Du Freak" [cirque-du-freak] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **David J Pelzer** (author #21236) — shorter title contained in longer
+  - #26791 "Help Yourself" [help-yourself] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #27265 "Help Yourself for Teens: Real-life Advice for Real-life Challenges" [help-yourself-for-teens-real-life-advice-for-real-life-challenges] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Donna Hosie** (author #12947) — token jaccard 0.60; year match (2014 vs 2015)
+  - #18446 "The Devil's Intern" [the-devils-intern] lang=en tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26261 "The Devil's Dreamcatcher" [the-devils-dreamcatcher] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Edgar Allan Poe** (author #18794) — shorter title contained in longer; ⚠ YEAR CONFLICT (1976 vs 1980); both original_language NULL (language unconfirmed)
+  - #25495 "The Tell-tale Heart" [the-tell-tale-heart] lang=∅ tem=∅ yr=1976 isbn=y desc=y bans=1
+  - #26364 "The Tell Tale Heart & Other Writings" [the-tell-tale-heart-other-writings] lang=∅ tem=∅ yr=1980 isbn=y desc=y bans=1
+- **Edgar Allan Poe** (author #18794) — shorter title contained in longer; ⚠ YEAR CONFLICT (1965 vs 1968); both original_language NULL (language unconfirmed)
+  - #26275 "The Fall of the House of Usher" [the-fall-of-the-house-of-usher] lang=∅ tem=∅ yr=1965 isbn=y desc=y bans=1
+  - #26276 "The Fall of the House of Usher & Other Tales" [the-fall-of-the-house-of-usher-other-tales] lang=∅ tem=∅ yr=1968 isbn=y desc=y bans=1
+- **Eiichiro Oda** (author #3983) — shorter title contained in longer
+  - #7643 "ONE PIECE" [one-piece] lang=en tem=∅ yr=1997 isbn=y desc=y bans=2
+  - #26638 "ONE PIECE, Volume 14 Instinct" [one-piece-volume-14-instinct] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Eiichiro Oda** (author #3983) — shorter title contained in longer
+  - #7643 "ONE PIECE" [one-piece] lang=en tem=∅ yr=1997 isbn=y desc=y bans=2
+  - #26640 "ONE PIECE, Volume 19 Rebellion" [one-piece-volume-19-rebellion] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Elena Malisova** (author #4299) — token jaccard 0.67
+  - #6243 "Summer in a Pioneer Tie" [summer-in-a-pioneer-tie] lang=ru tem=∅ yr=2021 isbn=∅ desc=y bans=1
+  - #13449 "Summer in a Pioneer Scarf" [summer-in-a-pioneer-scarf] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Emmy Laybourne** (author #3118) — shorter title contained in longer; year match (2014 vs 2014)
+  - #24625 "Savage Drift" [savage-drift] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #4617 "Monument 14: Savage Drift" [monument-14-savage-drift] lang=en tem=∅ yr=2014 isbn=∅ desc=y bans=3
+- **Eoin Coifer** (author #21416) — shorter title contained in longer
+  - #26971 "Artemis Fowl" [artemis-fowl] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - #26972 "Artemis Fowl: The Graphic Novel" [artemis-fowl-the-graphic-novel] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Eric Shanower** (author #1290) — shorter title contained in longer; year match (2000 vs 2001)
+  - #2060 "Age of Bronze, Vol. 1: A Thousand Ships" [age-of-bronze-vol-1-a-thousand-ships] lang=en tem=∅ yr=2000 isbn=y desc=y bans=3
+  - #26529 "Age of Bronze." [age-of-bronze] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Eric Shanower** (author #1290) — shorter title contained in longer; ⚠ YEAR CONFLICT (2004 vs 2001)
+  - #26529 "Age of Bronze." [age-of-bronze] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #2061 "Age of Bronze, Vol. 2: Sacrie" [age-of-bronze-vol-2-sacrie] lang=en tem=∅ yr=2004 isbn=∅ desc=y bans=3
+- **Eva Darrows** (author #1308) — shorter title contained in longer
+  - #4727 "The Awesome" [the-awesome] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #23857 "The Awesome Autistic Guide for Trans Teens" [the-awesome-autistic-guide-for-trans-teens] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ezra de Richarnaud** (author #7412) — shorter title contained in longer
+  - #10647 "The Small Rooms of Paris" [the-small-rooms-of-paris] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #16264 "Small Rooms of Paris" [small-rooms-of-paris] lang=fr tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Gabriel Jackson** (author #17498) — token jaccard 0.75; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #23235 "República Espanhola e a Guerra Civil 1º" [republica-espanhola-e-a-guerra-civil-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #23236 "República Espanhola e a Guerra Civil 2º" [republica-espanhola-e-a-guerra-civil-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Gao Hua** (author #4304) — shorter title contained in longer
+  - #6248 "How the Red Sun Rose" [how-the-red-sun-rose] lang=zh tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #6679 "How the Red Sun Rose: The Origins and Development of the Yan'an Rectification Movement, 1930-1945" [how-the-red-sun-rose-the-origins-and-development-of-the-yanan-rectification-movement-1930-1945] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Gege Akutami** (author #1279) — shorter title contained in longer
+  - #7545 "Jujutsu Kaisen" [jujutsu-kaisen] lang=en tem=∅ yr=2019 isbn=y desc=y bans=3
+  - #25377 "Jujutsu kaisen. 1,Ryomen Sukuna (Jujutsu Kaisen, Book 1) (ENTIRE SERIES ADULT)" [jujutsu-kaisen-1-ryomen-sukuna-jujutsu-kaisen-book-1-entire-series-adult] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Gennifer Choldenko** (author #1668) — token jaccard 0.67; ⚠ YEAR CONFLICT (2004 vs 2013)
+  - #2722 "Al Capone Does My Shirts" [al-capone-does-my-shirts] lang=en tem=∅ yr=2004 isbn=y desc=y bans=4
+  - #24212 "Al Capone Does My Homework" [al-capone-does-my-homework] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Georges Gurvitch** (author #16910) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #23196 "Proudhon e Marx I" [proudhon-e-marx-i] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #23197 "Proudhon e Marx II" [proudhon-e-marx-ii] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Gloria Naylor** (author #6760) — shorter title contained in longer; ⚠ YEAR CONFLICT (1982 vs 1999)
+  - #9424 "The Women of Brewster Place: A Novel in Seven Stories" [the-women-of-brewster-place-a-novel-in-seven-stories] lang=en tem=∅ yr=1982 isbn=y desc=y bans=1
+  - #26380 "The Women of Brewster Place" [the-women-of-brewster-place] lang=∅ tem=∅ yr=1999 isbn=∅ desc=y bans=1
+- **Gosho Aoyama** (author #3035) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2012)
+  - #7606 "Case Closed" [case-closed] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Gosho Aoyama** (author #3035) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2012)
+  - #25692 "Case Closed Vol. 42" [case-closed-vol-42] lang=en tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Gosho Aoyama** (author #3035) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #25693 "Case Closed Vol. 45" [case-closed-vol-45] lang=en tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Gosho Aoyama** (author #3035) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2015)
+  - #25694 "Case Closed Vol. 56" [case-closed-vol-56] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Gosho Aoyama** (author #3035) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2016)
+  - #25695 "Case Closed Vol. 57" [case-closed-vol-57] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Gosho Aoyama** (author #3035) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #25696 "Case Closed Vol. 58" [case-closed-vol-58] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Gosho Aoyama** (author #3035) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2016)
+  - #25697 "Case Closed Vol. 59" [case-closed-vol-59] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25691 "Case Closed Vol. 41" [case-closed-vol-41] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Grace Metalious** (author #436) — shorter title contained in longer
+  - #606 "Peyton Place" [peyton-place] lang=en tem=∅ yr=1956 isbn=y desc=y bans=2
+  - #23229 "Regresso a Peyton Place" [regresso-a-peyton-place] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Gregory Maguire** (author #215) — shorter title contained in longer; ⚠ YEAR CONFLICT (1995 vs 2011)
+  - #420 "The Wicked Years" [the-wicked-years] lang=en tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #24619 "Out of Oz: the final volume in the Wicked years" [out-of-oz-the-final-volume-in-the-wicked-years] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+- **Gregory Maguire** (author #215) — shorter title contained in longer; year match (2011 vs 2011); both original_language NULL (language unconfirmed)
+  - #24619 "Out of Oz: the final volume in the Wicked years" [out-of-oz-the-final-volume-in-the-wicked-years] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26645 "Out of Oz" [out-of-oz] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+- **Gustav Mayer** (author #7340) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #22457 "Friedrich Engels" [friedrich-engels] lang=∅ tem=∅ yr=1934 isbn=y desc=y bans=1
+  - #16510 "Friedrich Engels: A Biography" [friedrich-engels-a-biography] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2010)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2014)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2014)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2015)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2016)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2010)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2021)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2010)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2011)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2011)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2012)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #3384 "Attack on Titan, Vol 2" [attack-on-titan-vol-2] lang=en tem=∅ yr=2012 isbn=y desc=y bans=9
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2014); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2014); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2015); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2016); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2010); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2021); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2010); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2012); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26551 "Attack on Titan, Vol 1" [attack-on-titan-vol-1] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2016); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2021); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2010); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2011); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2012); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26552 "Attack on Titan, Vol 10" [attack-on-titan-vol-10] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2016); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2021); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2010); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2011); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2012); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26553 "Attack on Titan, Vol 11" [attack-on-titan-vol-11] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2016); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2021); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2010); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2011); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2012); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26554 "Attack on Titan, Vol 12" [attack-on-titan-vol-12] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2014); both original_language NULL (language unconfirmed)
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015); both original_language NULL (language unconfirmed)
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2016); both original_language NULL (language unconfirmed)
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2021); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2010); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2011); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2013); both original_language NULL (language unconfirmed)
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2012); both original_language NULL (language unconfirmed)
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2013); both original_language NULL (language unconfirmed)
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26555 "Attack on Titan, Vol 13" [attack-on-titan-vol-13] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015); both original_language NULL (language unconfirmed)
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2016); both original_language NULL (language unconfirmed)
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2021); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2010); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2011); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2013); both original_language NULL (language unconfirmed)
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2012); both original_language NULL (language unconfirmed)
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2013); both original_language NULL (language unconfirmed)
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26556 "Attack on Titan, Vol 14" [attack-on-titan-vol-14] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2015)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2015)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016); both original_language NULL (language unconfirmed)
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2021); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2010); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2011); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013); both original_language NULL (language unconfirmed)
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2012); both original_language NULL (language unconfirmed)
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013); both original_language NULL (language unconfirmed)
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26557 "Attack on Titan, Vol 15" [attack-on-titan-vol-15] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2010)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2021)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2010)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2011)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2011)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2012)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013)
+  - #26558 "Attack on Titan, Vol 16" [attack-on-titan-vol-16] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2010)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2021)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2010)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2011)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2011)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2012)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013)
+  - #26559 "Attack on Titan, Vol 17" [attack-on-titan-vol-17] lang=en tem=∅ yr=2015 isbn=y desc=y bans=2
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2021); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2010); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2011); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2013); both original_language NULL (language unconfirmed)
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2012); both original_language NULL (language unconfirmed)
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2013); both original_language NULL (language unconfirmed)
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26560 "Attack on Titan, Vol 19" [attack-on-titan-vol-19] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=2
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2020)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2021); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2010); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2012); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26561 "Attack on Titan, Vol 3" [attack-on-titan-vol-3] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=4
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2021)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2010)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2011)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2011)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2013)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2012)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2013)
+  - #26562 "Attack on Titan, Vol 31" [attack-on-titan-vol-31] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2010); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2011); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2013); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2012); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2013); both original_language NULL (language unconfirmed)
+  - #26563 "Attack on Titan, Vol 34" [attack-on-titan-vol-34] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2012); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2013); both original_language NULL (language unconfirmed)
+  - #26564 "Attack on Titan, Vol 4" [attack-on-titan-vol-4] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2011); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2013); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2012); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2013); both original_language NULL (language unconfirmed)
+  - #26565 "Attack on Titan, Vol 5" [attack-on-titan-vol-5] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=4
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2013); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2012); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2013); both original_language NULL (language unconfirmed)
+  - #26566 "Attack on Titan, Vol 6" [attack-on-titan-vol-6] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2012); both original_language NULL (language unconfirmed)
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26567 "Attack on Titan, Vol 7" [attack-on-titan-vol-7] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013); both original_language NULL (language unconfirmed)
+  - #26569 "Attack on Titan, Vol 9" [attack-on-titan-vol-9] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=3
+  - #26568 "Attack on Titan, Vol 8" [attack-on-titan-vol-8] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=3
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2016); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2017); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2017); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2018); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2018); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2018); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2019); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2019); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2019); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2020); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2020); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2021); both original_language NULL (language unconfirmed)
+  - #26984 "Attack on Titan. 18" [attack-on-titan-18] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2020); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2020); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2021); both original_language NULL (language unconfirmed)
+  - #26986 "Attack on Titan. 20" [attack-on-titan-20] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2020); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2020); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2021); both original_language NULL (language unconfirmed)
+  - #26987 "Attack on Titan. 21" [attack-on-titan-21] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2019); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2020); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2020); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2021); both original_language NULL (language unconfirmed)
+  - #26988 "Attack on Titan. 22" [attack-on-titan-22] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #26989 "Attack on Titan. 23" [attack-on-titan-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2021); both original_language NULL (language unconfirmed)
+  - #26990 "Attack on Titan. 24" [attack-on-titan-24] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2021); both original_language NULL (language unconfirmed)
+  - #26991 "Attack on Titan. 25" [attack-on-titan-25] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2021); both original_language NULL (language unconfirmed)
+  - #26992 "Attack on Titan. 26" [attack-on-titan-26] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2019); both original_language NULL (language unconfirmed)
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2019); both original_language NULL (language unconfirmed)
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #26993 "Attack on Titan. 27" [attack-on-titan-27] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2019); both original_language NULL (language unconfirmed)
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #26994 "Attack on Titan. 28" [attack-on-titan-28] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #26995 "Attack on Titan. 29" [attack-on-titan-29] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2020); both original_language NULL (language unconfirmed)
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2021); both original_language NULL (language unconfirmed)
+  - #26996 "Attack on Titan. 30" [attack-on-titan-30] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Hajime Isayama** (author #1275) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2021); both original_language NULL (language unconfirmed)
+  - #26998 "Attack on Titan. 32" [attack-on-titan-32] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #26999 "Attack on Titan. 33" [attack-on-titan-33] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Herman Melville** (author #20100) — shorter title contained in longer; ⚠ YEAR CONFLICT (1924 vs 1961); both original_language NULL (language unconfirmed)
+  - #25658 "Billy Budd" [billy-budd] lang=∅ tem=∅ yr=1924 isbn=y desc=y bans=1
+  - #25659 "Billy Budd & Other Tales" [billy-budd-other-tales] lang=∅ tem=∅ yr=1961 isbn=y desc=y bans=1
+- **Hideyuki Furuhashi** (author #3120) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #4621 "My Hero Academia, Vigilantes Vol. 1" [my-hero-academia-vigilantes-vol-1] lang=en tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #23859 "My Hero Academia: Vigilantes, Vol. 3" [my-hero-academia-vigilantes-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hideyuki Furuhashi** (author #3120) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #4623 "My Hero Academia, Vigilantes Vol. 2" [my-hero-academia-vigilantes-vol-2] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #23859 "My Hero Academia: Vigilantes, Vol. 3" [my-hero-academia-vigilantes-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2008)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2009)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2009)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2010)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2010)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2012)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2024)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2024)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2024)
+  - #1287 "Fairy Tail, Vol. 1" [fairy-tail-vol-1] lang=en tem=∅ yr=2006 isbn=y desc=y bans=5
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2008)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2009)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2009)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2010)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2010)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2012)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2024)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2024)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2024)
+  - #1288 "Fairy Tail, Vol. 2" [fairy-tail-vol-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=4
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2025 vs 2008)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2025 vs 2009)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2025 vs 2009)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2025 vs 2010)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2025 vs 2010)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2025 vs 2012)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2025 vs 2024)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2025 vs 2024)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2025 vs 2024)
+  - #1289 "Fairy Tail, Vol. 5" [fairy-tail-vol-5] lang=en tem=∅ yr=2025 isbn=y desc=y bans=6
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2012)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2024)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2024)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2024)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24550 "Fairy Tail. 18" [fairy-tail-18] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25820 "Fairy Tail 10" [fairy-tail-10] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2022)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25822 "Fairy Tail 12" [fairy-tail-12] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25827 "Fairy Tail 20" [fairy-tail-20] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25829 "Fairy Tail 4" [fairy-tail-4] lang=∅ tem=∅ yr=2009 isbn=∅ desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25830 "Fairy Tail 6" [fairy-tail-6] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008)
+  - #7541 "Fairy Tail" [fairy-tail] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #25832 "Fairy Tail 8" [fairy-tail-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2012); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2024); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2024); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2024); both original_language NULL (language unconfirmed)
+  - #24536 "Fairy Tail, Vol. 11" [fairy-tail-vol-11] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24537 "Fairy Tail, Vol. 13" [fairy-tail-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2009); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2012); both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2024); both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2024); both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2024); both original_language NULL (language unconfirmed)
+  - #24538 "Fairy Tail, Vol. 14" [fairy-tail-vol-14] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=2
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24539 "Fairy Tail, Vol. 15" [fairy-tail-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2012); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2024); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2024); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2024); both original_language NULL (language unconfirmed)
+  - #24540 "Fairy Tail, Vol. 16" [fairy-tail-vol-16] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24541 "Fairy Tail, Vol. 17" [fairy-tail-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2010); both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2012); both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2024); both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2024); both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2024); both original_language NULL (language unconfirmed)
+  - #24542 "Fairy Tail, Vol. 19" [fairy-tail-vol-19] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24543 "Fairy Tail, Vol. 21" [fairy-tail-vol-21] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2012); both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2024); both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2024); both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2024); both original_language NULL (language unconfirmed)
+  - #24544 "Fairy Tail, Vol. 22" [fairy-tail-vol-22] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24545 "Fairy Tail, Vol. 23" [fairy-tail-vol-23] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2024); both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2024); both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2012 vs 2024); both original_language NULL (language unconfirmed)
+  - #24546 "Fairy Tail, Vol. 27" [fairy-tail-vol-27] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24547 "Fairy Tail, Vol. 3" [fairy-tail-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Hiro Mashima** (author #859) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #24548 "Fairy Tail, Vol. 7" [fairy-tail-vol-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #24549 "Fairy Tail, Vol. 9" [fairy-tail-vol-9] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=2
+- **Hirohiko Araki** (author #2832) — shorter title contained in longer
+  - #7592 "Jojo's Bizarre Adventure" [jojos-bizarre-adventure] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24594 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 02" [jojos-bizarre-adventure-part-3-stardust-crusaders-02] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — shorter title contained in longer
+  - #7592 "Jojo's Bizarre Adventure" [jojos-bizarre-adventure] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24595 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 04" [jojos-bizarre-adventure-part-3-stardust-crusaders-04] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — shorter title contained in longer
+  - #7592 "Jojo's Bizarre Adventure" [jojos-bizarre-adventure] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24596 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 08" [jojos-bizarre-adventure-part-3-stardust-crusaders-08] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — shorter title contained in longer
+  - #7592 "Jojo's Bizarre Adventure" [jojos-bizarre-adventure] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24597 "JoJo's bizarre adventure. Part 4, Diamond is unbreakable. 2" [jojos-bizarre-adventure-part-4-diamond-is-unbreakable-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — shorter title contained in longer
+  - #7592 "Jojo's Bizarre Adventure" [jojos-bizarre-adventure] lang=en tem=∅ yr=2008 isbn=y desc=y bans=2
+  - #24598 "JoJo's bizarre adventure. Part 4, Diamond is unbreakable. 3" [jojos-bizarre-adventure-part-4-diamond-is-unbreakable-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24594 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 02" [jojos-bizarre-adventure-part-3-stardust-crusaders-02] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24595 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 04" [jojos-bizarre-adventure-part-3-stardust-crusaders-04] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24594 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 02" [jojos-bizarre-adventure-part-3-stardust-crusaders-02] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24596 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 08" [jojos-bizarre-adventure-part-3-stardust-crusaders-08] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24595 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 04" [jojos-bizarre-adventure-part-3-stardust-crusaders-04] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24596 "JoJo's bizarre adventure. Part 3, Stardust crusaders. 08" [jojos-bizarre-adventure-part-3-stardust-crusaders-08] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hirohiko Araki** (author #2832) — token jaccard 0.82; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24597 "JoJo's bizarre adventure. Part 4, Diamond is unbreakable. 2" [jojos-bizarre-adventure-part-4-diamond-is-unbreakable-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24598 "JoJo's bizarre adventure. Part 4, Diamond is unbreakable. 3" [jojos-bizarre-adventure-part-4-diamond-is-unbreakable-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Hokumei Umehara** (author #30516) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #35990 "Higi shinan" [higi-shinan] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #35999 "Zoku higi shinan" [zoku-higi-shinan] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Howard Zinn** (author #6599) — shorter title contained in longer
+  - #9155 "A People's History of the United States" [a-peoples-history-of-the-united-states] lang=en tem=∅ yr=1980 isbn=y desc=y bans=1
+  - #23916 "A Young People's History of the United States" [a-young-peoples-history-of-the-united-states] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **J. D Stockholm** (author #18707) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #24273 "Dear Teddy" [dear-teddy] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #24349 "Telling Teddy: (Dear Teddy: A Journal Of A Boy Volume 2)" [telling-teddy-dear-teddy-a-journal-of-a-boy-volume-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **J. Felicidade Alves** (author #16881) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #23148 "Pessoas Livres" [pessoas-livres] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #23316 "Também nós Queremos ser Pessoas Livres" [tambem-nos-queremos-ser-pessoas-livres] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Jack Gantos** (author #3869) — shorter title contained in longer; ⚠ YEAR CONFLICT (1998 vs 2014); both original_language NULL (language unconfirmed)
+  - #27672 "The key that swallowed Joey Pigza" [the-key-that-swallowed-joey-pigza] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27339 "Joey Pigza Swallowed the Key" [joey-pigza-swallowed-the-key] lang=∅ tem=∅ yr=1998 isbn=∅ desc=y bans=2
+- **James Patterson** (author #301) — shorter title contained in longer; year match (2009 vs 2010)
+  - #516 "Witch and Wizard" [witch-and-wizard] lang=en tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #27832 "Witch & wizard. [1], Battle for Shadowland" [witch-wizard-1-battle-for-shadowland] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+- **James Thomas** (author #18716) — token jaccard 0.63
+  - #24283 "Flash Fiction: 72 Very Short Stories" [flash-fiction-72-very-short-stories] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #24282 "Flash Fiction Forward: 80 Very Short Stories" [flash-fiction-forward-80-very-short-stories] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Jandy Nelson** (author #268) — token jaccard 0.63
+  - #309 "I'll Give You the Sun" [ill-give-you-the-sun] lang=en tem=∅ yr=2014 isbn=y desc=y bans=39
+  - #25535 "II'll Give You the Sun Spanish" [iill-give-you-the-sun-spanish] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Jason Reynolds** (author #143) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #27407 "Miles Morales" [miles-morales] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27408 "Miles Morales stranger tides: a Spider-Man graphic" [miles-morales-stranger-tides-a-spider-man-graphic] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Jason Reynolds** (author #143) — shorter title contained in longer; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #27407 "Miles Morales" [miles-morales] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27409 "Miles Morales, Spider-Man" [miles-morales-spider-man] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Jason Reynolds** (author #143) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #27407 "Miles Morales" [miles-morales] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27413 "Miles Morales shock waves: a Spider-Man graphic n" [miles-morales-shock-waves-a-spider-man-graphic-n] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Jason Reynolds** (author #143) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #27409 "Miles Morales, Spider-Man" [miles-morales-spider-man] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #27408 "Miles Morales stranger tides: a Spider-Man graphic" [miles-morales-stranger-tides-a-spider-man-graphic] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Jason Reynolds** (author #143) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #27409 "Miles Morales, Spider-Man" [miles-morales-spider-man] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #27413 "Miles Morales shock waves: a Spider-Man graphic n" [miles-morales-shock-waves-a-spider-man-graphic-n] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Jean Lacouture** (author #17184) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #22932 "Ho Chi Minh" [ho-chi-minh] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #22933 "Ho Chi Minh/Habib Burguiba" [ho-chi-minh-habib-burguiba] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Jeff Smith** (author #4537) — shorter title contained in longer
+  - #27239 "Ghost Circles" [ghost-circles] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26908 "Bone: Ghost Circles #7" [bone-ghost-circles-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jeff Smith** (author #4537) — shorter title contained in longer
+  - #27592 "Tall Tales" [tall-tales] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27041 "Bone #2–#8; Rose; Tall Tales" [bone-2-8-rose-tall-tales] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Jody Houser** (author #19888) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #25448 "Stranger things. Into the fire. #2" [stranger-things-into-the-fire-2] lang=∅ tem=∅ yr=2021 isbn=y desc=∅ bans=1
+  - #25447 "Stranger things. Into the fire. #1" [stranger-things-into-the-fire-1] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Jody Houser** (author #19888) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #25448 "Stranger things. Into the fire. #2" [stranger-things-into-the-fire-2] lang=∅ tem=∅ yr=2021 isbn=y desc=∅ bans=1
+  - #25449 "Stranger things. Into the fire. #3" [stranger-things-into-the-fire-3] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Jody Houser** (author #19888) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #25448 "Stranger things. Into the fire. #2" [stranger-things-into-the-fire-2] lang=∅ tem=∅ yr=2021 isbn=y desc=∅ bans=1
+  - #25450 "Stranger things. Into the fire. #4" [stranger-things-into-the-fire-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Jody Houser** (author #19888) — token jaccard 0.63; year match (2021 vs 2021)
+  - #25451 "Stranger things. Into the fire. The game master" [stranger-things-into-the-fire-the-game-master] lang=en tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #25448 "Stranger things. Into the fire. #2" [stranger-things-into-the-fire-2] lang=∅ tem=∅ yr=2021 isbn=y desc=∅ bans=1
+- **Joey Graceffa** (author #19757) — token jaccard 0.67
+  - #25316 "Children of Eden: a novel (Children Of Eden, Book 1)" [children-of-eden-a-novel-children-of-eden-book-1] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #25338 "Elites of Eden: a novel (Children of Eden, Book 2)" [elites-of-eden-a-novel-children-of-eden-book-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25863 "Giant Days 1" [giant-days-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2021)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25864 "Giant Days 11" [giant-days-11] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2022)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25865 "Giant Days 12" [giant-days-12] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2020)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25866 "Giant Days 14" [giant-days-14] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25867 "Giant Days 2" [giant-days-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2018)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25868 "Giant Days 3" [giant-days-3] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25869 "Giant Days 4" [giant-days-4] lang=∅ tem=∅ yr=2015 isbn=∅ desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25870 "Giant Days 6" [giant-days-6] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2020)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25871 "Giant Days 7" [giant-days-7] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2020)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25872 "Giant Days 8" [giant-days-8] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **John Allison** (author #7093) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2019)
+  - #10058 "Giant Days" [giant-days] lang=en tem=∅ yr=2016 isbn=y desc=y bans=3
+  - #25873 "Giant Days 9" [giant-days-9] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **John Milton** (author #4851) — shorter title contained in longer; year match (1667 vs 1667)
+  - #6687 "Paradise Lost" [paradise-lost] lang=∅ tem=∅ yr=1667 isbn=y desc=y bans=4
+  - #9410 "Paradise Lost and Paradise Regained" [paradise-lost-and-paradise-regained] lang=en tem=∅ yr=1667 isbn=y desc=y bans=1
+- **John Updike** (author #1345) — token jaccard 0.60
+  - #24534 "Endpoint and Other Poems" [endpoint-and-other-poems] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #28235 "Americana and Other Poems" [americana-and-other-poems] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014)
+  - #24521 "East of West. Volume 1" [east-of-west-volume-1] lang=en tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #24522 "East of West. Volume 2" [east-of-west-volume-2] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24521 "East of West. Volume 1" [east-of-west-volume-1] lang=en tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #24523 "East of West. Volume 3" [east-of-west-volume-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2016)
+  - #24521 "East of West. Volume 1" [east-of-west-volume-1] lang=en tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #24526 "East of West. Volume 6" [east-of-west-volume-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24522 "East of West. Volume 2" [east-of-west-volume-2] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #24523 "East of West. Volume 3" [east-of-west-volume-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015)
+  - #24524 "East of West. Volume 4" [east-of-west-volume-4] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #24522 "East of West. Volume 2" [east-of-west-volume-2] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2016)
+  - #24525 "East of West. Volume 5" [east-of-west-volume-5] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #24522 "East of West. Volume 2" [east-of-west-volume-2] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2016); both original_language NULL (language unconfirmed)
+  - #24522 "East of West. Volume 2" [east-of-west-volume-2] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #24526 "East of West. Volume 6" [east-of-west-volume-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2017)
+  - #24527 "East of West. Volume 7" [east-of-west-volume-7] lang=en tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #24522 "East of West. Volume 2" [east-of-west-volume-2] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24524 "East of West. Volume 4" [east-of-west-volume-4] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #24523 "East of West. Volume 3" [east-of-west-volume-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24525 "East of West. Volume 5" [east-of-west-volume-5] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #24523 "East of West. Volume 3" [east-of-west-volume-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24526 "East of West. Volume 6" [east-of-west-volume-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #24523 "East of West. Volume 3" [east-of-west-volume-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24527 "East of West. Volume 7" [east-of-west-volume-7] lang=en tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #24523 "East of West. Volume 3" [east-of-west-volume-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016)
+  - #24524 "East of West. Volume 4" [east-of-west-volume-4] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #24526 "East of West. Volume 6" [east-of-west-volume-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016)
+  - #24525 "East of West. Volume 5" [east-of-west-volume-5] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #24526 "East of West. Volume 6" [east-of-west-volume-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Jonathan Hickman** (author #12928) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017)
+  - #24527 "East of West. Volume 7" [east-of-west-volume-7] lang=en tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #24526 "East of West. Volume 6" [east-of-west-volume-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Jules Verne** (author #10584) — token jaccard 0.63; year match (1864 vs 1864); both original_language NULL (language unconfirmed)
+  - #25567 "A Journey to the Center of the Earth" [a-journey-to-the-center-of-the-earth] lang=∅ tem=∅ yr=1864 isbn=y desc=y bans=1
+  - #27341 "Journey to the Centre of the Earth" [journey-to-the-centre-of-the-earth] lang=∅ tem=∅ yr=1864 isbn=y desc=y bans=1
+- **K. O'Neill** (author #5898) — token jaccard 0.60
+  - #7687 "The Tea Dragon Society" [the-tea-dragon-society] lang=en tem=∅ yr=2017 isbn=y desc=y bans=4
+  - #24132 "The Tea Dragon Festival" [the-tea-dragon-festival] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **K. O'Neill** (author #5898) — token jaccard 0.60
+  - #7687 "The Tea Dragon Society" [the-tea-dragon-society] lang=en tem=∅ yr=2017 isbn=y desc=y bans=4
+  - #24133 "The Tea Dragon Tapestry" [the-tea-dragon-tapestry] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **K. O'Neill** (author #5898) — token jaccard 0.60; both original_language NULL (language unconfirmed)
+  - #24132 "The Tea Dragon Festival" [the-tea-dragon-festival] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #24133 "The Tea Dragon Tapestry" [the-tea-dragon-tapestry] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Karl Dantz** (author #14766) — shorter title contained in longer; year match (1927 vs 1925)
+  - #20532 "Geschichten aus »Peter Stoll«" [geschichten-aus-peter-stoll] lang=de tem=∅ yr=1927 isbn=∅ desc=∅ bans=1
+  - #21522 "Peter Stoll" [peter-stoll] lang=∅ tem=∅ yr=1925 isbn=∅ desc=∅ bans=1
+- **Karl Marx** (author #60) — shorter title contained in longer
+  - #560 "Das Kapital" [das-kapital] lang=en tem=∅ yr=1867 isbn=y desc=y bans=3
+  - #35577 "Das Kapital; Kritik der politischen Okonomie" [das-kapital-kritik-der-politischen-okonomie] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Karl Marx** (author #60) — shorter title contained in longer
+  - #16502 "Theories of Surplus Value" [theories-of-surplus-value] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #10581 "History of Theories of Surplus Value" [history-of-theories-of-surplus-value] lang=zh tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Karl Marx** (author #9373) — shorter title contained in longer; year match (1848 vs 1848)
+  - #14036 "Manifiesto comunista" [manifiesto-comunista] lang=∅ tem=∅ yr=1848 isbn=y desc=y bans=1
+  - #14037 "Manifiesto del partido comunista" [manifiesto-del-partido-comunista] lang=es tem=∅ yr=1848 isbn=y desc=y bans=1
+- **Katsu Aki** (author #18553) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24134 "The Vision of Escaflowne, Book 1" [the-vision-of-escaflowne-book-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24135 "The Vision of Escaflowne, Book 2" [the-vision-of-escaflowne-book-2] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2023 vs 2004)
+  - #17701 "D. Gray-Man" [d-gray-man] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2023 vs 2009)
+  - #17701 "D. Gray-Man" [d-gray-man] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2023 vs 2009)
+  - #17701 "D. Gray-Man" [d-gray-man] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2023 vs 2009)
+  - #17701 "D. Gray-Man" [d-gray-man] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2023 vs 2010)
+  - #17701 "D. Gray-Man" [d-gray-man] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2023 vs 2005)
+  - #17701 "D. Gray-Man" [d-gray-man] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26593 "D. Gray-Man, Vol. 8" [d-gray-man-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+  - #26593 "D. Gray-Man, Vol. 8" [d-gray-man-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26593 "D. Gray-Man, Vol. 8" [d-gray-man-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26593 "D. Gray-Man, Vol. 8" [d-gray-man-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+  - #26593 "D. Gray-Man, Vol. 8" [d-gray-man-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26593 "D. Gray-Man, Vol. 8" [d-gray-man-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2009); both original_language NULL (language unconfirmed)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26596 "D. Gray-Man, Vol. 10" [d-gray-man-vol-10] lang=en tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2009); both original_language NULL (language unconfirmed)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2006)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26598 "D. Gray-Man, Vol. 13" [d-gray-man-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26599 "D. Gray-Man, Vol. 14" [d-gray-man-vol-14] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2009); both original_language NULL (language unconfirmed)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2010); both original_language NULL (language unconfirmed)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2004)
+  - #26602 "D. Gray-Man, Vol. 2" [d-gray-man-vol-2] lang=en tem=∅ yr=2004 isbn=y desc=y bans=2
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26603 "D. Gray-Man, Vol. 3" [d-gray-man-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26604 "D. Gray-Man, Vol. 4" [d-gray-man-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2007)
+  - #26606 "D. Gray-Man, Vol. 6" [d-gray-man-vol-6] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26607 "D. Gray-Man, Vol. 7" [d-gray-man-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2010)
+  - #26608 "D. Gray-Man, Vol. 9" [d-gray-man-vol-9] lang=en tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #26594 "D. Gray-Man, Vol. 1" [d-gray-man-vol-1] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2008)
+  - #26596 "D. Gray-Man, Vol. 10" [d-gray-man-vol-10] lang=en tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2009); both original_language NULL (language unconfirmed)
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2006)
+  - #26598 "D. Gray-Man, Vol. 13" [d-gray-man-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+  - #26599 "D. Gray-Man, Vol. 14" [d-gray-man-vol-14] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2009); both original_language NULL (language unconfirmed)
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2004)
+  - #26602 "D. Gray-Man, Vol. 2" [d-gray-man-vol-2] lang=en tem=∅ yr=2004 isbn=y desc=y bans=2
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26603 "D. Gray-Man, Vol. 3" [d-gray-man-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+  - #26604 "D. Gray-Man, Vol. 4" [d-gray-man-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2005); both original_language NULL (language unconfirmed)
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2007)
+  - #26606 "D. Gray-Man, Vol. 6" [d-gray-man-vol-6] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+  - #26607 "D. Gray-Man, Vol. 7" [d-gray-man-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010)
+  - #26608 "D. Gray-Man, Vol. 9" [d-gray-man-vol-9] lang=en tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #26595 "D. Gray-Man, Vol. 11" [d-gray-man-vol-11] lang=∅ tem=∅ yr=2009 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009)
+  - #26596 "D. Gray-Man, Vol. 10" [d-gray-man-vol-10] lang=en tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009)
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26596 "D. Gray-Man, Vol. 10" [d-gray-man-vol-10] lang=en tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2010)
+  - #26596 "D. Gray-Man, Vol. 10" [d-gray-man-vol-10] lang=en tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2005)
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26596 "D. Gray-Man, Vol. 10" [d-gray-man-vol-10] lang=en tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2006)
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26598 "D. Gray-Man, Vol. 13" [d-gray-man-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26599 "D. Gray-Man, Vol. 14" [d-gray-man-vol-14] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2009); both original_language NULL (language unconfirmed)
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2004)
+  - #26602 "D. Gray-Man, Vol. 2" [d-gray-man-vol-2] lang=en tem=∅ yr=2004 isbn=y desc=y bans=2
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26603 "D. Gray-Man, Vol. 3" [d-gray-man-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26604 "D. Gray-Man, Vol. 4" [d-gray-man-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2005); both original_language NULL (language unconfirmed)
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2007)
+  - #26606 "D. Gray-Man, Vol. 6" [d-gray-man-vol-6] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26607 "D. Gray-Man, Vol. 7" [d-gray-man-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010)
+  - #26608 "D. Gray-Man, Vol. 9" [d-gray-man-vol-9] lang=en tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #26597 "D. Gray-Man, Vol. 12" [d-gray-man-vol-12] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2009)
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26598 "D. Gray-Man, Vol. 13" [d-gray-man-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2006 vs 2010)
+  - #26598 "D. Gray-Man, Vol. 13" [d-gray-man-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2005)
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26598 "D. Gray-Man, Vol. 13" [d-gray-man-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26599 "D. Gray-Man, Vol. 14" [d-gray-man-vol-14] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+  - #26599 "D. Gray-Man, Vol. 14" [d-gray-man-vol-14] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26599 "D. Gray-Man, Vol. 14" [d-gray-man-vol-14] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010); both original_language NULL (language unconfirmed)
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2004)
+  - #26602 "D. Gray-Man, Vol. 2" [d-gray-man-vol-2] lang=en tem=∅ yr=2004 isbn=y desc=y bans=2
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26603 "D. Gray-Man, Vol. 3" [d-gray-man-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26604 "D. Gray-Man, Vol. 4" [d-gray-man-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2009 vs 2005); both original_language NULL (language unconfirmed)
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2007)
+  - #26606 "D. Gray-Man, Vol. 6" [d-gray-man-vol-6] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26607 "D. Gray-Man, Vol. 7" [d-gray-man-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2010)
+  - #26608 "D. Gray-Man, Vol. 9" [d-gray-man-vol-9] lang=en tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #26600 "D. Gray-Man, Vol. 15" [d-gray-man-vol-15] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2004)
+  - #26602 "D. Gray-Man, Vol. 2" [d-gray-man-vol-2] lang=en tem=∅ yr=2004 isbn=y desc=y bans=2
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26603 "D. Gray-Man, Vol. 3" [d-gray-man-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+  - #26604 "D. Gray-Man, Vol. 4" [d-gray-man-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2005); both original_language NULL (language unconfirmed)
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2010 vs 2007)
+  - #26606 "D. Gray-Man, Vol. 6" [d-gray-man-vol-6] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+  - #26607 "D. Gray-Man, Vol. 7" [d-gray-man-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2010)
+  - #26608 "D. Gray-Man, Vol. 9" [d-gray-man-vol-9] lang=en tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #26601 "D. Gray-Man, Vol. 18" [d-gray-man-vol-18] lang=∅ tem=∅ yr=2010 isbn=y desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005)
+  - #26602 "D. Gray-Man, Vol. 2" [d-gray-man-vol-2] lang=en tem=∅ yr=2004 isbn=y desc=y bans=2
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26603 "D. Gray-Man, Vol. 3" [d-gray-man-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26604 "D. Gray-Man, Vol. 4" [d-gray-man-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2007)
+  - #26606 "D. Gray-Man, Vol. 6" [d-gray-man-vol-6] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #26607 "D. Gray-Man, Vol. 7" [d-gray-man-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Katsura Hoshino** (author #12582) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2010)
+  - #26608 "D. Gray-Man, Vol. 9" [d-gray-man-vol-9] lang=en tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #26605 "D. Gray-Man, Vol. 5" [d-gray-man-vol-5] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Koyoharu Gotoge** (author #7126) — shorter title contained in longer
+  - #10107 "Demon Slayer: Kimetsu No Yaiba" [demon-slayer-kimetsu-no-yaiba] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #24498 "Demon slayer = Kimetsu no yaiba. 14, The mu of Muichiro" [demon-slayer-kimetsu-no-yaiba-14-the-mu-of-muichiro] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Kurt Busiek** (author #21252) — shorter title contained in longer; year match (1996 vs 1996); both original_language NULL (language unconfirmed)
+  - #26808 "Kurt Busiek's Astro city. Life in the big city" [kurt-busieks-astro-city-life-in-the-big-city] lang=∅ tem=∅ yr=1996 isbn=y desc=y bans=1
+  - #26807 "Kurt Busiek's Astro City" [kurt-busieks-astro-city] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Kusarnov, G.** (author #9332) — shorter title contained in longer
+  - #13962 "El materialismo dialéctico y el concepto" [el-materialismo-dialectico-y-el-concepto] lang=es tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #13963 "Materialismo dialéctico" [materialismo-dialectico] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **L. J. Smith** (author #2652) — shorter title contained in longer
+  - #26358 "The Struggle" [the-struggle] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #24351 "The Awakening / The Struggle (Vampire Diaries, Books 1-2)" [the-awakening-the-struggle-vampire-diaries-books-1-2] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **L. J. Smith** (author #2652) — shorter title contained in longer; ⚠ YEAR CONFLICT (1995 vs 1989); both original_language NULL (language unconfirmed)
+  - #26358 "The Struggle" [the-struggle] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #26359 "The Struggle & The Awakening" [the-struggle-the-awakening] lang=∅ tem=∅ yr=1989 isbn=y desc=y bans=1
+- **L. Sttau Monteiro** (author #17083) — shorter title contained in longer
+  - #22833 "A Estátua" [a-estatua] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #23137 "Peças Em Um Acto (Guerra Santa e a Estátua)" [pecas-em-um-acto-guerra-santa-e-a-estatua] lang=pt tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **L. Sttau Monteiro** (author #17083) — shorter title contained in longer
+  - #22901 "A Guerra Santa" [a-guerra-santa] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #23137 "Peças Em Um Acto (Guerra Santa e a Estátua)" [pecas-em-um-acto-guerra-santa-e-a-estatua] lang=pt tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Laini Taylor** (author #384) — shorter title contained in longer; year match (2011 vs 2011)
+  - #507 "Daughter of Smoke and Bone" [daughter-of-smoke-and-bone] lang=en tem=∅ yr=2011 isbn=y desc=y bans=5
+  - #27116 "Daughter of smoke & bone /BK 1" [daughter-of-smoke-bone-bk-1] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+- **Laura McGehee** (author #18964) — token jaccard 0.67; year match (2016 vs 2016); both original_language NULL (language unconfirmed)
+  - #24528 "Ed & Bo get cultured" [ed-bo-get-cultured] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #24531 "Ed & Bo get wooed" [ed-bo-get-wooed] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Liane Moriarty** (author #13074) — token jaccard 0.60; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #25165 "The Husband's Secret" [the-husbands-secret] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25566 "A Husband's Secret" [a-husbands-secret] lang=∅ tem=∅ yr=2013 isbn=∅ desc=y bans=1
+- **Lisi Harrison** (author #7185) — token jaccard 0.60
+  - #27356 "Kristen: a Clique novel" [kristen-a-clique-novel] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27159 "Dylan: a Clique novel" [dylan-a-clique-novel] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mankichi Kawahara** (author #30457) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #36044 "Nihon enpon kaidai" [nihon-enpon-kaidai] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #36055 "Nihon enpon kaidai daini" [nihon-enpon-kaidai-daini] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Marco Ferrarese** (author #8598) — shorter title contained in longer; year match (2013 vs 2013)
+  - #13157 "Nazi Goreng: Young Malay, Fanatic, Skinheads" [nazi-goreng-young-malay-fanatic-skinheads] lang=en tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+  - #13223 "Nazi Goreng" [nazi-goreng] lang=ms tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Marcus van Heller** (author #4590) — shorter title contained in longer
+  - #16280 "The House of Borgia" [the-house-of-borgia] lang=fr tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #10635 "The House of Borgia Volumes l and ll" [the-house-of-borgia-volumes-l-and-ll] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Marjane Satrapi** (author #131) — shorter title contained in longer; ⚠ YEAR CONFLICT (2007 vs 2000)
+  - #4739 "The Complete Persepolis: Volumes 1 and 2" [the-complete-persepolis-volumes-1-and-2] lang=en tem=∅ yr=2007 isbn=y desc=y bans=1
+  - #26527 "The complete Persepolis" [the-complete-persepolis] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2007)
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2012)
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2013)
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2012)
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7613 "Vampire Knight" [vampire-knight] lang=en tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26438 "Vampire Knight Vol. 1" [vampire-knight-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26439 "Vampire Knight Vol. 10" [vampire-knight-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26440 "Vampire Knight Vol. 11" [vampire-knight-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26441 "Vampire Knight Vol. 12" [vampire-knight-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2012); both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2013); both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2007 vs 2012); both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26442 "Vampire Knight Vol. 13" [vampire-knight-vol-13] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26443 "Vampire Knight Vol. 14" [vampire-knight-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013); both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2012); both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26444 "Vampire Knight Vol. 15" [vampire-knight-vol-15] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26445 "Vampire Knight Vol. 16" [vampire-knight-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2012); both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26446 "Vampire Knight Vol. 17" [vampire-knight-vol-17] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26447 "Vampire Knight Vol. 18" [vampire-knight-vol-18] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26448 "Vampire Knight Vol. 19" [vampire-knight-vol-19] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26449 "Vampire Knight Vol. 2" [vampire-knight-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26450 "Vampire Knight Vol. 3" [vampire-knight-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26451 "Vampire Knight Vol. 4" [vampire-knight-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26452 "Vampire Knight Vol. 5" [vampire-knight-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26453 "Vampire Knight Vol. 6" [vampire-knight-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26454 "Vampire Knight Vol. 7" [vampire-knight-vol-7] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Matsuri Hino** (author #3225) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26456 "Vampire Knight Vol. 9" [vampire-knight-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26455 "Vampire Knight Vol. 8" [vampire-knight-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Meg Cabot** (author #280) — shorter title contained in longer; year match (2006 vs 2008)
+  - #8333 "Queen of Babble" [queen-of-babble] lang=en tem=∅ yr=2006 isbn=y desc=y bans=3
+  - #24653 "Queen of Babble Gets Hitched" [queen-of-babble-gets-hitched] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Megan Whalen Turner** (author #19097) — shorter title contained in longer; ⚠ YEAR CONFLICT (2020 vs 1996); both original_language NULL (language unconfirmed)
+  - #24661 "Return of the Thief" [return-of-the-thief] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #27747 "The Thief" [the-thief] lang=∅ tem=∅ yr=1996 isbn=y desc=y bans=1
+- **Megan Whalen Turner** (author #19097) — shorter title contained in longer
+  - #27697 "The Queen of Attolia" [the-queen-of-attolia] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #27674 "The king of Attolia: a queen's thief novel" [the-king-of-attolia-a-queens-thief-novel] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Megan Whalen Turner** (author #19097) — shorter title contained in longer
+  - #27747 "The Thief" [the-thief] lang=∅ tem=∅ yr=1996 isbn=y desc=y bans=1
+  - #27674 "The king of Attolia: a queen's thief novel" [the-king-of-attolia-a-queens-thief-novel] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Melissa de la Cruz** (author #288) — shorter title contained in longer
+  - #27833 "Witches of East End" [witches-of-east-end] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27518 "Serpent's kiss: a witches of East End novel" [serpents-kiss-a-witches-of-east-end-novel] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2006); both original_language NULL (language unconfirmed)
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2006)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2004); both original_language NULL (language unconfirmed)
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2004); both original_language NULL (language unconfirmed)
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2004); both original_language NULL (language unconfirmed)
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2005); both original_language NULL (language unconfirmed)
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2005); both original_language NULL (language unconfirmed)
+  - #27273 "Hot gimmick. Vol. 10" [hot-gimmick-vol-10] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2006)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2004); both original_language NULL (language unconfirmed)
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2004); both original_language NULL (language unconfirmed)
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2004); both original_language NULL (language unconfirmed)
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2005); both original_language NULL (language unconfirmed)
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2005); both original_language NULL (language unconfirmed)
+  - #27274 "Hot gimmick. Vol. 11" [hot-gimmick-vol-11] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2004)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2004)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2004)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2005)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2006 vs 2005)
+  - #27275 "Hot gimmick. Vol. 12" [hot-gimmick-vol-12] lang=en tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2004); both original_language NULL (language unconfirmed)
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2004); both original_language NULL (language unconfirmed)
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #27276 "Hot gimmick. Vol. 4" [hot-gimmick-vol-4] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2004); both original_language NULL (language unconfirmed)
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #27277 "Hot gimmick. Vol. 5" [hot-gimmick-vol-5] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2004 vs 2005); both original_language NULL (language unconfirmed)
+  - #27278 "Hot gimmick. Vol. 6" [hot-gimmick-vol-6] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Miki Aihara** (author #21718) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2005 vs 2005); both original_language NULL (language unconfirmed)
+  - #27279 "Hot gimmick. Vol. 8" [hot-gimmick-vol-8] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27280 "Hot gimmick. Vol. 9" [hot-gimmick-vol-9] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2003 vs 2004); both original_language NULL (language unconfirmed)
+  - #26586 "Crimson Hero, Vol. 2" [crimson-hero-vol-2] lang=∅ tem=∅ yr=2003 isbn=y desc=y bans=1
+  - #26587 "Crimson Hero, Vol. 3" [crimson-hero-vol-3] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 2008); both original_language NULL (language unconfirmed)
+  - #26586 "Crimson Hero, Vol. 2" [crimson-hero-vol-2] lang=∅ tem=∅ yr=2003 isbn=y desc=y bans=1
+  - #26588 "Crimson Hero, Vol. 9" [crimson-hero-vol-9] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 2009); both original_language NULL (language unconfirmed)
+  - #26586 "Crimson Hero, Vol. 2" [crimson-hero-vol-2] lang=∅ tem=∅ yr=2003 isbn=y desc=y bans=1
+  - #26589 "Crimson Hero, Vol. 10" [crimson-hero-vol-10] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 2007); both original_language NULL (language unconfirmed)
+  - #26586 "Crimson Hero, Vol. 2" [crimson-hero-vol-2] lang=∅ tem=∅ yr=2003 isbn=y desc=y bans=1
+  - #26590 "Crimson Hero, Vol. 6" [crimson-hero-vol-6] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 2007); both original_language NULL (language unconfirmed)
+  - #26586 "Crimson Hero, Vol. 2" [crimson-hero-vol-2] lang=∅ tem=∅ yr=2003 isbn=y desc=y bans=1
+  - #26591 "Crimson Hero, Vol. 7" [crimson-hero-vol-7] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 2008); both original_language NULL (language unconfirmed)
+  - #26586 "Crimson Hero, Vol. 2" [crimson-hero-vol-2] lang=∅ tem=∅ yr=2003 isbn=y desc=y bans=1
+  - #26592 "Crimson Hero, Vol. 8" [crimson-hero-vol-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008); both original_language NULL (language unconfirmed)
+  - #26587 "Crimson Hero, Vol. 3" [crimson-hero-vol-3] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26588 "Crimson Hero, Vol. 9" [crimson-hero-vol-9] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2009); both original_language NULL (language unconfirmed)
+  - #26587 "Crimson Hero, Vol. 3" [crimson-hero-vol-3] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26589 "Crimson Hero, Vol. 10" [crimson-hero-vol-10] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2007); both original_language NULL (language unconfirmed)
+  - #26587 "Crimson Hero, Vol. 3" [crimson-hero-vol-3] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26590 "Crimson Hero, Vol. 6" [crimson-hero-vol-6] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2007); both original_language NULL (language unconfirmed)
+  - #26587 "Crimson Hero, Vol. 3" [crimson-hero-vol-3] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26591 "Crimson Hero, Vol. 7" [crimson-hero-vol-7] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008); both original_language NULL (language unconfirmed)
+  - #26587 "Crimson Hero, Vol. 3" [crimson-hero-vol-3] lang=∅ tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #26592 "Crimson Hero, Vol. 8" [crimson-hero-vol-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2009); both original_language NULL (language unconfirmed)
+  - #26589 "Crimson Hero, Vol. 10" [crimson-hero-vol-10] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26588 "Crimson Hero, Vol. 9" [crimson-hero-vol-9] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2007); both original_language NULL (language unconfirmed)
+  - #26588 "Crimson Hero, Vol. 9" [crimson-hero-vol-9] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #26590 "Crimson Hero, Vol. 6" [crimson-hero-vol-6] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2007); both original_language NULL (language unconfirmed)
+  - #26588 "Crimson Hero, Vol. 9" [crimson-hero-vol-9] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #26591 "Crimson Hero, Vol. 7" [crimson-hero-vol-7] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #26592 "Crimson Hero, Vol. 8" [crimson-hero-vol-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #26588 "Crimson Hero, Vol. 9" [crimson-hero-vol-9] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2007); both original_language NULL (language unconfirmed)
+  - #26589 "Crimson Hero, Vol. 10" [crimson-hero-vol-10] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26590 "Crimson Hero, Vol. 6" [crimson-hero-vol-6] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2007); both original_language NULL (language unconfirmed)
+  - #26589 "Crimson Hero, Vol. 10" [crimson-hero-vol-10] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26591 "Crimson Hero, Vol. 7" [crimson-hero-vol-7] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2009 vs 2008); both original_language NULL (language unconfirmed)
+  - #26589 "Crimson Hero, Vol. 10" [crimson-hero-vol-10] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26592 "Crimson Hero, Vol. 8" [crimson-hero-vol-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2007); both original_language NULL (language unconfirmed)
+  - #26590 "Crimson Hero, Vol. 6" [crimson-hero-vol-6] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+  - #26591 "Crimson Hero, Vol. 7" [crimson-hero-vol-7] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2008); both original_language NULL (language unconfirmed)
+  - #26592 "Crimson Hero, Vol. 8" [crimson-hero-vol-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #26590 "Crimson Hero, Vol. 6" [crimson-hero-vol-6] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuba Takanashi** (author #21030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2007 vs 2008); both original_language NULL (language unconfirmed)
+  - #26592 "Crimson Hero, Vol. 8" [crimson-hero-vol-8] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #26591 "Crimson Hero, Vol. 7" [crimson-hero-vol-7] lang=∅ tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27496 "Sankarea: Undying Love. 1" [sankarea-undying-love-1] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27496 "Sankarea: Undying Love. 1" [sankarea-undying-love-1] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27496 "Sankarea: Undying Love. 1" [sankarea-undying-love-1] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27496 "Sankarea: Undying Love. 1" [sankarea-undying-love-1] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27496 "Sankarea: Undying Love. 1" [sankarea-undying-love-1] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27497 "Sankarea: Undying Love. 10" [sankarea-undying-love-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27497 "Sankarea: Undying Love. 10" [sankarea-undying-love-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27497 "Sankarea: Undying Love. 10" [sankarea-undying-love-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27497 "Sankarea: Undying Love. 10" [sankarea-undying-love-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27497 "Sankarea: Undying Love. 10" [sankarea-undying-love-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27498 "Sankarea: Undying Love. 11" [sankarea-undying-love-11] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27498 "Sankarea: Undying Love. 11" [sankarea-undying-love-11] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27498 "Sankarea: Undying Love. 11" [sankarea-undying-love-11] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27498 "Sankarea: Undying Love. 11" [sankarea-undying-love-11] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27498 "Sankarea: Undying Love. 11" [sankarea-undying-love-11] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2010 vs 2011); both original_language NULL (language unconfirmed)
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27499 "Sankarea: Undying Love. 2" [sankarea-undying-love-2] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+  - #27504 "Sankarea: Undying Love. 8" [sankarea-undying-love-8] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2011 vs 2011); both original_language NULL (language unconfirmed)
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27500 "Sankarea: Undying Love. 3" [sankarea-undying-love-3] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27504 "Sankarea: Undying Love. 8" [sankarea-undying-love-8] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27501 "Sankarea: Undying Love. 4" [sankarea-undying-love-4] lang=∅ tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #27504 "Sankarea: Undying Love. 8" [sankarea-undying-love-8] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27504 "Sankarea: Undying Love. 8" [sankarea-undying-love-8] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27502 "Sankarea: Undying Love. 6" [sankarea-undying-love-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Mitsuru Hattori** (author #21944) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27504 "Sankarea: Undying Love. 8" [sankarea-undying-love-8] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27503 "Sankarea: Undying Love. 7" [sankarea-undying-love-7] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013); both original_language NULL (language unconfirmed)
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013); both original_language NULL (language unconfirmed)
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26628 "Kitchen Princess, Vol. 5" [kitchen-princess-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26630 "Kitchen Princess, Vol. 7" [kitchen-princess-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2012 vs 2013)
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26631 "Kitchen Princess, Vol. 8" [kitchen-princess-vol-8] lang=en tem=∅ yr=2013 isbn=y desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26625 "Kitchen Princess, Vol. 2" [kitchen-princess-vol-2] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #26632 "Kitchen Princess, Vol. 10" [kitchen-princess-vol-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013); both original_language NULL (language unconfirmed)
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #26628 "Kitchen Princess, Vol. 5" [kitchen-princess-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #26630 "Kitchen Princess, Vol. 7" [kitchen-princess-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013)
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #26631 "Kitchen Princess, Vol. 8" [kitchen-princess-vol-8] lang=en tem=∅ yr=2013 isbn=y desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26626 "Kitchen Princess, Vol. 3" [kitchen-princess-vol-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #26632 "Kitchen Princess, Vol. 10" [kitchen-princess-vol-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26628 "Kitchen Princess, Vol. 5" [kitchen-princess-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26630 "Kitchen Princess, Vol. 7" [kitchen-princess-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2013)
+  - #26631 "Kitchen Princess, Vol. 8" [kitchen-princess-vol-8] lang=en tem=∅ yr=2013 isbn=y desc=∅ bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26632 "Kitchen Princess, Vol. 10" [kitchen-princess-vol-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #26627 "Kitchen Princess, Vol. 4" [kitchen-princess-vol-4] lang=∅ tem=∅ yr=2013 isbn=∅ desc=∅ bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26628 "Kitchen Princess, Vol. 5" [kitchen-princess-vol-5] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26630 "Kitchen Princess, Vol. 7" [kitchen-princess-vol-7] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26631 "Kitchen Princess, Vol. 8" [kitchen-princess-vol-8] lang=en tem=∅ yr=2013 isbn=y desc=∅ bans=1
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Miyuki Kobayashi** (author #21069) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26632 "Kitchen Princess, Vol. 10" [kitchen-princess-vol-10] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #26629 "Kitchen Princess, Vol. 6" [kitchen-princess-vol-6] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Morgan Kass** (author #20660) — shorter title contained in longer; ⚠ YEAR CONFLICT (2001 vs 2014); both original_language NULL (language unconfirmed)
+  - #26216 "The 100" [the-100] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26217 "The 100, Day 21" [the-100-day-21] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Morgan Kass** (author #20660) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26216 "The 100" [the-100] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26218 "The 100: Homecoming" [the-100-homecoming] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; ⚠ YEAR CONFLICT (2015 vs 2021)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27713 "The Seven Deadly Sins omnibus. 1" [the-seven-deadly-sins-omnibus-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; ⚠ YEAR CONFLICT (2015 vs 2021)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27714 "The Seven Deadly Sins omnibus. 2" [the-seven-deadly-sins-omnibus-2] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2016)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2016)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2016)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2017)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2017)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2017)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; ⚠ YEAR CONFLICT (2015 vs 2021)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2014)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2014)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2015)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; year match (2015 vs 2015)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; ⚠ YEAR CONFLICT (2015 vs 2023)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — shorter title contained in longer; ⚠ YEAR CONFLICT (2015 vs 2022)
+  - #7610 "Seven Deadly Sins" [seven-deadly-sins] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #27713 "The Seven Deadly Sins omnibus. 1" [the-seven-deadly-sins-omnibus-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #27714 "The Seven Deadly Sins omnibus. 2" [the-seven-deadly-sins-omnibus-2] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2021); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2023); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2022); both original_language NULL (language unconfirmed)
+  - #27715 "The Seven Deadly Sins. 10" [the-seven-deadly-sins-10] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2021); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2023); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2022); both original_language NULL (language unconfirmed)
+  - #27716 "The Seven Deadly Sins. 11" [the-seven-deadly-sins-11] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2021); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2015); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2023); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2016 vs 2022); both original_language NULL (language unconfirmed)
+  - #27717 "The Seven Deadly Sins. 12" [the-seven-deadly-sins-12] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2021); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2014); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2014); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2015); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2015); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2023); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2022); both original_language NULL (language unconfirmed)
+  - #27718 "The Seven Deadly Sins. 13" [the-seven-deadly-sins-13] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2021); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2014); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2014); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2015); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2015); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2023); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2022); both original_language NULL (language unconfirmed)
+  - #27719 "The Seven Deadly Sins. 14" [the-seven-deadly-sins-14] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2021); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2014); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2014); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2015); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2015); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2023); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2017 vs 2022); both original_language NULL (language unconfirmed)
+  - #27720 "The Seven Deadly Sins. 15" [the-seven-deadly-sins-15] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2014); both original_language NULL (language unconfirmed)
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2014); both original_language NULL (language unconfirmed)
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2015); both original_language NULL (language unconfirmed)
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2015); both original_language NULL (language unconfirmed)
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2023); both original_language NULL (language unconfirmed)
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2022); both original_language NULL (language unconfirmed)
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+  - #27721 "The Seven Deadly Sins. 3" [the-seven-deadly-sins-3] lang=∅ tem=∅ yr=2021 isbn=∅ desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2014); both original_language NULL (language unconfirmed)
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015); both original_language NULL (language unconfirmed)
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015); both original_language NULL (language unconfirmed)
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2023); both original_language NULL (language unconfirmed)
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2022); both original_language NULL (language unconfirmed)
+  - #27722 "The Seven Deadly Sins. 4" [the-seven-deadly-sins-4] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015); both original_language NULL (language unconfirmed)
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2015); both original_language NULL (language unconfirmed)
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2023); both original_language NULL (language unconfirmed)
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2022); both original_language NULL (language unconfirmed)
+  - #27723 "The Seven Deadly Sins. 5" [the-seven-deadly-sins-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2015); both original_language NULL (language unconfirmed)
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2023); both original_language NULL (language unconfirmed)
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2022); both original_language NULL (language unconfirmed)
+  - #27724 "The Seven Deadly Sins. 6" [the-seven-deadly-sins-6] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2023); both original_language NULL (language unconfirmed)
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2022); both original_language NULL (language unconfirmed)
+  - #27725 "The Seven Deadly Sins. 7" [the-seven-deadly-sins-7] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Nakaba Suzuki** (author #3154) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2022); both original_language NULL (language unconfirmed)
+  - #27726 "The Seven Deadly Sins. 8" [the-seven-deadly-sins-8] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #27727 "The Seven Deadly Sins. 9" [the-seven-deadly-sins-9] lang=∅ tem=∅ yr=2022 isbn=y desc=y bans=1
+- **Neil Gaiman** (author #300) — shorter title contained in longer
+  - #7542 "The Sandman" [the-sandman] lang=en tem=∅ yr=1989 isbn=y desc=y bans=3
+  - #27704 "The Sandman. [Volume Eight] Worlds' end" [the-sandman-volume-eight-worlds-end] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Neil Gaiman** (author #300) — shorter title contained in longer
+  - #17047 "The Graveyard Book Graphic Novel: Volume 1" [the-graveyard-book-graphic-novel-volume-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24733 "The Graveyard Book" [the-graveyard-book] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=2
+- **Paavo Ruotsalainen** (author #28597) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #34085 "Erakon majalla" [erakon-majalla] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34719 "Joululoma erakon majalla" [joululoma-erakon-majalla] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Pekka Peitsi** (author #28532) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #34020 "Eheytynyt kansa taistelee elämästään" [eheytynyt-kansa-taistelee-elamastaan] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34647 "Kansa taistelee elämästään" [kansa-taistelee-elamastaan] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Perón, Juan Domingo** (author #9440) — shorter title contained in longer
+  - #14117 "Habla Perón" [habla-peron] lang=∅ tem=∅ yr=1948 isbn=∅ desc=∅ bans=1
+  - #14114 "El General Perón habla sobre la administración púlbica" [el-general-peron-habla-sobre-la-administracion-pulbica] lang=es tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Pham Doan Trang** (author #620) — token jaccard 0.67
+  - #6373 "Politics of the police state" [politics-of-the-police-state] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #1074 "Politics of a Police State" [politics-of-a-police-state] lang=vi tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Philip Reeve** (author #2409) — shorter title contained in longer
+  - #3674 "Fever Crumb" [fever-crumb] lang=en tem=∅ yr=2009 isbn=y desc=y bans=3
+  - #27186 "Fever Crumb/ Bk. 1" [fever-crumb-bk-1] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Platanov, Konstantin** (author #9454) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #14144 "Psicología recreativa. Volumen II" [psicologia-recreativa-volumen-ii] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #14145 "Psicología recreativa Volumen I" [psicologia-recreativa-volumen-i] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; year match (2021 vs 2021)
+  - #5739 "Lore Olympus: Volume One" [lore-olympus-volume-one] lang=en tem=∅ yr=2021 isbn=y desc=y bans=2
+  - #25019 "Lore Olympus: Volume 1" [lore-olympus-volume-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ YEAR CONFLICT (2021 vs 2024)
+  - #5739 "Lore Olympus: Volume One" [lore-olympus-volume-one] lang=en tem=∅ yr=2021 isbn=y desc=y bans=2
+  - #25023 "Lore Olympus: Volume 7" [lore-olympus-volume-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; year match (2021 vs 2021)
+  - #8912 "Lore Olympus: Volume Three" [lore-olympus-volume-three] lang=en tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #25019 "Lore Olympus: Volume 1" [lore-olympus-volume-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ YEAR CONFLICT (2021 vs 2024)
+  - #8912 "Lore Olympus: Volume Three" [lore-olympus-volume-three] lang=en tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #25023 "Lore Olympus: Volume 7" [lore-olympus-volume-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2023)
+  - #25020 "Lore Olympus: Volume 4" [lore-olympus-volume-4] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #25019 "Lore Olympus: Volume 1" [lore-olympus-volume-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2023)
+  - #25021 "Lore Olympus: Volume 5" [lore-olympus-volume-5] lang=en tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #25019 "Lore Olympus: Volume 1" [lore-olympus-volume-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2024)
+  - #25022 "Lore Olympus: Volume 6" [lore-olympus-volume-6] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25019 "Lore Olympus: Volume 1" [lore-olympus-volume-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2021 vs 2024); both original_language NULL (language unconfirmed)
+  - #25019 "Lore Olympus: Volume 1" [lore-olympus-volume-1] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #25023 "Lore Olympus: Volume 7" [lore-olympus-volume-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2024)
+  - #25020 "Lore Olympus: Volume 4" [lore-olympus-volume-4] lang=en tem=∅ yr=2023 isbn=y desc=y bans=2
+  - #25023 "Lore Olympus: Volume 7" [lore-olympus-volume-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2024)
+  - #25021 "Lore Olympus: Volume 5" [lore-olympus-volume-5] lang=en tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #25023 "Lore Olympus: Volume 7" [lore-olympus-volume-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rachel Smythe** (author #3923) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024)
+  - #25022 "Lore Olympus: Volume 6" [lore-olympus-volume-6] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25023 "Lore Olympus: Volume 7" [lore-olympus-volume-7] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rae Carson** (author #4070) — shorter title contained in longer; ⚠ YEAR CONFLICT (2011 vs 2014)
+  - #5971 "The Girl of Fire and Thorns" [the-girl-of-fire-and-thorns] lang=en tem=∅ yr=2011 isbn=y desc=y bans=2
+  - #27656 "The Girl of Fire and Thorns Stories" [the-girl-of-fire-and-thorns-stories] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Richard Adams** (author #6140) — shorter title contained in longer; ⚠ YEAR CONFLICT (1977 vs 1972)
+  - #26465 "Watership Down" [watership-down] lang=∅ tem=∅ yr=1972 isbn=y desc=y bans=2
+  - #8195 "Tales From Watership Down" [tales-from-watership-down] lang=en tem=∅ yr=1977 isbn=y desc=y bans=1
+- **Richard Paul Evans** (author #21840) — shorter title contained in longer
+  - #27400 "Michael Vey: Rise of the Elgen" [michael-vey-rise-of-the-elgen] lang=∅ tem=∅ yr=2012 isbn=∅ desc=y bans=1
+  - #27396 "Michael Vey: Bk 2: rise of the Elgen" [michael-vey-bk-2-rise-of-the-elgen] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Richelle Mead** (author #310) — shorter title contained in longer; year match (2007 vs 2007)
+  - #381 "Vampire Academy" [vampire-academy] lang=en tem=∅ yr=2007 isbn=y desc=y bans=26
+  - #25290 "Vampire Academy Book 1" [vampire-academy-book-1] lang=∅ tem=∅ yr=2007 isbn=y desc=y bans=2
+- **Richelle Mead** (author #310) — shorter title contained in longer
+  - #18519 "The Glittering Court" [the-glittering-court] lang=en tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25469 "The Glittering Escrot (Glittering Court Trilogy Book 1)" [the-glittering-escrot-glittering-court-trilogy-book-1] lang=nl tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rick Riordan** (author #2599) — shorter title contained in longer; ⚠ YEAR CONFLICT (2007 vs 2013)
+  - #4008 "The Titan's Curse" [the-titans-curse] lang=en tem=∅ yr=2007 isbn=y desc=y bans=3
+  - #27750 "The Titan's Curse: The Graphic Novel" [the-titans-curse-the-graphic-novel] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Rick Riordan** (author #2599) — shorter title contained in longer; ⚠ YEAR CONFLICT (2005 vs 2012); both original_language NULL (language unconfirmed)
+  - #27167 "The Sea of Monsters" [the-sea-of-monsters] lang=∅ tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27711 "The Sea of Monsters (Graphic Novel)" [the-sea-of-monsters-graphic-novel] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+  - #24510 "Dr. Stone. 1, Stone world" [dr-stone-1-stone-world] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #24511 "Dr. Stone. 11, First contact" [dr-stone-11-first-contact] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+  - #24512 "Dr. Stone. 16, Medusa vs. science" [dr-stone-16-medusa-vs-science] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+  - #24513 "Dr. Stone. 2, Two kingdoms of the stone world" [dr-stone-2-two-kingdoms-of-the-stone-world] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+  - #24514 "Dr. Stone. 3, Two million years of being" [dr-stone-3-two-million-years-of-being] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+  - #24515 "Dr. Stone. 5, Tale for the ages" [dr-stone-5-tale-for-the-ages] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Riichiro Inagaki** (author #18946) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #26508 "Dr. Stone." [dr-stone] lang=∅ tem=∅ yr=2017 isbn=∅ desc=y bans=1
+  - #24516 "Dr. Stone. 9, Final battle" [dr-stone-9-final-battle] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Risto Ryti** (author #28602) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #34726 "Tasavallan presidentti R. Rytin puhe 6.12.1942" [tasavallan-presidentti-r-rytin-puhe-6-12-1942] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34727 "Tasavallan presidentti R.Rytin puhe 3.2.1942" [tasavallan-presidentti-r-rytin-puhe-3-2-1942] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Robert Desmond** (author #7715) — shorter title contained in longer
+  - #16287 "Seeds of the Rainbow" [seeds-of-the-rainbow] lang=fr tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #11346 "Seeds of the Rainbow - Part 1 and 2" [seeds-of-the-rainbow-part-1-and-2] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Robert Desmond** (author #7715) — shorter title contained in longer
+  - #16287 "Seeds of the Rainbow" [seeds-of-the-rainbow] lang=fr tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #11376 "Seeds of the Rainbow I and Ii" [seeds-of-the-rainbow-i-and-ii] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #25600 "Alpi: The Soul Sender vol. 2" [alpi-the-soul-sender-vol-2] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25599 "Alpi: The Soul Sender vol. 1" [alpi-the-soul-sender-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #25601 "Alpi: The Soul Sender vol. 3" [alpi-the-soul-sender-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25599 "Alpi: The Soul Sender vol. 1" [alpi-the-soul-sender-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #25602 "Alpi: The Soul Sender vol. 4" [alpi-the-soul-sender-vol-4] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25599 "Alpi: The Soul Sender vol. 1" [alpi-the-soul-sender-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #25603 "Alpi: The Soul Sender vol. 5" [alpi-the-soul-sender-vol-5] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25599 "Alpi: The Soul Sender vol. 1" [alpi-the-soul-sender-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #25604 "Alpi: The Soul Sender vol. 6" [alpi-the-soul-sender-vol-6] lang=∅ tem=∅ yr=2025 isbn=y desc=y bans=1
+  - #25599 "Alpi: The Soul Sender vol. 1" [alpi-the-soul-sender-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #25601 "Alpi: The Soul Sender vol. 3" [alpi-the-soul-sender-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25600 "Alpi: The Soul Sender vol. 2" [alpi-the-soul-sender-vol-2] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #25600 "Alpi: The Soul Sender vol. 2" [alpi-the-soul-sender-vol-2] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25602 "Alpi: The Soul Sender vol. 4" [alpi-the-soul-sender-vol-4] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #25600 "Alpi: The Soul Sender vol. 2" [alpi-the-soul-sender-vol-2] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25603 "Alpi: The Soul Sender vol. 5" [alpi-the-soul-sender-vol-5] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2025); both original_language NULL (language unconfirmed)
+  - #25600 "Alpi: The Soul Sender vol. 2" [alpi-the-soul-sender-vol-2] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25604 "Alpi: The Soul Sender vol. 6" [alpi-the-soul-sender-vol-6] lang=∅ tem=∅ yr=2025 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #25601 "Alpi: The Soul Sender vol. 3" [alpi-the-soul-sender-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25602 "Alpi: The Soul Sender vol. 4" [alpi-the-soul-sender-vol-4] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #25601 "Alpi: The Soul Sender vol. 3" [alpi-the-soul-sender-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25603 "Alpi: The Soul Sender vol. 5" [alpi-the-soul-sender-vol-5] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2025); both original_language NULL (language unconfirmed)
+  - #25601 "Alpi: The Soul Sender vol. 3" [alpi-the-soul-sender-vol-3] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25604 "Alpi: The Soul Sender vol. 6" [alpi-the-soul-sender-vol-6] lang=∅ tem=∅ yr=2025 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2024); both original_language NULL (language unconfirmed)
+  - #25602 "Alpi: The Soul Sender vol. 4" [alpi-the-soul-sender-vol-4] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25603 "Alpi: The Soul Sender vol. 5" [alpi-the-soul-sender-vol-5] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2025); both original_language NULL (language unconfirmed)
+  - #25602 "Alpi: The Soul Sender vol. 4" [alpi-the-soul-sender-vol-4] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25604 "Alpi: The Soul Sender vol. 6" [alpi-the-soul-sender-vol-6] lang=∅ tem=∅ yr=2025 isbn=y desc=y bans=1
+- **Rona** (author #20041) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2024 vs 2025); both original_language NULL (language unconfirmed)
+  - #25603 "Alpi: The Soul Sender vol. 5" [alpi-the-soul-sender-vol-5] lang=∅ tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #25604 "Alpi: The Soul Sender vol. 6" [alpi-the-soul-sender-vol-6] lang=∅ tem=∅ yr=2025 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1998)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1996)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 2000)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 2001)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 2003)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1994)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1995)
+  - #5076 "Ranma 1/2, Vol. 11" [ranma-1-2-vol-11] lang=en tem=∅ yr=2024 isbn=y desc=y bans=2
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1998)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1996)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 2000)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 2001)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 2003)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1994)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2024 vs 1995)
+  - #5078 "Ranma 1/2, Vol. 20" [ranma-1-2-vol-20] lang=en tem=∅ yr=2024 isbn=y desc=y bans=1
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1992 vs 1998)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1992 vs 1996)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1992 vs 2000)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1992 vs 2001)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1992 vs 2003)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1992 vs 1994)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1992 vs 1995)
+  - #5080 "Ranma 1/2, Vol. 21" [ranma-1-2-vol-21] lang=en tem=∅ yr=1992 isbn=y desc=y bans=1
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 1998)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 1996)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2000)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2001)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2003)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 1994)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 1995)
+  - #7597 "Ranma 1/2" [ranma-1-2] lang=en tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7632 "Inu-Yasha: Ani-Manga" [inu-yasha-ani-manga] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7632 "Inu-Yasha: Ani-Manga" [inu-yasha-ani-manga] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7632 "Inu-Yasha: Ani-Manga" [inu-yasha-ani-manga] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1998 vs 1996); both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1998 vs 2000); both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1998 vs 2001); both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1998 vs 2003); both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1998 vs 1994); both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1998 vs 1995); both original_language NULL (language unconfirmed)
+  - #26648 "Ranma 1/2, Vol. 10" [ranma-1-2-vol-10] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1996 vs 2000); both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1996 vs 2001); both original_language NULL (language unconfirmed)
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (1996 vs 2003); both original_language NULL (language unconfirmed)
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1996 vs 1994); both original_language NULL (language unconfirmed)
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1996 vs 1995); both original_language NULL (language unconfirmed)
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #26649 "Ranma 1/2, Vol. 6" [ranma-1-2-vol-6] lang=∅ tem=∅ yr=1996 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #26650 "Ranma 1/2, Vol. 12" [ranma-1-2-vol-12] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2000 vs 2001); both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2000 vs 2003); both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2000 vs 1994); both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2000 vs 1995); both original_language NULL (language unconfirmed)
+  - #26651 "Ranma 1/2, Vol. 15" [ranma-1-2-vol-15] lang=∅ tem=∅ yr=2000 isbn=y desc=y bans=1
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2001 vs 2003); both original_language NULL (language unconfirmed)
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 1994); both original_language NULL (language unconfirmed)
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 1995); both original_language NULL (language unconfirmed)
+  - #26652 "Ranma 1/2, Vol. 16" [ranma-1-2-vol-16] lang=∅ tem=∅ yr=2001 isbn=y desc=y bans=1
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 1994); both original_language NULL (language unconfirmed)
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2003 vs 1995); both original_language NULL (language unconfirmed)
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #26653 "Ranma 1/2, Vol. 17" [ranma-1-2-vol-17] lang=∅ tem=∅ yr=2003 isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1994 vs 1995); both original_language NULL (language unconfirmed)
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #26654 "Ranma 1/2, Vol. 3" [ranma-1-2-vol-3] lang=∅ tem=∅ yr=1994 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26656 "Ranma 1/2, Vol. 5" [ranma-1-2-vol-5] lang=∅ tem=∅ yr=1995 isbn=y desc=y bans=1
+  - #26655 "Ranma 1/2, Vol. 4" [ranma-1-2-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27304 "Inu Yasha ani-manga Vol. 13. Vol. 13" [inu-yasha-ani-manga-vol-13-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27304 "Inu Yasha ani-manga Vol. 13. Vol. 13" [inu-yasha-ani-manga-vol-13-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27304 "Inu Yasha ani-manga Vol. 13. Vol. 13" [inu-yasha-ani-manga-vol-13-vol-13] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27307 "Inu Yasha ani-manga Vol. 18. Vol. 18" [inu-yasha-ani-manga-vol-18-vol-18] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27308 "Inu Yasha ani-manga Vol. 24. Vol. 24" [inu-yasha-ani-manga-vol-24-vol-24] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27310 "Inu Yasha ani-manga Vol.16. Vol. 16" [inu-yasha-ani-manga-vol-16-vol-16] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27305 "Inu Yasha ani-manga Vol. 14. Vol. 14" [inu-yasha-ani-manga-vol-14-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27307 "Inu Yasha ani-manga Vol. 18. Vol. 18" [inu-yasha-ani-manga-vol-18-vol-18] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27308 "Inu Yasha ani-manga Vol. 24. Vol. 24" [inu-yasha-ani-manga-vol-24-vol-24] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27310 "Inu Yasha ani-manga Vol.16. Vol. 16" [inu-yasha-ani-manga-vol-16-vol-16] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27306 "Inu Yasha ani-manga Vol. 17. Vol. 17" [inu-yasha-ani-manga-vol-17-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27307 "Inu Yasha ani-manga Vol. 18. Vol. 18" [inu-yasha-ani-manga-vol-18-vol-18] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27308 "Inu Yasha ani-manga Vol. 24. Vol. 24" [inu-yasha-ani-manga-vol-24-vol-24] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — title near-identical spelling (edit distance 2); ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27308 "Inu Yasha ani-manga Vol. 24. Vol. 24" [inu-yasha-ani-manga-vol-24-vol-24] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27310 "Inu Yasha ani-manga Vol.16. Vol. 16" [inu-yasha-ani-manga-vol-16-vol-16] lang=en tem=∅ yr=2006 isbn=y desc=∅ bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27311 "Inu Yasha ani-manga. Vol. 19" [inu-yasha-ani-manga-vol-19] lang=en tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27312 "Inu Yasha ani-manga. Vol. 20" [inu-yasha-ani-manga-vol-20] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27309 "Inu Yasha ani-manga Vol.15. Vol. 15" [inu-yasha-ani-manga-vol-15-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27313 "Inu Yasha ani-manga. Vol. 22" [inu-yasha-ani-manga-vol-22] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 2008)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 2008)
+  - #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 2008)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 2008)
+  - #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2001 vs 2008)
+  - #27314 "InuYasha ani-manga Vol. 1. Vol. 1" [inuyasha-ani-manga-vol-1-vol-1] lang=en tem=∅ yr=2001 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27315 "InuYasha ani-manga Vol. 10. Vol. 10" [inuyasha-ani-manga-vol-10-vol-10] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27316 "InuYasha ani-manga Vol. 11. Vol. 11" [inuyasha-ani-manga-vol-11-vol-11] lang=en tem=∅ yr=2005 isbn=y desc=y bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27317 "InuYasha ani-manga Vol. 2. Vol. 2" [inuyasha-ani-manga-vol-2-vol-2] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27317 "InuYasha ani-manga Vol. 2. Vol. 2" [inuyasha-ani-manga-vol-2-vol-2] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27317 "InuYasha ani-manga Vol. 2. Vol. 2" [inuyasha-ani-manga-vol-2-vol-2] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27317 "InuYasha ani-manga Vol. 2. Vol. 2" [inuyasha-ani-manga-vol-2-vol-2] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27317 "InuYasha ani-manga Vol. 2. Vol. 2" [inuyasha-ani-manga-vol-2-vol-2] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2004)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27319 "InuYasha ani-manga Vol. 3. Vol. 3" [inuyasha-ani-manga-vol-3-vol-3] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27320 "InuYasha ani-manga Vol. 5. Vol. 5" [inuyasha-ani-manga-vol-5-vol-5] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2005)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27321 "InuYasha ani-manga Vol. 7. Vol. 7" [inuyasha-ani-manga-vol-7-vol-7] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27322 "InuYasha ani-manga Vol. 9. Vol. 9" [inuyasha-ani-manga-vol-9-vol-9] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2004)
+  - #27323 "InuYasha ani-manga Vol.4. Vol. 4" [inuyasha-ani-manga-vol-4-vol-4] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2008 vs 2004)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27324 "InuYasha ani-manga Vol.6. Vol. 6" [inuyasha-ani-manga-vol-6-vol-6] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27325 "InuYasha ani-manga Vol.8. Vol. 8" [inuyasha-ani-manga-vol-8-vol-8] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27326 "InuYasha ani-manga. Vol. 23" [inuyasha-ani-manga-vol-23] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27318 "InuYasha ani-manga Vol. 27. Vol. 27" [inuyasha-ani-manga-vol-27-vol-27] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27331 "InuYasha ani-manga. Vol. 30" [inuyasha-ani-manga-vol-30] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27319 "InuYasha ani-manga Vol. 3. Vol. 3" [inuyasha-ani-manga-vol-3-vol-3] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27319 "InuYasha ani-manga Vol. 3. Vol. 3" [inuyasha-ani-manga-vol-3-vol-3] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27319 "InuYasha ani-manga Vol. 3. Vol. 3" [inuyasha-ani-manga-vol-3-vol-3] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27319 "InuYasha ani-manga Vol. 3. Vol. 3" [inuyasha-ani-manga-vol-3-vol-3] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27320 "InuYasha ani-manga Vol. 5. Vol. 5" [inuyasha-ani-manga-vol-5-vol-5] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27320 "InuYasha ani-manga Vol. 5. Vol. 5" [inuyasha-ani-manga-vol-5-vol-5] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27320 "InuYasha ani-manga Vol. 5. Vol. 5" [inuyasha-ani-manga-vol-5-vol-5] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27320 "InuYasha ani-manga Vol. 5. Vol. 5" [inuyasha-ani-manga-vol-5-vol-5] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27321 "InuYasha ani-manga Vol. 7. Vol. 7" [inuyasha-ani-manga-vol-7-vol-7] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27321 "InuYasha ani-manga Vol. 7. Vol. 7" [inuyasha-ani-manga-vol-7-vol-7] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27321 "InuYasha ani-manga Vol. 7. Vol. 7" [inuyasha-ani-manga-vol-7-vol-7] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2005 vs 2008)
+  - #27321 "InuYasha ani-manga Vol. 7. Vol. 7" [inuyasha-ani-manga-vol-7-vol-7] lang=en tem=∅ yr=2005 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27322 "InuYasha ani-manga Vol. 9. Vol. 9" [inuyasha-ani-manga-vol-9-vol-9] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27322 "InuYasha ani-manga Vol. 9. Vol. 9" [inuyasha-ani-manga-vol-9-vol-9] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27322 "InuYasha ani-manga Vol. 9. Vol. 9" [inuyasha-ani-manga-vol-9-vol-9] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27322 "InuYasha ani-manga Vol. 9. Vol. 9" [inuyasha-ani-manga-vol-9-vol-9] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27323 "InuYasha ani-manga Vol.4. Vol. 4" [inuyasha-ani-manga-vol-4-vol-4] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27323 "InuYasha ani-manga Vol.4. Vol. 4" [inuyasha-ani-manga-vol-4-vol-4] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27323 "InuYasha ani-manga Vol.4. Vol. 4" [inuyasha-ani-manga-vol-4-vol-4] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27323 "InuYasha ani-manga Vol.4. Vol. 4" [inuyasha-ani-manga-vol-4-vol-4] lang=en tem=∅ yr=2004 isbn=y desc=y bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27324 "InuYasha ani-manga Vol.6. Vol. 6" [inuyasha-ani-manga-vol-6-vol-6] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27324 "InuYasha ani-manga Vol.6. Vol. 6" [inuyasha-ani-manga-vol-6-vol-6] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27324 "InuYasha ani-manga Vol.6. Vol. 6" [inuyasha-ani-manga-vol-6-vol-6] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2004 vs 2008)
+  - #27324 "InuYasha ani-manga Vol.6. Vol. 6" [inuyasha-ani-manga-vol-6-vol-6] lang=en tem=∅ yr=2004 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27325 "InuYasha ani-manga Vol.8. Vol. 8" [inuyasha-ani-manga-vol-8-vol-8] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27325 "InuYasha ani-manga Vol.8. Vol. 8" [inuyasha-ani-manga-vol-8-vol-8] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27325 "InuYasha ani-manga Vol.8. Vol. 8" [inuyasha-ani-manga-vol-8-vol-8] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27325 "InuYasha ani-manga Vol.8. Vol. 8" [inuyasha-ani-manga-vol-8-vol-8] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27326 "InuYasha ani-manga. Vol. 23" [inuyasha-ani-manga-vol-23] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27326 "InuYasha ani-manga. Vol. 23" [inuyasha-ani-manga-vol-23] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27326 "InuYasha ani-manga. Vol. 23" [inuyasha-ani-manga-vol-23] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27326 "InuYasha ani-manga. Vol. 23" [inuyasha-ani-manga-vol-23] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27327 "InuYasha ani-manga. Vol. 25" [inuyasha-ani-manga-vol-25] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27331 "InuYasha ani-manga. Vol. 30" [inuyasha-ani-manga-vol-30] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27328 "InuYasha ani-manga. Vol. 26" [inuyasha-ani-manga-vol-26] lang=∅ tem=∅ yr=2008 isbn=y desc=y bans=1
+  - #27331 "InuYasha ani-manga. Vol. 30" [inuyasha-ani-manga-vol-30] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2008 vs 2008); both original_language NULL (language unconfirmed)
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27329 "InuYasha ani-manga. Vol. 28" [inuyasha-ani-manga-vol-28] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27331 "InuYasha ani-manga. Vol. 30" [inuyasha-ani-manga-vol-30] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Rumiko Takahashi** (author #1295) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27330 "InuYasha ani-manga. Vol. 29" [inuyasha-ani-manga-vol-29] lang=∅ tem=∅ yr=2008 isbn=y desc=∅ bans=1
+  - #27331 "InuYasha ani-manga. Vol. 30" [inuyasha-ani-manga-vol-30] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #5445 "Attack on Titan: Before the Fall" [attack-on-titan-before-the-fall] lang=en tem=∅ yr=2011 isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26537 "Attack on Titan: Before the Fall, Vol. 12" [attack-on-titan-before-the-fall-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26538 "Attack on Titan: Before the Fall, Vol. 13" [attack-on-titan-before-the-fall-vol-13] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26539 "Attack on Titan: Before the Fall, Vol. 15" [attack-on-titan-before-the-fall-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26540 "Attack on Titan: Before the Fall, Vol. 3" [attack-on-titan-before-the-fall-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26541 "Attack on Titan: Before the Fall, Vol. 1" [attack-on-titan-before-the-fall-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26542 "Attack on Titan: Before the Fall, Vol. 16" [attack-on-titan-before-the-fall-vol-16] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26543 "Attack on Titan: Before the Fall, Vol. 2" [attack-on-titan-before-the-fall-vol-2] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26544 "Attack on Titan: Before the Fall, Vol. 4" [attack-on-titan-before-the-fall-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26545 "Attack on Titan: Before the Fall, Vol. 5" [attack-on-titan-before-the-fall-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26546 "Attack on Titan: Before the Fall, Vol. 6" [attack-on-titan-before-the-fall-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26547 "Attack on Titan: Before the Fall, Vol. 7" [attack-on-titan-before-the-fall-vol-7] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26548 "Attack on Titan: Before the Fall, Vol. 8" [attack-on-titan-before-the-fall-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26549 "Attack on Titan: Before the Fall, Vol. 9" [attack-on-titan-before-the-fall-vol-9] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26550 "Attack on Titan: Before the Fall, Vol. 10" [attack-on-titan-before-the-fall-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26570 "Attack on Titan: Before the Fall, Vol. 11" [attack-on-titan-before-the-fall-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Ryo Suzukaze** (author #3710) — token jaccard 0.78; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26571 "Attack on Titan: Before the Fall, Vol. 14" [attack-on-titan-before-the-fall-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26572 "Attack on Titan: Before the Fall, Vol. 17" [attack-on-titan-before-the-fall-vol-17] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Sabaa Tahir** (author #3663) — shorter title contained in longer; year match (2018 vs 2018)
+  - #9698 "A Reaper at the Gates" [a-reaper-at-the-gates] lang=en tem=∅ yr=2018 isbn=y desc=y bans=2
+  - #26938 "A reaper at the gates/ BK 3" [a-reaper-at-the-gates-bk-3] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27411 "Miles Morales: Spider-Man. #4, Straight out of Brook" [miles-morales-spider-man-4-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27410 "Miles Morales: Spider-Man. #2, Straight out of Brook" [miles-morales-spider-man-2-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27414 "Miles Morales: Spider-Man #5 Straight out of Brook" [miles-morales-spider-man-5-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27410 "Miles Morales: Spider-Man. #2, Straight out of Brook" [miles-morales-spider-man-2-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27415 "Miles Morales: Spider-Man #6, Straight out of Brook" [miles-morales-spider-man-6-straight-out-of-brook] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #27410 "Miles Morales: Spider-Man. #2, Straight out of Brook" [miles-morales-spider-man-2-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27416 "Miles Morales: Spider-Man. #3 Straight out of Brook" [miles-morales-spider-man-3-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27410 "Miles Morales: Spider-Man. #2, Straight out of Brook" [miles-morales-spider-man-2-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27411 "Miles Morales: Spider-Man. #4, Straight out of Brook" [miles-morales-spider-man-4-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27414 "Miles Morales: Spider-Man #5 Straight out of Brook" [miles-morales-spider-man-5-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27411 "Miles Morales: Spider-Man. #4, Straight out of Brook" [miles-morales-spider-man-4-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27415 "Miles Morales: Spider-Man #6, Straight out of Brook" [miles-morales-spider-man-6-straight-out-of-brook] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27411 "Miles Morales: Spider-Man. #4, Straight out of Brook" [miles-morales-spider-man-4-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27416 "Miles Morales: Spider-Man. #3 Straight out of Brook" [miles-morales-spider-man-3-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27414 "Miles Morales: Spider-Man #5 Straight out of Brook" [miles-morales-spider-man-5-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27415 "Miles Morales: Spider-Man #6, Straight out of Brook" [miles-morales-spider-man-6-straight-out-of-brook] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27414 "Miles Morales: Spider-Man #5 Straight out of Brook" [miles-morales-spider-man-5-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27416 "Miles Morales: Spider-Man. #3 Straight out of Brook" [miles-morales-spider-man-3-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+- **Saladin Ahmed** (author #21857) — token jaccard 0.80; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27416 "Miles Morales: Spider-Man. #3 Straight out of Brook" [miles-morales-spider-man-3-straight-out-of-brook] lang=∅ tem=∅ yr=∅ isbn=∅ desc=y bans=1
+  - #27415 "Miles Morales: Spider-Man #6, Straight out of Brook" [miles-morales-spider-man-6-straight-out-of-brook] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Sam Moussavi** (author #7147) — shorter title contained in longer; ⚠ YEAR CONFLICT (2024 vs 2016)
+  - #26517 "El Paso" [el-paso] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #10144 "Texas Fridays: El Paso" [texas-fridays-el-paso] lang=en tem=∅ yr=2024 isbn=∅ desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27019 "Beyond the Limit. #1" [beyond-the-limit-1] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #27020 "Beyond the Limit. #2" [beyond-the-limit-2] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27019 "Beyond the Limit. #1" [beyond-the-limit-1] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #27021 "Beyond the Limit. #3" [beyond-the-limit-3] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27019 "Beyond the Limit. #1" [beyond-the-limit-1] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #27022 "Beyond the Limit. #4" [beyond-the-limit-4] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27019 "Beyond the Limit. #1" [beyond-the-limit-1] lang=∅ tem=∅ yr=2023 isbn=y desc=y bans=1
+  - #27023 "Beyond the Limit. #5" [beyond-the-limit-5] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27020 "Beyond the Limit. #2" [beyond-the-limit-2] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+  - #27021 "Beyond the Limit. #3" [beyond-the-limit-3] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27022 "Beyond the Limit. #4" [beyond-the-limit-4] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+  - #27020 "Beyond the Limit. #2" [beyond-the-limit-2] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27023 "Beyond the Limit. #5" [beyond-the-limit-5] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+  - #27020 "Beyond the Limit. #2" [beyond-the-limit-2] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27022 "Beyond the Limit. #4" [beyond-the-limit-4] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+  - #27021 "Beyond the Limit. #3" [beyond-the-limit-3] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27023 "Beyond the Limit. #5" [beyond-the-limit-5] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+  - #27021 "Beyond the Limit. #3" [beyond-the-limit-3] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Samira Ahmed** (author #3265) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2023 vs 2023); both original_language NULL (language unconfirmed)
+  - #27022 "Beyond the Limit. #4" [beyond-the-limit-4] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+  - #27023 "Beyond the Limit. #5" [beyond-the-limit-5] lang=∅ tem=∅ yr=2023 isbn=y desc=∅ bans=1
+- **Scarlett St. Clair** (author #6821) — token jaccard 0.60; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #24865 "A Touch of Darkness" [a-touch-of-darkness] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24866 "A Touch of Malice" [a-touch-of-malice] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Scarlett St. Clair** (author #6821) — token jaccard 0.60; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #24865 "A Touch of Darkness" [a-touch-of-darkness] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24867 "A Touch of Ruin" [a-touch-of-ruin] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Scarlett St. Clair** (author #6821) — token jaccard 0.60; year match (2021 vs 2020); both original_language NULL (language unconfirmed)
+  - #24866 "A Touch of Malice" [a-touch-of-malice] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24867 "A Touch of Ruin" [a-touch-of-ruin] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Shin Mashiba** (author #18812) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #24378 "Yokai Rental Shop Vol. 1" [yokai-rental-shop-vol-1] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #24379 "Yokai Rental Shop Vol. 2" [yokai-rental-shop-vol-2] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Shin Mashiba** (author #18812) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #24378 "Yokai Rental Shop Vol. 1" [yokai-rental-shop-vol-1] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #24380 "Yokai Rental Shop Vol. 3" [yokai-rental-shop-vol-3] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Shin Mashiba** (author #18812) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2018); both original_language NULL (language unconfirmed)
+  - #24378 "Yokai Rental Shop Vol. 1" [yokai-rental-shop-vol-1] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #24381 "Yokai Rental Shop Vol. 4" [yokai-rental-shop-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Shin Mashiba** (author #18812) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #24379 "Yokai Rental Shop Vol. 2" [yokai-rental-shop-vol-2] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #24380 "Yokai Rental Shop Vol. 3" [yokai-rental-shop-vol-3] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Shin Mashiba** (author #18812) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #24379 "Yokai Rental Shop Vol. 2" [yokai-rental-shop-vol-2] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #24381 "Yokai Rental Shop Vol. 4" [yokai-rental-shop-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Shin Mashiba** (author #18812) — token jaccard 0.67; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #24380 "Yokai Rental Shop Vol. 3" [yokai-rental-shop-vol-3] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #24381 "Yokai Rental Shop Vol. 4" [yokai-rental-shop-vol-4] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Shirley Jackson** (author #4601) — shorter title contained in longer; year match (1948 vs 1949)
+  - #6518 "The Lottery" [the-lottery] lang=en tem=∅ yr=1948 isbn=y desc=y bans=1
+  - #26318 "The Lottery and Other Stories" [the-lottery-and-other-stories] lang=∅ tem=∅ yr=1949 isbn=y desc=y bans=1
+- **Shiro Amano** (author #21795) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27352 "Kingdom Hearts. 4" [kingdom-hearts-4] lang=∅ tem=∅ yr=2006 isbn=y desc=y bans=1
+  - #27350 "Kingdom hearts II. Volume 4" [kingdom-hearts-ii-volume-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Simo Penttilä** (author #28538) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #34655 "Kalpea Kamala" [kalpea-kamala] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34656 "Kalpea Kamala seikkailee jälleen" [kalpea-kamala-seikkailee-jalleen] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Stefan Petrucha** (author #3967) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #25325 "Diary of a Stinky Dead Kid" [diary-of-a-stinky-dead-kid] lang=∅ tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #27590 "Tales from the crypt. No. 8, Diary of a stinky dead kid" [tales-from-the-crypt-no-8-diary-of-a-stinky-dead-kid] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Steve Sheinkin** (author #7208) — shorter title contained in longer; ⚠ YEAR CONFLICT (2012 vs 2015)
+  - #10245 "Bomb: The Race to Build and Steal the World’s Most Dangerous Weapon" [bomb-the-race-to-build-and-steal-the-worlds-most-dangerous-weapon] lang=en tem=∅ yr=2012 isbn=y desc=y bans=1
+  - #25407 "Most Dangerous" [most-dangerous] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #13472 "Tokyo Ghoul: re" [tokyo-ghoul-re] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — shorter title contained in longer
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #13473 "Tokyo Ghoul: zakki" [tokyo-ghoul-zakki] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7232 "Tokyo Ghoul" [tokyo-ghoul] lang=en tem=∅ yr=2011 isbn=y desc=y bans=8
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24808 "Tokyo Ghoul, Vol 11" [tokyo-ghoul-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24809 "Tokyo Ghoul, Vol 13" [tokyo-ghoul-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24810 "Tokyo Ghoul, Vol 14" [tokyo-ghoul-vol-14] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24811 "Tokyo Ghoul, Vol. 3" [tokyo-ghoul-vol-3] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24812 "Tokyo Ghoul, Vol. 4" [tokyo-ghoul-vol-4] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24813 "Tokyo Ghoul, Vol. 5" [tokyo-ghoul-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24814 "Tokyo Ghoul, Vol. 6" [tokyo-ghoul-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #24815 "Tokyo Ghoul., Vol 1" [tokyo-ghoul-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24816 "Tokyo Ghoul., Vol 10" [tokyo-ghoul-vol-10] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=3
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24817 "Tokyo Ghoul., Vol 2" [tokyo-ghoul-vol-2] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #24818 "Tokyo Ghoul., Vol 8" [tokyo-ghoul-vol-8] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26701 "Tokyo Ghoul, Vol 12" [tokyo-ghoul-vol-12] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26702 "Tokyo Ghoul, Vol 15" [tokyo-ghoul-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Sui Ishida** (author #1286) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26703 "Tokyo Ghoul, Vol 16" [tokyo-ghoul-vol-16] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26704 "Tokyo Ghoul., Vol 9" [tokyo-ghoul-vol-9] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #7590 "Chainsaw Man" [chainsaw-man] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24263 "Chainsaw Man, Vol. 10, 10" [chainsaw-man-vol-10-10] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2019)
+  - #7590 "Chainsaw Man" [chainsaw-man] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24264 "Chainsaw Man, Vol. 4" [chainsaw-man-vol-4] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #7590 "Chainsaw Man" [chainsaw-man] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24265 "Chainsaw Man, Vol. 5" [chainsaw-man-vol-5] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #7590 "Chainsaw Man" [chainsaw-man] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24266 "Chainsaw Man, Vol. 6" [chainsaw-man-vol-6] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #7590 "Chainsaw Man" [chainsaw-man] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24267 "Chainsaw Man, Vol. 8, 8" [chainsaw-man-vol-8-8] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #24262 "Chainsaw Man, Vol. 01" [chainsaw-man-vol-01] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24263 "Chainsaw Man, Vol. 10, 10" [chainsaw-man-vol-10-10] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2019)
+  - #24262 "Chainsaw Man, Vol. 01" [chainsaw-man-vol-01] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24264 "Chainsaw Man, Vol. 4" [chainsaw-man-vol-4] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #24262 "Chainsaw Man, Vol. 01" [chainsaw-man-vol-01] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24265 "Chainsaw Man, Vol. 5" [chainsaw-man-vol-5] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #24262 "Chainsaw Man, Vol. 01" [chainsaw-man-vol-01] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24266 "Chainsaw Man, Vol. 6" [chainsaw-man-vol-6] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021)
+  - #24262 "Chainsaw Man, Vol. 01" [chainsaw-man-vol-01] lang=en tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24267 "Chainsaw Man, Vol. 8, 8" [chainsaw-man-vol-8-8] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2019); both original_language NULL (language unconfirmed)
+  - #24263 "Chainsaw Man, Vol. 10, 10" [chainsaw-man-vol-10-10] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24264 "Chainsaw Man, Vol. 4" [chainsaw-man-vol-4] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #24263 "Chainsaw Man, Vol. 10, 10" [chainsaw-man-vol-10-10] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24265 "Chainsaw Man, Vol. 5" [chainsaw-man-vol-5] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #24263 "Chainsaw Man, Vol. 10, 10" [chainsaw-man-vol-10-10] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24266 "Chainsaw Man, Vol. 6" [chainsaw-man-vol-6] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #24263 "Chainsaw Man, Vol. 10, 10" [chainsaw-man-vol-10-10] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24267 "Chainsaw Man, Vol. 8, 8" [chainsaw-man-vol-8-8] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #24264 "Chainsaw Man, Vol. 4" [chainsaw-man-vol-4] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24265 "Chainsaw Man, Vol. 5" [chainsaw-man-vol-5] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #24264 "Chainsaw Man, Vol. 4" [chainsaw-man-vol-4] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24266 "Chainsaw Man, Vol. 6" [chainsaw-man-vol-6] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2021); both original_language NULL (language unconfirmed)
+  - #24264 "Chainsaw Man, Vol. 4" [chainsaw-man-vol-4] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #24267 "Chainsaw Man, Vol. 8, 8" [chainsaw-man-vol-8-8] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #24265 "Chainsaw Man, Vol. 5" [chainsaw-man-vol-5] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24266 "Chainsaw Man, Vol. 6" [chainsaw-man-vol-6] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #24265 "Chainsaw Man, Vol. 5" [chainsaw-man-vol-5] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24267 "Chainsaw Man, Vol. 8, 8" [chainsaw-man-vol-8-8] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Tatsuki Fujimoto** (author #2749) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021); both original_language NULL (language unconfirmed)
+  - #24266 "Chainsaw Man, Vol. 6" [chainsaw-man-vol-6] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+  - #24267 "Chainsaw Man, Vol. 8, 8" [chainsaw-man-vol-8-8] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Thure Svedlin** (author #28679) — token jaccard 0.75; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #34166 "Valkoisten salainen toiminta Helsingissä punaisten aikana I" [valkoisten-salainen-toiminta-helsingissa-punaisten-aikana-i] lang=fi tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34776 "Valkoisten salainen toiminta Helsingissä punaisten aikana II" [valkoisten-salainen-toiminta-helsingissa-punaisten-aikana-ii] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **TK-rintamakirjeenvaihtajat** (author #28705) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #34790 "I, II, III, IV, V, VI, VII" [i-ii-iii-iv-v-vi-vii] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #34796 "IV-VI" [iv-vi] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Torolf Elster** (author #30847) — token jaccard 0.67; both original_language NULL (language unconfirmed)
+  - #36315 "Tsjekkoslovakia og den tyske imperialismen" [tsjekkoslovakia-og-den-tyske-imperialismen] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #36316 "Østeuropa og den tyske imperialismen" [osteuropa-og-den-tyske-imperialismen] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Vatsyayana** (author #11898) — title_english_meaningful near-match (jaccard ≥0.6)
+  - #16620 "The Kama Sutra" [the-kama-sutra] lang=sa tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #22983 "O Kama Sutra" [o-kama-sutra] lang=∅ tem="Kama Sutra" yr=∅ isbn=y desc=∅ bans=1
+- **Vatsyayana** (author #11898) — title_english_meaningful near-match (jaccard ≥0.6)
+  - #16620 "The Kama Sutra" [the-kama-sutra] lang=sa tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #35908 "Indo koten Kāma Sūtora" [indo-koten-kama-sutora] lang=∅ tem="Kama Sutra" yr=∅ isbn=∅ desc=∅ bans=1
+- **Vladimir Lenin** (author #11796) — title_english_meaningful near-match (jaccard ≥0.6); both original_language NULL (language unconfirmed)
+  - #16511 ""Left-Wing" Communism: An Infantile Disorder" [left-wing-communism-an-infantile-disorder] lang=∅ tem=∅ yr=1920 isbn=y desc=y bans=2
+  - #35233 "Kokka to kakumei, sayoku shōnibyō" [kokka-to-kakumei-sayoku-shonibyo] lang=∅ tem="The State and Revolution; “Left-Wing” Communism: An Infantile Disorder" yr=∅ isbn=∅ desc=∅ bans=1
+- **Vladimir Lenin** (author #11796) — shorter title contained in longer; both original_language NULL (language unconfirmed)
+  - #35286 "Rēnin senshū dai ni kan no ni" [renin-senshu-dai-ni-kan-no-ni] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #35317 "Rēnin senshū" [renin-senshu] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **W. Bruce Cameron** (author #19997) — token jaccard 0.60; year match (2012 vs 2010); both original_language NULL (language unconfirmed)
+  - #25555 "A Dog's Journey" [a-dogs-journey] lang=∅ tem=∅ yr=2012 isbn=y desc=y bans=2
+  - #25556 "A Dog's Purpose" [a-dogs-purpose] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=2
+- **William Shakespeare** (author #2535) — shorter title contained in longer; ⚠ YEAR CONFLICT (2007 vs 1670)
+  - #26365 "The Tempest" [the-tempest] lang=∅ tem=∅ yr=1670 isbn=y desc=y bans=1
+  - #4605 "Manga Shakespeare: The Tempest" [manga-shakespere-the-tempest] lang=en tem=∅ yr=2007 isbn=y desc=∅ bans=1
+- **William Shakespeare** (author #2535) — shorter title contained in longer; year match (1597 vs 1597)
+  - #25503 "The tragedy of Romeo and Juliet" [the-tragedy-of-romeo-and-juliet] lang=∅ tem=∅ yr=1597 isbn=y desc=y bans=1
+  - #10078 "Romeo and Juliet" [romeo-and-juliet] lang=en tem=∅ yr=1597 isbn=y desc=y bans=2
+- **William Shakespeare** (author #2535) — shorter title contained in longer; ⚠ YEAR CONFLICT (1597 vs 1938)
+  - #16402 "Richard II" [richard-ii] lang=en tem=∅ yr=1597 isbn=y desc=y bans=1
+  - #25500 "The tragedy of King Richard II" [the-tragedy-of-king-richard-ii] lang=∅ tem=∅ yr=1938 isbn=∅ desc=y bans=2
+- **William Shakespeare** (author #2535) — shorter title contained in longer; ⚠ YEAR CONFLICT (1608 vs 1938)
+  - #16403 "King Lear" [king-lear] lang=en tem=∅ yr=1608 isbn=y desc=y bans=2
+  - #25499 "The tragedy of King Lear" [the-tragedy-of-king-lear] lang=∅ tem=∅ yr=1938 isbn=∅ desc=y bans=1
+- **William Shakespeare** (author #2535) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1938 vs 1938); both original_language NULL (language unconfirmed)
+  - #25500 "The tragedy of King Richard II" [the-tragedy-of-king-richard-ii] lang=∅ tem=∅ yr=1938 isbn=∅ desc=y bans=2
+  - #25501 "The tragedy of King Richard III" [the-tragedy-of-king-richard-iii] lang=∅ tem=∅ yr=1938 isbn=∅ desc=y bans=2
+- **Yana Toboso** (author #3030) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7602 "Black Butler" [black-butler] lang=en tem=∅ yr=2010 isbn=y desc=y bans=5
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7602 "Black Butler" [black-butler] lang=en tem=∅ yr=2010 isbn=y desc=y bans=5
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #17606 "Black Butler, Vol. 29" [black-butler-vol-29] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #17606 "Black Butler, Vol. 29" [black-butler-vol-29] lang=en tem=∅ yr=2020 isbn=y desc=y bans=2
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26576 "Black Butler, Vol. 12" [black-butler-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26576 "Black Butler, Vol. 12" [black-butler-vol-12] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26578 "Black Butler, Vol. 14" [black-butler-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26580 "Black Butler, Vol. 1" [black-butler-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26581 "Black Butler, Vol. 3" [black-butler-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26582 "Black Butler, Vol. 9" [black-butler-vol-9] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27030 "Black Butler, Vol. 4" [black-butler-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27032 "Black Butler, Vol. 6" [black-butler-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27033 "Black Butler, Vol. 7" [black-butler-vol-7] lang=en tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27034 "Black Butler, Vol. 8" [black-butler-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #26577 "Black Butler, Vol. 13" [black-butler-vol-13] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26578 "Black Butler, Vol. 14" [black-butler-vol-14] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26580 "Black Butler, Vol. 1" [black-butler-vol-1] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26581 "Black Butler, Vol. 3" [black-butler-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26582 "Black Butler, Vol. 9" [black-butler-vol-9] lang=en tem=∅ yr=∅ isbn=y desc=y bans=2
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27030 "Black Butler, Vol. 4" [black-butler-vol-4] lang=en tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27032 "Black Butler, Vol. 6" [black-butler-vol-6] lang=en tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27033 "Black Butler, Vol. 7" [black-butler-vol-7] lang=en tem=∅ yr=2009 isbn=y desc=y bans=1
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yana Toboso** (author #3030) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #26579 "Black Butler, Vol. 15" [black-butler-vol-15] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+  - #27034 "Black Butler, Vol. 8" [black-butler-vol-8] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yoshihiro Togashi** (author #1277) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #7544 "Hunter X Hunter" [hunter-x-hunter] lang=en tem=∅ yr=1999 isbn=y desc=y bans=2
+  - #25923 "Hunter X Hunter vol. 11" [hunter-x-hunter-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Yoshihiro Togashi** (author #1277) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (1999 vs 1998)
+  - #7544 "Hunter X Hunter" [hunter-x-hunter] lang=en tem=∅ yr=1999 isbn=y desc=y bans=2
+  - #25924 "Hunter X Hunter vol. 2" [hunter-x-hunter-vol-2] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+- **Yoshihiro Togashi** (author #1277) — token jaccard 0.60; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #25924 "Hunter X Hunter vol. 2" [hunter-x-hunter-vol-2] lang=∅ tem=∅ yr=1998 isbn=y desc=y bans=1
+  - #25923 "Hunter X Hunter vol. 11" [hunter-x-hunter-vol-11] lang=∅ tem=∅ yr=∅ isbn=y desc=y bans=1
+- **Youhei Yasumura** (author #20709) — token jaccard 0.75; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #26265 "The dungeon of Black Company vol. 1" [the-dungeon-of-black-company-vol-1] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26266 "The dungeon of Black Company vol. 2" [the-dungeon-of-black-company-vol-2] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Youhei Yasumura** (author #20709) — token jaccard 0.75; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26265 "The dungeon of Black Company vol. 1" [the-dungeon-of-black-company-vol-1] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26267 "The dungeon of Black Company vol. 4" [the-dungeon-of-black-company-vol-4] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Youhei Yasumura** (author #20709) — token jaccard 0.75; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #26266 "The dungeon of Black Company vol. 2" [the-dungeon-of-black-company-vol-2] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #26267 "The dungeon of Black Company vol. 4" [the-dungeon-of-black-company-vol-4] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yūki Tabata** (author #3722) — shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2021 vs 2021)
+  - #7622 "Black Clover" [black-clover] lang=en tem=∅ yr=2021 isbn=y desc=y bans=2
+  - #24254 "Black Clover, Vol. 27, 27" [black-clover-vol-27-27] lang=∅ tem=∅ yr=2021 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2019); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2018); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2018); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2018); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2019); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2020); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2020); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2015 vs 2020); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2015); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2014); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2017); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2017); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2017); both original_language NULL (language unconfirmed)
+  - #25187 "The Rising of the Shield Hero 1" [the-rising-of-the-shield-hero-1] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2018); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2018); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2018); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2019); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2015); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2013); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2016); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2014); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2016); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2017); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2017); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2017); both original_language NULL (language unconfirmed)
+  - #25188 "The Rising of the Shield Hero 10" [the-rising-of-the-shield-hero-10] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2015); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2013); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2016); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2014); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2016); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25189 "The Rising of the Shield Hero 11" [the-rising-of-the-shield-hero-11] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2018); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2015); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2013); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2016); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2014); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2016); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25190 "The Rising of the Shield Hero 12" [the-rising-of-the-shield-hero-12] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2019); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2020); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2015); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2013); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2016); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2018 vs 2014); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2016); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2018 vs 2017); both original_language NULL (language unconfirmed)
+  - #25191 "The Rising of the Shield Hero 13" [the-rising-of-the-shield-hero-13] lang=∅ tem=∅ yr=2018 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2020); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2015); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2013); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2016); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2014); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2019 vs 2016); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2017); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2017); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2019 vs 2017); both original_language NULL (language unconfirmed)
+  - #25192 "The Rising of the Shield Hero 14" [the-rising-of-the-shield-hero-14] lang=∅ tem=∅ yr=2019 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2020); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2020); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2015); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2013); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2016); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2014); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2016); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25193 "The Rising of the Shield Hero 15" [the-rising-of-the-shield-hero-15] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2020 vs 2020); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2015); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2013); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2016); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2014); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2016); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25194 "The Rising of the Shield Hero 16" [the-rising-of-the-shield-hero-16] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2015); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2013); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2016); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2014); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2016); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2020 vs 2017); both original_language NULL (language unconfirmed)
+  - #25195 "The Rising of the Shield Hero 17" [the-rising-of-the-shield-hero-17] lang=∅ tem=∅ yr=2020 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2013); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2014); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2016); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2017); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2017); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2015 vs 2017); both original_language NULL (language unconfirmed)
+  - #25196 "The Rising of the Shield Hero 2" [the-rising-of-the-shield-hero-2] lang=∅ tem=∅ yr=2015 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2016); both original_language NULL (language unconfirmed)
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2013 vs 2014); both original_language NULL (language unconfirmed)
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2016); both original_language NULL (language unconfirmed)
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2017); both original_language NULL (language unconfirmed)
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2017); both original_language NULL (language unconfirmed)
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2013 vs 2017); both original_language NULL (language unconfirmed)
+  - #25197 "The Rising of the Shield Hero 3" [the-rising-of-the-shield-hero-3] lang=∅ tem=∅ yr=2013 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2014); both original_language NULL (language unconfirmed)
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2016); both original_language NULL (language unconfirmed)
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25198 "The Rising of the Shield Hero 4" [the-rising-of-the-shield-hero-4] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2014 vs 2016); both original_language NULL (language unconfirmed)
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2017); both original_language NULL (language unconfirmed)
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2017); both original_language NULL (language unconfirmed)
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; ⚠ YEAR CONFLICT (2014 vs 2017); both original_language NULL (language unconfirmed)
+  - #25199 "The Rising of the Shield Hero 5" [the-rising-of-the-shield-hero-5] lang=∅ tem=∅ yr=2014 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2016 vs 2017); both original_language NULL (language unconfirmed)
+  - #25200 "The Rising of the Shield Hero 6" [the-rising-of-the-shield-hero-6] lang=∅ tem=∅ yr=2016 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #25201 "The Rising of the Shield Hero 7" [the-rising-of-the-shield-hero-7] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yusagi Aneko** (author #19626) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; year match (2017 vs 2017); both original_language NULL (language unconfirmed)
+  - #25202 "The Rising of the Shield Hero 8" [the-rising-of-the-shield-hero-8] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+  - #25203 "The Rising of the Shield Hero 9" [the-rising-of-the-shield-hero-9] lang=∅ tem=∅ yr=2017 isbn=y desc=y bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27225 "Fushigi Yûgi: Genbu Kaiden. Vol. 2" [fushigi-yugi-genbu-kaiden-vol-2] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27226 "Fushigi Yûgi: Genbu kaiden. Vol. 1" [fushigi-yugi-genbu-kaiden-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27225 "Fushigi Yûgi: Genbu Kaiden. Vol. 2" [fushigi-yugi-genbu-kaiden-vol-2] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27229 "Fushigi Yûgi: Genbu kaiden. Vol. 5" [fushigi-yugi-genbu-kaiden-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27225 "Fushigi Yûgi: Genbu Kaiden. Vol. 2" [fushigi-yugi-genbu-kaiden-vol-2] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27230 "Fushigi Yûgi: Genbu kaiden. Vol. 6" [fushigi-yugi-genbu-kaiden-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27227 "Fushigi Yûgi: Genbu kaiden. Vol. 3" [fushigi-yugi-genbu-kaiden-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27226 "Fushigi Yûgi: Genbu kaiden. Vol. 1" [fushigi-yugi-genbu-kaiden-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27228 "Fushigi Yûgi: Genbu kaiden. Vol. 4" [fushigi-yugi-genbu-kaiden-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27226 "Fushigi Yûgi: Genbu kaiden. Vol. 1" [fushigi-yugi-genbu-kaiden-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27226 "Fushigi Yûgi: Genbu kaiden. Vol. 1" [fushigi-yugi-genbu-kaiden-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27229 "Fushigi Yûgi: Genbu kaiden. Vol. 5" [fushigi-yugi-genbu-kaiden-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27226 "Fushigi Yûgi: Genbu kaiden. Vol. 1" [fushigi-yugi-genbu-kaiden-vol-1] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27230 "Fushigi Yûgi: Genbu kaiden. Vol. 6" [fushigi-yugi-genbu-kaiden-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27227 "Fushigi Yûgi: Genbu kaiden. Vol. 3" [fushigi-yugi-genbu-kaiden-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27229 "Fushigi Yûgi: Genbu kaiden. Vol. 5" [fushigi-yugi-genbu-kaiden-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27227 "Fushigi Yûgi: Genbu kaiden. Vol. 3" [fushigi-yugi-genbu-kaiden-vol-3] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27230 "Fushigi Yûgi: Genbu kaiden. Vol. 6" [fushigi-yugi-genbu-kaiden-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27228 "Fushigi Yûgi: Genbu kaiden. Vol. 4" [fushigi-yugi-genbu-kaiden-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27229 "Fushigi Yûgi: Genbu kaiden. Vol. 5" [fushigi-yugi-genbu-kaiden-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe
+  - #27228 "Fushigi Yûgi: Genbu kaiden. Vol. 4" [fushigi-yugi-genbu-kaiden-vol-4] lang=en tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27230 "Fushigi Yûgi: Genbu kaiden. Vol. 6" [fushigi-yugi-genbu-kaiden-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+- **Yuu Watase** (author #21671) — token jaccard 0.71; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #27229 "Fushigi Yûgi: Genbu kaiden. Vol. 5" [fushigi-yugi-genbu-kaiden-vol-5] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+  - #27230 "Fushigi Yûgi: Genbu kaiden. Vol. 6" [fushigi-yugi-genbu-kaiden-vol-6] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=1
+
+## WARNING (same subject, DIFFERENT work — never merge)
+
+- **Edvard Bull** (author #30806) — shared phrase "karl marx" is a complete work by Korsh, Karl — likely commentary/critique ABOUT that work, not the work itself; shorter title contained in longer; ⚠ differs only in volume/series tokens — likely SIBLING VOLUMES, not a dupe; both original_language NULL (language unconfirmed)
+  - #36275 "Karl Marx 1818—1918" [karl-marx-1818-1918] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+  - #36678 "Karl Marx" [karl-marx-bull] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Gary Paulsen** (author #124) — shared phrase "lawn boy" is a complete work by Jonathan Evison — likely commentary/critique ABOUT that work, not the work itself; shorter title contained in longer; ⚠ YEAR CONFLICT (2007 vs 2010)
+  - #23997 "Lawn Boy" [lawn-boy-paulsen] lang=en tem=∅ yr=2007 isbn=y desc=y bans=3
+  - #24222 "Lawn Boy Returns" [lawn-boy-returns] lang=∅ tem=∅ yr=2010 isbn=y desc=y bans=1
+- **Kate Chopin** (author #68) — shared phrase "the awakening" is a complete work by Kelley Armstrong — likely commentary/critique ABOUT that work, not the work itself; shorter title contained in longer
+  - #69 "The Awakening" [the-awakening] lang=en tem=∅ yr=1899 isbn=y desc=y bans=6
+  - #26852 "The Awakening and Selected Short Stories" [the-awakening-and-selected-short-stories] lang=∅ tem=∅ yr=∅ isbn=∅ desc=∅ bans=1
+- **Marie des Neiges Léonard** (author #3325) — shared phrase "gender equality" is a complete work by Mark Whittington — likely commentary/critique ABOUT that work, not the work itself; shorter title contained in longer
+  - #7617 "Gender Equality" [gender-equality] lang=en tem=∅ yr=2018 isbn=y desc=y bans=4
+  - #24035 "Gender Equality and Identity Rights" [gender-equality-and-identity-rights] lang=∅ tem=∅ yr=∅ isbn=y desc=∅ bans=2
