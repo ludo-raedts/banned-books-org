@@ -1,0 +1,109 @@
+{
+  "id": 4,
+  "slug": "1984",
+  "title": "1984",
+  "title_native": "1984",
+  "title_native_script": "latin",
+  "title_transliterated": null,
+  "title_english_meaningful": null,
+  "authors": [
+    {
+      "name": "George Orwell",
+      "slug": "george-orwell",
+      "role": "author",
+      "name_native": null,
+      "name_transliterated": null,
+      "name_english": null,
+      "original_language": null,
+      "is_placeholder": false
+    }
+  ],
+  "original_language": "en",
+  "first_published_year": 1949,
+  "isbn13": "9780143425809",
+  "openlibrary_work_id": "OL1168083W",
+  "gutenberg_id": null,
+  "archive_org_id": "1984-george-orwell-deutsch-german",
+  "genres": [
+    "dystopian",
+    "science-fiction"
+  ],
+  "description": "Nineteen Eighty-Four, commonly known as 1984, is a dystopian novel by George Orwell, published on June 8, 1949. Set in a totalitarian superstate called Oceania, the story explores themes of mass surveillance, government control, and the manipulation of truth, reflecting Orwell's concerns about authoritarianism and the consequences of a centralized economy. The novel is recognized as a significant work in twentieth-century literature.",
+  "description_ban": "Nineteen Eighty-Four was banned in the Soviet Union from its publication until 1988, when the first publicly available Russian edition appeared — underground samizdat copies had circulated among dissidents from the mid-1950s. In China the novel was restricted to trusted officials and intellectuals until the late 1980s, reflecting the government's sensitivity to its themes of surveillance and state control. It has also been periodically challenged in American school districts for its political content and sexual references.",
+  "censorship_context": "1984 was banned in the Soviet Union in any language until 1988, when readers could read George Orwell’s books freely and without fear.",
+  "extended_context": null,
+  "warning_level": "none",
+  "data_quality_status": "confident",
+  "is_blanket_works": false,
+  "cover_url": "https://covers.openlibrary.org/b/id/14370497-L.jpg",
+  "bans": [
+    {
+      "country_code": "US",
+      "country_name": "United States",
+      "scope": {
+        "slug": "school",
+        "label": "School"
+      },
+      "action_type": "banned",
+      "status": "active",
+      "year_started": 1981,
+      "year_ended": null,
+      "region": null,
+      "institution": null,
+      "actor": null,
+      "description": null,
+      "confidence": "reported",
+      "reasons": [
+        {
+          "slug": "political",
+          "label": "Political content"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four",
+          "type": "web",
+          "locator": null,
+          "verification_status": "unverified"
+        }
+      ]
+    },
+    {
+      "country_code": "CN",
+      "country_name": "China",
+      "scope": {
+        "slug": "government",
+        "label": "Government / national"
+      },
+      "action_type": "banned",
+      "status": "unclear",
+      "year_started": 1985,
+      "year_ended": null,
+      "region": null,
+      "institution": null,
+      "actor": null,
+      "description": "Reported: a restricted-circulation Chinese edition appeared in 1985 and the book was made publicly available in 1988 (Wikipedia, Nineteen Eighty-Four). A current ban is not documented.",
+      "confidence": "unverified",
+      "reasons": [
+        {
+          "slug": "political",
+          "label": "Political content"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Wikipedia (List of books banned by governments)",
+          "url": "https://en.wikipedia.org/wiki/List_of_books_banned_by_governments",
+          "type": "media",
+          "locator": null,
+          "verification_status": "unverified"
+        }
+      ]
+    }
+  ],
+  "author_bios": [
+    "George Orwell, born Eric Arthur Blair, is best known for 1984 and Animal Farm. His work critiques totalitarianism, propaganda, and political manipulation. 1984 was written as a warning about surveillance and authoritarian control, shaped by his experiences during the Spanish Civil War and World War II. Ironically, his books have been banned or restricted in various countries, including the Soviet Union and at times in China. Orwell himself was a vocal critic of censorship and political repression, advocating for intellectual freedom until his death."
+  ],
+  "bans_total": 28
+}

@@ -7,8 +7,11 @@ import TrackedOutboundLink from '@/components/tracked-outbound-link'
 import SectionShell from '@/components/section/SectionShell'
 import Eyebrow from '@/components/section/Eyebrow'
 import { getSiteTotals } from '@/lib/site-totals'
+import sampleExample from '@/lib/dataset-sample-example.json'
 
 const DATASET_PRICE_USD = 19.99
+// Books in public/dataset-sample.json (scripts/build-dataset-sample.ts).
+const SAMPLE_COUNT = 20
 
 // ISR: dataset landing page reads totals (counts of books/authors/bans)
 // for the marketing copy. Hourly regen catches enrichment-cycle growth
@@ -20,6 +23,29 @@ export const metadata: Metadata = {
   description:
     'Free, citeable CSV dataset of book bans worldwide (CC-BY-4.0, permanent DOI) plus a full dataset in CSV, JSON and SQLite. A source for every ban.',
   alternates: { canonical: '/dataset' },
+}
+
+// Fill rate of the paid-only fields, counted over the same tables the paid ZIP
+// is built from. Null when any count fails, so the page then shows no figures
+// rather than wrong ones.
+async function getCoverage() {
+  const s = adminClient()
+  const head = { count: 'exact' as const, head: true }
+  const nn = (table: 'books' | 'authors', col: string) =>
+    s.from(table).select('id', head).not(col, 'is', null)
+  const res = await Promise.all([
+    s.from('books').select('id', head),
+    nn('books', 'isbn13'),
+    nn('books', 'description_book'),
+    nn('books', 'description_ban'),
+    nn('books', 'censorship_context'),
+    nn('books', 'cover_url'),
+    s.from('authors').select('id', head),
+    nn('authors', 'bio'),
+  ])
+  if (res.some((r) => r.error || r.count == null)) return null
+  const [books, isbn, descBook, descBan, context, cover, authors, bio] = res.map((r) => r.count as number)
+  return { books, isbn, descBook, descBan, context, cover, authors, bio }
 }
 
 async function getStats() {
@@ -42,7 +68,7 @@ async function getStats() {
 }
 
 export default async function DatasetPage() {
-  const stats = await getStats()
+  const [stats, coverage] = await Promise.all([getStats(), getCoverage()])
 
   const minYear = stats.minYear ?? 1900
   const maxYear = stats.maxYear ?? new Date().getUTCFullYear()
@@ -71,7 +97,7 @@ export default async function DatasetPage() {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: 'Banned Books — Full Dataset',
-    description: `The full Banned Books dataset: ${stats.books.toLocaleString('en')} books banned, challenged, or restricted across ${stats.countries} countries (${stats.bans.toLocaleString('en')} ban records, ${minYearLabel}–${maxYear}), adding editorial prose, enrichment (ISBN-13, cover images, author bios) and convenience formats (denormalised JSON + ready-to-query SQLite) on top of the open core. CSV, JSON, and SQLite.`,
+    description: `The full Banned Books dataset: ${stats.books.toLocaleString('en')} books banned, challenged, or restricted across ${stats.countries} countries (${stats.bans.toLocaleString('en')} ban records, ${minYearLabel}–${maxYear}), adding editorial prose, enrichment (ISBN-13, cover image URLs, author bios) and convenience formats (denormalised JSON + ready-to-query SQLite) on top of the open core. CSV, JSON, and SQLite.`,
     url: 'https://www.banned-books.org/dataset',
     image: 'https://www.banned-books.org/brand/compact-bb.png',
     brand: { '@type': 'Brand', name: 'Banned Books' },
@@ -233,24 +259,63 @@ export default async function DatasetPage() {
   ]
   const fullDatasetIncludes = [
     `The whole catalogue: ${stats.books.toLocaleString('en')} books and ${stats.bans.toLocaleString('en')} ban records, each with its sources`,
-    'Book and ban descriptions, ISBN-13s, cover images, author bios and photos',
+    'Book and ban descriptions, ISBN-13s, cover image URLs and author bios — where we have them (coverage below)',
     'One ZIP: CSV tables, a single JSON file and a ready-to-query SQLite database',
     'Instant download — the link is also emailed and stays valid for 30 days',
     'Perpetual licence for research, journalism and your own analysis',
   ]
 
   // The field split, stated once. Membership is the argument — no sell copy.
-  const comparison: { label: string; open: boolean }[] = [
+  const pct = (n: number, d: number) => `${Math.round((n / d) * 100)}%`
+  const fmt = (n: number) => n.toLocaleString('en')
+  const comparison: { label: string; open: boolean; note?: string }[] = [
     { label: 'Structured facts — book, country, year, action type, status, scope', open: true },
     { label: 'Reason taxonomy (structured reason slugs)', open: true },
     { label: 'Source citations + verification status', open: true },
     { label: 'Aggregate-author flag (is_placeholder)', open: true },
     // Open from the next Zenodo version on; already in the full dataset.
     { label: 'Register lists — titles on official ban lists, as printed, with their source (public-domain lists)', open: true },
-    { label: 'Editorial prose — book & ban descriptions, censorship context', open: false },
-    { label: 'Enrichment — ISBN-13, cover images, author bios & photos, edition data', open: false },
+    {
+      label: 'Editorial prose — book & ban descriptions, censorship context',
+      open: false,
+      note: coverage
+        ? `Book description on ${fmt(coverage.descBook)} of ${fmt(coverage.books)} books (${pct(coverage.descBook, coverage.books)}) · ban description on ${fmt(coverage.descBan)} (${pct(coverage.descBan, coverage.books)}) · censorship context on ${fmt(coverage.context)} (${pct(coverage.context, coverage.books)})`
+        : undefined,
+    },
+    {
+      label: 'Enrichment — ISBN-13, cover image URLs, author bios, Open Library / Gutenberg / Archive.org IDs',
+      open: false,
+      note: coverage
+        ? `ISBN-13 on ${fmt(coverage.isbn)} of ${fmt(coverage.books)} books (${pct(coverage.isbn, coverage.books)}) · cover URL on ${fmt(coverage.cover)} (${pct(coverage.cover, coverage.books)}) · author bio on ${fmt(coverage.bio)} of ${fmt(coverage.authors)} authors (${pct(coverage.bio, coverage.authors)})`
+        : undefined,
+    },
     { label: 'Convenience formats — denormalised JSON + ready-to-query SQLite', open: false },
   ]
+
+  const clip = (t: unknown, n = 240) => {
+    const str = typeof t === 'string' ? t : ''
+    return str.length > n ? `${str.slice(0, n).trimEnd()}…` : str
+  }
+  const ex = sampleExample as unknown as {
+    title: string; first_published_year: number | null; isbn13: string | null; cover_url: string | null
+    description: string | null; description_ban: string | null; censorship_context: string | null
+    author_bios: string[]
+    authors: { name: string }[]
+    bans: { country_name: string | null; year_started: number | null; action_type: string; status: string
+      reasons: { label: string }[]; sources: { name: string; url: string }[] }[]
+  }
+  const exBan = ex.bans[0]
+  const exampleRows: [string, string][] = ([
+    ['Title', `${ex.title}${ex.first_published_year ? ` (${ex.first_published_year})` : ''} — ${ex.authors.map((a) => a.name).join(', ')}`],
+    ['ISBN-13', ex.isbn13 ?? ''],
+    ['Cover URL', ex.cover_url ?? ''],
+    ['Description', clip(ex.description)],
+    ['Ban description', clip(ex.description_ban)],
+    ['Censorship context', clip(ex.censorship_context)],
+    ['Author bio', clip(ex.author_bios[0])],
+    ['First ban record', exBan ? `${exBan.country_name ?? ''}, ${exBan.year_started ?? 'year unknown'} · ${exBan.action_type}, ${exBan.status} · reasons: ${exBan.reasons.map((r) => r.label).join(', ') || '—'}` : ''],
+    ['Source', exBan?.sources[0] ? `${exBan.sources[0].name} — ${exBan.sources[0].url}` : ''],
+  ] as [string, string][]).filter(([, v]) => v)
 
   return (
     <main>
@@ -426,7 +491,10 @@ export default async function DatasetPage() {
               <tbody>
                 {comparison.map((row) => (
                   <tr key={row.label} className="border-b border-neutral-200 align-top">
-                    <td className="py-2.5 pr-4 text-neutral-700 leading-relaxed">{row.label}</td>
+                    <td className="py-2.5 pr-4 text-neutral-700 leading-relaxed">
+                      {row.label}
+                      {row.note && <span className="mt-1 block text-xs text-neutral-500 tabular-nums">{row.note}</span>}
+                    </td>
                     <td className="py-2.5 px-3 text-center">
                       {row.open
                         ? <span className="text-oxblood font-semibold" aria-label="included">✓</span>
@@ -442,7 +510,35 @@ export default async function DatasetPage() {
           </div>
           <p className="mt-5 text-xs text-neutral-500 leading-relaxed">
             The open core carries the facts you can verify and cite; the full dataset adds the editorial and convenience layers built on top of them.
+            Enrichment is filled where we could source it, not for every row, so the figures above are the honest measure of what the full dataset adds.
           </p>
+        </div>
+      </SectionShell>
+
+      {/* ── See a record ──────────────────────────────────────────── */}
+      <SectionShell tone="cream" eyebrow="Free sample">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-3 pb-3 border-b border-oxblood/30">
+            See a record before you buy
+          </h2>
+          <p className="text-sm text-neutral-700 leading-relaxed mb-5">
+            One book as it appears in the full dataset&rsquo;s <code className="text-xs">dataset.json</code>: {String(sampleExample.title)}, with {sampleExample.bans_total} ban records (the first two are shown). The sample file has {SAMPLE_COUNT} of the most widely banned titles in exactly this shape, free to inspect.
+          </p>
+          <dl className="grid grid-cols-[8rem_1fr] gap-x-4 gap-y-2 text-sm border border-neutral-200 bg-white rounded-sm p-5">
+            {exampleRows.map(([k, v]) => (
+              <div key={k} className="contents">
+                <dt className="text-[11px] uppercase tracking-wider text-neutral-500 pt-0.5">{k}</dt>
+                <dd className="text-neutral-800 leading-relaxed break-words">{v}</dd>
+              </div>
+            ))}
+          </dl>
+          <a
+            href="/dataset-sample.json"
+            download
+            className="mt-5 inline-flex w-fit items-center border border-oxblood text-oxblood hover:bg-oxblood hover:text-cream font-serif font-semibold rounded-sm px-5 py-2.5 text-sm transition-colors"
+          >
+            Download the free sample (JSON, {SAMPLE_COUNT} books) →
+          </a>
         </div>
       </SectionShell>
 
