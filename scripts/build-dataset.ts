@@ -487,8 +487,13 @@ You may NOT, without a separate written license:
 The data is provided "as is" without warranty of any kind. Coverage is
 incomplete and biased toward English-language reporting; see README.md.
 
+Organisations: an Organisation or Commercial licence (see
+https://www.banned-books.org/dataset#organisation-licence) replaces the
+terms above for the licensed organisation; its terms are the ones stated
+in your licence confirmation and invoice.
+
 For commercial licensing, redistribution rights, or institutional access,
-contact: https://www.banned-books.org/about#get-in-touch
+contact: https://www.banned-books.org/dataset#organisation-licence
 `
 }
 

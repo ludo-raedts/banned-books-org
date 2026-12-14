@@ -8,9 +8,33 @@ import SectionShell from '@/components/section/SectionShell'
 import Eyebrow from '@/components/section/Eyebrow'
 import { getSiteTotals } from '@/lib/site-totals'
 import { getDatasetCounts } from '@/lib/dataset-updates'
+import LicenseRequestForm from '@/components/license-request-form'
 import sampleExample from '@/lib/dataset-sample-example.json'
 
 const DATASET_PRICE_USD = 19.99
+const LICENSE_TIERS = [
+  {
+    name: 'Organisation',
+    price: 149,
+    summary: 'For libraries, universities, newsrooms and other organisations using the data internally.',
+    points: [
+      'One organisation, all its staff and members',
+      'Research, collection analysis, reporting, teaching',
+      'Publish your own analyses and visualisations, with attribution',
+    ],
+  },
+  {
+    name: 'Commercial',
+    price: 299,
+    summary: 'For companies and projects that put the data inside a product, app or service for customers.',
+    points: [
+      'Everything in the Organisation licence',
+      'Use inside a product, website or service offered to customers or the public',
+      'No resale of the dataset itself',
+    ],
+  },
+] as const
+
 // Books in public/dataset-sample.json (scripts/build-dataset-sample.ts).
 const SAMPLE_COUNT = 20
 
@@ -432,6 +456,9 @@ export default async function DatasetPage() {
                 <a href="#comparison" className="mt-3 inline-block text-xs text-oxblood font-medium hover:underline">
                   Compare field by field ↓
                 </a>
+                <a href="#organisation-licence" className="mt-1 inline-block text-xs text-oxblood font-medium hover:underline">
+                  Buying for an organisation or product? Licences from $149 ↓
+                </a>
               </div>
               <form action="/api/dataset/checkout" method="POST" className="mt-5">
                 <DatasetCheckoutButton
@@ -526,6 +553,65 @@ export default async function DatasetPage() {
         </div>
       </SectionShell>
 
+      {/* ── Organisation & commercial licences ───────────────────── */}
+      <SectionShell tone="white" eyebrow="For organisations" id="organisation-licence">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-3 pb-3 border-b border-oxblood/30">
+            Organisation &amp; commercial licences
+          </h2>
+          <p className="text-sm text-neutral-700 leading-relaxed mb-6">
+            The personal download above is for one person. If a library, university, newsroom or company will use
+            the full dataset, or build it into a product, you need a licence for the organisation. You get an
+            invoice, so it can go through your normal purchasing; the licence starts when it is paid.
+          </p>
+          <div className="grid md:grid-cols-2 gap-5 items-stretch">
+            {LICENSE_TIERS.map((t) => (
+              <div key={t.name} className="flex flex-col border border-neutral-200 bg-white rounded-sm p-6">
+                <p className="text-[11px] uppercase tracking-wider text-neutral-500">{t.name} licence</p>
+                <p className="mt-2 font-serif text-3xl font-semibold tracking-tight text-oxblood tabular-nums">
+                  ${t.price}
+                  <span className="ml-2 text-xs font-sans font-normal text-neutral-600">one-time · invoice · VAT where applicable</span>
+                </p>
+                <p className="mt-3 text-sm text-neutral-700 leading-relaxed">{t.summary}</p>
+                <ul className="mt-4 flex flex-col gap-1.5 text-sm text-neutral-700 leading-snug">
+                  {t.points.map((item) => (
+                    <li key={item} className="flex gap-2">
+                      <span className="text-oxblood font-semibold" aria-hidden="true">✓</span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="mt-5 text-xs text-neutral-500 leading-relaxed">
+            Both include everything in the full dataset and 12 months of updates (same monthly email as a personal purchase).
+          </p>
+
+          <div id="licence-terms" className="mt-8 border-t border-neutral-200 pt-6">
+            <h3 className="font-serif text-lg font-semibold text-gray-900 mb-3">Licence terms</h3>
+            <ul className="flex flex-col gap-2 text-sm text-neutral-700 leading-relaxed list-disc pl-5">
+              <li><strong className="text-gray-900">Licensee.</strong> The one legal entity named on the invoice, used by its own staff, members and students. Other organisations, including affiliates, need their own licence.</li>
+              <li><strong className="text-gray-900">Term.</strong> Perpetual for every version you received during the licence year; updates are included for 12 months from the payment date.</li>
+              <li><strong className="text-gray-900">Organisation licence.</strong> Internal use: research, collection analysis, reporting, teaching. You may publish your own analyses, visualisations and quotations, with attribution.</li>
+              <li><strong className="text-gray-900">Commercial licence.</strong> Everything in the Organisation licence, plus using the data inside a product, app, website or service you offer to customers or the public (for example search, recommendations or catalogue metadata), with attribution.</li>
+              <li><strong className="text-gray-900">Not allowed under either licence.</strong> Redistributing, reselling or sub-licensing the dataset or a substantial part of it, as a download, API or database; building a competing banned-books dataset or catalogue; removing the attribution &ldquo;Banned Books (banned-books.org)&rdquo;.</li>
+              <li><strong className="text-gray-900">Warranty.</strong> The data is provided as is. Coverage is incomplete and biased toward English-language reporting; see the README in the download and our <Link href="/methodology" className="text-oxblood font-medium hover:underline">methodology</Link>.</li>
+              <li><strong className="text-gray-900">Your licence document.</strong> These terms together with your invoice and licence confirmation email. They replace the personal-use LICENSE.txt in the download for the licensed organisation.</li>
+            </ul>
+          </div>
+
+          <div id="request-licence" className="mt-8 border-t border-neutral-200 pt-6">
+            <h3 className="font-serif text-lg font-semibold text-gray-900 mb-1">Request a licence</h3>
+            <p className="text-sm text-neutral-600 mb-5">
+              Tell us who you are and what you will use it for. We reply with an invoice; once it is paid we send the download link.
+              Questions or different needs (several organisations, redistribution)? Say so in the message.
+            </p>
+            <LicenseRequestForm />
+          </div>
+        </div>
+      </SectionShell>
+
       {/* ── Licensing ─────────────────────────────────────────────── */}
       <SectionShell tone="cream" eyebrow="Usage rights">
         <div className="max-w-3xl mx-auto">
@@ -538,7 +624,9 @@ export default async function DatasetPage() {
               <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer" className="text-oxblood font-medium hover:underline">CC-BY-4.0</a>. Share and adapt it for any purpose, including commercially, with attribution{ZENODO_DOI_URL ? <> — cite the concept DOI (<a href={ZENODO_DOI_URL} target="_blank" rel="noopener noreferrer" className="text-oxblood font-medium hover:underline">{ZENODO_DOI_URL}</a>)</> : null}.
             </p>
             <p>
-              <strong className="text-gray-900">Full dataset —</strong> a one-time purchase grants a perpetual personal-use license: cite, analyse, and use the data in your own research, articles, and tools. Redistributing the dataset itself, or using it in a commercial product that resells the data, requires a separate license — get in touch via the{' '}
+              <strong className="text-gray-900">Full dataset —</strong> a one-time purchase grants a perpetual personal-use license: cite, analyse, and use the data in your own research, articles, and tools. Redistributing the dataset itself, or using it in a commercial product that resells the data, requires a separate license — see the{' '}
+              <a href="#organisation-licence" className="text-oxblood font-medium hover:underline">organisation &amp; commercial licences</a>{' '}
+              above, or get in touch via the{' '}
               <Link href="/about#get-in-touch" className="text-oxblood font-medium hover:underline">About page</Link>.
             </p>
             <p>

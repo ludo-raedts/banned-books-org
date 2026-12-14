@@ -12,11 +12,15 @@ function getClient() {
   return client
 }
 
+export type LicenseInfo = { tier: 'organisation' | 'commercial'; organisation: string }
+
 export type DownloadEmailParams = {
   to: string
   downloadUrl: string
   expiresAt: Date
   orderId: string
+  /** Set for invoiced organisation/commercial licences (see scripts/grant-dataset-license.ts). */
+  license?: LicenseInfo
 }
 
 export async function sendDownloadEmail(params: DownloadEmailParams) {
@@ -26,12 +30,14 @@ export async function sendDownloadEmail(params: DownloadEmailParams) {
     return { skipped: true as const }
   }
 
-  const { to, downloadUrl, expiresAt, orderId } = params
+  const { to, downloadUrl, expiresAt, orderId, license } = params
+  const licenseName = license ? (license.tier === 'commercial' ? 'Commercial licence' : 'Organisation licence') : null
+  const termsUrl = 'https://www.banned-books.org/dataset#organisation-licence'
   const expiresStr = expiresAt.toLocaleDateString('en-GB', {
     day: 'numeric', month: 'long', year: 'numeric',
   })
 
-  const subject = 'Your Banned Books dataset download'
+  const subject = licenseName ? `Your Banned Books dataset — ${licenseName}` : 'Your Banned Books dataset download'
   const text = [
     'Thanks for your purchase.',
     '',
@@ -49,8 +55,17 @@ export async function sendDownloadEmail(params: DownloadEmailParams) {
     '  · Single-file SQLite database with all relations',
     '  · README and license',
     '',
-    'License: personal/research use only. Cite as "Banned Books',
-    '(https://www.banned-books.org)". See LICENSE.txt in the archive for details.',
+    ...(license
+      ? [
+          `License: ${licenseName} for ${license.organisation}. The terms are at`,
+          `${termsUrl} — together with your invoice they are your licence. They`,
+          'supersede the personal-use LICENSE.txt in the archive. Cite as "Banned Books',
+          '(https://www.banned-books.org)".',
+        ]
+      : [
+          'License: personal/research use only. Cite as "Banned Books',
+          '(https://www.banned-books.org)". See LICENSE.txt in the archive for details.',
+        ]),
     '',
     'Need help? Reply to this email or visit',
     'https://www.banned-books.org/about#get-in-touch',
@@ -85,11 +100,20 @@ export async function sendDownloadEmail(params: DownloadEmailParams) {
   </ul>
 
   <h2 style="font-size: 15px; margin: 24px 0 8px;">License</h2>
-  <p style="font-size: 14px; color: #555; margin: 0 0 24px;">
+  ${
+    license
+      ? `<p style="font-size: 14px; color: #555; margin: 0 0 24px;">
+    <strong>${escapeHtml(licenseName ?? '')}</strong> for ${escapeHtml(license.organisation)}.
+    The <a href="${termsUrl}" style="color: #8b1a1a;">licence terms</a> together with your invoice are your licence;
+    they supersede the personal-use LICENSE.txt in the archive. Cite as
+    &ldquo;Banned Books (https://www.banned-books.org)&rdquo;.
+  </p>`
+      : `<p style="font-size: 14px; color: #555; margin: 0 0 24px;">
     Personal and research use only. Cite as
     &ldquo;Banned Books (https://www.banned-books.org)&rdquo;.
     See LICENSE.txt in the archive for details, or contact us for a redistribution license.
-  </p>
+  </p>`
+  }
 
   <hr style="border: none; border-top: 1px solid #eee; margin: 32px 0 16px;" />
   <p style="font-size: 13px; color: #888; margin: 0;">
