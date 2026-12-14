@@ -29,6 +29,10 @@
     {
       "path": "/api/cron/post-bluesky",
       "schedule": "30 14 * * *"
+    },
+    {
+      "path": "/api/cron/dataset-updates",
+      "schedule": "0 9 1 * *"
     }
   ]
 }
