@@ -156,7 +156,10 @@ export async function runDatasetUpdates(opts: {
       .order('created_at', { ascending: false })
       .limit(1)
       .maybeSingle()
-    changes = prevRel ? diffCounts(prevRel.counts as DatasetCounts, last.counts as DatasetCounts).changes : []
+    // The very first release is only the baseline snapshot — nothing to report,
+    // nothing to resume.
+    if (!prevRel) return { ...base, status: 'no-change' }
+    changes = diffCounts(prevRel.counts as DatasetCounts, last.counts as DatasetCounts).changes
     status = 'resumed'
   }
 
