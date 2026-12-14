@@ -1,0 +1,3455 @@
+{
+ "built": "2026-12-14",
+ "source": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+ "mentions_per_year": {
+  "2006": 23,
+  "2007": 33,
+  "2008": 39,
+  "2009": 28,
+  "2010": 42,
+  "2011": 35,
+  "2012": 22,
+  "2013": 90,
+  "2014": 86,
+  "2015": 20,
+  "2016": 53,
+  "2017": 45,
+  "2019": 47,
+  "2020": 11,
+  "2021": 47,
+  "2022": 60,
+  "2023": 137
+ },
+ "dropped": {
+  "dvd": 300,
+  "other": 50,
+  "magazine": 34,
+  "generic": 39,
+  "policy": 120,
+  "program": 21,
+  "service": 13
+ },
+ "rows": [
+  {
+   "key": "CA-CFLA-1",
+   "country_code": "CA",
+   "year": 2006,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "And Tango Makes Three",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "P. Parnell"
+    },
+    {
+     "display_name": "Justin Richardson"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2006, 2007. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2006,
+     2007
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-10",
+   "country_code": "CA",
+   "year": 2006,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Julie of the wolves",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jean Craighead George"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2006. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2006
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-17",
+   "country_code": "CA",
+   "year": 2006,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Little Black Book for Girlz; a book on healthy sexuality",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "St. Stephen's Community House"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2006. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2006
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-19",
+   "country_code": "CA",
+   "year": 2006,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "violence",
+   "title": "The Waiting Dog",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Carolyn Beck"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2006, 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2006,
+     2010
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-27",
+   "country_code": "CA",
+   "year": 2007,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Doing It",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Melvin Burgess"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2007. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2007
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-35",
+   "country_code": "CA",
+   "year": 2007,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Nick & Norah's Infinite Playlist",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rachel Cohn"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2007. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2007
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-37",
+   "country_code": "CA",
+   "year": 2007,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Perks of Being a Wallflower",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Stephen Chbosky"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2007. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2007
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-38",
+   "country_code": "CA",
+   "year": 2007,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Rainbow Boys",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Alex Sanchez"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2007. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2007
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-46",
+   "country_code": "CA",
+   "year": 2007,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "religious",
+   "title": "The Golden Compass",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Philip Pullman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2007. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2007
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-60",
+   "country_code": "CA",
+   "year": 2008,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "And Tango Makes Three",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Justin Richardson"
+    },
+    {
+     "display_name": "Peter Parnell"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2008, 2009, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2008,
+     2009,
+     2023
+    ],
+    "provinces": [
+     "ON",
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-61",
+   "country_code": "CA",
+   "year": 2008,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Another Kind of Cowboy",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Susan Juby"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2008. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2008
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-63",
+   "country_code": "CA",
+   "year": 2008,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Blubber",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jude Blume"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2008. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2008
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-83",
+   "country_code": "CA",
+   "year": 2008,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "The Family Book",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "author_check": false,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2008. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2008
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-87",
+   "country_code": "CA",
+   "year": 2008,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Sisterhood of the Traveling Pants",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ann Brashares"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2008. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2008
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-90",
+   "country_code": "CA",
+   "year": 2008,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "To kill a mockingbird",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "author_check": false,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2008. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "NS",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2008
+    ],
+    "provinces": [
+     "NS"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-103",
+   "country_code": "CA",
+   "year": 2009,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "King & King",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Linda de Haan"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2009. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2009
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-105",
+   "country_code": "CA",
+   "year": 2009,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Mummy Laid an Egg",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Babette Cole"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2009. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2009
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-107",
+   "country_code": "CA",
+   "year": 2009,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "My Mom's Having a Baby",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "author_check": false,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2009. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2009
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-109",
+   "country_code": "CA",
+   "year": 2009,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "violence",
+   "title": "Steal This Book",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abby Hoffman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2009. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "BC",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2009
+    ],
+    "provinces": [
+     "BC"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-121",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Alice the Brave",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Phyllis Reynolds Naylor"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-122",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "American Gods",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Neil Gaiman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-140",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "M is for Magic",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Neil Gaiman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-143",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "My Mom's Having a Baby",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Dori H. Butler"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-149",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "The Absolutely True Diary of a Part-Time Indian",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sherman Alexie"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "MB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010
+    ],
+    "provinces": [
+     "MB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-156",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Tintin in the Congo",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Herge"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2010, 2020. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010,
+     2020
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-157",
+   "country_code": "CA",
+   "year": 2010,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Uncle Bobby's Wedding",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sarah S. Brannen"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2010. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "BC",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2010
+    ],
+    "provinces": [
+     "BC"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-164",
+   "country_code": "CA",
+   "year": 2011,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Boy O' Boy",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Brian Doyle"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2011. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2011
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-166",
+   "country_code": "CA",
+   "year": 2011,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "obscenity",
+   "title": "Earth the Book: A Visitor's Guide to the Human Race",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "The Daily Show with John Stewart"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2011. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2011
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-179",
+   "country_code": "CA",
+   "year": 2011,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "religious",
+   "title": "The Amber Spyglass",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Philip Pullman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2011. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2011
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-182",
+   "country_code": "CA",
+   "year": 2011,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "The Sissy Duckling",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Harvey Fierstein"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2011. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2011
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-184",
+   "country_code": "CA",
+   "year": 2011,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "language",
+   "title": "The Storm in the Barn",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Matt Phelan"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2011. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2011
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-196",
+   "country_code": "CA",
+   "year": 2012,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Adventures of TinTin in the Congo",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Herge"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2012. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "BC",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2012
+    ],
+    "provinces": [
+     "BC"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-214",
+   "country_code": "CA",
+   "year": 2012,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "religious",
+   "title": "The Politically Incorrect Guide to Islam and the Crusades",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Robert Spencer"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2012. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2012
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-223",
+   "country_code": "CA",
+   "year": 2013,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Daddy's Roommate",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Michael Willhoite"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2013. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2013
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-233",
+   "country_code": "CA",
+   "year": 2013,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "language",
+   "title": "It's a Book",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lane Smith"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2013. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2013
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-273",
+   "country_code": "CA",
+   "year": 2014,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Gangsta",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Kawase Kohske"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2014. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "BC",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2014
+    ],
+    "provinces": [
+     "BC"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-286",
+   "country_code": "CA",
+   "year": 2014,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "My Book of Life by Angel",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Martine Leavitt"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2014. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2014
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-293",
+   "country_code": "CA",
+   "year": 2014,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Sleeping Dragons All Around",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sheree Fitch"
+    },
+    {
+     "display_name": "Michele Nidenoff"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2014. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "SK",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2014
+    ],
+    "provinces": [
+     "SK"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-301",
+   "country_code": "CA",
+   "year": 2014,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Perks of Being a Wallflower",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "author_check": false,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2014. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2014
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-302",
+   "country_code": "CA",
+   "year": 2014,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Perks of Being a Wallflower",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Stephen Chbosky"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2014. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "BC",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2014
+    ],
+    "provinces": [
+     "BC"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-307",
+   "country_code": "CA",
+   "year": 2014,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Wherever Nina Lies",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lynn Weingarten"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2014. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "BC",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2014
+    ],
+    "provinces": [
+     "BC"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-313",
+   "country_code": "CA",
+   "year": 2015,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Close Range – Wyoming Stories",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Annie Proulx"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2015. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "NB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2015
+    ],
+    "provinces": [
+     "NB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-316",
+   "country_code": "CA",
+   "year": 2015,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Kim",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rudyard Kipling"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2015. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "ON",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2015
+    ],
+    "provinces": [
+     "ON"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-325",
+   "country_code": "CA",
+   "year": 2015,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Three Musketeers",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Alexandre Dumas"
+    },
+    {
+     "display_name": "Morvan"
+    },
+    {
+     "display_name": "Dufranne"
+    },
+    {
+     "display_name": "Ruben"
+    },
+    {
+     "display_name": "Galopin"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2015. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": "AB",
+   "institution": null,
+   "_raw": {
+    "years": [
+     2015
+    ],
+    "provinces": [
+     "AB"
+    ]
+   }
+  },
+  {
+   "key": "CA-CFLA-329",
+   "country_code": "CA",
+   "year": 2016,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "10,000 Dresses",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "author_check": false,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2016. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2016
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-330",
+   "country_code": "CA",
+   "year": 2016,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "And Then There Were None",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Agatha Christie"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2016. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2016
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-353",
+   "country_code": "CA",
+   "year": 2016,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Madeline and the Gypsies",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ludwig Bemelmans"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2016. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2016
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-354",
+   "country_code": "CA",
+   "year": 2016,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Madeline and the Gypsies",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anonymous"
+    }
+   ],
+   "author_check": false,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2016. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2016
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-365",
+   "country_code": "CA",
+   "year": 2016,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "violence",
+   "title": "The Graveyard Book",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Neil Gaiman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2016. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2016
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-370",
+   "country_code": "CA",
+   "year": 2016,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "The Scorpion Rules",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Erin Bow"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2016. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2016
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-390",
+   "country_code": "CA",
+   "year": 2017,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Lolita",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vladimir Nabokov"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2017. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2017
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-393",
+   "country_code": "CA",
+   "year": 2017,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Mein Kampf",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Adolph Hitler"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2017, 2019, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2017,
+     2019,
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-420",
+   "country_code": "CA",
+   "year": 2019,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Bridge of Clay",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Markus Zusak"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2019. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2019
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-423",
+   "country_code": "CA",
+   "year": 2019,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Delta of Venus",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anais Nin"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2019. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2019
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-424",
+   "country_code": "CA",
+   "year": 2019,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Doctor Zhivago",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Boris Pasternak"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2019. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2019
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-425",
+   "country_code": "CA",
+   "year": 2019,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Dumplin'",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Julie Murphy"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2019. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2019
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-434",
+   "country_code": "CA",
+   "year": 2019,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Princess Princess Ever After",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Katie O'Neill"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2019. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2019
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-444",
+   "country_code": "CA",
+   "year": 2019,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "We are all made of molecules",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Susin Nielsen"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2019. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2019
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-450",
+   "country_code": "CA",
+   "year": 2020,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "violence",
+   "title": "I'll Be Gone in the Dark: One Woman's Obsessive Search for the Golden State Killer",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Michelle McNamara"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2020. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2020
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-451",
+   "country_code": "CA",
+   "year": 2020,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Irreversible Damage: The Transgender Craze Seducing Our Daughters",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abigail Shrier"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2020, 2021. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2020,
+     2021
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-482",
+   "country_code": "CA",
+   "year": 2021,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Me and Earl and the Dying Girl",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jesse Andrews"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2021, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2021,
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-486",
+   "country_code": "CA",
+   "year": 2021,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Night School",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lee Child"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2021. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2021
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-497",
+   "country_code": "CA",
+   "year": 2021,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "The Infinite Moment of Us",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lauren Myracle"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2021. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2021
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-519",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Fred Gets Dressed",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Peter Brown"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2022. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-521",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Heartstopper Vol. 1",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Alice Oseman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2022. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-525",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "If you're a drag queen and you know it",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lil Miss Hot Mess"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2022, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022,
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-526",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "It's Perfectly Normal",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Robie H. Harris"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2022, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022,
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-535",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "My Moms Love Me",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anna Membrino"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2022. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-537",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Our Skin: a first conversation about race",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Megan Madison"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2022. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-545",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "The Big Bath House",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Kyo Maclear"
+    },
+    {
+     "display_name": "Gracey Zhang"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2022. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-553",
+   "country_code": "CA",
+   "year": 2022,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "This Book is Gay",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Juno Dawson"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2022, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2022,
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-559",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "ABC Pride",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Elly Barnes"
+    },
+    {
+     "display_name": "Louie Stowell"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-560",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "All Boys Aren't Blue",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "George M. Johnson"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-561",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Alligators All Around",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Maurice Sendak"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-568",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Becoming",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Michelle Obama"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-570",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Beyond Male and Female: The Gender Identity Spectrum",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anita R. Walker"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-575",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Calvin",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "JR Ford"
+    },
+    {
+     "display_name": "Vanessa Ford"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-578",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "language",
+   "title": "Check Please!",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ngozi Ukazu"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-584",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Fulfilled: Being Transgender",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Joyce A. Anthony"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-587",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Grandad's Camper",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Harry Woodgate"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-588",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Grandad's Pride",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Harry Woodgate"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-589",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Growing Up Trans: In Our Own Words",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lindsay Herriot"
+    },
+    {
+     "display_name": "Kate Fry"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-590",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Heartstopper",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Alice Oseman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-593",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "I Am Jazz",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jazz Jennings"
+    },
+    {
+     "display_name": "Jessica Herthel"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-594",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Identifying as Transgender",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sara Woods"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-596",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "It Feels Good to Be Yourself: A Book About Gender Identity",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Theresa Thorn"
+    },
+    {
+     "display_name": "Noah Grigni"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-598",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Jude Saves the World",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ronnie Riley"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-604",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Let's Talk About It",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Erika Moen"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-607",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Loveless",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Alice Oseman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-612",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Melissa",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Alex Gino"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-619",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "Of Mice and Men",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "John Steinbeck"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-622",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Pink, Blue and You, Questions for Kids About Gender Stereotypes",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Elise Gravel"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-624",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Pride Puppy",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Robin Stevenson"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-625",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Prince & Knight",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Daniel Haack"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-630",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Rainbow: A First Book of Pride",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Michael Genhart"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-634",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Salma Writes a Book",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Danny Ramadan"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-638",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Stonewall: A Building. An Uprising. A Revolution",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rob Sanders"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-642",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "The Adventures of Huckleberry Finn",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mark Twain"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-646",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Bluest Eye",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Toni Morrison"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-648",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "The Education of Little Tree",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Forrest Carter"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-650",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "The Gay Rights Movement",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Eric Braun"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-651",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Hate U Give",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Angie Thomas"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-652",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "The Hips on the Drag Queen Go Swish, Swish Swish",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lil Miss Hot Mess"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-653",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "The LGBT Rights Movement",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pat Rarus"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-654",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "The Marrow Thieves",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Cherie Dimaline"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-662",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "This Day in June",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Gayle Pitman"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-664",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "racial",
+   "title": "To Kill a Mockingbird",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Harper Lee"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-666",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "Twas the Night Before Pride",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Joanna McClintick"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-675",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "You Are Not Alone: Finding Your LGBTQIA2S+ Community",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jeremy Quist"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  },
+  {
+   "key": "CA-CFLA-676",
+   "country_code": "CA",
+   "year": 2023,
+   "scope_slug": "public_library",
+   "action_type": "challenged",
+   "ban_status": "historical",
+   "reason_slug": "lgbtq",
+   "title": "You Know Sex: Bodies, Gender, Puberty and Other Things",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Cory Silverberg"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed.",
+   "source_url": "https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/",
+   "source_name": "CFLA-FCAB Intellectual Freedom Challenges Survey — annual reports and title lists 2006–2023 (Canadian Federation of Library Associations)",
+   "source_type": "ngo",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "years": [
+     2023
+    ],
+    "provinces": []
+   }
+  }
+ ],
+ "note": "attach-only subset: rows whose dry-run result was ATTACH to an existing book"
+}

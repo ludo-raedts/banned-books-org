@@ -82,6 +82,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['freedomtoread.ca'],
       },
       {
+        name: 'CFLA-FCAB Intellectual Freedom Challenges Survey (Canada)',
+        url: 'https://cfla-fcab.ca/en/programs/intellectual-freedom-challenges-survey/',
+        description:
+          'The Canadian Federation of Library Associations\' annual survey of challenges to library materials in publicly funded Canadian libraries, published since 2006 as a report plus a list of titles per year. The lists are anonymous: they name the title, author and type of complaint, not the library, and a challenge is a complaint, not a removal. We use them to record Canadian challenges on titles already in our database.',
+        match: ['cfla-fcab.ca'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
