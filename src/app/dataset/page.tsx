@@ -158,20 +158,66 @@ export default async function DatasetPage() {
     ? `Raedts, Ludo. Banned Books — Open Censorship Core. Zenodo. CC-BY-4.0. DOI: ${ZENODO_CONCEPT_DOI}.`
     : null
 
-  // Projects built on the open core. Append entries as they appear in the wild;
-  // the invitation below routes new submissions to the About contact form.
-  const inTheWild: { name: string; href: string; blurb: string }[] = [
+  // Projects built on the open core, plus publications and registers that cite
+  // the archive. Append entries as they appear in the wild; the invitation below
+  // routes new submissions to the About contact form. `kind` is shown as a label
+  // on every entry so citations and registry listings never pass as reuse.
+  const KIND_LABEL = {
+    built: 'Built on the open dataset',
+    cites: 'Cites the archive',
+    registry: 'Registry listing',
+  } as const
+  const inTheWild: {
+    name: string
+    href: string
+    kind: keyof typeof KIND_LABEL
+    blurb: string
+    extraLinks?: { label: string; href: string }[]
+  }[] = [
     {
       name: 'Verboten — The Global Banned-Books Index',
-      href: 'https://ai-analytics.org/voidly/verboten/',
+      href: 'https://morvs.ai/voidly/verboten/',
+      kind: 'built',
       blurb:
-        'A searchable index and JSON API built on the open core, with per-country pages and a lookup aimed at journalists and AI agents.',
+        'A searchable index and JSON API built on the open core, with per-country pages and a lookup aimed at journalists and AI agents, plus a published analysis of nearly 35,000 censorship records.',
+      extraLinks: [
+        { label: 'Read the analysis', href: 'https://morvs.ai/writing/what-the-world-bans-and-why/' },
+      ],
     },
     {
       name: 'The Forbidden Library — a data sculpture',
       href: 'https://library.curiositylab.media/',
+      kind: 'built',
       blurb:
         'Media artist Evgeniy Afonin turned the open core into a coil of barbed wire whose barbs are banned books, one per country list, with a caption on what the data cannot show.',
+    },
+    {
+      name: 'Pages Interdites',
+      href: 'https://github.com/talchanf/Pages-Interdites',
+      kind: 'built',
+      blurb:
+        'A French-language web app built directly on the open core: search by title or author, filter by country, reason, scope and status, and browse statistics across 29,377 books, 49,497 censorship measures and 119 countries. It cites the release of 10 November 2026 (DOI 10.5281/zenodo.24109205) and credits Ludo Raedts / banned-books.org.',
+    },
+    {
+      name: 'DATA227-PROJECT (daisyzhang2024)',
+      href: 'https://github.com/daisyzhang2024/DATA227-PROJECT',
+      kind: 'built',
+      blurb:
+        'A final-project report with its code and charts. It joins the open core’s bans, reasons, books and countries tables to chart book bans by country and by reason in the 21st century, and combines them with PEN America’s 2025–26 school index to show that recently published titles are banned more often than older classics in the United States. It cites the release of 10 November 2026.',
+    },
+    {
+      name: 'Olga Bubich — “The silence of the Belarusian library. A struggle against disappearance”',
+      href: 'https://balticworlds.com/wp-content/uploads/2026/11/BW-2026.3_hi-res.pdf#page=11',
+      kind: 'cites',
+      blurb:
+        'An essay in Baltic Worlds (vol. 19, no. 3–4, 2026) on book censorship and the repression of independent publishers in Belarus. It cites our country pages in footnote 5 for its figure of 8,005 books censored in the United States after 2000. The essay quotes archive figures; it does not use the dataset.',
+    },
+    {
+      name: 'FAIRsharing',
+      href: 'https://fairsharing.org/FAIRsharing.63e7d8/',
+      kind: 'registry',
+      blurb:
+        'banned-books.org is listed as a database in the FAIRsharing registry, with a pointer to the concept DOI 10.5281/zenodo.20511553 for the versioned open-core deposit.',
     },
   ]
 
@@ -416,7 +462,7 @@ export default async function DatasetPage() {
               <Link href="/about#get-in-touch" className="text-oxblood font-medium hover:underline">About page</Link>.
             </p>
             <p>
-              <strong className="text-gray-900">No endorsement —</strong> the CC-BY-4.0 licence lets anyone reuse the open core, and we don&rsquo;t review or vouch for what others build with it. Reuse does not mean we are affiliated with, sponsor, or stand behind a project, its products, or anything it says about the data. Only the projects listed under &ldquo;Built with this data&rdquo; below are ones we have looked at and chosen to list.
+              <strong className="text-gray-900">No endorsement —</strong> the CC-BY-4.0 licence lets anyone reuse the open core, and we don&rsquo;t review or vouch for what others build with it. Reuse does not mean we are affiliated with, sponsor, or stand behind a project, its products, or anything it says about the data. Only the entries listed under &ldquo;Reuse and citations&rdquo; below are ones we have looked at and chosen to list.
             </p>
           </div>
         </div>
@@ -426,15 +472,18 @@ export default async function DatasetPage() {
       <SectionShell tone="white" eyebrow="In the wild">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-3 pb-3 border-b border-oxblood/30">
-            Built with this data
+            Reuse and citations
           </h2>
           <p className="text-sm text-neutral-700 leading-relaxed mb-6">
-            Projects and tools built on the open core. Released under CC-BY-4.0, the
-            data is free to reuse with attribution — here&rsquo;s who&rsquo;s doing it.
+            Projects built on the open core, and publications and registers that cite the archive. Each entry is labelled by how it relates to the data.
+            Released under CC-BY-4.0, the open core is free to reuse with attribution.
           </p>
           <ul className="flex flex-col gap-5">
             {inTheWild.map((p) => (
               <li key={p.href} className="border-l-2 border-oxblood/30 pl-4">
+                <p className="text-[11px] uppercase tracking-wider text-neutral-500 mb-1">
+                  {KIND_LABEL[p.kind]}
+                </p>
                 <TrackedOutboundLink
                   eventName="Dataset In The Wild Clicked"
                   eventProperties={{ project: p.name }}
@@ -446,6 +495,19 @@ export default async function DatasetPage() {
                   {p.name} →
                 </TrackedOutboundLink>
                 <p className="mt-1 text-sm text-neutral-700 leading-relaxed">{p.blurb}</p>
+                {p.extraLinks?.map((l) => (
+                  <TrackedOutboundLink
+                    key={l.href}
+                    eventName="Dataset In The Wild Clicked"
+                    eventProperties={{ project: p.name, link: l.label }}
+                    href={l.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 inline-block mr-4 text-sm font-medium text-oxblood hover:underline"
+                  >
+                    {l.label} →
+                  </TrackedOutboundLink>
+                ))}
               </li>
             ))}
           </ul>
