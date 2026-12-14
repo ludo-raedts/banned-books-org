@@ -68,10 +68,12 @@ export async function POST(req: NextRequest) {
     console.error('[api/dataset/license-request]', err)
     return Response.json(
       {
-        error: 'Could not send your request. Please use the contact form on the About page.',
+        error: 'Could not send your request. Please email info@banned-books.org with the same details.',
         ...(process.env.NODE_ENV !== 'production' ? { detail: err instanceof Error ? err.message : String(err) } : {}),
       },
-      { status: 502 },
+      // 500, not 502: Cloudflare replaces an origin 502 with its own text page,
+      // which hides this message from the form.
+      { status: 500 },
     )
   }
 }
