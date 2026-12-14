@@ -103,6 +103,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['guias.bne.es'],
       },
       {
+        name: 'A. V. Blum — Запрещенные книги русских писателей и литературоведов 1917–1991 (Soviet Union)',
+        url: 'https://imwerden.de/pdf/blum_zapreshchennye_knigi_1917-1991_2003__ocr.pdf',
+        description:
+          'Arlen Blum\'s reference work (St Petersburg, 2003) indexing 1,233 books by Russian writers and literary scholars withdrawn from Soviet libraries and bookshops by Glavlit, the state censorship office, compiled from the secret Glavlit lists and the library special-collection catalogues. We use only the bibliographic facts: author, title and the years of the Glavlit lists naming the book, recording the earliest list year as the ban year. Authors\' blanket bans and entries without a stated list year are not imported.',
+        match: ['imwerden.de'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
