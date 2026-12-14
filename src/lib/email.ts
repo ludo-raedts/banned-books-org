@@ -250,6 +250,94 @@ export async function sendDatasetUpdateEmail(params: DatasetUpdateEmailParams) {
   }
 }
 
+export type LicenseRequest = {
+  organisation: string
+  tier: 'organisation' | 'commercial'
+  name: string
+  email: string
+  billing: string
+  use: string
+}
+
+const TIER_PRICE = { organisation: 149, commercial: 299 } as const
+/** POSIX single-quote escaping, so a pasted command cannot be broken out of. */
+const shq = (v: string) => `'${v.replace(/'/g, `'\\''`)}'`
+
+/** Mail to us for a new licence request: the applicant's details plus the exact
+ *  commands to run once the invoice is paid (docs/dataset-license-runbook.md). */
+export async function sendLicenseRequestEmail(req: LicenseRequest) {
+  const resend = getClient()
+  if (!resend) return { skipped: true as const }
+  const to = REPLY_TO ?? 'info@banned-books.org'
+  const price = TIER_PRICE[req.tier]
+  const tierName = req.tier === 'commercial' ? 'Commercial' : 'Organisation'
+  const grant =
+    `cd ~/projects/banned-books-org\n` +
+    `npx tsx --env-file=.env.local scripts/grant-dataset-license.ts \\\n` +
+    `  --email=${shq(req.email)} --org=${shq(req.organisation)} --tier=${req.tier}`
+
+  const text = [
+    `New dataset licence request — ${tierName} ($${price})`,
+    '',
+    `Organisation: ${req.organisation}`,
+    `Contact:      ${req.name} <${req.email}>`,
+    `Billing / VAT:`,
+    req.billing || '(not given)',
+    '',
+    'Intended use:',
+    req.use,
+    '',
+    '── What to do ─────────────────────────────────────────',
+    `1. Check the use fits the ${tierName} licence (Organisation = internal use; Commercial = inside a product/service for customers; no resale).`,
+    `2. Send an invoice for $${price} (plus VAT where applicable). Reply to this mail to reach the applicant.`,
+    '3. When it is PAID, run the dry-run first, then add --apply:',
+    '',
+    grant,
+    '',
+    '   (--amount-usd=N if the agreed price differs from the standard $' + price + ')',
+    '',
+    'Full procedure: docs/dataset-license-runbook.md',
+  ].join('\n')
+
+  const html = `<!doctype html><html><body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 600px; margin: 24px auto; color: #1a1a1a; line-height: 1.5;">
+  <h1 style="font-size: 20px; margin: 0 0 16px;">Dataset licence request — ${escapeHtml(tierName)} ($${price})</h1>
+  <table style="font-size: 14px; border-collapse: collapse; margin: 0 0 20px;">
+    <tr><td style="padding: 3px 14px 3px 0; color: #777;">Organisation</td><td><strong>${escapeHtml(req.organisation)}</strong></td></tr>
+    <tr><td style="padding: 3px 14px 3px 0; color: #777;">Contact</td><td>${escapeHtml(req.name)} &lt;${escapeHtml(req.email)}&gt;</td></tr>
+    <tr><td style="padding: 3px 14px 3px 0; color: #777; vertical-align: top;">Billing / VAT</td><td style="white-space: pre-wrap;">${escapeHtml(req.billing || '(not given)')}</td></tr>
+    <tr><td style="padding: 3px 14px 3px 0; color: #777; vertical-align: top;">Intended use</td><td style="white-space: pre-wrap;">${escapeHtml(req.use)}</td></tr>
+  </table>
+  <h2 style="font-size: 15px; margin: 24px 0 8px;">What to do</h2>
+  <ol style="font-size: 14px; padding-left: 20px; margin: 0 0 16px;">
+    <li>Check the use fits the <strong>${escapeHtml(tierName)}</strong> licence (Organisation = internal use; Commercial = inside a product or service for customers; no resale).</li>
+    <li>Send an invoice for <strong>$${price}</strong> (plus VAT where applicable). Reply to this mail to reach the applicant.</li>
+    <li>When it is <strong>paid</strong>, run this (dry-run first, then add <code>--apply</code>):</li>
+  </ol>
+  <pre style="background: #f5f5f5; padding: 12px; border-radius: 6px; font-size: 12px; overflow-x: auto; white-space: pre-wrap;">${escapeHtml(grant)}</pre>
+  <p style="font-size: 12px; color: #777;">Add <code>--amount-usd=N</code> if the agreed price differs from the standard $${price}. Full procedure: <code>docs/dataset-license-runbook.md</code>.</p>
+</body></html>`
+
+  try {
+    const result = await resend.emails.send({
+      from: FROM,
+      to,
+      replyTo: req.email,
+      subject: `Dataset licence request — ${req.organisation} (${tierName})`,
+      text,
+      html,
+    })
+    if (result.error) {
+      console.error('[email] licence request: resend error', result.error)
+      return { skipped: false as const, error: result.error.message }
+    }
+    return { skipped: false as const, id: result.data?.id }
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Unknown error'
+    console.error('[email] licence request send failed', message)
+    return { skipped: false as const, error: message }
+  }
+}
+
 function escapeHtml(s: string) {
   return s.replace(/[&<>"']/g, (c) => (
     c === '&' ? '&amp;' :

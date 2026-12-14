@@ -4,9 +4,14 @@ Laatst bijgewerkt 2026-12-14. Pagina: `/dataset` (sectie `#organisation-licence`
 
 ## 1. Er komt een licentie-aanvraag binnen
 
-Het formulier op `/dataset` gaat via Formspree (zelfde inbox als het contactformulier).
-Herkenbaar aan het onderwerp **"Dataset licence request"**. Velden: organisatie, niveau
-(Organisation $149 / Commercial $299), naam, e-mail, btw-nummer + factuuradres, gebruiksdoel.
+Het formulier op `/dataset` post naar `/api/dataset/license-request`, dat een mail naar
+`info@banned-books.org` stuurt (via Resend, afzender downloads@). Onderwerp:
+**"Dataset licence request — <organisatie> (<niveau>)"**. Reply-To is het e-mailadres van de
+aanvrager, dus Antwoorden gaat naar hen. De mail bevat de aanvraag (organisatie, niveau, naam,
+e-mail, btw/factuuradres, gebruiksdoel) én de stappen, inclusief het **kant-en-klare
+`grant-dataset-license.ts`-commando** met hun gegevens ingevuld (shell-veilig gequote).
+
+Spam: honeypot, minimale invultijd (3 s), validatie en een best-effort limiet van 5 per uur per IP.
 
 Stappen:
 
@@ -18,7 +23,8 @@ Stappen:
 2. **Stuur de factuur** (bedrag in USD, btw waar van toepassing, op naam van de organisatie,
    naar het opgegeven adres). Antwoordtermijn op de pagina: binnen twee werkdagen.
 3. **Wacht tot de factuur betaald is.** De licentie start bij betaling.
-4. **Activeer de licentie** (dry-run eerst, dan `--apply`):
+4. **Activeer de licentie** (dry-run eerst, dan `--apply`). Het commando staat al ingevuld in
+   de aanvraagmail; handmatig:
 
    ```bash
    npx tsx --env-file=.env.local scripts/grant-dataset-license.ts \
