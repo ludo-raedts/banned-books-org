@@ -7,6 +7,7 @@ import TrackedOutboundLink from '@/components/tracked-outbound-link'
 import SectionShell from '@/components/section/SectionShell'
 import Eyebrow from '@/components/section/Eyebrow'
 import { getSiteTotals } from '@/lib/site-totals'
+import { getDatasetCounts } from '@/lib/dataset-updates'
 import sampleExample from '@/lib/dataset-sample-example.json'
 
 const DATASET_PRICE_USD = 19.99
@@ -25,28 +26,10 @@ export const metadata: Metadata = {
   alternates: { canonical: '/dataset' },
 }
 
-// Fill rate of the paid-only fields, counted over the same tables the paid ZIP
-// is built from. Null when any count fails, so the page then shows no figures
-// rather than wrong ones.
-async function getCoverage() {
-  const s = adminClient()
-  const head = { count: 'exact' as const, head: true }
-  const nn = (table: 'books' | 'authors', col: string) =>
-    s.from(table).select('id', head).not(col, 'is', null)
-  const res = await Promise.all([
-    s.from('books').select('id', head),
-    nn('books', 'isbn13'),
-    nn('books', 'description_book'),
-    nn('books', 'description_ban'),
-    nn('books', 'censorship_context'),
-    nn('books', 'cover_url'),
-    s.from('authors').select('id', head),
-    nn('authors', 'bio'),
-  ])
-  if (res.some((r) => r.error || r.count == null)) return null
-  const [books, isbn, descBook, descBan, context, cover, authors, bio] = res.map((r) => r.count as number)
-  return { books, isbn, descBook, descBan, context, cover, authors, bio }
-}
+// Fill rate of the paid-only fields: the same counts the monthly update mail
+// diffs (src/lib/dataset-updates.ts). Null when a count fails, so the page then
+// shows no figures rather than wrong ones.
+const getCoverage = () => getDatasetCounts(adminClient())
 
 async function getStats() {
   const s = adminClient()
@@ -262,6 +245,7 @@ export default async function DatasetPage() {
     'Book and ban descriptions, ISBN-13s, cover image URLs and author bios — where we have them (coverage below)',
     'One ZIP: CSV tables, a single JSON file and a ready-to-query SQLite database',
     'Instant download — the link is also emailed and stays valid for 30 days',
+    '12 months of updates included: when the data has changed (about monthly) we email what changed and a fresh download link',
     'Perpetual licence for research, journalism and your own analysis',
   ]
 
@@ -430,7 +414,7 @@ export default async function DatasetPage() {
                 <span className="font-serif text-4xl font-semibold tracking-tight text-oxblood tabular-nums">
                   {priceLabel}
                 </span>
-                <span className="text-xs text-neutral-600">one-time · no subscription</span>
+                <span className="text-xs text-neutral-600">one-time · 12 months of updates included</span>
               </p>
               <p className="mt-4 text-sm text-neutral-700 leading-relaxed">
                 The complete working dataset: everything in the open core <em>plus</em> the editorial and enrichment layers, in formats you can query straight away.
@@ -458,7 +442,7 @@ export default async function DatasetPage() {
                 </DatasetCheckoutButton>
               </form>
               <p className="mt-3 text-xs text-neutral-500 leading-relaxed">
-                Secure checkout via Stripe · taxes calculated at checkout. The download is rebuilt from the live catalogue with every site update, so it is always current.
+                Secure checkout via Stripe · taxes calculated at checkout. The download is rebuilt from the live catalogue with every site update, so it is current when you buy — and for 12 months you get each new version by email.
               </p>
             </div>
 

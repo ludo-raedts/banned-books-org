@@ -198,8 +198,11 @@ export default function PrivacyPage() {
           </ul>
           <p>
             We use this data to deliver the dataset, re-send the link if you lose it, and reconcile sales
-            with Stripe. We do not use it for marketing — we do not have a mailing list, and we do not
-            share purchaser email addresses with anyone. Order rows are retained as a record of sale
+            with Stripe. A purchase includes 12 months of updates: during that period we email you, about
+            once a month and only when the dataset has changed, a summary of the changes and a renewed
+            download link. Every such email has a link to stop them. We do not use purchaser addresses for
+            marketing — we do not have a mailing list, and we do not share purchaser email addresses
+            with anyone. Order rows are retained as a record of sale
             (needed for tax, refund, and licensing purposes); after the 30-day download window has
             closed you can ask us via the{' '}
             <Link href="/about#get-in-touch">contact form on the about page</Link>{' '}
