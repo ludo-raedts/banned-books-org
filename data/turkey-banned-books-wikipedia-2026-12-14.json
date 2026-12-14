@@ -1,0 +1,1026 @@
+{
+ "built": "2026-12-14",
+ "source": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+ "rows": [
+  {
+   "key": "TR-wiki-1",
+   "country_code": "TR",
+   "year": 1944,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Medarı Maişet Motoru",
+   "title_native": "Medarı Maişet Motoru",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sait Faik Abasıyanık"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Martial law courts in Turkey confiscated the novel in 1944 because a character wore an old military coat, despite its lack of a serious political aim. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Ciddi bir siyasi hedef göstermemesine rağmen romanda yazar kahramanlarından birine eski bir asker kaputu giydirmiş olduğu için yayımlandığı yıl olan 1944'te Türkiye'de sıkıyönetim mahkemelerince toplatılmıştı",
+    "footnote_url": "http://www.gizemlikapi.com/kitap-tanitimlari/67696-dunyada-ve-turkiyede-yasaklanmis-kitaplar.html"
+   }
+  },
+  {
+   "key": "TR-wiki-4",
+   "country_code": "TR",
+   "year": 1968,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Umut",
+   "title_native": "Umut",
+   "title_english_meaningful": "Man's Hope",
+   "authors": [
+    {
+     "display_name": "André Malraux"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "A Turkish court ordered the novel confiscated in 1968 on the grounds that it promoted communism. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Bütün dünya dillerine çevrilen bu kitabı Türkiye'de Attila İlhan Türkçeleştirmişti. İspanya İç Savaşı'nı konu alan roman komünizm propagandası yaptığı gerekçesiyle 1968 yılında Türkiye'de 4. Sulh Ceza Mahkemesi'nin kararıyla toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-5",
+   "country_code": "TR",
+   "year": 1980,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "obscenity",
+   "title": "Renkahenk",
+   "title_native": "Renkahenk",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Can Yücel"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was confiscated in Turkey in 1980 on an obscenity charge. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "Türkiye'de 1980'de müstehcenlik suçlamasıyla toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-6",
+   "country_code": "TR",
+   "year": 1980,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Böyle Bir Sevmek",
+   "title_native": "Böyle Bir Sevmek",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Attilâ İlhan"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book, printed in 1979, was confiscated during the September 12 coup in 1980. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "1979'da basılan kitap 1980'de 12 Eylül Darbesi sırasında toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-7",
+   "country_code": "TR",
+   "year": 1981,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Fikrimin İnce Gülü",
+   "title_native": "Fikrimin İnce Gülü",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Adalet Ağaoğlu"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The novel was confiscated in Turkey in 1981 on a charge of insulting and belittling the military, and its author was acquitted after a two-year trial. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Askeri aşağılamak ve küçük düşürmek suçlamasıyla Türkiye'de 1981 yılında toplatıldı. 2 yıl süren dava sonunda yazarı aklandı. 1992'de Sarı Mersedes adıyla sinemaya da aktarıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-8",
+   "country_code": "TR",
+   "year": 1985,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "moral",
+   "title": "Bitmeyen Aşk",
+   "title_native": "Bitmeyen Aşk",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pınar Kür"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The novel was confiscated in Turkey in 1985 on the grounds that it offended public modesty. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Halkın ar duygularını incittiği gerekçesiyle 1985'te Türkiye'de toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-10",
+   "country_code": "TR",
+   "year": 1985,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "moral",
+   "title": "Asılacak Kadın",
+   "title_native": "Asılacak Kadın",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pınar Kür"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The novel was confiscated in 1985 on the grounds that it offended public modesty, and its ban remained in place while a film adaptation was shown in cinemas. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Halkın ar duygularını incittiği gerekçesiyle 1985 yılında toplatıldı. Davadan karar çıkmak üzereyken, Başar Sabuncu romanı sinemaya uyarlıyordu. Romanla aynı adı taşıyan film sinemalarda serbestçe gösterilirken romanın yasağı halâ kalkmamıştı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-16",
+   "country_code": "TR",
+   "year": 1985,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "obscenity",
+   "title": "Sudaki İz",
+   "title_native": "Sudaki İz",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ahmet Altan"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The novel was confiscated in 1985, the year it was published, because of its obscene content. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Basıldığı yıl olan 1985'te müstehcen içeriği nedeniyle toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-25",
+   "country_code": "TR",
+   "year": 2011,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "İmamın Ordusu",
+   "title_native": "İmamın Ordusu",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ahmet Şık"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Authorities seized Ahmet Şık's unpublished book after his arrest in March 2011 as part of the Ergenekon investigation, and prosecutors began an inquiry when it appeared online. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Gazeteci Ahmet Şık Mart 2011'de Ergenekon soruşturması kapsamında tutuklanınca henüz basılmamış kitabına da el kondu. Kitap sanal ortamda \"Dokunan Yanar\" adıyla yayıma verildi. Kitabının internette yayımlanması üzerine Basın Savcılığı inceleme başlattı.",
+    "footnote_url": "http://www.internethaber.com/ve-yasakli-kitap-internete-dustu-338086h.htm"
+   }
+  },
+  {
+   "key": "TR-wiki-28",
+   "country_code": "TR",
+   "year": 1968,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Vatan Haini Değil-Büyük Vatan Dostu Vahidüddin",
+   "title_native": "Vatan Haini Değil-Büyük Vatan Dostu Vahidüddin",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Necip Fazıl Kısakürek"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was confiscated three times, in 1968, 1977 and 1980, and its author was imprisoned because of it in 1983. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Biyografi",
+    "reason_tr": "1968'de basılan bu kitap nedeniyle yazarı 1983 yılında hapse girmişti, kitap 1968, 1977 ve 1980 yıllarında üç kez toplatıldı.",
+    "footnote_url": "http://www.habervitrini.com/haber.asp?id=182878"
+   }
+  },
+  {
+   "key": "TR-wiki-29",
+   "country_code": "TR",
+   "year": 1948,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Azizname",
+   "title_native": "Azizname",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Aziz Nesin"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The Council of Ministers ordered the book confiscated on December 27, 1948, and its ban on export was still in place in 2001 despite its later clearance in Turkey. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Taşlama",
+    "reason_tr": "1948 tarihli kitap 27 Aralık 1948'de Bakanlar Kurulu kararı ile toplatıldı. Sonraki yıllarda aklanıp Türkiye'de 12 baskı yapan, defalarca sahneye uyarlanan kitabın 2001 yılında hala yurtdışına çıkartılması yasağı kalkmamıştı.",
+    "footnote_url": "http://www.dunyabulteni.net/?aType=haber&ArticleID=195406"
+   }
+  },
+  {
+   "key": "TR-wiki-33",
+   "country_code": "TR",
+   "year": 1971,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Bolşevik Partisi Tarihi",
+   "title_native": "Bolşevik Partisi Tarihi",
+   "title_english_meaningful": "History of the Communist Party of the Soviet Union (Bolsheviks): Short Course",
+   "authors": [
+    {
+     "display_name": "Josef Stalin"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was banned in 1971 out of fear that it would mislead the public and prompt young people to make a revolution. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Halkı yanlış yönlendirip genç simanın devrim yapma korkusu yüzünden 1971'de yasaklanmıştır.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-34",
+   "country_code": "TR",
+   "year": 2002,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Çetenin Kimliği",
+   "title_native": "Çetenin Kimliği",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Salman Yüksel"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was banned in 2002. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "2002'de yasaklanmıştır.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-35",
+   "country_code": "TR",
+   "year": 1980,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Küçük Kara Balık",
+   "title_native": "Küçük Kara Balık",
+   "title_english_meaningful": "The Little Black Fish",
+   "authors": [
+    {
+     "display_name": "Samed Behrengi"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was deemed objectionable and confiscated in Turkey on September 12, 1980, because it encouraged children to value justice and equality, question birth, defy authority and make sacrifices; the ban was lifted in 1985 or 1986. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Masal",
+    "reason_tr": "Çocuklara adalet, eşitlik, doğmayı sorgulama, otoriteye karşı gelme, fedakarlık (bir iyilik uğruna tehlikeli bir iş yapma) vb. şeyleri çocuklara öğütlediği için 12 Eylül 1980 tarihinde sakıncalı bulunmuş ve Türkiye'de toplatılmıştır. Yasak 1985 veya 1986 yılında kalkmıştır. Günümüzde Türkiye'de basımında, bulundurulmasında ve satılmasında bir sakınca yoktur.",
+    "footnote_url": null
+   }
+  }
+ ],
+ "review": [
+  {
+   "key": "TR-wiki-2",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Sınıf",
+   "title_native": "Sınıf",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rıfat Ilgaz"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The poetry collection was banned in Turkey because its title evoked social classes, socialism and communism, and its cover was red; its author was sentenced to six months in prison. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "1944'te yayımlanan şiir kitabının adı toplumsal sınıfları ve dolayısıyla sosyalizm ve komünizmi çağrıştırdığı için, üstelik de kabı kırmızı olduğundan Türkiye'de yasaklandı. Yazarı 6 ay hapse mahkûm edildi.",
+    "footnote_url": "http://www.milliyet.com.tr/yasagin-yok-edemedigi-kitaplar/pazar/haberdetayarsiv/27.02.2011/1357524/default.htm"
+   }
+  },
+  {
+   "key": "TR-wiki-3",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Sırça Köşk",
+   "title_native": "Sırça Köşk",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sabahattin Ali"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The story, published in 1947, was banned on the allegation that it constituted a rebellion against the state. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Öykü",
+    "reason_tr": "Yazarın 1947 yılında yayımlandığı bu son öyküsü, devlete bir başkaldırış olduğu iddiasıyla yasaklandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-9",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "obscenity",
+   "title": "Yarın Yarın",
+   "title_native": "Yarın Yarın",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pınar Kür"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The novel was confiscated on an obscenity charge. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Müstehcenlik suçlamasıyla toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-11",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "835 Satır",
+   "title_native": "835 Satır",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nâzım Hikmet"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Nâzım Hikmet was tried on May 6, 1931, for allegedly inciting people to crime to secure one group's dominance over others, and this poetry collection was banned along with four others. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "Nazım Hikmet 6 Mayıs 1931'de \"bir zümrenin başka zümreler üzerinde hâkimiyetini temin etmek gayesiyle halkı suça teşvik ettiği\" gerekçesiyle yargılandı, 1929'da yazdığı bu şiir kitabı, diğer 4 şiir kitabıyla birlikte yasaklandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-12",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jokond ile Si-Ya-U",
+   "title_native": "Jokond ile Si-Ya-U",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nâzım Hikmet"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "This book, written in 1929, was banned along with four other poetry collections for the same reason stated for the preceding entry. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "1929'da yazdığı bu kitap da diğer 4 şiir kitabıyla birlikte aynı gerekçeyle yasaklandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-13",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Varan 3",
+   "title_native": "Varan 3",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nâzım Hikmet"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "This book, written in 1930, was banned along with four other poetry collections for the same reason stated for the preceding entries. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "1930'da yazdığı bu kitap da diğer 4 şiir kitabıyla birlikte aynı gerekçeyle yasaklandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-14",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "1+1=1",
+   "title_native": "1+1=1",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nâzım Hikmet"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "This book, written in 1930, was banned along with four other poetry collections for the same reason stated for the preceding entries. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "1930'da yazdığı bu kitap da diğer 4 şiir kitabıyla birlikte aynı gerekçeyle yasaklandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-15",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Sesini Kaybeden Şehir",
+   "title_native": "Sesini Kaybeden Şehir",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nâzım Hikmet"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "This book, dated 1931, was banned along with four other poetry collections for the same reason stated for the preceding entries. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir",
+    "reason_tr": "1931 tarihli bu kitabı da diğer 4 şiir kitabıyla birlikte aynı gerekçeyle yasaklandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-17",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Das Kapital",
+   "title_native": "Das Kapital",
+   "title_english_meaningful": "Capital: A Critique of Political Economy",
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book, dated 1867, remained banned in Turkey for a long time. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Politik ekonomi",
+    "reason_tr": "1867 tarihli kitap Türkiye'de uzun süre yasaklı kaldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-18",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Felsefenin Temel İlkeleri",
+   "title_native": "Felsefenin Temel İlkeleri",
+   "title_english_meaningful": "Elementary Principles of Philosophy",
+   "authors": [
+    {
+     "display_name": "Georges Politzer"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book, written in 1936 and published in 1945, is described as the first book banned during the September 12 coup. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Felsefe",
+    "reason_tr": "Macar asıllı Fransız felsefeci ve Marksist teorisyen Politzer'in 1936'da yazdığı, ölümünden sonra, 1945'te yayımlanan kitabı Principes Élémentaires de Philosophie 12 Eylül Darbesi sırasında yasaklanan ilk kitap olma unvanını da taşıyor.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-19",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Çizgilerle Nazım Hikmet",
+   "title_native": "Çizgilerle Nazım Hikmet",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Müjdat Gezen"
+    },
+    {
+     "display_name": "Savaş Dinçel"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The authors were taken to court in 1979 but acquitted after the judge found the case absurd; the text does not state that the book itself was banned. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Biyografi",
+    "reason_tr": "1979'da yazarları mahkemeye verildi, hakim davayı saçma bulunca beraat ettiler. Kitap 2011'de yeniden basıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-20",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "religious",
+   "title": "Minyeli Abdullah",
+   "title_native": "Minyeli Abdullah",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hekimoğlu İsmail"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The 1967 novel about a person who faced hardship because of his beliefs was initially banned and later permitted. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "İnançlarından dolayı zorluklara maruz kalmış bir insanı konu alan 1967 tarihli roman önce yasaklandı. Serbest kaldıktan sonra 84. baskıyı yaparak Türk edebiyatının en çok baskı yapan romanı unvanını kazandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-21",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "obscenity",
+   "title": "Yatak Odasında Terör Marquis de Sade",
+   "title_native": "Yatak Odasında Terör Marquis de Sade",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Serge Bramly"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "A few months after its 2001 publication in Turkey, an Istanbul court banned and confiscated the novel for allegedly offending public modesty, arousing and exploiting sexual desires, and being immoral and obscene. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Özgün adı La Terreur dans le boudoir olan 1994 tarihli roman Marquis de Sade'ın hayatını anlatıyordu. 2000'de sinemaya da aktarılan eser Türkiye'de 2001'de basıldı. Birkaç ay sonra İstanbul 2. Sulh Ceza Mahkemesi tarafından \"Halkın ar ve haya duygularını incittiği, cinsi arzuları tahrik ve istismar ettiği, genel ahlaka aykırı ve müstehcen bulunduğu \" gerekçesiyle yasaklanarak toplatıldı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-22",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "religious",
+   "title": "Allah'ın Kızları",
+   "title_native": "Allah'ın Kızları",
+   "title_english_meaningful": "The Daughters of Allah",
+   "authors": [
+    {
+     "display_name": "Nedim Gürsel"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was investigated after its 2008 publication on an allegation of publicly inciting hatred between groups distinguished by social class, race, religion, sect or region, but the case was dropped and the book remained available. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "2008'de çıkan kitap, \"halkın sosyal sınıf, ırk, din, mezhep veya bölge bakımından farklı özelliklere sahip bir kesimini, diğer bir kesimi aleyhine kin ve düşmanlığa alenen tahrik\" suçlamasıyla soruşturmaya uğradı. Takipsizlik kararı verilince kitap serbest kaldı.",
+    "footnote_url": "http://arsiv.ntvmsnbc.com/news/453264.asp"
+   }
+  },
+  {
+   "key": "TR-wiki-23",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Baba ve Piç",
+   "title_native": "Baba ve Piç",
+   "title_english_meaningful": "The Bastard of Istanbul",
+   "authors": [
+    {
+     "display_name": "Elif Şafak"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The author and publisher of the 2006 novel were prosecuted on allegations of portraying the Turkish nation as perpetrators of genocide and insulting Turkishness, but the case ended in acquittal. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "Biri Türk diğeri Ermeni asıllı iki aile üzerinden Türk-Ermeni ilişkilerini 90 yıllık bir zaman dilimi içerisinde inceleyen 2006 tarihli bu romanın yazarı ve yayımcısı hakkında \"Türk milletini soykırımcı olarak göstermek, Türklüğü aşağılamak\" iddiasıyla dava açıldı. Dava Avrupa Parlamentosu'nda da yankı buldu ve sonunda beraatle sonuçlandı.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-24",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "religious",
+   "title": "Risale-i Nur Külliyatı",
+   "title_native": "Risale-i Nur Külliyatı",
+   "title_english_meaningful": "The Risale-i Nur Collection",
+   "authors": [
+    {
+     "display_name": "Said Nursî"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Said Nursî's books were once on Turkey's banned-books list because Nurculuk was banned there until 1963, and they were banned in Russia in 2013 for allegedly inciting religious hatred and harming the religious freedom of non-Muslims. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Kuran tefsiri",
+    "reason_tr": "Türkiye'de \"Nurculuk\" 1963 yılına kadar yasak olduğu için Nur Cemaati'nin lideri olan Said Nursî'nin kitapları da bir dönem yasaklar listesindeydi. Said Nursi kitapları 2013 yılında bu kez Rusya'da 'Dini nefreti teşvik ettiği ve İslam'a inanmayanların dini özgürlüklerine zarar verdiği' gerekçesiyle yasaklandı.",
+    "footnote_url": "http://haber.stargazete.com/dunya/said-nursi-kitaplari-rusyada-yasaklandi/haber-725627"
+   }
+  },
+  {
+   "key": "TR-wiki-26",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Zabit ve Kumandan ile Hasbıhal",
+   "title_native": "Zabit ve Kumandan ile Hasbıhal",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mustafa Kemal Atatürk"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "After Mustafa Kemal went to Anatolia, Damat Ferit Paşa had the remaining copies of the book confiscated and destroyed. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Söyleşi",
+    "reason_tr": "Atatürk'ün 1914 yılı Mayıs ayında Sofya'da yazdığı kitap, yakın arkadaşı Ali Fethi Okyar'la birlikte 1918'de Mondros Mütarekesi dönemi başlarında İstanbul'da bir süre çıkardıkları Minber Gazetesi nin matbaasında bin nüsha olarak basıldı. 7,5 kuruş fiyat konan kitabın birkaç nüshasını tanıdıklarına hediye etmek için yanına alan Mustafa Kemal, Anadolu'ya geçtikten sonra kitabın kalan nüshaları Damat Ferit Paşa tarafından toplatılarak imha edildi. Kitap 1956 yılında Hasan Âli Yücel tarafından İş Bankası Kültür yayınlarının ilk kitabı olarak yeniden yayımlandı(Kitabın 2. baskısındaki bilgiler).",
+    "footnote_url": "http://www.kitapyurdu.com/kitap/default.asp?id=106065"
+   }
+  },
+  {
+   "key": "TR-wiki-27",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Bozkurt",
+   "title_native": "Bozkurt",
+   "title_english_meaningful": "Grey Wolf: Mustafa Kemal",
+   "authors": [
+    {
+     "display_name": "H. C. Armstrong"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "According to Kılıç Ali's memoirs, the government barred the book from entering Turkey because it contained passages against Atatürk. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Biyografi",
+    "reason_tr": "1932'de çıkan kitap Mustafa Kemal'in sağlığında yayımlanan ilk biyografisidir ve onun insani yönlerini ön plâna çıkardığı belirtilmiş ve üslubu sert bulunmuştur. Kılıç Ali, hatıralarında kitap için: “Armstrong ismindeki meşhur bir Türk düşmanının yazdığı kitapta, Atatürk'ün aleyhinde bazı kısımlar vardı ve bunun için de hükümet tarafından memlekete sokulması men edilmişti.”.",
+    "footnote_url": "http://www.canmehmet.com/2011/03/yasak-kitap-%E2%80%9Cbozkurt-geercekte-turk-dostu-mudur-1/"
+   }
+  },
+  {
+   "key": "TR-wiki-30",
+   "country_code": "TR",
+   "year": 1961,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "moral",
+   "title": "Tommiks",
+   "title_native": "Tommiks",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Tommiks"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The comic was banned in Turkey in 1961 on the grounds that it would lead children astray, and the ban was lifted effective January 5, 2013. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Çizgi roman",
+    "reason_tr": "Özgün adı Capitan Miki olan İtalyan çizgi roman 'çocukların aklını çeleceği' gerekçesiyle Türkiye'de 1961 yılında yasaklanmıştı. Çizgi roman 1951'den beri İtalya'da, 1955'ten beri de Türkiye'de yayımlanmaktaydı. “Üçüncü Yargı Paketi” kapsamında 5 Ocak 2013'ten geçerli olmak üzere diğer 453 kitapla birlikte yasağı kalktı.",
+    "footnote_url": "http://www.sabah.com.tr/kultur_sanat/edebiyat/2012/12/06/453-kitap-artik-yasak-degil"
+   }
+  },
+  {
+   "key": "TR-wiki-31",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Devlet ve İhtilal",
+   "title_native": "Devlet ve İhtilal",
+   "title_english_meaningful": "The State and Revolution",
+   "authors": [
+    {
+     "display_name": "Vladimir Lenin"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "The book was banned because it was considered a danger to people and the state order. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Roman",
+    "reason_tr": "İnsanları ve devlet düzenini bozma tehlikesi yüzünden yasaklanmıştır.",
+    "footnote_url": null
+   }
+  },
+  {
+   "key": "TR-wiki-32",
+   "country_code": "TR",
+   "year": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "other",
+   "title": "Kurtuluş Savaşı Destanı",
+   "title_native": "Kurtuluş Savaşı Destanı",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nâzım Hikmet"
+    }
+   ],
+   "author_check": true,
+   "description_ban": "Listed among books banned in Turkey on Turkish Wikipedia; the page gives no reason. (Source: Turkish Wikipedia, \"Türkiye'de yasaklanan kitaplar\".)",
+   "source_url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar?oldid=37128249",
+   "source_name": "Türkçe Vikipedi — Türkiye'de yasaklanan kitaplar (CC BY-SA 4.0)",
+   "source_type": "wikipedia",
+   "region": null,
+   "institution": null,
+   "_raw": {
+    "genre": "Şiir Kitabı",
+    "reason_tr": "",
+    "footnote_url": null
+   }
+  }
+ ]
+}
