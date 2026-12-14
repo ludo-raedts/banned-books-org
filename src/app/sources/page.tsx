@@ -110,6 +110,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['imwerden.de'],
       },
       {
+        name: "Jacobsens' Index of Objectionable Literature (South Africa, Customs Act 1955)",
+        url: 'https://digitalarchives.ru.ac.za/s/cory/item/14918',
+        description:
+          "A looseleaf compilation, kept up to date by the publisher Jacobsen in Pretoria, of the lists of publications prohibited from importation into South Africa that were published in the Government Gazette between roughly 1956 and 1970. The scan comes from the Cory Library at Rhodes University. We use only the bibliographic facts: title, author and the fact of the import prohibition. The index gives neither a date nor a reason, so the year is estimated from each list's position in the numbered sequence (anchored on two dated lists) and entries we cannot date reliably are not imported. Periodicals, pamphlets and blanket prohibitions are left out.",
+        match: ['digitalarchives.ru.ac.za'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
