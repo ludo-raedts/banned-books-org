@@ -25,24 +25,24 @@ independently of Kasseler.
 | Österreichische Listen verbotener Bücher 1750–1848 (Bachleitner/Vienna) | 30,712 | not used | ⛔ Restricted — the reason Kasseler can't redistribute |
 | DDR Volksbildung lijsten (Eastern bloc, two related projects) | ~29,500 | ✓ in the register layer since 2026-11-10 (`sbz-1946`: Liste der auszusondernden Literatur 1946 + Nachträge 1947, 1948, 1953; 31,507 entries via polunbi.de) — this is the same list, not a further source | ✓ Official lists (amtliche Werke); transcription by Olaf Simons |
 | TDCJ Texas prisons spreadsheet (FOIA) | 10,223 | not used | ✓ Likely accessible — US Public Information Act |
-| Texas Civil Rights Project archive | 11,811 | not used | ✓ Likely accessible — published report, US public records |
+| Texas Civil Rights Project archive | 11,811 | ✓ covered (2026-12-14) | No TCRP archive found; the Texas Freedom to Read Project data (>12,000 TX bans) is already in the DB |
 | bookstoprisoners.net Kansas | 7,431 | not used | ✓ Likely accessible — publicly hosted spreadsheet |
 | bookstoprisoners.net Virginia | 4,821 | not used | ✓ Likely accessible |
-| Wolfgang Both — Verbannte Bücher Berlin (Nazi-era) | 4,733 | not used | ❓ Berliner Senat-funded; needs license check |
+| Wolfgang Both — Verbannte Bücher Berlin (Nazi-era) | 4,733 | ✓ in use | Already imported (Berlin 1938, +62 DE-1938 bans); checked 2026-12-14 |
 | Catholic Church: Index Librorum Prohibitorum Vatican 1948 | 4,330 | ✓ partial via Wiki | ✓ Public-domain by age (75+ yr EU); we have Wiki version |
 | Books to prisoners (Feb-2023 linked list) | 3,169 | not used | ✓ Likely accessible |
 | Books to Prisoners (additional linked list) | 1,820 | not used | ✓ Likely accessible |
 | South Carolina prisons | 1,693 | not used | ✓ Likely accessible — US PIA records |
 | California prisons | 1,621 | not used | ✓ Likely accessible — US PIA records |
 | NZ Office of Film and Literature Classification | 1,307 | ✓ in use | n/a — already imported via wikipedia-nz |
-| Beslaglagte bøker (Norway WW2) | 1,118 | not used | ❓ Nasjonalbiblioteket — needs license check |
+| Beslaglagte bøker (Norway WW2) | 1,118 | ✓ in use (section II) | Public domain (NB catalogue flag). Imported 2026-12-13: +477 books / +519 bans; sections I and III are author/publisher-level, not imported |
 | PEN America banned-books report | 1,114 | ⌛ source registered, unused | ✓ Free public Index of School Book Bans |
 | Washington state prisons | 982 | not used | ✓ Likely accessible — US PIA records |
-| Livros Proibidos dos Anos da Ditadura 1933–74 (Portugal) | 892 | not used | ❓ Bibliographic work — needs license check |
+| Livros Proibidos dos Anos da Ditadura 1933–74 (Portugal) | 892 | ✓ in use | Same list as the Brandão import (PT Estado Novo); checked 2026-12-14 |
 | bookstoprisoners.net South Carolina (extra file) | 824 | not used | ✓ Likely accessible |
 | Karaca, Emin: *Vaaay Kitabin Basina Gelenler!* (Istanbul 2013) | 758 | not used | ⛔ Copyrighted Turkish book; titles citeerbaar individueel |
-| ASKI Greek Social History Archives (junta-era) | 729 | not used | ❓ Academic body — needs license check |
-| Comisión Provincial de la Memoria Córdoba (Argentina junta) | 668 | not used | ❓ Argentine HR archive — possibly CC |
+| ASKI Greek Social History Archives (junta-era) | 729 | not used | ❓ No source URL found 2026-12-14 (searched EN + EL); cannot be assessed until a URL is known |
+| Comisión Provincial de la Memoria Córdoba (Argentina junta) | 668 | ✓ in use | Imported (commit 88d34d4, 628 AR bans). Colophon: reproduction permitted non-commercially with citation. ~25 titles missing vs. the catalogue (stage-0 `data/argentina-cordoba-libros-prohibidos-2026-12-14.json`, not imported) |
 
 Plus implicit: **Beacon for Freedom of Expression** (search.beaconforfreedom.org)
 — Michelle Tisdel / Norwegian Library, 2003-present. Mentioned in fewer-than-top-25
@@ -135,3 +135,7 @@ if archived data were recoverable. **Do not re-investigate.**
 ## Known but unprocessed (candidates for a future title-level pass)
 
 - **GDR / East Germany (DD)** — the German Democratic Republic ran extensive literary censorship via the Hauptverwaltung Verlage und Buchhandel (HV; print-permit / "Druckgenehmigung" system). Scholarship (e.g. the "Zensur in der DDR" literature, the Stasi/HV archives at the Bundesarchiv) documents many specific denied or suppressed titles. (2026-11-12: 9 DD records for 1956–1981, next to 156 from the 1946–1953 removal lists. Checked: no title-level list or database of refused/banned GDR titles is online. Bundesarchiv DR 1 print-permit files are per-title files, mostly of APPROVED books, partly digitised on archivportal-d.de; the Archiv unterdrückter Literatur in der DDR (Geipel/Walther, ~100 authors) is unpublished manuscripts, not bans. Route = hand-curated batch from Barck/Langermann/Lokatis, "Jedes Buch ein Abenteuer" (1997, open access at zeitgeschichte-digital.de) and bpb essays.) We held 8 DD records when this was written; a dedicated pass against the academic literature could yield a substantial title-level batch. Not yet attempted.
+
+## Status update 2026-12-14
+
+Beyond Kasseler's upstreams, imported since 2026-12-11: PEN Belarus extremist #127–154; Japan 1923–45 (NDL, Ōtsuka catalogue); Finland 1944–46 (Ekholm, Jyväskylä). IJF Alberta data is not importable without permission. DIDOC still awaits a reply (mail of 2026-05-25). Before building a stage-0 for any ❓ row, query `ban_sources` for the source name first (several rows here were stale).
