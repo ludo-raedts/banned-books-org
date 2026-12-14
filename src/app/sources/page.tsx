@@ -89,6 +89,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['cfla-fcab.ca'],
       },
       {
+        name: 'Türkiye\'de yasaklanan kitaplar (Turkish Wikipedia)',
+        url: 'https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_yasaklanan_kitaplar',
+        description:
+          'Turkish Wikipedia\'s table of notable books banned or confiscated in Turkey, from the 1940s to the 2000s, with the author, genre and reason for each case and footnotes to press and court reporting. We take the entries where the page states the year of the ban; the reasons are restated from the page. Text available under CC BY-SA 4.0.',
+        match: ['tr.wikipedia.org'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
