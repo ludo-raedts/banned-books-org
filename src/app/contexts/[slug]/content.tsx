@@ -865,7 +865,11 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
           reportedly banned the import and translation of Nazi anti-Jewish literature from 1933 or
           1934 and lifted the ban in October 1935. In June 1934 a Paris court sided with Hitler’s
           own publisher against a French publisher who had issued an unauthorised translation, and
-          ordered the stock destroyed.
+          ordered the stock destroyed. A few years later the book was also on the
+          other side of censorship: in occupied France the German authorities listed the French
+          translation, <em>Mon combat</em>, on the 1943 edition of the{' '}
+          <Link href="/contexts/liste-otto">Liste Otto</Link>, their own register of books
+          withdrawn from sale.
         </p>
 
         <h2>After communism: courts weigh in</h2>
