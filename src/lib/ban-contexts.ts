@@ -263,6 +263,15 @@ export const BAN_CONTEXTS: BanContext[] = [
     hasHub: false,
     match: { sourceUrlIncludes: ['bannedbooks.penbelarus.org'] },
   },
+  {
+    slug: 'mein-kampf',
+    title: 'Mein Kampf: how countries have handled Hitler’s book',
+    badge: 'Many countries · 1934 to today',
+    short:
+      'Few books have been handled so differently from country to country: banned outright, blocked through copyright, prosecuted, allowed with annotation, or left on sale. Read how governments and courts have weighed spreading knowledge against spreading propaganda.',
+    hasHub: true,
+    match: { bookSlugs: ['mein-kampf'] },
+  },
 ]
 
 export function getBanContext(slug: string): BanContext | undefined {

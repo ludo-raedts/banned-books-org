@@ -271,6 +271,7 @@ export default async function ContextPage({
         <article className={proseClasses}>{content.body}</article>
 
         {/* Data-driven list of matching books. */}
+        {!content.hideList && (
         <section className="mt-12 border-t border-neutral-200 pt-6">
           <h2 className="font-serif text-xl font-semibold tracking-tight text-gray-900 mb-1">
             {content.listHeading}
@@ -321,6 +322,7 @@ export default async function ContextPage({
             </p>
           )}
         </section>
+        )}
 
         {/* Sources */}
         <section className="mt-10 text-xs text-neutral-500 leading-relaxed">

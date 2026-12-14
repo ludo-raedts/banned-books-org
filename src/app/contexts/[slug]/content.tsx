@@ -16,6 +16,8 @@ export type ContextContent = {
   hero?: Hero
   /** Main article body (one or more <h2> sections + <p>). */
   body: ReactNode
+  /** Hide the data-driven book list (for a hub about a single book). */
+  hideList?: boolean
   /** Heading + blurb shown above the data-driven list of matching books. */
   listHeading: string
   listIntro: string
@@ -813,6 +815,162 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
       name: 'Censorship of Publications Board (Ireland)',
     },
     datePublished: '2026-08-04',
+  },
+  'mein-kampf': {
+    dek:
+      'Hitler’s Mein Kampf is one of the most visited books in this archive, and one of the most unevenly handled. Countries have banned it, blocked it through copyright, prosecuted its publishers, allowed it with annotation, or left it on sale. Behind those choices is one question: when does spreading knowledge about a propaganda text become spreading the propaganda itself?',
+    hideList: true,
+    body: (
+      <>
+        <h2>Why this book is different</h2>
+        <p>
+          Most banned books are banned because of what they say. <em>Mein Kampf</em> is the rare
+          case where almost nobody disputes that the text is dangerous, and where the real argument
+          is about <strong>what to do with it</strong>. Historians say it cannot be understood
+          without reading it. Survivors’ organisations and governments have repeatedly asked that
+          it not circulate. Both positions are held in good faith, and different countries have
+          landed in different places.
+        </p>
+        <p>
+          The book’s ban records on its{' '}
+          <Link href="/books/mein-kampf">own page</Link> only capture part of this. Many
+          episodes below were copyright actions, prosecutions of publishers or decisions by
+          companies rather than bans, so they are told here and not counted as bans. Where we
+          could not confirm something against a source, we say so.
+        </p>
+
+        <h2>The main tool was copyright, not censorship law</h2>
+        <p>
+          After 1945 the Allies transferred the rights to the book to the Free State of Bavaria,
+          which then used that copyright to stop any new printing of the work in Germany. The
+          copyright expired on 31 December 2015. In January 2016 the Institute for Contemporary
+          History in Munich published a scholarly, heavily annotated critical edition.
+        </p>
+        <p>
+          Bavaria also pursued publishers abroad, with mixed results. In Poland, the first
+          translation in 1992 led to police searches of bookshops, and the investigation was
+          about Bavaria’s copyright, not about hatred. In 2005 Bavaria sued a Polish publisher in
+          Wrocław. In Turkey, courts banned publication and sale in 2007 after a Bavarian suit;
+          by 2016 the book was back on sale. But in Sweden the Supreme Court in 1998 upheld a
+          copyright conviction while refusing to grant Bavaria’s injunction, and in Croatia in
+          2007 a court refused to block distribution. In Israel, Bavaria’s rights holder accepted
+          a Hebrew University edition as an exception.
+        </p>
+
+        <h2>Early bans, while Hitler was in power</h2>
+        <p>
+          The first state bans came from governments that feared the book’s reach while its author
+          ruled Germany. Lithuania’s State Security Department prohibited distribution on 5 March
+          1934, and a news report said the government banned its sale later that month. Romania
+          reportedly banned the import and translation of Nazi anti-Jewish literature from 1933 or
+          1934 and lifted the ban in October 1935. In June 1934 a Paris court sided with Hitler’s
+          own publisher against a French publisher who had issued an unauthorised translation, and
+          ordered the stock destroyed.
+        </p>
+
+        <h2>After communism: courts weigh in</h2>
+        <p>
+          When the book reappeared in Central and Eastern Europe after 1989, prosecutors and judges
+          reached different answers.
+        </p>
+        <ul>
+          <li>
+            <strong>Romania, 1993.</strong> Distribution of the first Romanian edition was stopped
+            by a local prosecutor; the Prosecutor General ruled that publication was not a breach of
+            the law, because the aim was to inform the public.
+          </li>
+          <li>
+            <strong>Hungary, 1996.</strong> Prosecutors suspended sales of the first translation
+            after a complaint from the Jewish community, citing the law against incitement to
+            racial hatred.
+          </li>
+          <li>
+            <strong>Czech Republic, 2000–2005.</strong> The publisher of the Czech edition was
+            convicted, the verdict was set aside, he was convicted again, and on 10 March 2005 the
+            Supreme Court acquitted him, finding that he had not aimed to propagate racist ideas.
+          </li>
+          <li>
+            <strong>Latvia, 1995.</strong> Authorities seized about 2,000 copies and charged the
+            publisher under anti-racism law.
+          </li>
+          <li>
+            <strong>Russia, 2010.</strong> A district court in Ufa declared the book extremist
+            material, which put it on the federal list of extremist materials.
+          </li>
+        </ul>
+
+        <h2>A patchwork today</h2>
+        <p>
+          <strong>Germany</strong> allows the critical edition and the ownership and trade of old
+          copies, but treats an unannotated reprint as potential incitement. A court in Forchheim
+          ruled in 2016 that distributing an unannotated edition was incitement, and in 2018 the federal media review board put one
+          specific 1943-edition reprint on its index of media harmful to young people. The decision
+          covers that reprint, not the book as such.
+        </p>
+        <p>
+          In the <strong>Netherlands</strong>, sale of the unannotated text has been reported as
+          prohibited since the 1970s, but on 14 February 2017 the Supreme Court finally discharged
+          an antiquarian bookseller who had sold it, weighing freedom of expression, and an
+          annotated Dutch edition appeared in 2018. <strong>Switzerland</strong> has no list of
+          banned books; its anti-racism commission says public distribution of uncritical editions
+          can fall under the anti-racism article of the criminal code while critical and
+          educational editions are treated differently. <strong>Brazil</strong> banned the book
+          nationally by ministerial order in 1971, and local laws in Rio de Janeiro and Porto Alegre
+          have since been reported to prohibit it again (we could not yet verify their texts).
+          <strong> Poland</strong> published a scholarly edition in 2021, and a Lithuanian publisher has announced a critical edition for the end of
+          2026.
+        </p>
+        <p>
+          In <strong>Austria</strong> we found no source saying the book as such is banned. The
+          Prohibition Act forbids Nazi revival, and the book has been seized in investigations
+          under it. We found no title-specific bans in Israel, India, Egypt, Italy, Spain, Australia
+          or New Zealand. Press claims that other countries ban it often cite no law or date; we
+          list none of them as bans.
+        </p>
+
+        <h2>When companies decided</h2>
+        <p>
+          In 1999, after German government intervention, Amazon and Barnes &amp; Noble stopped
+          shipping the book to German customers. In March 2020 Amazon removed most editions. A Moscow court has fined Apple 800,000 rubles for not removing the book from its Books store.
+          These are decisions about distribution, not laws, and we keep them apart from the ban
+          records.
+        </p>
+
+        <h2>The argument underneath</h2>
+        <p>
+          Look across these episodes and the same trade-off keeps surfacing. Critical editions,
+          annotated translations and court rulings that protect historians and sellers rest on the
+          belief that readers are better protected by understanding the book than by being kept
+          from it. Bans, seizures and prosecutions rest on the belief that a text of this kind does
+          harm whatever the intention of the person distributing it, and that a society may refuse
+          to be its distributor. Over time many countries have moved from outright suppression
+          towards <em>contextualised</em> access, but the line is drawn differently everywhere, and
+          some still draw it at the book itself.
+        </p>
+        <p>
+          We document these decisions because the act of banning or allowing is itself part of the
+          historical record. Documenting them is not endorsement of the book. See{' '}
+          <Link href="/essays/what-we-document">what we document, and why that is a choice</Link>.
+        </p>
+      </>
+    ),
+    listHeading: '',
+    listIntro: '',
+    sources: (
+      <ul className="list-disc pl-5 space-y-1">
+        <li>Institut für Zeitgeschichte, <em>Edition Mein Kampf</em>; US Holocaust Memorial Museum, Holocaust Encyclopedia, “Mein Kampf”.</li>
+        <li>JTA archive: Lithuania (22 Mar 1934), Romania (6 Sep 1934, 10 Oct 1935), Brazil (23 Jul 1971), Hungary (17 Dec 1996).</li>
+        <li>Riaubienė, “Censorship of foreign publications in Lithuania of the interwar period”, <em>Knygotyra</em> 75 (2020).</li>
+        <li>Hoge Raad (Netherlands), ECLI:NL:HR:2017:220, 14 February 2017.</li>
+        <li>Bundesprüfstelle für jugendgefährdende Medien, decision G 1/18 of 5 February 2018 (obtained via FragDenStaat).</li>
+        <li>Radio Prague, 10 March 2005; RFE/RL, 21 March 2001 (Romania); Swiss Federal Commission against Racism, statement of 3 March 2016 and case 2018-031N.</li>
+        <li>Swedish Supreme Court, NJA 1998 s. 838; Spiegel on Poland (1992); Bundestag printed paper 14/9519, p. 33; Times of Israel/JTA on Amazon (March 2020); TASS on the Apple fine.</li>
+      </ul>
+    ),
+    backLink: { href: '/books/mein-kampf', label: 'Mein Kampf' },
+    jsonLdAbout: { '@type': 'Book', name: 'Mein Kampf', author: { '@type': 'Person', name: 'Adolf Hitler' } },
+    datePublished: '2026-12-14',
+    dateModified: '2026-12-14',
   },
 }
 
