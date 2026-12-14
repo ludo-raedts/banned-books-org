@@ -96,6 +96,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['tr.wikipedia.org'],
       },
       {
+        name: 'Auctor Damnatus — Guía de obras españolas prohibidas y censuradas (Biblioteca Nacional de España)',
+        url: 'https://guias.bne.es/censura',
+        description:
+          'The National Library of Spain\'s research guide to Spanish works that were prohibited, expurgated or censored, from the Inquisition indexes to Franco-era state censorship, with a note on what the censors did to each copy held by the library. We record the entries whose note states the year of the prohibition; the dates of the library\'s own copies are never used as ban years.',
+        match: ['guias.bne.es'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
@@ -369,6 +376,13 @@ const CATEGORIES: readonly Category[] = [
         register: { href: '/registers/index-1877', label: 'Browse the further titles kept as a register' },
       },
       {
+        name: 'Index Librorum Prohibitorum — 1938 edition (Vatican, Pius XI)',
+        url: 'https://archive.org/details/index-librorum-prohibitorum-1938',
+        description:
+          'The last complete printed edition of the Catholic Index (Typis Polyglottis Vaticanis, 1938), from the Internet Archive scan. It carries the decree dates of the later condemnations, which we use for titles added to the Index after 1876.',
+        match: ['index-librorum-prohibitorum-1938'],
+      },
+      {
         name: 'Liste der auszusondernden Literatur — Soviet occupation zone / GDR, 1946–1953 (transcription by Olaf Simons, polunbi.de)',
         url: 'http://www.polunbi.de/bibliothek/1946-nslit.html',
         description:
@@ -431,6 +445,13 @@ const CATEGORIES: readonly Category[] = [
         description:
           'Portugal\'s government National Reading Plan publishes a list of books censored under the Estado Novo dictatorship (1933–1974) — the cite-of-record for Salazar/Caetano-era Portuguese title bans.',
         match: ['pnl2027.gov.pt'],
+      },
+      {
+        name: 'José Brandão — Livros Proibidos nos Anos da Ditadura de 1933 a 1974 (Portugal)',
+        url: 'https://bibliblogue.wordpress.com/wp-content/uploads/2012/04/200412livrosproibidos33_74.pdf',
+        description:
+          'A librarian\'s compilation of the books banned or seized by the Estado Novo censorship between 1933 and 1974, with the year of each prohibition. Together with the National Reading Plan list above it is the basis for our Portuguese title bans.',
+        match: ['bibliblogue.wordpress.com'],
       },
     ],
   },

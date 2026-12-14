@@ -858,7 +858,7 @@
    "country_code": "ES",
    "year": 1976,
    "scope_slug": "government",
-   "action_type": "restricted",
+   "action_type": "banned",
    "ban_status": "historical",
    "reason_slug": "political",
    "title": "Y pusieron esposas a las flores",
@@ -878,7 +878,8 @@
    "institution": null,
    "_raw": {
     "section": "teatro",
-    "action_stated": "restricted"
+    "action_stated": "restricted",
+    "corrected": "text says banned 1976, authorised 1977 with cuts"
    }
   },
   {
