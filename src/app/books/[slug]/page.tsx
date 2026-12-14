@@ -1118,7 +1118,10 @@ export default async function BookPage({
   // The three kinds of sourced background, in one shape for <BanBackground>.
   // None is about the book as a whole, so each says which bans it covers.
   const totalBans = book.bans.length
-  const eventBackground: BanBackgroundItem[] = bookContexts.map(ctx => ({
+  // Hubs written for this one book (bookSlugs match) lead the page as their own
+  // card instead of sitting in the background list far below the bans table.
+  const featuredContexts = bookContexts.filter(ctx => ctx.hasHub && ctx.match.bookSlugs?.includes(book.slug))
+  const eventBackground: BanBackgroundItem[] = bookContexts.filter(ctx => !featuredContexts.includes(ctx)).map(ctx => ({
     key: `event-${ctx.slug}`,
     kicker: `Part of a known censorship event · ${ctx.badge}`,
     title: ctx.title,
@@ -1929,6 +1932,19 @@ export default async function BookPage({
           </section>
         )
       })()}
+
+      {featuredContexts.map(ctx => (
+        <Link
+          key={ctx.slug}
+          href={`/contexts/${ctx.slug}`}
+          className="group mb-8 block rounded-xl border border-neutral-200 bg-white px-5 py-4 transition-colors hover:border-oxblood"
+        >
+          <span className="text-xs font-semibold uppercase tracking-wide text-neutral-500">The wider story</span>
+          <span className="mt-1 block font-serif text-lg font-semibold text-gray-900 group-hover:text-oxblood">{ctx.title}</span>
+          <span className="mt-1 block text-sm leading-relaxed text-gray-600">{ctx.short}</span>
+          <span className="mt-2 block text-sm font-medium text-oxblood">Read how countries have handled it <span aria-hidden="true">→</span></span>
+        </Link>
+      ))}
 
       {/* Censorship-event context (Liste Otto, the 1938 Nazi list, the Russian
           extremist register, the Loi Gayssot, …). Grounded, written once per
