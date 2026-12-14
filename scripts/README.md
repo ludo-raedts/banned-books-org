@@ -502,6 +502,9 @@ Wat BLEEF (gebruikt door de standaard route, zie §1): `review-commit.ts`, `veri
 |---|---|
 | `build-dataset.ts` | Betaalde download-dataset ZIP |
 | `renew-dataset-download-tokens.ts` | Nieuwe unieke, tijdelijke downloadlink per betaalde `dataset_orders`-rij (courtesy-update voor kopers; de ZIP zelf is altijd de laatste build). Dry-run; `--apply` schrijft token+expiry en print de link per klant. `--email=a,b` / `--ttl-days=30`. Mailt NIET. |
+| `grant-dataset-license.ts` | Activeert een gefactureerde Organisation/Commercial-licentie: maakt de `dataset_orders`-rij (12 mnd updates) en mailt bevestiging + downloadlink. Dry-run; `--apply`. Volledige procedure bij een aanvraag: `docs/dataset-license-runbook.md` |
+| `send-dataset-updates.ts` | Maandelijkse updatemail (changelog + vernieuwde link) aan kopers binnen hun 12 maanden; zelfde logica als cron `/api/cron/dataset-updates`. Dry-run; `--apply`. Eerste run = alleen baseline. |
+| `build-dataset-sample.ts` | Gratis sample (20 boeken) van de betaalde dataset → `public/dataset-sample.json` + voorbeeldrecord op /dataset. Dry-run; `--apply`. |
 | `build-zenodo-dataset.ts` | Open citeerbare dataset voor Zenodo (CC-BY-4.0): 6 slug-keyed CSV's + `schema.json`/README/LICENSE. Dry-run; `--apply` → `private/zenodo/`. Exporteert `buildOpenTables()` (gedeeld met de diff). |
 | `zenodo-descriptor-to-pdf.tsx` | `docs/zenodo/data-descriptor.md` → `data-descriptor.pdf` (marked + @react-pdf/renderer; Arial/Andale-Mono embedded) |
 | `zenodo-deposit-diff.ts` | Vergelijkt de huidige open export met de laatst-gedeponeerde baseline (`docs/zenodo/deposited-manifest.json`) en adviseert of een nieuwe Zenodo-versie nodig is. Leest alléén de open core (commerciële verrijking telt niet mee). `--mark-deposited` her-ankert de baseline ná een deposit. Re-deposit is bewust, niet automatisch — zie `/admin/zenodo`. |
