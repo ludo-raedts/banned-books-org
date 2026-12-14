@@ -44,7 +44,9 @@ export default async function AdminPage() {
   const dbLimitBytes = dbLimitGb * 1024 * 1024 * 1024
 
   const [datasetOrdersRes, dbStats] = await Promise.all([
-    supabase.from('dataset_orders').select('amount_cents, currency, paid_at, downloads_count'),
+    // 'internal-…' rows are our own monitoring order (receives the monthly update
+    // mail so we see what buyers get) — not a sale.
+    supabase.from('dataset_orders').select('amount_cents, currency, paid_at, downloads_count').not('stripe_session_id', 'like', 'internal-%'),
     (async () => {
       try {
         const { data: stats } = await supabase.rpc('admin_db_stats')
