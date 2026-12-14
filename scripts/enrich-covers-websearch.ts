@@ -77,6 +77,7 @@ const CONTEXT_HINTS: Record<string, string> = {
   CN: 'Banned in mainland China. Politically sensitive titles are usually delisted from douban — Taiwanese and Hong Kong publishers/shops (books.com.tw) are the better source.',
   DE: 'Banned in Germany — many are Nazi-era (1933-1945) banned books by exile authors whose original editions only surface on antiquarian sites (zvab.com, booklooker.de); reprints of the famous ones exist.',
   SG: 'Banned in Singapore (IMDA or its predecessors). English, Chinese or Malay language.',
+  SU: 'On Glavlit (Soviet censorship) withdrawal lists 1930s-1970s. Russian-language books by Soviet writers, mostly published 1920-1935 in Moscow/Leningrad; most are rare and many were never reprinted. Check Russian sites (ozon.ru, livelib.ru, alib.ru, antiquarian listings) and the Russian State Library; accept only a cover of the exact edition or a reprint of the same title and author.',
 }
 
 type Candidate = {
