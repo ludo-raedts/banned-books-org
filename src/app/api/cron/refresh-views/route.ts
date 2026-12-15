@@ -11,10 +11,8 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
 
-  // Rising MVs only (7-day pageview window) — hourly. Ban-count MVs change only
-  // on import and are refreshed by /api/cron/refresh-counts (daily) +
-  // refresh_all_materialized_views() on demand after an import.
-  const { error } = await adminClient().rpc('refresh_rising_materialized_views')
+  // Hourly: the pageview rollups only. The rising MVs (7-day window, shift
+  // slowly) and the ban-count MVs are refreshed daily by /api/cron/refresh-counts.
   // Incremental upsert of the last 2 UTC days into the pageviews_daily rollup
   // (admin Traffic chart). Index-scan over ~1 day of rows, a few ms.
   const { error: dailyError } = await adminClient().rpc('refresh_pageviews_daily')
@@ -26,9 +24,9 @@ export async function GET(req: NextRequest) {
     p_from: yesterday.toISOString().slice(0, 10),
     p_to: today.toISOString().slice(0, 10),
   })
-  if (error || dailyError || dimError) {
+  if (dailyError || dimError) {
     return NextResponse.json(
-      { error: [error?.message, dailyError?.message, dimError?.message].filter(Boolean).join('; ') },
+      { error: [dailyError?.message, dimError?.message].filter(Boolean).join('; ') },
       { status: 500 },
     )
   }

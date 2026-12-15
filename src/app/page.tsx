@@ -6,6 +6,10 @@
 // Core Web Vitals LCP on the highest-PageRank URL on the site.
 export const revalidate = 1800
 
+// Homepage "Rising" bar: enough visits and a real absolute gain, not 0 -> 3.
+const RISING_MIN_VISITS = 8
+const RISING_MIN_GAIN = 5
+
 import type { Metadata } from 'next'
 import PageviewTracker from '@/components/pageview-tracker'
 import { adminClient } from '@/lib/supabase'
@@ -206,12 +210,12 @@ export default async function HomePage() {
     // 300 instead of 100 so the Non-English rotation pool has enough
     // language-diverse candidates after the cover-valid + dedup filters.
     supabase.from('v_top_banned_books').select('entity_id, total_bans').limit(300),
-    // Materialised view: no guaranteed row order, so rank explicitly. And a
-    // floor of 10 visits in the past seven days: the view itself admits books
-    // with 2, where "up from 1 to 3" looks like a trend. The reviewer first took
-    // 5, then asked for 10 as a practical line (2026-11-11); if fewer than six
-    // books clear it the row simply shows fewer, or nothing.
-    supabase.from('mv_top_books_rising').select('entity_id, this_week, prev_week').gte('this_week', 10).order('growth', { ascending: false }).limit(10),
+    // Materialised view: no guaranteed row order. The view only admits books with
+    // 2+ visits, which is noise at our volumes ("up from 1 to 3"). The homepage
+    // takes a wider pool here and applies RISING_MIN_VISITS / RISING_MIN_GAIN
+    // below, ranking by absolute gain (relative growth puts 0 -> 12 above
+    // 5 -> 24). If fewer than 3 books clear the bar the section hides itself.
+    supabase.from('mv_top_books_rising').select('entity_id, this_week, prev_week').gte('this_week', RISING_MIN_VISITS).limit(50),
     supabase.from('countries').select('code, name_en'),
     supabase.from('authors').select('id').eq('is_placeholder', true),
     // Pre-aggregated top-N book_ids per reason. Replaced a paginated read of
@@ -236,7 +240,10 @@ export default async function HomePage() {
   const totalBans = siteTotals.bans
 
   const trendingIds = ((trendingRes.data ?? []) as { entity_id: number }[]).map(r => Number(r.entity_id))
-  const risingRows = (risingRes.data ?? []) as { entity_id: number; this_week: number; prev_week: number }[]
+  const risingRows = ((risingRes.data ?? []) as { entity_id: number; this_week: number; prev_week: number }[])
+    .filter(r => r.this_week - r.prev_week >= RISING_MIN_GAIN)
+    .sort((a, b) => (b.this_week - b.prev_week) - (a.this_week - a.prev_week))
+    .slice(0, 10)
   const risingIds = risingRows.map(r => Number(r.entity_id))
   const topBannedRows = (topBannedRes.data ?? []) as { entity_id: number; total_bans: number }[]
   const placeholderIds = new Set(((placeholderAuthorsRes.data ?? []) as { id: number }[]).map(a => a.id))
@@ -347,8 +354,7 @@ export default async function HomePage() {
         slug: b.slug,
         cover_url: b.cover_url,
         author: authorNameOf(b),
-        thisWeek: r.this_week,
-        prevWeek: r.prev_week,
+        context: banContext(b) || 'Getting attention this week',
       }
     })
     .filter((x): x is RisingBook => x !== null)

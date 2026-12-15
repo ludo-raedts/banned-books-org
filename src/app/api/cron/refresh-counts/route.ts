@@ -6,8 +6,9 @@ export const maxDuration = 60
 
 // Ban-count aggregate MVs (mv_ban_counts, mv_country_reason_counts,
 // mv_book_scope_counts) only change on import, so a daily refresh is plenty.
-// The "rising" pageview MVs refresh separately and hourly via
-// /api/cron/refresh-views; a full on-demand refresh after a big import is
+// The "rising" pageview MVs (7-day window) are refreshed here too, daily: the
+// homepage shows them without visit counts, so hourly freshness bought nothing.
+// A full on-demand refresh after a big import is
 // available through /api/admin/refresh-views and scripts/refresh-mv.ts.
 export async function GET(req: NextRequest) {
   const secret = process.env.CRON_SECRET
@@ -20,6 +21,10 @@ export async function GET(req: NextRequest) {
   const { error } = await sb.rpc('refresh_ban_count_materialized_views')
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 })
+  }
+  const { error: risingError } = await sb.rpc('refresh_rising_materialized_views')
+  if (risingError) {
+    return NextResponse.json({ error: risingError.message }, { status: 500 })
   }
   // Only refresh_all_materialized_views() stamps 'last_refreshed', so the admin
   // "Materialized views · Last refresh" stuck at 2026-09-03 while this daily

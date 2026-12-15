@@ -2,6 +2,7 @@ import Image from 'next/image'
 import Link from '@/components/link'
 import BookCoverPlaceholder from '@/components/book-cover-placeholder'
 import { coverAlt } from '@/lib/cover-alt'
+import TrackClick from '@/components/track-click'
 
 export type RisingBook = {
   id: number
@@ -9,14 +10,16 @@ export type RisingBook = {
   slug: string
   author: string
   cover_url: string | null
-  /** Distinct visitor-days this week and the week before. */
-  thisWeek: number
-  prevWeek: number
+  /** Ban reach line (e.g. "12 countries · 40 bans"). Visit counts are
+   *  deliberately not shown: at our volumes they are single digits to low
+   *  tens, and "from 0 to 10" reads as a trend that the data cannot carry. */
+  context: string
 }
 
-export default function RisingCard({ book }: { book: RisingBook }) {
+export default function RisingCard({ book, position }: { book: RisingBook; position: number }) {
   const alt = coverAlt(book.title, book.author)
   return (
+    <TrackClick event="Rising Click" props={{ slug: book.slug, position }} className="h-full">
     <Link
       href={`/books/${book.slug}`}
       className="hover-lift-card group flex gap-3 bg-white border border-neutral-200 rounded-sm p-3 h-full"
@@ -40,25 +43,21 @@ export default function RisingCard({ book }: { book: RisingBook }) {
         )}
       </div>
       <div className="flex-1 min-w-0">
-        {/* Counts, not a percentage: "+300%" from 1 visit to 4 reads as a trend.
-            Visits are visitor-days (the visitor hash changes daily; no cookies),
-            so they are called visits. */}
-        <div className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-oxblood leading-none">
-          {book.thisWeek}{' '}
-          <span className="font-sans text-xs font-medium tracking-normal text-neutral-700">visits this week</span>
-        </div>
-        <div className="mt-1 text-[11px] text-neutral-700">
-          {book.prevWeek > 0 ? `up from ${book.prevWeek} the week before` : 'none the week before'}
-        </div>
-        <h3 className="book-title mt-1 font-serif text-sm font-semibold leading-snug text-gray-900 line-clamp-2">
+        <h3 className="book-title font-serif text-base md:text-lg font-semibold leading-snug text-gray-900 line-clamp-2">
           {book.title}
         </h3>
         {book.author && (
-          <p className="text-[11px] text-gray-600 line-clamp-1">
+          <p className="mt-0.5 text-xs text-gray-600 line-clamp-1">
             {book.author}
+          </p>
+        )}
+        {book.context && (
+          <p className="mt-1.5 text-[11px] font-medium text-oxblood line-clamp-1">
+            {book.context}
           </p>
         )}
       </div>
     </Link>
+    </TrackClick>
   )
 }
