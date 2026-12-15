@@ -117,6 +117,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['digitalarchives.ru.ac.za'],
       },
       {
+        name: 'Gulf book-fair and school bans (Oman, Bahrain, UAE) — ANHRI, GCHR, Sampsonia Way, Al Bawaba',
+        url: 'https://www.gc4hr.org/many-books-confiscated-during-23rd-muscat-international-book-fair/',
+        description:
+          'The Gulf states publish no official lists of banned books, so these entries come from named titles reported by human-rights organisations and the press: the Arabic Network for Human Rights Information list of books seized at the 2010 Muscat International Book Fair, the Gulf Centre for Human Rights report on the 2018 fair, Sampsonia Way on the 2012 Bahrain International Book Fair, and Al Bawaba on the 2002 UAE private-school ban. We record only the title, author, year and the reported fact of the ban; none gives a reason, so the reason is marked "other" unless the ministry stated one.',
+        match: ['arablit.org', 'gc4hr.org', 'sampsoniaway.org', 'albawaba.net'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
