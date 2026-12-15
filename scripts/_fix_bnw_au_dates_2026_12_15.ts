@@ -14,7 +14,7 @@ async function main() {
     console.log(r[0], '→ 1933–1937')
     if (!isApply()) return
     await pg.query('BEGIN')
-    await pg.query(`update bans set year_started=1933, year_ended=1937, ban_status='historical', description=$2 where id=$1`, [r[0].id, DESC])
+    await pg.query(`update bans set year_started=1933, year_ended=1937, description=$2 where id=$1`, [r[0].id, DESC])
     for (const s of SRC) {
       const sid = (await pg.query(`insert into ban_sources (source_name,source_url,source_type,verification_status,accessed_at) values ($1,$2,$3,'unverified',now()) on conflict (source_url) do update set accessed_at=now() returning id`, [s.name, s.url, s.type])).rows[0].id
       await pg.query(`insert into ban_source_links (ban_id,source_id) values ($1,$2) on conflict do nothing`, [r[0].id, sid])
