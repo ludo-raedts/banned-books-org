@@ -1,0 +1,62 @@
+[
+ {
+  "id": "8",
+  "slug": "animal-farm",
+  "description_ban": "A censorship survey conducted in DeKalb County, Georgia, United States, relating to the years 1979–1982, revealed that many schools had attempted to limit access to Animal Farm due to its \"political theories\". The American Library Association also mentions the way that the book was prevented from being featured at the International Book Fair in Moscow, Russia, in 1977 and banned from schools in the United Arab Emirates for references to practices or actions that defy Arab or Islamic beliefs, such as pigs or alcohol. Source: Wikipedia",
+  "description_ban_status": null
+ },
+ {
+  "id": "12",
+  "slug": "brave-new-world",
+  "description_ban": "Banned in Ireland and Australia upon release for sexual content, anti-religious ideas, and drug use; repeatedly challenged in U.S. schools for similar reasons.",
+  "description_ban_status": null
+ },
+ {
+  "id": "27",
+  "slug": "the-diary-of-a-young-girl",
+  "description_ban": "Challenged in U.S. schools for sexual passages and mature content; banned in Lebanon and Malaysia due to perceived political sensitivity and content deemed offensive.",
+  "description_ban_status": null
+ },
+ {
+  "id": "47",
+  "slug": "uncle-toms-cabin",
+  "description_ban": "Banned in the Confederate South before the Civil War for its antislavery arguments, and later challenged in U.S. schools for racial stereotypes and language despite its historical significance.",
+  "description_ban_status": null
+ },
+ {
+  "id": "51",
+  "slug": "lolita",
+  "description_ban": "In December 1956, France followed suit, and the Minister of the Interior banned Lolita; the ban lasted for two years. Reading Lolita in Tehran (2003) is a memoir about teaching government-banned Western literary classics to women in the world of an Islamic Iran, which author Azar Nafisi describes as dominated in the 1980s by fundamentalist \"morality squads\". Besides the United Kingdom and France, Lolita had been banned in Argentina, Austria, Australia, Belgium, Myanmar, and parts of the United States. Source: Wikipedia",
+  "description_ban_status": null
+ },
+ {
+  "id": "52",
+  "slug": "ulysses",
+  "description_ban": "Since its publication it has attracted controversy and scrutiny, ranging from an obscenity trial in the United States in 1921 to protracted disputes about the authoritative version of the text. At the trial in 1921 the magazine was declared obscene and, as a result, Ulysses was effectively banned in the United States. In 1919, sections of the novel also appeared in the London literary journal The Egoist, but the novel itself was banned in the United Kingdom until 1936. Source: Wikipedia",
+  "description_ban_status": null
+ },
+ {
+  "id": "63",
+  "slug": "the-communist-manifesto",
+  "description_ban": "Banned in Nazi Germany in 1933 and suppressed by anti-communist regimes worldwide for its advocacy of socialist revolution and critique of capitalism.",
+  "description_ban_status": null
+ },
+ {
+  "id": "85",
+  "slug": "the-gulag-archipelago",
+  "description_ban": "Banned in Soviet Union in 1973 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+  "description_ban_status": null
+ },
+ {
+  "id": "88",
+  "slug": "darkness-at-noon",
+  "description_ban": "Banned in the Soviet Union because its depiction of party purges, confession, and ideological betrayal was understood as a direct critique of Stalinist totalitarianism.",
+  "description_ban_status": null
+ },
+ {
+  "id": "560",
+  "slug": "das-kapital",
+  "description_ban": "Banned or restricted by anti-communist regimes including Francoist Spain, Salazar's Portugal, and South Korea because Marxist economic theory was treated as subversive political doctrine.",
+  "description_ban_status": null
+ }
+]
