@@ -179,6 +179,48 @@ async function rpcRows<T>(name: string, args: Record<string, unknown>): Promise<
   return (data ?? []) as T[]
 }
 
+type Breakdowns = Pick<TrafficData, 'countries' | 'referrers' | 'prevCountries' | 'prevReferrers'>
+
+/**
+ * With a filter selected, the country / referrer lists describe THAT selection
+ * (Social -> its platforms, and the countries those visitors are in). The
+ * referrer list is just the matching hosts; the country list needs the raw
+ * table (no rollup cross-section). Trend arrows are dropped: the previous
+ * period would need raw rows older than the 90-day retention for long ranges.
+ */
+async function scopeBreakdowns(
+  f: StatsFilters,
+  win: { from: string; to: string; perDay: boolean },
+  base: Breakdowns,
+  hostLists: BreakdownRow[][],
+): Promise<Breakdowns> {
+  if (f.ref === null && f.country === null) return base
+  const args = { p_from: win.from, p_to: win.to, p_per_day: win.perDay, p_limit: 500 }
+  const toRows = (rows: { key: string; visitors: number | string; pageviews: number | string }[]): BreakdownRow[] =>
+    rows.map(r => ({ key: r.key ?? '', visitors: Number(r.visitors), pageviews: Number(r.pageviews) }))
+  if (f.ref !== null) {
+    const ref = f.ref
+    const refArgs = isMultiHostRef(ref)
+      ? { p_referrer: null, p_referrers: resolveRefHosts(ref, ...hostLists) }
+      : { p_referrer: ref }
+    const countries = toRows(await rpcRows('admin_scoped_dim', { p_dim: 'country', ...args, ...refArgs }))
+    return {
+      countries,
+      referrers: base.referrers.filter(r => hostMatchesRef(ref, r.key)),
+      prevCountries: {},
+      prevReferrers: {},
+    }
+  }
+  const country = f.country as string
+  const referrers = toRows(await rpcRows('admin_scoped_dim', { p_dim: 'referrer', ...args, p_country: country }))
+  return {
+    countries: base.countries.filter(r => r.key === country),
+    referrers,
+    prevCountries: {},
+    prevReferrers: {},
+  }
+}
+
 async function fetchTraffic24h(f: StatsFilters, now: Date): Promise<TrafficData> {
   const { from, end, prevFrom } = windows(now)
   const win = (a: Date, b: Date) => ({ p_from: a.toISOString(), p_to: b.toISOString() })
@@ -215,6 +257,17 @@ async function fetchTraffic24h(f: StatsFilters, now: Date): Promise<TrafficData>
     pageviews: Number(r?.pageviews ?? 0),
   })
 
+  const lists = await scopeBreakdowns(
+    f,
+    { from: from.toISOString(), to: end.toISOString(), perDay: false },
+    {
+      countries: countries.map(dim),
+      referrers: referrers.map(dim),
+      prevCountries: Object.fromEntries(prevCountries.map(r => [r.key ?? '', Number(r.visitors)])),
+      prevReferrers: Object.fromEntries(prevReferrers.map(r => [r.key ?? '', Number(r.visitors)])),
+    },
+    [referrers.map(dim), prevReferrers.map(dim)],
+  )
   return {
     granularity: 'hour',
     from: from.toISOString().slice(0, 16).replace('T', ' '),
@@ -222,10 +275,7 @@ async function fetchTraffic24h(f: StatsFilters, now: Date): Promise<TrafficData>
     series,
     totals: tot(totals[0]),
     prevTotals: tot(prevTotals[0]),
-    countries: countries.map(dim),
-    referrers: referrers.map(dim),
-    prevCountries: Object.fromEntries(prevCountries.map(r => [r.key ?? '', Number(r.visitors)])),
-    prevReferrers: Object.fromEntries(prevReferrers.map(r => [r.key ?? '', Number(r.visitors)])),
+    ...lists,
   }
 }
 
@@ -270,6 +320,19 @@ async function fetchTraffic(range: RangeKey, today: string, f: StatsFilters): Pr
     return { visitors, pageviews }
   }
 
+  // Raw pageviews are pruned at 90 days, so "all time" selections read the last 90.
+  const rawFrom = range === 'all' && from < addDays(today, -89) ? addDays(today, -89) : from
+  const lists = await scopeBreakdowns(
+    f,
+    { from: `${rawFrom}T00:00:00Z`, to: `${addDays(today, 1)}T00:00:00Z`, perDay: true },
+    {
+      countries,
+      referrers,
+      prevCountries: Object.fromEntries(prevCountries.map(r => [r.key, r.visitors])),
+      prevReferrers: Object.fromEntries(prevReferrers.map(r => [r.key, r.visitors])),
+    },
+    [referrers, prevReferrers],
+  )
   return {
     granularity: 'day',
     from,
@@ -277,10 +340,7 @@ async function fetchTraffic(range: RangeKey, today: string, f: StatsFilters): Pr
     series,
     totals: sum(series),
     prevTotals: prevFrom ? sum(prev.values()) : null,
-    countries,
-    referrers,
-    prevCountries: Object.fromEntries(prevCountries.map(r => [r.key, r.visitors])),
-    prevReferrers: Object.fromEntries(prevReferrers.map(r => [r.key, r.visitors])),
+    ...lists,
   }
 }
 
@@ -292,7 +352,7 @@ export const getTraffic = (f: StatsFilters) => {
   const frame = f.range === '24h' ? new Date().toISOString().slice(0, 13) : now
   return unstable_cache(
     () => fetchTraffic(f.range, now, f),
-    ['admin-traffic-v2', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
+    ['admin-traffic-v3', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
     { revalidate: 300 },
   )()
 }

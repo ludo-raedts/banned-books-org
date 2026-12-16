@@ -171,7 +171,7 @@ function BreakdownList({
     const isSel = selected === r.key
     const label = kind === 'ref' ? referrerLabel(r.key) : countryLabel(r.key)
     const pct = max > 0 ? Math.max(2, Math.round((r.visitors / max) * 100)) : 0
-    const share = total > 0 ? Math.round((r.visitors / total) * 100) : 0
+    const share = total > 0 ? Math.min(100, Math.round((r.visitors / total) * 100)) : 0
     const before = hasPrev ? (prev[r.key] ?? 0) : null
     return (
       <li key={r.key || '__none__'}>
@@ -241,7 +241,7 @@ function RefRow({
   indent?: boolean
 }) {
   const pct = max > 0 ? Math.max(2, Math.round((visitors / max) * 100)) : 0
-  const share = total > 0 ? Math.round((visitors / total) * 100) : 0
+  const share = total > 0 ? Math.min(100, Math.round((visitors / total) * 100)) : 0
   return (
     <Link
       href={href}
@@ -378,7 +378,7 @@ export function BreakdownCard({ data, filters, cardCls }: { data: TrafficData; f
       <div>
         <h2 className="font-semibold text-gray-900">Where visitors come from</h2>
         <p className="text-sm text-gray-500 mt-0.5">
-          Click a row to scope the numbers and the chart to it and see the pages those visitors viewed (one filter at a time). Referrers are grouped per platform; use the arrow to split a platform into its hostnames. These lists always show all visitors; share is of all visitors in the period, the arrow compares with the previous period.
+          Click a row to scope the numbers and the chart to it and see the pages those visitors viewed (one filter at a time). Referrers are grouped per platform; use the arrow to split a platform into its hostnames. With a filter selected, both lists describe just that selection (share is of the selection, no trend arrows){filters.range === 'all' && (filters.ref !== null || filters.country !== null) ? ' and, for all time, cover the last 90 days only' : ''}. Without a filter, share is of all visitors and the arrow compares with the previous period.
         </p>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-10 gap-y-6 mt-2">
