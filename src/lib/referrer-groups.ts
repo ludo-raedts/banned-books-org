@@ -104,6 +104,40 @@ export function referrerGroup(host: string): RefGroup {
   return { id: host, label: host, category: 'other', isGroup: false }
 }
 
+// ── Referring-page capture ──────────────────────────────────────────────────
+//
+// Besides the host we keep the PATH of the referring page (never the query or
+// fragment), but only where that is useful and harmless: a link on someone's
+// blog, a Wikipedia article, a public forum thread. Never for search engines
+// (the path is the search page), AI assistants (chat / share URLs), LMS and
+// Microsoft 365 (course and document URLs), Facebook / Instagram (private
+// posts), or webmail / docs / chat tools.
+const PUBLIC_FORUM_GROUPS = new Set(['reddit', 'hackernews', 'bluesky', 'twitter', 'wikipedia'])
+const NO_PATH_HOSTS = /(^|\.)(canva\.com|notion\.so|slack\.com|office\.com|outlook\.[a-z.]+|mail\.[a-z.]+|docs\.[a-z.]+|drive\.[a-z.]+|teams\.[a-z.]+)$/
+
+export function shouldStoreReferrerPath(host: string): boolean {
+  if (host === '' || NO_PATH_HOSTS.test(host)) return false
+  const g = referrerGroup(host)
+  if (g.isGroup) return PUBLIC_FORUM_GROUPS.has(g.id)
+  return g.category === 'other'
+}
+
+/**
+ * Path of a referring URL, or null: origin-only referrers ('/'), hosts we do
+ * not store paths for, or anything unparsable. Query and fragment are dropped;
+ * capped at 200 chars.
+ */
+export function extractReferrerPath(referer: string | null, host: string | null): string | null {
+  if (!referer || !host || !shouldStoreReferrerPath(host)) return null
+  try {
+    const path = new URL(referer).pathname
+    if (path === '' || path === '/') return null
+    return path.slice(0, 200)
+  } catch {
+    return null
+  }
+}
+
 /** The ?ref= value that selects this group (platform) or lone host. */
 export function refFilterValue(g: RefGroup): string {
   return g.isGroup ? `group:${g.id}` : g.id

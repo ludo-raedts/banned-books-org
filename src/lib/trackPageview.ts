@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto'
 import { adminClient } from './supabase'
+import { extractReferrerPath } from './referrer-groups'
 
 function extractReferrerHost(referer: string | null): string | null {
   if (!referer) return null
@@ -101,12 +102,14 @@ export async function trackPageview(
       request.headers.get('x-vercel-ip-country') ?? null
     const referrer = request.headers.get('referer') ?? null
 
+    const referrerHost = extractReferrerHost(referrer)
     await adminClient().from('pageviews').insert({
       path: `/${entityType}s/${entityId}`,
       entity_type: entityType,
       entity_id: entityId,
       country,
-      referrer_host: extractReferrerHost(referrer),
+      referrer_host: referrerHost,
+      referrer_path: extractReferrerPath(referrer, referrerHost),
       visitor_hash: visitorHash(request.headers),
     })
   } catch {

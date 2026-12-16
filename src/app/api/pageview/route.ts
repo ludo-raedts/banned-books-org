@@ -15,6 +15,7 @@
 import { type NextRequest, NextResponse } from 'next/server'
 import { createHash } from 'node:crypto'
 import { adminClient } from '@/lib/supabase'
+import { extractReferrerPath } from '@/lib/referrer-groups'
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -174,12 +175,14 @@ export async function POST(request: NextRequest) {
     const visitor = visitorHash(request.headers)
     if (visitor && !allowView(visitor, path)) return new NextResponse(null, { status: 204 })
 
+    const referrerHost = extractReferrerHost(body.referrer ?? null)
     await adminClient().from('pageviews').insert({
       path,
       entity_type: entityType,
       entity_id: entityId,
       country,
-      referrer_host: extractReferrerHost(body.referrer ?? null),
+      referrer_host: referrerHost,
+      referrer_path: extractReferrerPath(body.referrer ?? null, referrerHost),
       visitor_hash: visitor,
     })
   } catch {

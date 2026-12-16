@@ -1,7 +1,7 @@
 import { unstable_cache } from 'next/cache'
 import { adminClient } from '@/lib/supabase'
 import { withDbRetry } from '@/lib/db-retry'
-import { hostMatchesRef, isMultiHostRef } from '@/lib/referrer-groups'
+import { hostMatchesRef, isMultiHostRef, shouldStoreReferrerPath } from '@/lib/referrer-groups'
 
 // ── Filters ──────────────────────────────────────────────────────────────────
 // Everything on /admin/stats that is range-scoped reads from the daily rollups
@@ -404,6 +404,58 @@ export const getTopPages = (f: StatsFilters) => {
   return unstable_cache(
     () => fetchTopPages(f, today),
     ['admin-top-pages-v4', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
+    { revalidate: 300 },
+  )()
+}
+
+// ── Referring pages (raw table; only hosts whose path we store) ─────────────
+
+export type ReferringPageRow = { host: string; path: string; pageviews: number }
+export type ReferringPages = {
+  rows: ReferringPageRow[]
+  /** pageviews from the eligible hosts that carried a path / did not */
+  withPath: number
+  withoutPath: number
+}
+
+async function fetchReferringPages(f: StatsFilters, today: string, hosts: string[]): Promise<ReferringPages> {
+  if (hosts.length === 0) return { rows: [], withPath: 0, withoutPath: 0 }
+  let pFrom: string
+  let pTo: string
+  if (f.range === '24h') {
+    const { from, end } = windows(new Date())
+    pFrom = from.toISOString()
+    pTo = end.toISOString()
+  } else {
+    const days = f.range === 'all' ? 90 : Number(f.range)
+    pFrom = `${addDays(today, -(days - 1))}T00:00:00Z`
+    pTo = `${addDays(today, 1)}T00:00:00Z`
+  }
+  const data = await rpcRows<{ referrer_host: string; referrer_path: string | null; pageviews: number | string }>(
+    'admin_referrer_pages', { p_from: pFrom, p_to: pTo, p_hosts: hosts, p_limit: 100 },
+  )
+  const out: ReferringPages = { rows: [], withPath: 0, withoutPath: 0 }
+  for (const r of data) {
+    const n = Number(r.pageviews)
+    if (r.referrer_path === null) out.withoutPath += n
+    else {
+      out.withPath += n
+      out.rows.push({ host: r.referrer_host, path: r.referrer_path, pageviews: n })
+    }
+  }
+  return out
+}
+
+/** Referring pages for the current referrer filter (all eligible hosts when none is set). */
+export const getReferringPages = (f: StatsFilters, referrers: BreakdownRow[]) => {
+  const hosts = referrers
+    .map(r => r.key)
+    .filter(h => shouldStoreReferrerPath(h) && (f.ref === null || hostMatchesRef(f.ref, h)))
+  const today = iso(new Date())
+  const frame = f.range === '24h' ? new Date().toISOString().slice(0, 13) : today
+  return unstable_cache(
+    () => fetchReferringPages(f, today, hosts),
+    ['admin-referring-pages', f.range, f.ref ?? '∅', frame],
     { revalidate: 300 },
   )()
 }

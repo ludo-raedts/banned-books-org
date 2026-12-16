@@ -4,8 +4,8 @@ import { adminClient } from '@/lib/supabase'
 import AdminBackLink from '@/components/admin-back-link'
 import CloudflareCards from '../cloudflare-cards'
 import TrafficChart from './traffic-chart'
-import { FilterBar, KpiRow, BreakdownCard, TopPagesCard, referrerLabel, countryLabel } from './sections'
-import { getTraffic, getTopPages, parseFilters, type StatsFilters } from './data'
+import { FilterBar, KpiRow, BreakdownCard, TopPagesCard, ReferringPagesCard, referrerLabel, countryLabel } from './sections'
+import { getTraffic, getTopPages, getReferringPages, parseFilters, type StatsFilters } from './data'
 import TrendingCard, { type TrendingBookRow, type TrendingAuthorRow, type AllTimeBookRow, type AllTimeAuthorRow } from '../trending-card'
 
 export const dynamic = 'force-dynamic'
@@ -182,6 +182,11 @@ export default async function AdminStatsPage({
     getTopPages(filters),
     getStatsData(),
   ])
+  // Needs the period's referrer list to know which hosts to look at, and makes
+  // no sense for a country filter (that view is about pages, not linkers).
+  const referring = traffic.status === 'fulfilled' && filters.country === null
+    ? await getReferringPages(filters, traffic.value.referrers).catch(() => null)
+    : null
   const errors: string[] = []
   const reason = (r: PromiseRejectedResult) => (r.reason instanceof Error ? r.reason.message : String(r.reason))
   if (traffic.status === 'rejected') errors.push(`Traffic: ${reason(traffic)}`)
@@ -239,6 +244,8 @@ export default async function AdminStatsPage({
         {topPages.status === 'fulfilled' && (
           <TopPagesCard pages={topPages.value} filters={filters} cardCls={cardCls} />
         )}
+
+        {referring && <ReferringPagesCard data={referring} filters={filters} cardCls={cardCls} />}
 
         <TrendingCard
           trendingBooks={stats.trendingBooks}

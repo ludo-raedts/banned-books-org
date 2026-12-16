@@ -77,7 +77,9 @@ export default function PrivacyPage() {
             (<strong>Supabase</strong>) containing the path
             (e.g. <code>/books/animal-farm</code>), a two-letter country code derived
             from your IP address by our hosting provider, and the hostname of the referring site if you arrived
-            from one. We do not store IP addresses, user-agent strings, screen sizes, or any other identifier
+            from one. For ordinary websites and public forums that link to us (not search engines, social networks'
+            private areas, AI assistants, school platforms or document tools) we also keep the address of the
+            linking page, without any query string, so we can see who links to us. We do not store IP addresses, user-agent strings, screen sizes, or any other identifier
             that could be tied back to you.
           </p>
           <p>

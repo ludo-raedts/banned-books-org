@@ -7,7 +7,7 @@ import {
 } from '@/lib/referrer-groups'
 import {
   RANGES, RANGE_LABEL, statsHref,
-  type BreakdownRow, type StatsFilters, type TopPageRow, type TrafficData,
+  type BreakdownRow, type ReferringPages, type StatsFilters, type TopPageRow, type TrafficData,
 } from './data'
 
 // Server-rendered pieces of /admin/stats. Everything here is a plain link or
@@ -422,6 +422,56 @@ export function TopPagesCard({
         <p className="text-sm text-gray-400 italic py-4">No pageviews for this selection.</p>
       ) : (
         <TopPagesList pages={pages} />
+      )}
+    </div>
+  )
+}
+
+// ── Referring pages (which page on the other site linked to us) ─────────────
+
+export function ReferringPagesCard({
+  data, filters, cardCls,
+}: {
+  data: ReferringPages
+  filters: StatsFilters
+  cardCls: string
+}) {
+  const total = data.withPath + data.withoutPath
+  const pct = total > 0 ? Math.round((data.withPath / total) * 100) : 0
+  const scope = filters.ref !== null ? ` · ${referrerLabel(filters.ref)}` : ''
+  return (
+    <div className={`${cardCls} col-span-full`}>
+      <div>
+        <h2 className="font-semibold text-gray-900">Referring pages{scope}</h2>
+        <p className="text-sm text-gray-500 mt-0.5">
+          The exact page on the other site that linked here. Collected since 16 Dec 2026, and only for ordinary websites and public forums (not search engines, AI assistants, Facebook / Instagram, school platforms or Microsoft 365). Most big platforms send only their site name, so many visits have no page.
+        </p>
+      </div>
+      {total === 0 ? (
+        <p className="text-sm text-gray-400 italic py-4">No visits from these sites in this period yet.</p>
+      ) : (
+        <>
+          <p className="text-xs text-gray-500 tabular-nums">
+            {nf(data.withPath)} of {nf(total)} pageviews from these sites carried a page ({pct}%).
+          </p>
+          {data.rows.length === 0 ? (
+            <p className="text-sm text-gray-400 italic py-2">No page addresses collected for this selection yet.</p>
+          ) : (
+            <ul className="flex flex-col divide-y divide-gray-100">
+              {data.rows.map(r => {
+                const url = `https://${r.host}${r.path}`
+                return (
+                  <li key={url} className="flex items-baseline justify-between gap-4 py-1.5 text-xs">
+                    <a href={url} target="_blank" rel="noopener noreferrer nofollow" className="min-w-0 truncate text-blue-700 hover:underline" title={url}>
+                      <span className="text-gray-500">{r.host}</span>{r.path}
+                    </a>
+                    <span className="shrink-0 font-medium text-gray-900 tabular-nums">{nf(r.pageviews)}</span>
+                  </li>
+                )
+              })}
+            </ul>
+          )}
+        </>
       )}
     </div>
   )
