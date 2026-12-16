@@ -290,6 +290,12 @@ const CATEGORY_LABEL: Record<string, string> = {
   'Monitoring & Analytics': 'monitoring',
   'Webhooks': 'webhook',
 }
+// Name-based overrides where Cloudflare's category is missing or misleading
+// (PerplexityBot isn't on CF's verified list; PetalBot is Huawei's search crawler).
+const BOT_LABEL_OVERRIDE: Record<string, string> = {
+  Perplexity: 'AI search',
+  PetalBot: 'search',
+}
 const categoryLabel = (c: string | null | undefined) => (c ? (CATEGORY_LABEL[c] ?? c.toLowerCase()) : null)
 
 type AgentRow = { count: number; dimensions: { userAgent: string | null; verifiedBotCategory: string | null } }
@@ -306,7 +312,7 @@ function summariseAgents(rows: AgentRow[]): Pick<CloudflareSnapshot, 'topBots' |
     bot += r.count
     const cur = byName.get(name) ?? { requests: 0, category: null }
     cur.requests += r.count
-    cur.category = cur.category ?? categoryLabel(cat)
+    cur.category = BOT_LABEL_OVERRIDE[name] ?? cur.category ?? categoryLabel(cat)
     byName.set(name, cur)
   }
   const topBots = [...byName.entries()]

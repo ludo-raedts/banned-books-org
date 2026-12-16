@@ -40,7 +40,7 @@ function suspiciousThreats(b: ThreatBreakdown): number {
 function healthVerdict(_threats: number, breakdown: ThreatBreakdown, cacheHitPct: number, requests: number): Verdict {
   if (requests === 0) return { tone: 'info', message: 'No traffic in the last 24h.' }
   const suspicious = suspiciousThreats(breakdown)
-  if (suspicious >= 50) return { tone: 'warn', message: `${suspicious} genuinely suspicious requests (CF managed/exploit rules) — worth a look in the firewall events.` }
+  if (suspicious >= 50) return { tone: 'warn', message: 'Cloudflare\'s managed/exploit rules caught real attack traffic — worth a look in the firewall events.' }
   if (breakdown.ownRules >= 100) {
     // The numbers are on the line under "Threats"; the verdict only says what
     // they mean, so it doesn't repeat them. (Two different Cloudflare measures:
@@ -64,14 +64,15 @@ function statusVerdict(buckets: { s2xx: number; s4xx: number; s5xx: number; othe
 
 type Direction = 'up-good' | 'up-bad' | 'neutral'
 
-function Delta({ current, previous, direction = 'neutral' }: { current: number; previous: number; direction?: Direction }) {
+function Delta({ current, previous, direction = 'neutral', unit = 'pct' }: { current: number; previous: number; direction?: Direction; unit?: 'pct' | 'pts' }) {
   if (previous === 0 && current === 0) {
     return <span className="text-[11px] text-gray-400">— vs prev 24h</span>
   }
   if (previous === 0) {
     return <span className="text-[11px] text-blue-500">new vs prev 24h</span>
   }
-  const pct = Math.round(((current - previous) / previous) * 100)
+  // 'pts' = percentage points (for values that are already a %, e.g. cache hit)
+  const pct = unit === 'pts' ? Math.round(current - previous) : Math.round(((current - previous) / previous) * 100)
   if (pct === 0) {
     return <span className="text-[11px] text-gray-400">→ 0% vs prev 24h</span>
   }
@@ -82,12 +83,12 @@ function Delta({ current, previous, direction = 'neutral' }: { current: number; 
   else if (direction === 'up-bad') cls = up ? 'text-amber-600' : 'text-emerald-600'
   return (
     <span className={`text-[11px] tabular-nums ${cls}`}>
-      {arrow} {Math.abs(pct)}% <span className="text-gray-400 font-normal">vs prev 24h</span>
+      {arrow} {Math.abs(pct)}{unit === 'pts' ? ' pts' : '%'} <span className="text-gray-400 font-normal">vs prev 24h</span>
     </span>
   )
 }
 
-function Metric({ label, tooltip, value, valueClassName, current, previous, direction }: {
+function Metric({ label, tooltip, value, valueClassName, current, previous, direction, unit }: {
   label: string
   tooltip: string
   value: string
@@ -95,6 +96,7 @@ function Metric({ label, tooltip, value, valueClassName, current, previous, dire
   current: number
   previous: number
   direction?: Direction
+  unit?: 'pct' | 'pts'
 }) {
   return (
     <div>
@@ -107,7 +109,7 @@ function Metric({ label, tooltip, value, valueClassName, current, previous, dire
       <dd className={`text-2xl font-bold tabular-nums leading-tight ${valueClassName ?? 'text-gray-900'}`}>
         {value}
       </dd>
-      <Delta current={current} previous={previous} direction={direction} />
+      <Delta current={current} previous={previous} direction={direction} unit={unit} />
     </div>
   )
 }
@@ -180,6 +182,7 @@ export default async function CloudflareCards() {
             current={cacheHitPct}
             previous={prevCacheHitPct}
             direction="up-good"
+            unit="pts"
           />
           <Metric
             label="Bandwidth"
