@@ -1,6 +1,7 @@
 import { unstable_cache } from 'next/cache'
 import { adminClient } from '@/lib/supabase'
 import { withDbRetry } from '@/lib/db-retry'
+import { hostMatchesRef, isMultiHostRef } from '@/lib/referrer-groups'
 
 // ── Filters ──────────────────────────────────────────────────────────────────
 // Everything on /admin/stats that is range-scoped reads from the daily rollups
@@ -23,7 +24,7 @@ export const RANGE_LABEL: Record<RangeKey, string> = {
 
 export type StatsFilters = {
   range: RangeKey
-  /** referrer host; '' = direct / no referrer; null = no filter */
+  /** referrer host; 'group:<platform>' / 'cat:<category>' = several hosts; '' = direct / no referrer; null = no filter */
   ref: string | null
   /** ISO country code; '' = unknown; null = no filter */
   country: string | null
@@ -42,8 +43,8 @@ export function parseFilters(sp: RawParams): StatsFilters {
   const country = one(sp.country)
   return normalise({
     range: (RANGES as readonly string[]).includes(range ?? '') ? (range as RangeKey) : '30',
-    // Hostnames / ISO codes only — these go into an RPC parameter and the URL.
-    ref: ref !== null && /^[a-z0-9.-]{0,100}$/i.test(ref) ? ref.toLowerCase() : null,
+    // Hostnames (optionally group:/cat: + id) / ISO codes only — these go into an RPC parameter and the URL.
+    ref: ref !== null && /^((group|cat):)?[a-z0-9.-]{0,100}$/i.test(ref) ? ref.toLowerCase() : null,
     country: country !== null && /^[A-Za-z]{0,2}$/.test(country) ? country.toUpperCase() : null,
   })
 }
@@ -119,24 +120,33 @@ function eachDay(from: string, to: string): string[] {
 async function dailyRows(
   from: string,
   to: string,
-  scope: { dim: 'country' | 'referrer'; key: string } | null,
+  scope: { dim: 'country' | 'referrer'; keys: string[] } | null,
 ): Promise<Map<string, DailyTrafficRow>> {
   const sb = adminClient()
+  // A scope sums one or more rollup keys (one host, or all hosts of a platform)
+  // in SQL; unscoped reads the site-wide daily table.
   const { data, error } = await withDbRetry(
     () => (scope
-      ? sb.from('pageviews_daily_dim').select('day, visitors, pageviews').eq('dim', scope.dim).eq('key', scope.key)
-      : sb.from('pageviews_daily').select('day, visitors, pageviews'))
-      .gte('day', from)
-      .lte('day', to)
-      .order('day', { ascending: true })
-      .limit(1000),
+      ? sb.rpc('admin_dim_daily', { p_dim: scope.dim, p_keys: scope.keys, p_from: from, p_to: to })
+      : sb.from('pageviews_daily').select('day, visitors, pageviews')
+        .gte('day', from)
+        .lte('day', to)
+        .order('day', { ascending: true })
+        .limit(1000)),
     'daily traffic',
   )
   if (error) throw new Error(`daily traffic: ${error.message}`)
-  return new Map((data ?? []).map(r => [
-    r.day as string,
-    { day: r.day as string, visitors: Number(r.visitors), pageviews: Number(r.pageviews) },
+  return new Map(((data ?? []) as { day: string; visitors: number | string; pageviews: number | string }[]).map(r => [
+    r.day,
+    { day: r.day, visitors: Number(r.visitors), pageviews: Number(r.pageviews) },
   ]))
+}
+
+/** Hosts (from the period's referrer lists) that a group:/cat:/host filter selects. */
+function resolveRefHosts(ref: string, ...lists: BreakdownRow[][]): string[] {
+  const hosts = new Set<string>()
+  for (const l of lists) for (const r of l) if (hostMatchesRef(ref, r.key)) hosts.add(r.key)
+  return [...hosts]
 }
 
 async function dimTotals(dim: 'country' | 'referrer', from: string, to: string, limit: number): Promise<BreakdownRow[]> {
@@ -171,20 +181,26 @@ async function rpcRows<T>(name: string, args: Record<string, unknown>): Promise<
 
 async function fetchTraffic24h(f: StatsFilters, now: Date): Promise<TrafficData> {
   const { from, end, prevFrom } = windows(now)
-  const filt = { p_referrer: f.ref, p_country: f.country }
   const win = (a: Date, b: Date) => ({ p_from: a.toISOString(), p_to: b.toISOString() })
   type Num = number | string
   type Dim = { key: string; visitors: Num; pageviews: Num }
   const dim = (r: Dim): BreakdownRow => ({ key: r.key ?? '', visitors: Number(r.visitors), pageviews: Number(r.pageviews) })
 
-  const [hourly, totals, prevTotals, countries, referrers, prevCountries, prevReferrers] = await Promise.all([
+  // Referrer lists first (all hosts, so platforms can be summed): a group/cat
+  // filter is resolved to the hosts seen in either window.
+  const [countries, referrers, prevCountries, prevReferrers] = await Promise.all([
+    rpcRows<Dim>('admin_window_dim', { p_dim: 'country', ...win(from, end), p_limit: 50 }),
+    rpcRows<Dim>('admin_window_dim', { p_dim: 'referrer', ...win(from, end), p_limit: 500 }),
+    rpcRows<Dim>('admin_window_dim', { p_dim: 'country', ...win(prevFrom, from), p_limit: 500 }),
+    rpcRows<Dim>('admin_window_dim', { p_dim: 'referrer', ...win(prevFrom, from), p_limit: 500 }),
+  ])
+  const filt = f.ref !== null && isMultiHostRef(f.ref)
+    ? { p_referrer: null, p_referrers: resolveRefHosts(f.ref, referrers.map(dim), prevReferrers.map(dim)), p_country: f.country }
+    : { p_referrer: f.ref, p_country: f.country }
+  const [hourly, totals, prevTotals] = await Promise.all([
     rpcRows<{ hour: string; visitors: Num; pageviews: Num }>('admin_hourly_traffic', { ...win(from, end), ...filt }),
     rpcRows<{ visitors: Num; pageviews: Num }>('admin_window_totals', { ...win(from, end), ...filt }),
     rpcRows<{ visitors: Num; pageviews: Num }>('admin_window_totals', { ...win(prevFrom, from), ...filt }),
-    rpcRows<Dim>('admin_window_dim', { p_dim: 'country', ...win(from, end), p_limit: 50 }),
-    rpcRows<Dim>('admin_window_dim', { p_dim: 'referrer', ...win(from, end), p_limit: 50 }),
-    rpcRows<Dim>('admin_window_dim', { p_dim: 'country', ...win(prevFrom, from), p_limit: 500 }),
-    rpcRows<Dim>('admin_window_dim', { p_dim: 'referrer', ...win(prevFrom, from), p_limit: 500 }),
   ])
 
   const byHour = new Map(hourly.map(r => [new Date(r.hour).toISOString(), r]))
@@ -215,9 +231,6 @@ async function fetchTraffic24h(f: StatsFilters, now: Date): Promise<TrafficData>
 
 async function fetchTraffic(range: RangeKey, today: string, f: StatsFilters): Promise<TrafficData> {
   if (range === '24h') return fetchTraffic24h(f, new Date())
-  const scope = f.ref !== null ? { dim: 'referrer' as const, key: f.ref }
-    : f.country !== null ? { dim: 'country' as const, key: f.country }
-    : null
   let from: string
   if (range === 'all') {
     const { data } = await adminClient()
@@ -230,13 +243,21 @@ async function fetchTraffic(range: RangeKey, today: string, f: StatsFilters): Pr
   const prevTo = addDays(from, -1)
   const prevFrom = range === 'all' ? null : addDays(from, -days.length)
 
-  const [cur, prev, countries, referrers, prevCountries, prevReferrers] = await Promise.all([
-    dailyRows(from, today, scope),
-    prevFrom ? dailyRows(prevFrom, prevTo, scope) : Promise.resolve(new Map<string, DailyTrafficRow>()),
+  // All referrer hosts (not just the top 50) so platforms can be summed and a
+  // group/cat filter can be resolved to its hosts.
+  const [countries, referrers, prevCountries, prevReferrers] = await Promise.all([
     dimTotals('country', from, today, 50),
-    dimTotals('referrer', from, today, 50),
+    dimTotals('referrer', from, today, 500),
     prevFrom ? dimTotals('country', prevFrom, prevTo, 500) : Promise.resolve([] as BreakdownRow[]),
     prevFrom ? dimTotals('referrer', prevFrom, prevTo, 500) : Promise.resolve([] as BreakdownRow[]),
+  ])
+  const scope = f.ref !== null
+    ? { dim: 'referrer' as const, keys: isMultiHostRef(f.ref) ? resolveRefHosts(f.ref, referrers, prevReferrers) : [f.ref] }
+    : f.country !== null ? { dim: 'country' as const, keys: [f.country] }
+    : null
+  const [cur, prev] = await Promise.all([
+    dailyRows(from, today, scope),
+    prevFrom ? dailyRows(prevFrom, prevTo, scope) : Promise.resolve(new Map<string, DailyTrafficRow>()),
   ])
 
   // Days without a rollup row had no tracked traffic: fill with zeros so the
@@ -271,7 +292,7 @@ export const getTraffic = (f: StatsFilters) => {
   const frame = f.range === '24h' ? new Date().toISOString().slice(0, 13) : now
   return unstable_cache(
     () => fetchTraffic(f.range, now, f),
-    ['admin-traffic', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
+    ['admin-traffic-v2', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
     { revalidate: 300 },
   )()
 }
@@ -294,11 +315,21 @@ async function fetchTopPages(f: StatsFilters, today: string): Promise<TopPageRow
     pTo = `${addDays(today, 1)}T00:00:00Z`
   }
   const sb = adminClient()
+  let refArgs: { p_referrer: string | null; p_referrers?: string[] } = { p_referrer: f.ref }
+  if (f.ref !== null && isMultiHostRef(f.ref)) {
+    // Resolve the platform / category to the hosts seen in this window (cheap rollup read).
+    const hostRows = f.range === '24h'
+      ? (await rpcRows<{ key: string; visitors: number | string; pageviews: number | string }>(
+          'admin_window_dim', { p_dim: 'referrer', p_from: pFrom, p_to: pTo, p_limit: 500 },
+        )).map(r => ({ key: r.key ?? '', visitors: Number(r.visitors), pageviews: Number(r.pageviews) }))
+      : await dimTotals('referrer', pFrom.slice(0, 10), today, 500)
+    refArgs = { p_referrer: null, p_referrers: resolveRefHosts(f.ref, hostRows) }
+  }
   const { data, error } = await withDbRetry(
     () => sb.rpc('admin_top_pages', {
       p_from: pFrom,
       p_to: pTo,
-      p_referrer: f.ref,
+      ...refArgs,
       p_country: f.country,
       p_limit: 100,
     }),
@@ -372,7 +403,7 @@ export const getTopPages = (f: StatsFilters) => {
   const frame = f.range === '24h' ? new Date().toISOString().slice(0, 13) : today
   return unstable_cache(
     () => fetchTopPages(f, today),
-    ['admin-top-pages-v3', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
+    ['admin-top-pages-v4', f.range, f.ref ?? '∅', f.country ?? '∅', frame],
     { revalidate: 300 },
   )()
 }

@@ -2,6 +2,10 @@ import Link from '@/components/link'
 import { flagEmoji } from '../kit'
 import TopPagesList from './top-pages-list'
 import {
+  groupReferrerRows, categoryTotals, refSelectionLabel,
+  type GroupedRow,
+} from '@/lib/referrer-groups'
+import {
   RANGES, RANGE_LABEL, statsHref,
   type BreakdownRow, type StatsFilters, type TopPageRow, type TrafficData,
 } from './data'
@@ -44,7 +48,8 @@ const REFERRER_LABELS: Record<string, string> = {
 const regionNames = new Intl.DisplayNames(['en'], { type: 'region' })
 
 export function referrerLabel(key: string): string {
-  return key === '' ? 'Direct / none' : (REFERRER_LABELS[key] ?? key)
+  if (key === '') return 'Direct / none'
+  return refSelectionLabel(key) ?? REFERRER_LABELS[key] ?? key
 }
 
 export function countryLabel(key: string): string {
@@ -217,6 +222,143 @@ function BreakdownList({
   )
 }
 
+// ── Referrers: grouped per platform, splittable into hosts ──────────────────
+
+const GRID = 'grid grid-cols-[minmax(0,9rem)_1fr_auto_2.5rem_3.5rem] items-center gap-3'
+
+function RefRow({
+  href, label, note, visitors, max, total, before, selected, title, indent,
+}: {
+  href: string
+  label: string
+  note?: string
+  visitors: number
+  max: number
+  total: number
+  before: number | null
+  selected: boolean
+  title: string
+  indent?: boolean
+}) {
+  const pct = max > 0 ? Math.max(2, Math.round((visitors / max) * 100)) : 0
+  const share = total > 0 ? Math.round((visitors / total) * 100) : 0
+  return (
+    <Link
+      href={href}
+      title={title}
+      className={`${GRID} flex-1 min-w-0 rounded-md px-2 py-1 text-xs transition-colors ${
+        selected ? 'bg-blue-50' : 'hover:bg-gray-50'
+      }`}
+    >
+      <span className={`flex items-baseline gap-1.5 min-w-0 ${indent ? 'text-gray-500' : 'text-gray-700'}`}>
+        <span className="truncate">{label}</span>
+        {note && <span className="shrink-0 text-[10px] text-gray-400 tabular-nums">{note}</span>}
+      </span>
+      <span className="h-1.5 rounded-full bg-gray-100 overflow-hidden">
+        <span className={`block h-full rounded-full ${indent ? 'bg-[#2a78d6]/50' : 'bg-[#2a78d6]'}`} style={{ width: `${pct}%` }} />
+      </span>
+      <span className="text-gray-900 font-medium tabular-nums text-right">{nf(visitors)}</span>
+      <span className="text-gray-400 tabular-nums text-right">{share}%</span>
+      <TrendMark now={visitors} before={before} />
+    </Link>
+  )
+}
+
+function ReferrerList({ data, filters, total }: { data: TrafficData; filters: StatsFilters; total: number }) {
+  const hasPrev = Object.keys(data.prevReferrers).length > 0
+  const groups = groupReferrerRows(data.referrers, hasPrev ? data.prevReferrers : null)
+  const cats = categoryTotals(data.referrers)
+  const max = groups[0]?.visitors ?? 1
+  const sel = filters.ref
+  const toggle = (value: string) => statsHref(filters, { ref: sel === value ? null : value })
+
+  const renderGroup = (g: GroupedRow) => {
+    const isSel = sel === g.filter
+    const multi = g.hosts.length > 1
+    const hostSelected = multi && g.hosts.some(h => h.key === sel)
+    const head = (
+      <RefRow
+        href={toggle(g.filter)}
+        label={g.label}
+        note={multi ? `${g.hosts.length} hosts` : undefined}
+        visitors={g.visitors}
+        max={max}
+        total={total}
+        before={g.prevVisitors}
+        selected={isSel}
+        title={isSel ? 'Remove this filter' : `Show the pages ${g.label} visitors viewed`}
+      />
+    )
+    if (!multi) return <li key={g.filter || '__none__'} className="flex items-center"><span aria-hidden className="w-4 shrink-0" />{head}</li>
+    return (
+      <li key={g.filter}>
+        <details className="group/ref" open={hostSelected || isSel}>
+          <summary className="flex items-center list-none cursor-pointer [&::-webkit-details-marker]:hidden" title="Show hostnames">
+            <span aria-hidden className="w-4 shrink-0 text-center text-[10px] text-gray-400 transition-transform group-open/ref:rotate-90">▸</span>
+            {head}
+          </summary>
+          <ul className="flex flex-col gap-0.5 ml-4 mb-1 border-l border-gray-100 pl-2">
+            {g.hosts.map(h => (
+              <li key={h.key}>
+                <RefRow
+                  href={toggle(h.key)}
+                  label={h.key}
+                  visitors={h.visitors}
+                  max={max}
+                  total={total}
+                  before={h.prevVisitors}
+                  selected={sel === h.key}
+                  title={sel === h.key ? 'Remove this filter' : `Show the pages visitors from ${h.key} viewed`}
+                  indent
+                />
+              </li>
+            ))}
+          </ul>
+        </details>
+      </li>
+    )
+  }
+
+  const head = groups.slice(0, SHOWN)
+  const rest = groups.slice(SHOWN)
+  const chip = (active: boolean) =>
+    `px-2.5 py-1 rounded-full text-[11px] font-medium transition-colors ${
+      active ? 'bg-gray-900 text-white' : 'bg-white border border-gray-200 text-gray-600 hover:bg-gray-100'
+    }`
+
+  return (
+    <div>
+      <p className="text-sm font-medium text-gray-700 mb-2">Referrer</p>
+      <nav aria-label="Referrer type" className="flex flex-wrap gap-1.5 mb-3">
+        {cats.filter(c => c.visitors > 0).map(c => {
+          const value = `cat:${c.id}`
+          return (
+            <Link key={c.id} href={toggle(value)} className={chip(sel === value)} aria-current={sel === value ? 'page' : undefined}
+              title={sel === value ? 'Remove this filter' : `All ${c.label.toLowerCase()} combined`}>
+              {c.label} <span className="tabular-nums opacity-70">{nf(c.visitors)}</span>
+            </Link>
+          )
+        })}
+      </nav>
+      {groups.length === 0 ? (
+        <p className="text-sm text-gray-400 italic">No data for this period.</p>
+      ) : (
+        <>
+          <ul className="flex flex-col gap-0.5">{head.map(renderGroup)}</ul>
+          {rest.length > 0 && (
+            <details className="mt-1">
+              <summary className="cursor-pointer text-xs text-gray-500 hover:text-gray-800 py-1">
+                Show {rest.length} more
+              </summary>
+              <ul className="flex flex-col gap-0.5">{rest.map(renderGroup)}</ul>
+            </details>
+          )}
+        </>
+      )}
+    </div>
+  )
+}
+
 function TrendMark({ now, before }: { now: number; before: number | null }) {
   if (before === null) return <span />
   if (before === 0) return <span className="text-[10px] font-medium text-blue-600 text-right">new</span>
@@ -236,14 +378,11 @@ export function BreakdownCard({ data, filters, cardCls }: { data: TrafficData; f
       <div>
         <h2 className="font-semibold text-gray-900">Where visitors come from</h2>
         <p className="text-sm text-gray-500 mt-0.5">
-          Click a row to scope the numbers and the chart to it and see the pages those visitors viewed (one filter at a time). These lists always show all visitors; share is of all visitors in the period, the arrow compares with the previous period.
+          Click a row to scope the numbers and the chart to it and see the pages those visitors viewed (one filter at a time). Referrers are grouped per platform; use the arrow to split a platform into its hostnames. These lists always show all visitors; share is of all visitors in the period, the arrow compares with the previous period.
         </p>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-10 gap-y-6 mt-2">
-        <BreakdownList
-          title="Referrer" kind="ref" rows={data.referrers} prev={data.prevReferrers}
-          filters={filters} selected={filters.ref} total={total}
-        />
+        <ReferrerList data={data} filters={filters} total={total} />
         <BreakdownList
           title="Country" kind="country" rows={data.countries} prev={data.prevCountries}
           filters={filters} selected={filters.country} total={total}
