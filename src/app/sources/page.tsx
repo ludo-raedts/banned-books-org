@@ -124,6 +124,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['arablit.org', 'gc4hr.org', 'sampsoniaway.org', 'albawaba.net'],
       },
       {
+        name: 'Stalinowski bibliocyd — Biblioteka Jagiellońska (Poland, 1951 withdrawal list)',
+        url: 'https://jbc.bj.uj.edu.pl/Content/372888/PDF/Stalinowski_bibliocyd_katalog.pdf',
+        description:
+          'Catalogue of the 2017 exhibition at the Jagiellonian Library on the Wykaz książek podlegających niezwłocznemu wycofaniu, the list of 2,482 entries issued by the Centralny Zarząd Bibliotek on 1 October 1951, by which Polish libraries were ordered to withdraw books from circulation (Archiwum Narodowe w Krakowie, PWRN Kr. Kl. 894). The catalogue shows a selection with each item\'s entry number in the list; we use only those facts (author, title, entry number). Entries that cover an author\'s complete works, items classed as outdated rather than harmful, and pamphlets are not imported.',
+        match: ['jbc.bj.uj.edu.pl'],
+      },
+      {
         name: 'Index on Censorship',
         url: 'https://www.indexoncensorship.org',
         description:
