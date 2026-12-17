@@ -56,6 +56,13 @@ export const CITED_BY: CitedBy[] = [
     note: 'Dutch-studies student blog; recommends the catalogue as the place to browse banned books.',
   },
   {
+    outlet: 'Bibliotheek Oudergem',
+    title: 'Themastand Week van het Verboden Boek',
+    href: 'https://oudergem.bibliotheek.be/nieuws/themastand-week-van-het-verboden-boek',
+    kind: 'research',
+    note: 'Public library’s banned-books-week page points readers to the catalogue to look up which books and authors are contested, alongside ALA and PEN America.',
+  },
+  {
     outlet: 'Секретно — Documenting Soviet secrets',
     title: 'Books',
     href: 'https://xn--e1aaonfjem.com/books',
