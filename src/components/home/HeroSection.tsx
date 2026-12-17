@@ -1,6 +1,7 @@
 import Link from '@/components/link'
 import Eyebrow from '@/components/section/Eyebrow'
 import { roundedThousands } from '@/lib/format-count'
+import { featuredMediaReference } from '@/lib/media-references'
 import { ZENODO_CONCEPT_DOI, ZENODO_DOI_URL } from '@/lib/zenodo'
 import BbwCallout from './BbwCallout'
 import ChristmasCallout from './ChristmasCallout'
@@ -95,6 +96,9 @@ export default function HeroSection({
   // citation-backed" tile is gone — every ban record links to a source, which
   // is not the same as every statement having been checked, so it is said in
   // words with a link to how we verify.
+  // One understated line, only while a verified, public, featured independent
+  // reference exists (src/lib/media-references.ts). Static data, no query.
+  const mediaRef = featuredMediaReference()
   const stats: Stat[] = [
     { value: totalBooks.toLocaleString('en'), label: 'Books' },
     { value: countryCount.toLocaleString('en'), label: 'Countries' },
@@ -167,6 +171,15 @@ export default function HeroSection({
                   official ban lists, kept as{' '}
                   <Link href="/registers" className="text-oxblood underline decoration-oxblood/30 underline-offset-2 hover:decoration-oxblood">
                     registers
+                  </Link>
+                  .{' '}
+                </>
+              )}
+              {mediaRef && (
+                <>
+                  Referenced in{' '}
+                  <Link href="/press#media-references" className="text-oxblood underline decoration-oxblood/30 underline-offset-2 hover:decoration-oxblood">
+                    {mediaRef.publication}
                   </Link>
                   .{' '}
                 </>

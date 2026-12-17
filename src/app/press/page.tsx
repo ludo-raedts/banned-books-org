@@ -13,6 +13,12 @@ import SectionShell from '@/components/section/SectionShell'
 import { citedBy, formatCitedDate, type CitedBy } from '@/lib/cited-by'
 import { getSiteTotals } from '@/lib/site-totals'
 import { roundedThousands } from '@/lib/format-count'
+import {
+  PUBLIC_GROUPS,
+  formatReferenceDate,
+  publicMediaReferences,
+  type PublicMediaReference,
+} from '@/lib/media-references'
 
 export const metadata: Metadata = {
   title: 'Press & Media Kit',
@@ -171,6 +177,47 @@ function CitedByItem({ item }: { item: CitedBy }) {
   )
 }
 
+function MediaReferenceItem({ item }: { item: PublicMediaReference }) {
+  const dataPath = item.target_url ? new URL(item.target_url).pathname : null
+  return (
+    <li className="border-l-2 border-oxblood/30 pl-4">
+      <article>
+        <p className="text-xs font-medium uppercase tracking-wide text-neutral-500">
+          {item.publication}
+          <span className="font-normal normal-case tracking-normal">
+            {' · '}
+            <time dateTime={item.published_at}>{formatReferenceDate(item.published_at)}</time>
+            {item.format_label && <> · {item.format_label}</>}
+          </span>
+        </p>
+        <h3 className="font-serif text-base font-semibold leading-snug text-gray-900">
+          <a
+            href={item.source_url}
+            target="_blank"
+            rel="noopener"
+            className="hover:text-oxblood hover:underline"
+          >
+            {item.article_title}
+          </a>
+        </h3>
+        {item.author && <p className="text-xs text-neutral-600 mt-0.5">By {item.author}</p>}
+        <p className="text-xs text-neutral-600 leading-relaxed mt-1">{item.public_summary}</p>
+        <p className="text-xs text-neutral-500 mt-1.5">
+          {dataPath && (
+            <>
+              <Link href={dataPath} className="text-oxblood font-medium hover:underline">
+                View the referenced data
+              </Link>
+              {item.access_type === 'paywalled' && ' · '}
+            </>
+          )}
+          {item.access_type === 'paywalled' && <span>Article may require a subscription</span>}
+        </p>
+      </article>
+    </li>
+  )
+}
+
 export default async function PressPage() {
   const stats = await getStats()
   const bookCount = stats.books.toLocaleString('en')
@@ -179,6 +226,12 @@ export default async function PressPage() {
   const minYear = formatYear(stats.minYear ?? 1559)
   const maxYear = stats.maxYear ?? new Date().getUTCFullYear()
   const lastUpdated = formatLastUpdated(stats.dataLastChanged)
+  const mediaRefs = publicMediaReferences()
+  const mediaGroups = PUBLIC_GROUPS.map((g) => ({
+    key: g.key,
+    heading: g.heading,
+    items: mediaRefs.filter((r) => g.types.includes(r.reference_type)),
+  })).filter((g) => g.items.length > 0)
   // The register layer: listed titles we do not document as books. Stated
   // beside the catalogue figures, never added to them.
   const registerNote = stats.registerTitles > 0
@@ -471,8 +524,42 @@ export default async function PressPage() {
           </div>
         </SectionShell>
 
+        {/* ── Media references ─────────────────────────────────────── */}
+        {/* Verified, explicitly public entries from src/lib/media-references.ts.
+            Independent references only appear here; press releases we
+            distributed ourselves are a separate group and never mixed in. */}
+        {mediaGroups.length > 0 && (
+          <SectionShell tone="cream" eyebrow="Independent references" id="media-references">
+            <div className="max-w-3xl mx-auto">
+              <h2 id="media-references-heading" className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-2 pb-3 border-b border-oxblood/30">
+                Media references
+              </h2>
+              <p className="text-sm text-neutral-600 mb-6">
+                Banned Books is an independent international archive of censored publications. Our catalogue and data are referenced by journalists, researchers and other organisations examining book censorship.
+              </p>
+              <div className="flex flex-col gap-6">
+                {mediaGroups.map(({ key, heading, items }) => (
+                  <div key={key}>
+                    {mediaGroups.length > 1 && (
+                      <h3 className="font-serif text-lg font-semibold text-gray-900 mb-3">{heading}</h3>
+                    )}
+                    <ul className="space-y-4">
+                      {items.map((r) => (
+                        <MediaReferenceItem key={r.id} item={r} />
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+              <p className="text-xs text-neutral-500 mt-6">
+                A reference to the catalogue is not an endorsement by the publication or its author, and the catalogue documents censorship without endorsing it.
+              </p>
+            </div>
+          </SectionShell>
+        )}
+
         {/* ── Cited by ─────────────────────────────────────────────── */}
-        <SectionShell tone="cream" eyebrow="Cited by">
+        <SectionShell tone="cream" seamless eyebrow="Cited by">
           <div className="max-w-3xl mx-auto">
             <h2 id="coverage-heading" className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-2 pb-3 border-b border-oxblood/30">
               Publications that use the catalogue

@@ -704,6 +704,10 @@ BLUESKY_POST_ENABLED          # 'true' to ship live posts; otherwise the cron dr
 
 ## 12. Achievements to date
 
+### Milestone 2026-12-09 — first verified independent editorial backlink (The Washington Post)
+
+An opinion article by Ross Clark in The Washington Post (published 2026-12-09, verified 2026-12-17) links the phrase "12,117 books" to `/scope/school`. Found via Vercel Analytics; verified from a saved copy of the article (hyperlink annotation, page 2). Not paid, not a syndicated press release. It is a link to the catalogue, not an endorsement, and the article text attributes the figure to PEN America. Evidence record: [`docs/media-references/2026-12-09-washington-post.md`](media-references/2026-12-09-washington-post.md). Registry: `src/lib/media-references.ts` (typed, verified+public entries feed the "Media references" section on `/press` and one line in the homepage hero). Process for future entries and monitoring: [`docs/media-references/README.md`](media-references/README.md). The older, lighter `src/lib/cited-by.ts` list ("Cited by" on `/press`) is unchanged.
+
 ### Snapshot 2026-06-16 (since the 2026-05-22 entry below)
 
 **Catalogue grew ~6× to 15.888 books / 31.404 bans / 119 countries.** Major imports + cleanups:
