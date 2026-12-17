@@ -525,19 +525,22 @@ export default async function PressPage() {
         </SectionShell>
 
         {/* ── Media references ─────────────────────────────────────── */}
-        {/* Verified, explicitly public entries from src/lib/media-references.ts.
-            Independent references only appear here; press releases we
-            distributed ourselves are a separate group and never mixed in. */}
-        {mediaGroups.length > 0 && (
-          <SectionShell tone="cream" eyebrow="Independent references" id="media-references">
-            <div className="max-w-3xl mx-auto">
-              <h2 id="media-references-heading" className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-2 pb-3 border-b border-oxblood/30">
-                Media references
-              </h2>
-              <p className="text-sm text-neutral-600 mb-6">
-                Banned Books is an independent international archive of censored publications. Our catalogue and data are referenced by journalists, researchers and other organisations examining book censorship.
-              </p>
-              <div className="flex flex-col gap-6">
+        {/* One section for the reader. Top: verified, explicitly public entries
+            from src/lib/media-references.ts (evidence on file). Below: the
+            hand-checked list from src/lib/cited-by.ts. The two stay separate
+            in code; independent references and our own distributed press
+            releases are never mixed (see PUBLIC_GROUPS). */}
+        <SectionShell tone="cream" eyebrow="Independent references" id="media-references">
+          <div className="max-w-3xl mx-auto">
+            <h2 id="media-references-heading" className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-2 pb-3 border-b border-oxblood/30">
+              Media references
+            </h2>
+            <p className="text-sm text-neutral-600 mb-6">
+              Banned Books is an independent international archive of censored publications. Our catalogue and data are referenced by journalists, researchers and other organisations examining book censorship. Hand-verified; passing mentions and social posts are not listed.
+            </p>
+
+            {mediaGroups.length > 0 && (
+              <div className="flex flex-col gap-6 mb-10">
                 {mediaGroups.map(({ key, heading, items }) => (
                   <div key={key}>
                     {mediaGroups.length > 1 && (
@@ -551,22 +554,8 @@ export default async function PressPage() {
                   </div>
                 ))}
               </div>
-              <p className="text-xs text-neutral-500 mt-6">
-                A reference to the catalogue is not an endorsement by the publication or its author, and the catalogue documents censorship without endorsing it.
-              </p>
-            </div>
-          </SectionShell>
-        )}
+            )}
 
-        {/* ── Cited by ─────────────────────────────────────────────── */}
-        <SectionShell tone="cream" seamless eyebrow="Cited by">
-          <div className="max-w-3xl mx-auto">
-            <h2 id="coverage-heading" className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-2 pb-3 border-b border-oxblood/30">
-              Publications that use the catalogue
-            </h2>
-            <p className="text-sm text-neutral-600 mb-6">
-              Pages that cite, footnote or reproduce the catalogue’s records. Hand-verified; passing mentions and social posts are not listed.
-            </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {CITED_BY_GROUPS.map(({ kind, heading }) => (
                 <div key={kind}>
@@ -580,7 +569,7 @@ export default async function PressPage() {
               ))}
             </div>
             <p className="text-xs text-neutral-500 mt-8">
-              Used the data somewhere we missed? Email{' '}
+              A reference to the catalogue is not an endorsement by the publication or its author, and the catalogue documents censorship without endorsing it. Used the data somewhere we missed? Email{' '}
               <EmailLink email="info@banned-books.org" className="text-oxblood font-medium hover:underline" />{' '}
               and we will add it.
             </p>
