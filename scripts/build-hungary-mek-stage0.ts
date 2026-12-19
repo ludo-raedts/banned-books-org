@@ -48,12 +48,12 @@ interface Row {
   skip_reason: string | null
 }
 
-const FILES: { id: string; edition: string; ban_year: number; canonical: boolean }[] = [
-  { id: '16202', edition: 'I', ban_year: 1945, canonical: true },
+const FILES: { id: string; edition: string; ban_year: number; canonical: boolean; ocr?: boolean }[] = [
+  { id: '16202', edition: 'I', ban_year: 1945, canonical: true, ocr: true },
   { id: '16201', edition: 'I', ban_year: 1945, canonical: false },
   { id: '16256', edition: 'II', ban_year: 1945, canonical: true },
   { id: '16257', edition: 'III', ban_year: 1946, canonical: true },
-  { id: '16258', edition: 'IV', ban_year: 1946, canonical: true },
+  { id: '16258', edition: 'IV', ban_year: 1946, canonical: true, ocr: true },
 ]
 
 const trim = (s: string) => s.replace(/\s+/g, ' ').trim()
@@ -138,8 +138,8 @@ function parseEntry(text: string, lang: 'hu' | 'de' | 'other', prevAuthors: stri
     const idx = Math.min(6, t.length) + pm.index + (pm[0].length - pm[1].length)
     title = trim(t.slice(0, idx)).replace(/[.,;:\s]+$/, '')
     imprint = trim(t.slice(idx)).replace(/[.,;\s]+$/, '')
-    const y = imprint.match(/(1[89]\d\d)/)
-    if (y) pubYear = parseInt(y[1], 10)
+    const y = imprint.match(/\b(1[89]\d\d)\b/)
+    if (y && parseInt(y[1], 10) <= 1946) pubYear = parseInt(y[1], 10)
   } else {
     title = trim(t).replace(/[.,;\s]+$/, '')
     const y = [...t.matchAll(/\b(1[89]\d\d)\b/g)].pop()
@@ -152,7 +152,7 @@ const rows: Row[] = []
 const problems: string[] = []
 
 for (const f of FILES) {
-  const full = readFileSync(`${DIR}/${f.id}.txt`, 'utf8')
+  const full = readFileSync(`${DIR}/${f.id}${f.ocr ? '.ocr' : ''}.txt`, 'utf8') // ocr: scripts/ocr-hungary-mek.py
   const pages = full.split('\f')
   let section: { kind: Kind; lang: 'hu' | 'de' | 'other' } | null = null
   let cur: { text: string; page: number } | null = null
@@ -198,6 +198,19 @@ for (const f of FILES) {
       const bare = line.trim()
       if (!bare) continue
       const up = bare.replace(/[\s.]+/g, '').toUpperCase()
+      if (f.ocr) {
+        const h = bare.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, '')
+        if (bare.length < 70) {
+          if (/magyarnyelv\w*konyv/.test(h)) { flush(); started = true; section = { kind: 'book', lang: 'hu' }; continue }
+          if (/nemet(nyelv)?\w*(konyv|muvek)/.test(h) && !/\d/.test(bare)) { flush(); if (started) section = { kind: 'book', lang: 'de' }; continue }
+          if (/(olasz|francia|angol)\w*nyelv\w*(konyv|\s)?/.test(h) && /konyv|nyelv/.test(h) && bare === bare.toUpperCase()) { flush(); if (started) section = { kind: 'book', lang: 'other' }; continue }
+          if (/idegennyelven\w*kiadott/.test(h)) { flush(); if (started) section = { kind: 'book', lang: 'de' }; continue }
+          if (h === 'konyvek' && section) continue
+          if (/^\d?(nemet|olasz|francia|egyeb|angol|spanyol)\w*$/.test(h) && bare.length < 25) continue
+          if (started && (/(napilapokes|hirlapokes|hirlapok)\w*folyoirat/.test(h) || /^(i|ii|iii|iv|v)?idegennyelvufolyoirat/.test(h) || /^folyoiratok$/.test(h))) { flush(); section = { kind: 'periodical', lang: 'hu' }; continue }
+          if (/^tartalom$/.test(h) || /^helyreigazitas/.test(h)) { flush(); stop = true; return }
+        }
+      }
       // section headings
       if (/^(MAGYAR(NYELVŰ|NYELVŰ)|MAGYARNYELVŰ|MAGYAR\s?NYELVŰ)K?.*(KÖNYV|MŰ|MÜ)/i.test(bare.replace(/\s+/g, '')) && bare === bare.toUpperCase() && bare.length < 60) { flush(); started = true; section = { kind: 'book', lang: 'hu' }; continue }
       if (/^M\s?AGYAR\s+NYELVŰ\s+K\s?Ö\s?N\s?Y\s?V/i.test(bare) && bare.length < 60) { flush(); started = true; section = { kind: 'book', lang: 'hu' }; continue }
@@ -211,7 +224,7 @@ for (const f of FILES) {
       if (/^ZENEMŰVEK/i.test(bare) && bare === bare.toUpperCase() && bare.length < 30) { flush(); section = null; continue }
       if (/^(OLASZ NYELVŰ )?KÖNYVEK$/.test(bare) && section) { flush(); section = { kind: 'book', lang: /OLASZ/.test(bare) ? 'other' : section.lang }; continue }
       if (/HELYREIGAZ[ÍI]T[ÁA]S/i.test(bare.replace(/\s+/g, '')) && bare === bare.toUpperCase() && !/^\d/.test(bare)) { flush(); stop = true; return }
-      if (/^TARTALOM\.?$/.test(bare)) { flush(); stop = true; return }
+      if (/^TARTALOM[.:]?$/.test(bare)) { flush(); stop = true; return }
       if (!section) continue
       // noise: page numbers, roman numerals, single-letter dividers, section sub-heads
       if (/^[\d\-–—\s.]+$/.test(bare) && !/^[—–]/.test(bare)) continue
@@ -224,7 +237,9 @@ for (const f of FILES) {
         flush()
         cur = { text: isDash ? bare.replace(/^[—–■-]+\s*/, '— ') : bare, page: pi + 1 }
       } else if (cur) {
-        cur.text += ' ' + bare
+        // OCR files only (II/III keys are already in the DB and hash the raw text): rejoin line-end hyphenation
+        if (f.ocr && /[a-záéíóöőúüű]-$/.test(cur.text) && /^[a-záéíóöőúüű]/.test(bare)) cur.text = cur.text.slice(0, -1) + bare
+        else cur.text += ' ' + bare
       }
       // join soft-hyphen breaks
       if (cur && /\u00ad$/.test(cur.text)) cur.text = cur.text.replace(/\u00ad$/, '')

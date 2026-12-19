@@ -79,6 +79,8 @@ const EDITION_LABELS: Record<string, Record<string, string>> = {
     '1953': 'Suppl. III · 1953 (GDR)',
   },
   'hu-1945': {
+    I: 'List I · 1946 (2nd ed.)',
+    IV: 'List IV · 1946',
     II: 'List II · 1945',
     III: 'List III · 1946',
   },

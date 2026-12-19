@@ -8,9 +8,9 @@
  *   npx tsx --env-file=.env.local scripts/import-hungary-mek-register.ts [--date=2026-12-19] --apply
  *
  * Input: data/hu-mek/stage0-<date>.json (scripts/build-hungary-mek-stage0.ts).
- * Scope of this import: Lists II (1945) and III (1946) only. Lists I and IV have letter-spaced
- * OCR text layers and are held until re-OCR'd. Rows flagged ocr_noisy or skip_reason
- * (pamphlets/leaflets) are not imported. Idempotent: upsert on (list_id, source_key).
+ * Scope: Lists I (2nd corrected ed., 1946), II (1945), III (1946), IV (1946). Lists I and IV were
+ * re-OCR'd with tesseract (scripts/ocr-hungary-mek.py) because the MEK text layer is letter-spaced.
+ * Rows flagged ocr_noisy or skip_reason (pamphlets/leaflets) are not imported. Idempotent: upsert on (list_id, source_key).
  * Dry-run runs in BEGIN READ ONLY.
  */
 import { createHash } from 'node:crypto'
@@ -21,20 +21,20 @@ import { slugify } from '../src/lib/imports/slugify'
 
 const DATE = flagValue('date') ?? '2026-12-19'
 const APPLY = isApply()
-const EDITIONS = new Set(['II', 'III'])
+const EDITIONS = new Set(['I', 'II', 'III', 'IV'])
 
 export const HU_LIST = {
   slug: 'hu-1945',
   title:
-    'A fasiszta, szovjetellenes és antidemokratikus sajtótermékek jegyzéke (II. és III. jegyzék, 1945–1946)',
-  title_en: 'List of Fascist, Anti-Soviet and Anti-Democratic Printed Matter (Hungary, Lists II–III, 1945–1946)',
+    'A fasiszta, szovjetellenes és antidemokratikus sajtótermékek jegyzéke (I.–IV. jegyzék, 1945–1946)',
+  title_en: 'List of Fascist, Anti-Soviet and Anti-Democratic Printed Matter (Hungary, Lists I–IV, 1945–1946)',
   issuer: 'Magyar Miniszterelnökség Sajtóosztálya (Press Department of the Hungarian Prime Minister’s Office)',
   country_code: 'HU',
   year_start: 1945,
   year_end: 1946,
   framing: 'denazification',
   source_name:
-    'Hungarian Electronic Library (MEK, OSZK): lists II and III, “A fasiszta, szovjetellenes és antidemokratikus sajtótermékek jegyzéke”',
+    'Hungarian Electronic Library (MEK, OSZK): lists I–IV, “A fasiszta, szovjetellenes és antidemokratikus sajtótermékek jegyzéke”',
   source_url: 'https://www.mek.oszk.hu/16200/16256/',
   licence_note:
     'Official publications of 1945–46; the MEK catalogue records them as “nem jogvédett” (not protected by copyright). Entries link to the page of the scan.',
@@ -42,7 +42,7 @@ export const HU_LIST = {
 
 The target was **Nazi, fascist and arrow-cross literature**: biographies and speeches of fascist politicians, party publications, books praising the German war effort, and antisemitic and racial tracts. It also covered **anti-Soviet** and anti-communist works, and a good deal of ordinary political, legal and economic literature of the Horthy era. Many entries are pamphlets, statutes or commentaries rather than books in the narrow sense, and some are translations of German, Italian or French works.
 
-This is **denazification**, not the kind of censorship most of this site documents, and it is shown separately: these titles are not counted in our banned-books totals. This register currently holds **lists II (1945) and III (1946)**. Lists I and IV are not yet included: their scans carry a letter-spaced OCR text layer that must be re-read first. Leaflets, periodicals' own runs and entries whose scan text is damaged are left out; periodicals are listed but not counted.`,
+This is **denazification**, not the kind of censorship most of this site documents, and it is shown separately: these titles are not counted in our banned-books totals. This register holds **lists I to IV** (list I in its corrected second edition of 1946). Lists I and IV were machine-read (OCR) from the scans because the published text layer is unusable, so individual entries can contain reading errors; every entry links to its page of the scan. Leaflets and entries whose scan text is too damaged to read are left out; periodicals are listed but not counted.`,
 } as const
 
 const fold = (s: string) =>
@@ -87,7 +87,7 @@ async function main() {
   })
   const byKind: Record<string, number> = {}
   for (const r of rows) byKind[`${r.edition}/${r.kind}`] = (byKind[`${r.edition}/${r.kind}`] ?? 0) + 1
-  console.log(`stage rows ${stage.length}, eligible (II+III, clean, no leaflets) ${rows.length}`, byKind)
+  console.log(`stage rows ${stage.length}, eligible (I–IV, clean, no leaflets) ${rows.length}`, byKind)
 
   const pg = newPgClient()
   await pg.connect()
@@ -101,6 +101,11 @@ async function main() {
     console.log('before', before.rows[0])
 
     // info only: exact title-slug overlap with books already in the catalogue (tier a is a separate step)
+    const present = await pg.query<{ n: number }>(
+      `select count(*)::int n from register_entries where list_id = (select id from register_lists where slug = $1) and source_key = any($2::text[])`,
+      [HU_LIST.slug, rows.map((r) => r.source_key)],
+    )
+    console.log(`info: ${present.rows[0].n} of ${rows.length} entries already present (idempotent upsert)`)
     const slugs = [...new Set(rows.filter((r) => r.kind === 'book').map((r) => slugify(r.title)).filter(Boolean))]
     const hit = await pg.query<{ slug: string }>('select slug from books where slug = any($1::text[])', [slugs])
     console.log(`info: ${hit.rowCount} entry title-slugs already exist as books (not linked by this script)`, hit.rows.slice(0, 15).map((r) => r.slug))
