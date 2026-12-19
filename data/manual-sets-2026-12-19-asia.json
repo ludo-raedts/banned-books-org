@@ -1,0 +1,1774 @@
+{
+ "generated": "2026-12-19",
+ "note": "Asia seed (AF, TJ, MM, CN, VN, KH). Source pages fetched via WebFetch (summarising reader); quotes should be spot-verified before apply. pen.org Myanmar page returned 403 and was not used. | verified against raw page text 2026-12-19 (Iran/CHRI read in browser pane)",
+ "rows": [
+  {
+   "key": "af-weber-the-protestant-ethic-and-the-spirit-of-capitalism",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "The Protestant Ethic and the Spirit of Capitalism",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Max Weber"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities restricted 'The Protestant Ethic and the Spirit of Capitalism' to authorised research use only in the October 2024 list of books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "can be consulted, with authorisation, for research purposes only",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. research-only"
+  },
+  {
+   "key": "af-gandhi-the-story-of-my-experiments-with-freedom",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "The Story of My Experiments with Freedom",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mahatma Gandhi"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities restricted 'The Story of My Experiments with Freedom' to authorised research use only in the October 2024 list of books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "can be consulted, with authorisation, for research purposes only",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. research-only"
+  },
+  {
+   "key": "af-kadare-the-twilight-of-the-eastern-gods",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "The Twilight of the Eastern Gods",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ismail Kadare"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities restricted 'The Twilight of the Eastern Gods' to authorised research use only in the October 2024 list of books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "can be consulted, with authorisation, for research purposes only",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. research-only"
+  },
+  {
+   "key": "af-atwan-islamic-state-digital-caliphate",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Islamic State: Digital Caliphate",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdul Bari Atwan"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Islamic State: Digital Caliphate' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is dismissed as “mind-numbing.”",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-rea-an-introduction-to-the-philosophy-of-religion",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "An Introduction to the Philosophy of Religion",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Michael C. Rea"
+    },
+    {
+     "display_name": "Michael J. Murray"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'An Introduction to the Philosophy of Religion' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is seen as going against Islamic principles",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-hobbes-leviathan",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Leviathan",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Thomas Hobbes"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Leviathan' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is considered to be against religion",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-templar-the-rules-of-love",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "moral",
+   "title": "The Rules of Love",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Richard Templar"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Rules of Love' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "contrary to culture",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Page also gives alias Richard Craze."
+  },
+  {
+   "key": "af-teul-the-suicide-shop",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "The Suicide Shop",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jean Teulé"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Suicide Shop' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is included even though it does not deal with religiously or politically motivated suicide bombers",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-ansari-kashf-al-asrar",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Kashf al-Asrar",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Khwaja Abdullah Ansari"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Kashf al-Asrar' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "Some works on Sufism, including ancient and well-known Sufi treatises such as the Kashf al-Asrar",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Page lists among banned Sufism works; verify exact verb."
+  },
+  {
+   "key": "af-poladi-hazaras",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Hazaras",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hassan Poladi"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Hazaras' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is sometimes disqualified under the label of “disputed issues,”",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-kempis-the-imitation-of-christ",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "The Imitation of Christ",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Thomas à Kempis"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Imitation of Christ' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "Several other titles are banned on grounds that they proselytise Christianity.",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-gibran-sand-and-foam",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Sand and Foam",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Khalil Gibran"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Sand and Foam' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "Several other titles are banned on grounds that they proselytise Christianity.",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Page spells author 'Khalil Gibran Khalil'.",
+   "book_id": 8510
+  },
+  {
+   "key": "af-gibran-the-madman-the-forerunner-and-the-wanderer",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "The Madman, the Forerunner and the Wanderer",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Khalil Gibran"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Madman, the Forerunner and the Wanderer' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is also accused of blasphemy for his",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Page says the author is accused of blasphemy over this work; confirm the title itself is on the list."
+  },
+  {
+   "key": "af-augustine-the-city-of-god",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "The City of God",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Saint Augustine"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The City of God' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "such as the 5th century The City of God by Saint Augustine",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-alighieri-the-divine-comedy",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "The Divine Comedy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Dante Alighieri"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Divine Comedy' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "The Divine Comedy",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Listed with Christian-related works; author name per common knowledge of page (14th-c. Dante)."
+  },
+  {
+   "key": "af-smith-book-of-mormon",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Book of Mormon",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Joseph Smith"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Book of Mormon' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "the Book of Mormon by Joseph Smith (1830)",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-beauvoir-le-deuxi-me-sexe-the-second-sex",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Le Deuxième Sexe (The Second Sex)",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Simone de Beauvoir"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Le Deuxième Sexe (The Second Sex)' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "a relatively large number of titles revolve around the condition of women in Afghanistan",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Reason not stated per title."
+  },
+  {
+   "key": "af-rodriguez-kabul-beauty-school",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Kabul Beauty School",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Deborah Rodriguez"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Kabul Beauty School' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "a relatively large number of titles revolve around the condition of women in Afghanistan",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Reason not stated per title."
+  },
+  {
+   "key": "af-hollis-girl-wash-your-face",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Girl, Wash Your Face",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rachel Hollis"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Girl, Wash Your Face' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "a relatively large number of titles revolve around the condition of women in Afghanistan",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Reason not stated per title."
+  },
+  {
+   "key": "af-jaffari-women-s-political-participation",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Women's Political Participation",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Fatima Jaffari"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Women's Political Participation' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "Titles by Afghan or Iranian female authors",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Banned as work by an Afghan female author."
+  },
+  {
+   "key": "af-mohammadzadeh-wives-of-the-prophet-and-women-with-the-prophet",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Wives of the Prophet and Women with the Prophet",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Marzieh Mohammadzadeh"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Wives of the Prophet and Women with the Prophet' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "Titles by Afghan or Iranian female authors",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Banned as work by an Iranian female author."
+  },
+  {
+   "key": "af-yousafzai-i-am-malala",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "I Am Malala",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Malala Yousafzai"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'I Am Malala' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "are also banned, along with I Am Malala by Malala Yousafzai",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry."
+  },
+  {
+   "key": "af-b-ll-the-clown",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "The Clown",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Heinrich Böll"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Clown' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "The inclusion of Heinrich Boll’s The Clown (1963)",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Listed among Western fiction."
+  },
+  {
+   "key": "af-carlino-swear-on-this-life",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Swear on this Life",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Renee Carlino"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Swear on this Life' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "the appearance on the list of Renee Carlino’s novel, Swear on this Life (2016)",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Listed among Western fiction."
+  },
+  {
+   "key": "af-loon-the-story-of-mankind",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Story of Mankind",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hendrik Willem van Loon"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'The Story of Mankind' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "such as Hendrik Willem van Loon’s The Story of Mankind",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Falls under 'against national interests' per page."
+  },
+  {
+   "key": "af-adamec-history-of-afghanistan-s-political-relations",
+   "country_code": "AF",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "school",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "History of Afghanistan's Political Relations",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ludwig Adamec"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities listed 'History of Afghanistan's Political Relations' among Western-authored works excluded in the September 2025 university textbook review (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "One such example is History of Afghanistan’s Political Relations",
+     "supports": "Example of a banned translated Western work in the Sept 2025 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Page does not clearly give the exact list; verify before applying."
+  },
+  {
+   "key": "tj-ash-sheikh-sharhu-fazli-l-islam-li-shaikhi-l-islam-mohammad-bin-abdulva",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Sharhu Fazli-l-Islam li Shaikhi-l-Islam Mohammad bin Abdulvahhab at-Tamin",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Saleh bin Abdul-Aziz bin Mohammad Al ash-Sheikh"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Sharhu Fazli-l-Islam li Shaikhi-l-Islam Mohammad bin Abdulvahhab at-Tamin' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-utsaimin-sharhu-lam-atu-l-etiqadal-hadi-ila-sabili-r-rashad-li-l-imam",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Sharhu Lam'atu-l-Etiqadal-Hadi ila Sabili-r-Rashad li-l-Imam Muvaffaqaddin ibn Qaddoma al-Maqdisi",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Muhammad bin Shalih bin Muhammad bin Utsaimin"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Sharhu Lam'atu-l-Etiqadal-Hadi ila Sabili-r-Rashad li-l-Imam Muvaffaqaddin ibn Qaddoma al-Maqdisi' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-mu-mir-favaqiru-l-izab-fi-mu-taqad-ash-sheikh-muhammad-bin-abdulvah",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Favaqiru-l-Izab fi Mu'taqad ash-Sheikh Muhammad bin Abdulvahhab",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mohammad bin Nasir bin Osman Mu'mir"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Favaqiru-l-Izab fi Mu'taqad ash-Sheikh Muhammad bin Abdulvahhab' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-baz-al-juhudu-l-hadisiya",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Al Juhudu-l-Hadisiya",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdul-Aziz ibn Baz"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Al Juhudu-l-Hadisiya' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-mandakar-al-ilokatu-baina-t-tashayu-u-va-tasavvuf",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Al-Ilokatu Baina-t-Tashayu'u va Tasavvuf",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Falah ibn Ismail al Mandakar"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Al-Ilokatu Baina-t-Tashayu'u va Tasavvuf' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-at-tayar-sharhu-muqaddima-fi-usuli-t-tafsir-li-ibn-taymiya",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Sharhu Muqaddima fi Usuli-t-Tafsir li Ibn Taymiya",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Musaid bin Sulayman ibn Nasir at-Tayar"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Sharhu Muqaddima fi Usuli-t-Tafsir li Ibn Taymiya' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-ash-sheikh-al-aliu-l-bahiyati-fi-sharhi-l-aqidati-l-vasitaya-li-ibn-tay",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Al Aliu-l-Bahiyati fi Sharhi-l-Aqidati-l-Vasitaya li Ibn Taymiya",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Saleh bin Abdul-Azizi bin Mohammad bin Ibrahim Al ash-Sheikh"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Al Aliu-l-Bahiyati fi Sharhi-l-Aqidati-l-Vasitaya li Ibn Taymiya' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-taymiya-al-majmuatu-l-oliya",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Al-Majmuatu-l-Oliya",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ibn Taymiya"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Al-Majmuatu-l-Oliya' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-salam-kitabu-l-iman",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Kitabu-l-Iman",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abu Ubaid al-Qasim ibn Salam"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Kitabu-l-Iman' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-azim-fazlu-ilmi-s-salaf-ala-ilmi-khalaf",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Fazlu Ilmi-s-Salaf ala Ilmi-Khalaf",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdul Qasim Abdul Azim"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Fazlu Ilmi-s-Salaf ala Ilmi-Khalaf' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-baz-favaidu-mina-t-tafsir",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Favaidu mina-t-Tafsir",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdul Aziz bin Abdullah bin Baz"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Favaidu mina-t-Tafsir' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-al-jabiri-taysiru-l-ilah",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Taysiru-l-Ilah",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ubaid bin Abdullah bin Suleyman al-Jabiri"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Taysiru-l-Ilah' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "tj-utsaimin-al-usulu-min-ilmi-l-usul-risala-mukhtasara-fi-usuli-lfiqh",
+   "country_code": "TJ",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Al-Usulu min Ilmi-l-Usul Risala Mukhtasara fi Usuli-lFiqh",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Muhammad bin Shalih bin Muhammad bin Utsaimin"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Tajikistan's Interior Ministry published 'Al-Usulu min Ilmi-l-Usul Risala Mukhtasara fi Usuli-lFiqh' in its July 2015 list of Salafi literature banned in the country (Asia-Plus).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://asiaplus.news/en/2015/07/01/the-list-of-salafi-literature-banned-in-tajikistan/",
+     "name": "Asia-Plus, The list of Salafi literature banned in Tajikistan, 1 Jul 2015",
+     "type": "press",
+     "quote": "the list of literature propagating ideas of the outlawed Salafi group",
+     "supports": "Title is on the Interior Ministry's banned list"
+    }
+   ],
+   "review_notes": "Page lists 13 entries; transliterations as given. Surname key = first-name token fallback. Quote via page-reader; verify. Original language likely Arabic (not stated)."
+  },
+  {
+   "key": "mm-khant-a-butterfly-rests-on-my-heart",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "A Butterfly Rests on My Heart",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Aung Khant"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned 'A Butterfly Rests on My Heart' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    },
+    {
+     "url": "https://penperth.com/2026/05/13/banned-books-myanmar/",
+     "name": "PEN Perth, Banned books: Myanmar, 13 May 2026",
+     "type": "ngo",
+     "quote": "LGBTQIA+ themes, the Rohingya massacre, and any book deemed harmful to the Junta’s ideology",
+     "supports": "General censorship motives; title named as banned in 2025"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-mahura-1500-miles-to-you",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "1500 Miles to You",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mahura"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned '1500 Miles to You' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    },
+    {
+     "url": "https://penperth.com/2026/05/13/banned-books-myanmar/",
+     "name": "PEN Perth, Banned books: Myanmar, 13 May 2026",
+     "type": "ngo",
+     "quote": "LGBTQIA+ themes, the Rohingya massacre, and any book deemed harmful to the Junta’s ideology",
+     "supports": "General censorship motives; title named as banned in 2025"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-mahura-love-planted-by-hate",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "Love Planted by Hate",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mahura"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned 'Love Planted by Hate' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    },
+    {
+     "url": "https://penperth.com/2026/05/13/banned-books-myanmar/",
+     "name": "PEN Perth, Banned books: Myanmar, 13 May 2026",
+     "type": "ngo",
+     "quote": "LGBTQIA+ themes, the Rohingya massacre, and any book deemed harmful to the Junta’s ideology",
+     "supports": "General censorship motives; title named as banned in 2025"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-mo-tie-the-knot-of-love",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "Tie the Knot of Love",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Myint Mo"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned 'Tie the Knot of Love' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-zaw-match-made-in-clouds",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "Match Made in Clouds",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "DiDi Zaw"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned 'Match Made in Clouds' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-peace-diso-extra",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "DISO+Extra",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Red in Peace"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned 'DISO+Extra' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-vivian-concerned-person-u-wai",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "Concerned Person U Wai",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vivian"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's military government, through the Ministry of Information, banned 'Concerned Person U Wai' in January 2025 as an LGBTQ+-themed book (Radio Free Asia).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/myanmar/2025/01/10/lgbt-books-banned",
+     "name": "Radio Free Asia, Myanmar junta bans 7 books with LGBTQ+ themes, 10 Jan 2025",
+     "type": "press",
+     "quote": "These books are not accepted by Myanmar society",
+     "supports": "Ministry statement on the seven banned LGBTQ+ books"
+    },
+    {
+     "url": "https://penperth.com/2026/05/13/banned-books-myanmar/",
+     "name": "PEN Perth, Banned books: Myanmar, 13 May 2026",
+     "type": "ngo",
+     "quote": "LGBTQIA+ themes, the Rohingya massacre, and any book deemed harmful to the Junta’s ideology",
+     "supports": "General censorship motives; title named as banned in 2025"
+    }
+   ],
+   "review_notes": "Author names are pen names as given. Ministry of Information per fetch of RFA; quote via page-reader."
+  },
+  {
+   "key": "mm-hnaung-personal-stylist",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "Personal Stylist",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hnaung"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's Ministry of Information banned 'Personal Stylist' on 11 February 2025 as an LGBTQ+-themed book (DVB).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://english.dvb.no/another-four-lgbtq-themed-books-banned-by-regime/",
+     "name": "DVB, Another four LGBTQ+ themed books banned by regime, 12 Feb 2025",
+     "type": "press",
+     "quote": "The authors are accused of misleading Myanmar’s youth",
+     "supports": "Authors accused over banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Title capitalisation normalised from page ('Personal stylist', 'I am your baby's father'). Quote via page-reader; verify. Reason 'lgbtq' from headline."
+  },
+  {
+   "key": "mm-hnaung-i-am-your-baby-s-father",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "I Am Your Baby's Father",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hnaung"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's Ministry of Information banned 'I Am Your Baby's Father' on 11 February 2025 as an LGBTQ+-themed book (DVB).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://english.dvb.no/another-four-lgbtq-themed-books-banned-by-regime/",
+     "name": "DVB, Another four LGBTQ+ themed books banned by regime, 12 Feb 2025",
+     "type": "press",
+     "quote": "The authors are accused of misleading Myanmar’s youth",
+     "supports": "Authors accused over banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Title capitalisation normalised from page ('Personal stylist', 'I am your baby's father'). Quote via page-reader; verify. Reason 'lgbtq' from headline."
+  },
+  {
+   "key": "mm-hann-nyo",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "Nyo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "hAnn"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's Ministry of Information banned 'Nyo' on 11 February 2025 as an LGBTQ+-themed book (DVB).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://english.dvb.no/another-four-lgbtq-themed-books-banned-by-regime/",
+     "name": "DVB, Another four LGBTQ+ themed books banned by regime, 12 Feb 2025",
+     "type": "press",
+     "quote": "The authors are accused of misleading Myanmar’s youth",
+     "supports": "Authors accused over banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Title capitalisation normalised from page ('Personal stylist', 'I am your baby's father'). Quote via page-reader; verify. Reason 'lgbtq' from headline."
+  },
+  {
+   "key": "mm-north-star-ahmoon",
+   "country_code": "MM",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "lgbtq",
+   "title": "AhMoon",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "North Star"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Myanmar's Ministry of Information banned 'AhMoon' on 11 February 2025 as an LGBTQ+-themed book (DVB).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://english.dvb.no/another-four-lgbtq-themed-books-banned-by-regime/",
+     "name": "DVB, Another four LGBTQ+ themed books banned by regime, 12 Feb 2025",
+     "type": "press",
+     "quote": "The authors are accused of misleading Myanmar’s youth",
+     "supports": "Authors accused over banned LGBTQ+ books"
+    }
+   ],
+   "review_notes": "Title capitalisation normalised from page ('Personal stylist', 'I am your baby's father'). Quote via page-reader; verify. Reason 'lgbtq' from headline."
+  },
+  {
+   "key": "cn-azizi-a-collection-of-poetry",
+   "country_code": "CN",
+   "year": 2016,
+   "year_ended": null,
+   "scope_slug": "retail",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "A Collection of Poetry",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Seypidin Azizi"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Xinjiang authorities in Urumqi removed 'A Collection of Poetry' by Seypidin Azizi from sale following a Communist Party order of April 2016 (Radio Free Asia).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/news/uyghur/ban-08142017153148.html",
+     "name": "Radio Free Asia, Xinjiang Authorities Ban Books by Uyghur Former Chairman of Region, 14 Aug 2017",
+     "type": "press",
+     "quote": "All the books by Seypidin Azizi have been removed from the shelves and dealt with",
+     "supports": "All of Azizi's books removed from Urumqi shelves"
+    }
+   ],
+   "review_notes": "Year 2016 inferred from 'in April last year'. Quote is from a bookstore staffer, covers all his books. Reason 'political' is my inference (former regional chairman). Verify."
+  },
+  {
+   "key": "cn-azizi-the-epics-of-life",
+   "country_code": "CN",
+   "year": 2016,
+   "year_ended": null,
+   "scope_slug": "retail",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Epics of Life",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Seypidin Azizi"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Xinjiang authorities in Urumqi removed 'The Epics of Life' by Seypidin Azizi from sale following a Communist Party order of April 2016 (Radio Free Asia).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://rfa.org/english/news/uyghur/ban-08142017153148.html",
+     "name": "Radio Free Asia, Xinjiang Authorities Ban Books by Uyghur Former Chairman of Region, 14 Aug 2017",
+     "type": "press",
+     "quote": "All the books by Seypidin Azizi have been removed from the shelves and dealt with",
+     "supports": "All of Azizi's books removed from Urumqi shelves"
+    }
+   ],
+   "review_notes": "Year 2016 inferred from 'in April last year'. Quote is from a bookstore staffer, covers all his books. Reason 'political' is my inference (former regional chairman). Verify."
+  },
+  {
+   "key": "vn-u-petrus-k-n-i-oan-th-k",
+   "country_code": "VN",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Petrus Ký nỗi oan thế kỷ",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nguyễn Đình Đầu"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Vietnamese authorities halted or recalled 'Petrus Ký nỗi oan thế kỷ' in 2017 (RFA Vietnamese).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.rfa.org/vietnamese/in_depth/sensible-books-vietnam-10302018113515.html",
+     "name": "RFA Vietnamese, In những quyển sách 'nhạy cảm' tại Việt Nam như thế nào?, 30 Oct 2018",
+     "type": "press",
+     "quote": "đã được in nhưng bị đình lại",
+     "supports": "Book stopped/recalled by authorities"
+    }
+   ],
+   "review_notes": "printed but halted (Jan 2017); body not named. Reason 'political' is a default; page frames these as 'sensitive'. Quote via page-reader; verify Vietnamese wording. Original language vi (Animal Farm is a translation)."
+  },
+  {
+   "key": "vn-kim-d-c-ng-gi-b-i",
+   "country_code": "VN",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Dọc đường gió bụi",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Trần Trọng Kim"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Vietnamese authorities halted or recalled 'Dọc đường gió bụi' in 2017 (RFA Vietnamese).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.rfa.org/vietnamese/in_depth/sensible-books-vietnam-10302018113515.html",
+     "name": "RFA Vietnamese, In những quyển sách 'nhạy cảm' tại Việt Nam như thế nào?, 30 Oct 2018",
+     "type": "press",
+     "quote": "được xuất bản rồi bị ngừng lại",
+     "supports": "Book stopped/recalled by authorities"
+    }
+   ],
+   "review_notes": "published then stopped (Jun 2017); body not named. Reason 'political' is a default; page frames these as 'sensitive'. Quote via page-reader; verify Vietnamese wording. Original language vi (Animal Farm is a translation)."
+  },
+  {
+   "key": "vn-anh-m-i-ch-a",
+   "country_code": "VN",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Mối chúa",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Tạ Duy Anh"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Vietnamese authorities halted or recalled 'Mối chúa' in 2017 (RFA Vietnamese).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.rfa.org/vietnamese/in_depth/sensible-books-vietnam-10302018113515.html",
+     "name": "RFA Vietnamese, In những quyển sách 'nhạy cảm' tại Việt Nam như thế nào?, 30 Oct 2018",
+     "type": "press",
+     "quote": "được in ra rồi bị thu hồi",
+     "supports": "Book stopped/recalled by authorities"
+    }
+   ],
+   "review_notes": "printed then recalled by censorship officials (Sep 2017). Reason 'political' is a default; page frames these as 'sensitive'. Quote via page-reader; verify Vietnamese wording. Original language vi (Animal Farm is a translation)."
+  },
+  {
+   "key": "kh-uoy-who-is-angkar",
+   "country_code": "KH",
+   "year": 2004,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Who Is Angkar?",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Kim Thy Uoy"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Cambodia's Ministry of Information banned the three-volume 'Who Is Angkar?' in December 2004 and had copies confiscated from Phnom Penh bookshops and libraries (The Cambodia Daily).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://english.cambodiadaily.com/?p=44723",
+     "name": "The Cambodia Daily, Gov't Bans Book Criticizing Current Leaders, 17 Dec 2004",
+     "type": "press",
+     "quote": "Why would we sell these? They have all already been collected.",
+     "supports": "Bookseller quote on confiscation after the ban"
+    }
+   ],
+   "review_notes": "Page attributes to Kim Thy Uoy and a 1993 French original. Quote via page-reader; headline supports political reason. Verify."
+  }
+ ]
+}

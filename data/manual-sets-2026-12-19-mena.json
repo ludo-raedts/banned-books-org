@@ -1,0 +1,850 @@
+{
+ "generated": "2026-12-19",
+ "note": "MENA seed: EG (AFTE 2023 report), KW (ArabLit), IR (CHRI 2019), DZ (AFP/Al-Monitor). Only titles named as banned by the fetched pages. | verified against raw page text 2026-12-19 (Iran/CHRI read in browser pane)",
+ "rows": [
+  {
+   "key": "eg-adlan-homethology",
+   "country_code": "EG",
+   "year": 2023,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Homethology: Controversy of Identity and Myth",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ehab Adlan"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Copies of the book were confiscated at the 54th Cairo International Book Fair on its second day, reportedly by security personnel; the author blamed Egyptian intelligence (AFTE, 2023).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "his book “Homethology: Controversy of Identity and Myth” was confiscated from the 54th Cairo International Book Fair on its second day",
+     "supports": "confiscation at 2023 fair"
+    }
+   ],
+   "review_notes": "Body per author's claim; page does not name an official body."
+  },
+  {
+   "key": "eg-mustafa-history-zionist-movement",
+   "country_code": "EG",
+   "year": 2023,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The history of the Zionist movement and its organizations",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mohamed Medhat Mustafa"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "At the 54th Cairo International Book Fair the book was removed from its publisher's pavilion after security authorities demanded it, according to the publisher; it was not confiscated and later returned to display (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "the security authorities demanded that the book be removed, without sending an official notification to the house",
+     "supports": "removal at security demand"
+    }
+   ],
+   "review_notes": "Informal removal, book returned to display days later; no official ban. Consider excluding. Arabic original title not given."
+  },
+  {
+   "key": "eg-hawari-taming-of-tyranny",
+   "country_code": "EG",
+   "year": 2023,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Taming of Tyranny",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anwar al-Hawari"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "At the 54th Cairo International Book Fair the book was moved from display shelves back to closed cartons on the order of an unknown body, per the author (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "the two books were removed from the shelves upon an order from an unknown body, and without a legal basis",
+     "supports": "removal from display"
+    }
+   ],
+   "review_notes": "Informal removal; body unknown; book remained available in shops."
+  },
+  {
+   "key": "eg-hawari-the-new-dictatorship",
+   "country_code": "EG",
+   "year": 2023,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The New Dictatorship",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anwar al-Hawari"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "At the 54th Cairo International Book Fair the book was moved from display shelves back to closed cartons on the order of an unknown body, per the author (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "the two books were removed from the shelves upon an order from an unknown body, and without a legal basis",
+     "supports": "removal from display"
+    }
+   ],
+   "review_notes": "Informal removal; body unknown; book remained available in shops."
+  },
+  {
+   "key": "eg-abdelrahman-42-al-qasr-al-ainy-street",
+   "country_code": "EG",
+   "year": 2023,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "42 Al-Qasr Al-Ainy Street",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Khaled Abdel Rahman"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was refused a registration number by the censorship bodies, per the author, preventing printing and display at the 54th Cairo International Book Fair (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "the book was prevented from obtaining a registration number, without giving reasons from the censorship bodies",
+     "supports": "registration refused"
+    }
+   ],
+   "review_notes": "Author-reported; the page names Khaled Abdel Rahman as the author of the book being discussed."
+  },
+  {
+   "key": "eg-al-mihi-horgard",
+   "country_code": "EG",
+   "year": 2011,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Horgard",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Raafat al-Mihi"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Publications Censorship Agency banned the novel in 2011 (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "its decision to ban Raafat al-Mihi’s novel “Horgard”",
+     "supports": "historical confiscation/ban cited by AFTE"
+    }
+   ],
+   "review_notes": "Cited in passing in AFTE's 2023 report; no status detail beyond the quote."
+  },
+  {
+   "key": "eg-saber-where-is-god",
+   "country_code": "EG",
+   "year": 2013,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Where is God",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karam Saber"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Security forces confiscated all copies in 2013 before a verdict was issued (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "security forces confiscated all copies of the book before a verdict was issued in the case",
+     "supports": "historical confiscation/ban cited by AFTE"
+    }
+   ],
+   "review_notes": "Cited in passing in AFTE's 2023 report; no status detail beyond the quote."
+  },
+  {
+   "key": "eg-mohamed-judges-memoirs",
+   "country_code": "EG",
+   "year": 2007,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Judge's memoirs",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdel Ghaffar Mohamed"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Confiscated in 2007 (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "Many other books and novels were confiscated over the years, such as Abdel Ghaffar Mohamed’s “Judge’s memoirs” in 2007",
+     "supports": "historical confiscation/ban cited by AFTE"
+    }
+   ],
+   "review_notes": "Cited in passing in AFTE's 2023 report; no status detail beyond the quote."
+  },
+  {
+   "key": "eg-gabriel-elbaradei-green-revolution",
+   "country_code": "EG",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "ElBaradei and the dream of the green revolution",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Kamal Gabriel"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Confiscated in 2009 (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "Kamal Gabriel’s “ElBaradei and the dream of the green revolution” in 2009",
+     "supports": "historical confiscation/ban cited by AFTE"
+    }
+   ],
+   "review_notes": "Cited in passing in AFTE's 2023 report; no status detail beyond the quote."
+  },
+  {
+   "key": "eg-idris-leader-cuts-his-hair",
+   "country_code": "EG",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "The leader cuts his hair",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ali Idris"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Confiscated in 2010 (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "Ali Idris’s “The leader cuts his hair” in 2010",
+     "supports": "historical confiscation/ban cited by AFTE"
+    }
+   ],
+   "review_notes": "Cited in passing in AFTE's 2023 report; no status detail beyond the quote."
+  },
+  {
+   "key": "eg-kassem-introduction-to-semiotics",
+   "country_code": "EG",
+   "year": 2014,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Introduction to semiotics",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Siza Kassem"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Confiscated in 2014 (AFTE, 2023).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://afteegypt.org/en?p=33849",
+     "name": "AFTE, Banned from the Cairo International Book Fair: A report on the activities of the 54th Cairo International Book Fair, 19 March 2023",
+     "type": "ngo",
+     "quote": "Siza Kassem’s “Introduction to semiotics” in 2014",
+     "supports": "historical confiscation/ban cited by AFTE"
+    }
+   ],
+   "review_notes": "Cited in passing in AFTE's 2023 report; no status detail beyond the quote."
+  },
+  {
+   "key": "kw-alsanousi-mama-hessas-mice",
+   "country_code": "KW",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Mama Hessa’s Mice",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Saud Alsanousi"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Kuwait's Ministry of Information banned the novel in 2015 on grounds of promoting sectarianism; the author appealed and a court nullified the ban (ArabLit, 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://arablit.org/2018/09/13/book-banning-in-kuwait-how-why-what-comes-next/",
+     "name": "ArabLit, Book Banning in Kuwait: How, Why, & What Comes Next, Layla AlAmmar, 13 Sept 2018",
+     "type": "press",
+     "quote": "Saud Alsanousi’s novel Mama Hessa’s Mice was banned on the grounds that it advocated sectarianism and fanaticism. The writer appealed the decision and won.",
+     "supports": "ban in 2015, later nullified by court"
+    },
+    {
+     "url": "https://arablit.org/2018/09/10/literary-massacre-in-kuwait-the-state-of-book-banning",
+     "name": "ArabLit, 'Literary Massacre in Kuwait': The State of Book Banning, Abrar Alshammari, 10 Sept 2018",
+     "type": "press",
+     "quote": "The aforementioned works were banned between 2015 and 2016.",
+     "supports": "Ministry of Information ban dates"
+    }
+   ],
+   "review_notes": "Ban body per ArabLit piece 1 (Ministry of Information); piece 1 says banned 2015-2016. Court nullified."
+  },
+  {
+   "key": "kw-al-essa-maps-of-wandering",
+   "country_code": "KW",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "sexual",
+   "title": "Maps of Wandering",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bothayna Al-Essa"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Kuwait's Ministry of Information banned the novel between 2015 and 2016 for sexually provocative passages and for being seen as offensive to Saudi Arabia (ArabLit, 2018).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2018/09/10/literary-massacre-in-kuwait-the-state-of-book-banning",
+     "name": "ArabLit, 'Literary Massacre in Kuwait': The State of Book Banning, Abrar Alshammari, 10 Sept 2018",
+     "type": "press",
+     "quote": "the sections in which she describes the rape scene were deemed to be sexually provocative",
+     "supports": "ban reasons"
+    }
+   ],
+   "review_notes": "Page says banned 'between 2015 and 2016'; 2015 used as start year. Banner as Ministry of Information per page's framing."
+  },
+  {
+   "key": "kw-heikal-political-talk",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Political Talk",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mohammad Hassanin Heikal"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Mohammad Hassanin Heikal, Political Talk",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "kw-aslan-two-rooms-and-a-hall",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Two Rooms and a Hall",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ibrahim Aslan"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Ibrahim Aslan’s Two Rooms and a Hall",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "kw-amin-characters-i-knew",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Characters I Knew",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hussein Ahmad Amin"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Hussein Ahmad Amin’s Characters I Knew",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "kw-bourqaya-pure-eternity",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Pure Eternity",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Allal Bourqaya"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Allal Bourqaya’s Pure Eternity",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "kw-farghali-sons-of-gabalawi",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Sons of Gabalawi",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ibrahim Farghali"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Ibrahim Farghali’s Sons of Gabalawi",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "kw-qanhawi-city-of-pleasure",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "City of Pleasure",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ezzat El-Qanhawi"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Ezzat El-Qanhawi’s City of Pleasure",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "kw-alaaeddin-the-foot",
+   "country_code": "KW",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "The Foot",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mohammad Alaaeddin"
+    }
+   ],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The book was among titles banned from the 2010 Kuwait International Book Fair; ArabLit says bans are decided by a committee including members of the Ministries of Endowments and Information (ArabLit, 2012).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://arablit.org/2012/05/18/the-not-so-secret-life-of-a-kuwaiti-censor/",
+     "name": "ArabLit, The Not-So-Secret Life of a Kuwaiti Censor, 18 May 2012",
+     "type": "press",
+     "quote": "Mohammad Alaaeddin’s The Foot",
+     "supports": "title on partial list of books banned from the 2010 Kuwait book fair"
+    }
+   ],
+   "review_notes": "Page lists title under 'A partial list of books banned from the 2010 Kuwait International Book Fair'; reason not stated (reason_slug other); body is a committee, not a single named ministry."
+  },
+  {
+   "key": "ir-asadi-alley-of-lost-clouds",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Kucheye Abrhaye Gom Shodeh",
+   "title_english_meaningful": "The Alley of Lost Clouds",
+   "authors": [
+    {
+     "display_name": "Kourosh Asadi"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Iran's Ministry of Culture and Islamic Guidance banned the book from the 32nd Tehran International Book Fair (April–May 2019), although it had previously been published with ministry permission (CHRI, 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/04/banned-works-at-tehran-book-fair-highlight-irans-corrosive-censorship-policies/",
+     "name": "Center for Human Rights in Iran, Banned Works at Tehran Book Fair Highlight Iran’s Corrosive Censorship Policies, 30 Apr 2019",
+     "type": "ngo",
+     "quote": "the late Kourosh Asadi’s novel, Kucheye Abrhaye Gom Shodeh (The Alley of Lost Clouds)",
+     "supports": "book among those banned from 2019 Tehran fair"
+    }
+   ],
+   "review_notes": "Page says banned from the fair; not necessarily a general ban. Ministry attribution from same sentence. Original language Persian presumed, not stated."
+  },
+  {
+   "key": "ir-khanjani-condemned-ward",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Bande Mahkoumin",
+   "title_english_meaningful": "The Condemned Ward",
+   "authors": [
+    {
+     "display_name": "Kayhan Khanjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Iran's Ministry of Culture and Islamic Guidance banned the book from the 32nd Tehran International Book Fair (April–May 2019), although it had previously been published with ministry permission (CHRI, 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/04/banned-works-at-tehran-book-fair-highlight-irans-corrosive-censorship-policies/",
+     "name": "Center for Human Rights in Iran, Banned Works at Tehran Book Fair Highlight Iran’s Corrosive Censorship Policies, 30 Apr 2019",
+     "type": "ngo",
+     "quote": "Kayhan Khanjani’s novel, Bande Mahkoumin (The Condemned Ward)",
+     "supports": "book among those banned from 2019 Tehran fair"
+    }
+   ],
+   "review_notes": "Page says banned from the fair; not necessarily a general ban. Ministry attribution from same sentence. Original language Persian presumed, not stated."
+  },
+  {
+   "key": "ir-baghi-execution-and-retribution",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "E’dam va Qesas",
+   "title_english_meaningful": "Execution and Retribution",
+   "authors": [
+    {
+     "display_name": "Emad Baghi"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Iran's Ministry of Culture and Islamic Guidance banned the book from the 32nd Tehran International Book Fair (April–May 2019), although it had previously been published with ministry permission (CHRI, 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/04/banned-works-at-tehran-book-fair-highlight-irans-corrosive-censorship-policies/",
+     "name": "Center for Human Rights in Iran, Banned Works at Tehran Book Fair Highlight Iran’s Corrosive Censorship Policies, 30 Apr 2019",
+     "type": "ngo",
+     "quote": "E’dam va Qesas (Execution and Retribution) by civil rights columnist Emad Baghi",
+     "supports": "book among those banned from 2019 Tehran fair"
+    }
+   ],
+   "review_notes": "Page says banned from the fair only."
+  },
+  {
+   "key": "ir-ghouchani-state-religion-religious-state",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Dine Dowlati va Dowlate Dini",
+   "title_english_meaningful": "State Religion and Religious State",
+   "authors": [
+    {
+     "display_name": "Mohammad Ghouchani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Iran's Ministry of Culture and Islamic Guidance banned the book from the 32nd Tehran International Book Fair (April–May 2019), although it had previously been published with ministry permission (CHRI, 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/04/banned-works-at-tehran-book-fair-highlight-irans-corrosive-censorship-policies/",
+     "name": "Center for Human Rights in Iran, Banned Works at Tehran Book Fair Highlight Iran’s Corrosive Censorship Policies, 30 Apr 2019",
+     "type": "ngo",
+     "quote": "Dine Dowlati va Dowlate Dini (State Religion and Religious State) by Mohammad Ghouchani",
+     "supports": "book among those banned from 2019 Tehran fair"
+    }
+   ],
+   "review_notes": "Page says banned from the fair; not necessarily a general ban. Ministry attribution from same sentence. Original language Persian presumed, not stated."
+  },
+  {
+   "key": "ir-yazdi-religious-intellectualism",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Roshanfekri Dini va Chaleshhaye Jadid",
+   "title_english_meaningful": "Religious Intellectualism and New Challenges",
+   "authors": [
+    {
+     "display_name": "Mohammad Yazdi"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Iran's Ministry of Culture and Islamic Guidance banned the book from the 32nd Tehran International Book Fair (April–May 2019), although it had previously been published with ministry permission (CHRI, 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/04/banned-works-at-tehran-book-fair-highlight-irans-corrosive-censorship-policies/",
+     "name": "Center for Human Rights in Iran, Banned Works at Tehran Book Fair Highlight Iran’s Corrosive Censorship Policies, 30 Apr 2019",
+     "type": "ngo",
+     "quote": "Roshanfekri Dini va Chaleshhaye Jadid (Religious Intellectualism and New Challenges)",
+     "supports": "book among those banned from 2019 Tehran fair"
+    }
+   ],
+   "review_notes": "Page says banned from the fair; not necessarily a general ban. Ministry attribution from same sentence. Original language Persian presumed, not stated."
+  },
+  {
+   "key": "ir-tabatabaie-theologians-revolution",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Faqihan va Enghelabe Iran",
+   "title_english_meaningful": "Theologians and the Iranian Revolution",
+   "authors": [
+    {
+     "display_name": "Hadi Tabatabaie"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Iran's Ministry of Culture and Islamic Guidance banned the book from the 32nd Tehran International Book Fair (April–May 2019), although it had previously been published with ministry permission (CHRI, 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/04/banned-works-at-tehran-book-fair-highlight-irans-corrosive-censorship-policies/",
+     "name": "Center for Human Rights in Iran, Banned Works at Tehran Book Fair Highlight Iran’s Corrosive Censorship Policies, 30 Apr 2019",
+     "type": "ngo",
+     "quote": "Faqihan va Enghelabe Iran (Theologians and the Iranian Revolution) by Hadi Tabatabaie",
+     "supports": "book among those banned from 2019 Tehran fair"
+    }
+   ],
+   "review_notes": "Page says banned from the fair; not necessarily a general ban. Ministry attribution from same sentence. Original language Persian presumed, not stated."
+  },
+  {
+   "key": "dz-daoud-houris",
+   "country_code": "DZ",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Houris",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Kamel Daoud"
+    }
+   ],
+   "original_language": "fr",
+   "first_published_year": null,
+   "description_ban": "Algeria banned the novel, and publisher Gallimard was not allowed to display Daoud's works at the Algiers international book fair in November 2024 (AFP via Al-Monitor).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.al-monitor.com/originals/2024/11/award-winning-writer-absent-major-algerian-book-fair",
+     "name": "Al-Monitor (AFP), Award-winning writer absent from major Algerian book fair, 9 Nov 2024",
+     "type": "press",
+     "quote": "The book, written in French, is banned in Algeria, and Daoud's publisher Gallimard was not allowed to display his works at the fair.",
+     "supports": "ban in Algeria"
+    }
+   ],
+   "review_notes": "Issuing body not named on page; year from article date (Gallimard notified 'last month')."
+  }
+ ]
+}

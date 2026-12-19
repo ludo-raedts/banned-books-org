@@ -1,0 +1,302 @@
+{
+ "note": "held: no author named by the source; commit-lib requires an author. Revisit with a second source.",
+ "rows": [
+  {
+   "key": "af-unknown-nawruz-a-celebration-of-transformation-and-insight",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "moral",
+   "title": "Nawruz, a Celebration of Transformation and Insight",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'Nawruz, a Celebration of Transformation and Insight' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "denounced as “contrary to culture,”",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Author is an Afghan youth cultural association (not a person)."
+  },
+  {
+   "key": "af-unknown-a-profile-of-the-ashura-incident",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "A Profile of the Ashura Incident",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities included 'A Profile of the Ashura Incident' on the October 2024 list of banned books for libraries and bookshops (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "is sometimes disqualified under the label of “disputed issues,”",
+     "supports": "Title on the Taliban October 2024 list"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Author is a research centre."
+  },
+  {
+   "key": "af-unknown-techniques-of-gilding",
+   "country_code": "AF",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "school",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Techniques of Gilding",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Taliban authorities rejected 'Techniques of Gilding', an Iranian-authored book, in the September 2025 review of university textbooks (Afghanistan Analysts Network, Dec 2025).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.afghanistan-analysts.org/en/reports/rights-freedom/what-afghans-may-read-banned-books-under-the-islamic-emirate/",
+     "name": "Afghanistan Analysts Network, What Afghans May Read: Banned Books under the Islamic Emirate, Dec 2025",
+     "type": "ngo",
+     "quote": "even when the subject is relatively innocuous, such as Techniques of Gilding",
+     "supports": "Rejected as Iranian-authored in Sept 2025 textbook review"
+    }
+   ],
+   "review_notes": "Quotes extracted via page-reader tool, not hand-copied; verify wording. Page attributes the October 2024 list to 'Emirate officials' without naming a ministry. Committee of four ministries per page; exact action (banned vs removed) to verify."
+  },
+  {
+   "key": "af-unknown-quran-kalashnikov-and-laptop-for-breeding-new-taliban",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Quran, Kalashnikov and Laptop for Breeding New Taliban",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Taliban banned 'Quran, Kalashnikov and Laptop for Breeding New Taliban' and confiscated books in Kabul in January 2024 (Amu TV).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://amu.tv/?p=80133",
+     "name": "Amu TV, Taliban confiscates books in Kabul, targeting religious and political works, 18 Jan 2024",
+     "type": "press",
+     "quote": "The list includes seven religious books now banned by the Taliban, such as",
+     "supports": "Title named as banned by the Taliban"
+    }
+   ],
+   "review_notes": "Page gives no author or ministry; authors left empty though the books have authors. Quotes via page-reader; verify."
+  },
+  {
+   "key": "af-unknown-his-jihad-is-the-caliphate",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "His Jihad is the Caliphate",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Taliban banned 'His Jihad is the Caliphate' and confiscated books in Kabul in January 2024 (Amu TV).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://amu.tv/?p=80133",
+     "name": "Amu TV, Taliban confiscates books in Kabul, targeting religious and political works, 18 Jan 2024",
+     "type": "press",
+     "quote": "The list includes seven religious books now banned by the Taliban, such as",
+     "supports": "Title named as banned by the Taliban"
+    }
+   ],
+   "review_notes": "Page gives no author or ministry; authors left empty though the books have authors. Quotes via page-reader; verify."
+  },
+  {
+   "key": "af-unknown-the-movement-of-hazaras-and-shiites-in-afghanistan",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "The Movement of Hazaras and Shiites in Afghanistan",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Taliban banned 'The Movement of Hazaras and Shiites in Afghanistan' and confiscated books in Kabul in January 2024 (Amu TV).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://amu.tv/?p=80133",
+     "name": "Amu TV, Taliban confiscates books in Kabul, targeting religious and political works, 18 Jan 2024",
+     "type": "press",
+     "quote": "The list includes seven religious books now banned by the Taliban, such as",
+     "supports": "Title named as banned by the Taliban"
+    }
+   ],
+   "review_notes": "Page gives no author or ministry; authors left empty though the books have authors. Quotes via page-reader; verify."
+  },
+  {
+   "key": "af-unknown-pakistan-s-role-in-the-bloody-tragedy-of-afghanistan",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Pakistan's Role in the Bloody Tragedy of Afghanistan",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Taliban banned 'Pakistan's Role in the Bloody Tragedy of Afghanistan' and confiscated books in Kabul in January 2024 (Amu TV).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://amu.tv/?p=80133",
+     "name": "Amu TV, Taliban confiscates books in Kabul, targeting religious and political works, 18 Jan 2024",
+     "type": "press",
+     "quote": "Notable banned political books include",
+     "supports": "Title named as banned by the Taliban"
+    }
+   ],
+   "review_notes": "Page gives no author or ministry; authors left empty though the books have authors. Quotes via page-reader; verify."
+  },
+  {
+   "key": "af-unknown-the-taliban-project-in-afghanistan",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Taliban Project in Afghanistan",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Taliban banned 'The Taliban Project in Afghanistan' and confiscated books in Kabul in January 2024 (Amu TV).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://amu.tv/?p=80133",
+     "name": "Amu TV, Taliban confiscates books in Kabul, targeting religious and political works, 18 Jan 2024",
+     "type": "press",
+     "quote": "Notable banned political books include",
+     "supports": "Title named as banned by the Taliban"
+    }
+   ],
+   "review_notes": "Page gives no author or ministry; authors left empty though the books have authors. Quotes via page-reader; verify."
+  },
+  {
+   "key": "af-unknown-pashtun-of-arab-origin-from-the-generation-of-shia-imams",
+   "country_code": "AF",
+   "year": 2024,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Pashtun of Arab Origin from the Generation of Shia Imams",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "The Taliban banned 'Pashtun of Arab Origin from the Generation of Shia Imams' and confiscated books in Kabul in January 2024 (Amu TV).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://amu.tv/?p=80133",
+     "name": "Amu TV, Taliban confiscates books in Kabul, targeting religious and political works, 18 Jan 2024",
+     "type": "press",
+     "quote": "Notable banned political books include",
+     "supports": "Title named as banned by the Taliban"
+    }
+   ],
+   "review_notes": "Page gives no author or ministry; authors left empty though the books have authors. Quotes via page-reader; verify."
+  },
+  {
+   "key": "cn-unknown-a-general-history-of-the-mongols",
+   "country_code": "CN",
+   "year": 2023,
+   "year_ended": null,
+   "scope_slug": "retail",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "A General History of the Mongols",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "In August 2023 the Inner Mongolia branch of the Books and Periodicals Distribution Association directed that 'A General History of the Mongols' be removed from shelves, citing 'historical nihilism' (Radio Free Asia).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.rfa.org/english/news/china/mongolian-book-banned-09032023090748.html",
+     "name": "Radio Free Asia, China bans book about the early history of the Mongolian people, 3 Sep 2023",
+     "type": "press",
+     "quote": "historical nihilism",
+     "supports": "Stated ground for the Aug 25 removal directive"
+    }
+   ],
+   "review_notes": "Authors: Mongolian Studies scholars at Inner Mongolia Institute of Education, not individually named. First published 2004 per page. Issuer is a government-backed association; quote is a short phrase."
+  },
+  {
+   "key": "vn-unknown-garma-v-ng-tr-n-b-t-t",
+   "country_code": "VN",
+   "year": 2018,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Garma Vòng tròn bất tử",
+   "title_english_meaningful": null,
+   "authors": [],
+   "original_language": null,
+   "first_published_year": null,
+   "description_ban": "Vietnamese authorities halted or recalled 'Garma Vòng tròn bất tử' in 2018 (RFA Vietnamese).",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.rfa.org/vietnamese/in_depth/sensible-books-vietnam-10302018113515.html",
+     "name": "RFA Vietnamese, In những quyển sách 'nhạy cảm' tại Việt Nam như thế nào?, 30 Oct 2018",
+     "type": "press",
+     "quote": "bị thu hồi",
+     "supports": "Book stopped/recalled by authorities"
+    }
+   ],
+   "review_notes": "recalled citing 'technical reasons' (Jul 2018); author not named on page. Reason 'political' is a default; page frames these as 'sensitive'. Quote via page-reader; verify Vietnamese wording. Original language vi (Animal Farm is a translation)."
+  }
+ ]
+}
