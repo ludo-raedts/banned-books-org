@@ -78,6 +78,10 @@ const EDITION_LABELS: Record<string, Record<string, string>> = {
     '1948': 'Suppl. II · 1948',
     '1953': 'Suppl. III · 1953 (GDR)',
   },
+  'hu-1945': {
+    II: 'List II · 1945',
+    III: 'List III · 1946',
+  },
 }
 export const editionLabel = (listSlug: string, edition: string) =>
   EDITION_LABELS[listSlug]?.[edition] ?? edition

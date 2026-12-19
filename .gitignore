@@ -236,3 +236,4 @@ data/index-1938/
 # Blum 2003 full text (copyrighted book) — local only; builder extracts facts only
 /data/source-research/blum-raw/
 /data/source-research/jacobsen-raw/
+data/source-research/hungary-mek/*.pdf
