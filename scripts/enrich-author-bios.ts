@@ -70,12 +70,6 @@ interface WikiPageResult {
   }
 }
 
-interface WikiFullExtract {
-  query: {
-    pages: Record<string, { extract?: string }>
-  }
-}
-
 // ─── Wikipedia helpers ────────────────────────────────────────────────────────
 
 // Wikimedia throttles per User-Agent (HTTP 429). Treating that as "no page"
@@ -202,17 +196,6 @@ export function subjectNamesAuthor(extractHtml: string, displayName: string, cjk
 const CJK_RE = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/
 export const isCjkAuthor = (a: { original_language: string | null; name_native: string | null }) =>
   ['zh', 'ja', 'ko'].includes(a.original_language ?? '') || CJK_RE.test(a.name_native ?? '')
-
-async function fetchFullExtract(pageId: number): Promise<string | null> {
-  const url = `https://en.wikipedia.org/w/api.php?action=query&pageids=${pageId}&prop=extracts&format=json`
-  try {
-    const res = await wikiFetch(url)
-    if (!res.ok) return null
-    const data = await res.json() as WikiFullExtract
-    const page = Object.values(data?.query?.pages ?? {})[0]
-    return page?.extract ?? null
-  } catch (e) { rethrowThrottle(e); return null }
-}
 
 // ─── Data extraction ──────────────────────────────────────────────────────────
 
@@ -396,12 +379,6 @@ export function hasDisambigCategory(categories: string[]): boolean {
   return categories.some(c => /\bdisambiguation\b/i.test(c))
 }
 
-function hasCensorshipContent(fullText: string): boolean {
-  const lower = fullText.toLowerCase()
-  return ['ban', 'censor', 'suppress', 'prohibit', 'challeng', 'obscen', 'banned', 'forbidden']
-    .some(kw => lower.includes(kw))
-}
-
 // Strip HTML tags, decode entities, and remove bracketed IPA pronunciation
 // — Wikipedia extracts include all three. `cleanWikiExtract` handles the
 // last two; the tag strip stays here because the extract-API HTML is the
@@ -451,40 +428,15 @@ function saveCache(cache: Cache): void {
 
 // ─── Bio construction ─────────────────────────────────────────────────────────
 
-function buildBio(params: {
-  extract: string
-  authorName: string
-  birthYear: number | null
-  deathYear: number | null
-  birthCountry: string | null
-  hasCensorship: boolean
-}): string {
-  const { extract, birthYear, deathYear, birthCountry, hasCensorship } = params
-
-  // Clean up the extract
-  let prose = stripHtml(extract).replace(/\s+/g, ' ').trim()
-
-  // Append birth/death/country context if not already obviously present in first sentence
-  const metaParts: string[] = []
-  if (birthYear && birthCountry && !prose.toLowerCase().includes(birthYear.toString())) {
-    metaParts.push(`born in ${birthCountry} in ${birthYear}`)
-    if (deathYear) metaParts.push(`died in ${deathYear}`)
-  } else if (birthYear && !prose.includes(birthYear.toString())) {
-    metaParts.push(`born ${birthYear}`)
-    if (deathYear && !prose.includes(deathYear.toString())) metaParts.push(`died ${deathYear}`)
-  }
-  if (metaParts.length > 0) {
-    const suffix = metaParts.join(', ')
-    // Only append if it adds value and prose doesn't already contain this info
-    if (!prose.endsWith('.')) prose += '.'
-    prose += ` (${suffix}.)`
-  }
-
-  if (hasCensorship && !prose.toLowerCase().includes('ban') && !prose.toLowerCase().includes('censor')) {
-    prose += ' Their work has been subject to censorship or banning challenges.'
-  }
-
-  return prose
+// The bio is the cleaned Wikipedia intro and nothing else. Until 2026-12-20
+// this also appended "(born in <country> in <year>.)" from the category-derived
+// columns and "Their work has been subject to censorship or banning
+// challenges." whenever the article contained a keyword such as "ban" (which
+// matches "urban"). Both tails were removed from 2,236 stored bios: the author
+// page already shows the lifespan, the category years sometimes contradicted
+// the intro, and the sentence said nothing a banned-books site does not imply.
+function buildBio(extract: string): string {
+  return stripHtml(extract).replace(/\s+/g, ' ').trim()
 }
 
 // ─── Main ─────────────────────────────────────────────────────────────────────
@@ -751,22 +703,10 @@ async function main() {
       // 3. Extract structured data from categories
       const birthCountry = extractNationalityFromCategories(categories)
 
-      // 4. Check full article for censorship mentions
-      const fullText = await fetchFullExtract(pageId)
-      await sleep(DELAY_MS)
-      const censorshipMentioned = fullText ? hasCensorshipContent(fullText) : false
+      // 4. Build bio
+      const bio = buildBio(extract)
 
-      // 5. Build bio
-      const bio = buildBio({
-        extract,
-        authorName: author.display_name,
-        birthYear,
-        deathYear,
-        birthCountry,
-        hasCensorship: censorshipMentioned,
-      })
-
-      // 6. Output
+      // 5. Output
       const photoLabel = photo ? 'yes' : 'no'
       console.log(
         `✓ ${author.display_name}${usedVariant} — bio: ${bio.length} chars | ` +
@@ -774,7 +714,7 @@ async function main() {
         `country: ${birthCountry ?? '?'} | photo: ${photoLabel}`
       )
 
-      // 7. Write to DB
+      // 6. Write to DB
       if (APPLY) {
         // Provenance for the on-page "Source: Wikipedia" attribution (the
         // ?curid= form canonically redirects to the article).
