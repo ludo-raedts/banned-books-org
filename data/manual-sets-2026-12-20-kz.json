@@ -1,0 +1,811 @@
+{
+ "generated": "2026-12-20",
+ "note": "Kazakhstan: identifiable books from the official gov.kz list of materials recognised as extremist (court decisions 2009–2026). Leaflets, audio/video, web pages and book-less entries are not imported; ban year = year of the court decision. Quotes verified against the page text 2026-12-20.",
+ "rows": [
+  {
+   "key": "kz-nabhani-islamic-personality",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Islamic Personality",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Исламская личность», Такийюдин Набахани",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Ислами түлға», Тақаюддин Набахони",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-nabhani-system-of-islam",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The System of Islam",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Система ислама», Такийюдин Набахани",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Ислам жүйесі» , Тақаюддин Набахони",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-nabhani-political-concept",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Political Concept of Hizb ut-Tahrir",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Политическая концепция Хизбут Тахрир», Такийюдин Набахани",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-nabhani-concepts",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Concepts of Hizb ut-Tahrir",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Брошюра «Концепция Хизбут Тахрир», Такийюддин Набахани",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-nabhani-political-thoughts",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Political Thoughts",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Брошюра «Политические воззрения», Такийюддин Набахани",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-nabhani-party-structuring",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Party Structuring",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Брошюра «Партийное сплочение», Такийюддин Набахани",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Брошюра «Хизби ұйымдасу» под авторством Тақийюддин Набахони",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-nabhani-islamic-state",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Islamic State",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Taqi al-Din al-Nabhani"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Брошюра «Ислам мемлекеті» под авторством Тақийюддин Набахони",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-zallum-khilafah",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "How the Khilafah Was Destroyed",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdul Qadeem Zallum"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Как был разрушен Халифат», Абдул-Кадим",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": "Entry names the author only as \"Абдул-Кадим\"; identified as Zallum from the title and the neighbouring Zallum entry."
+  },
+  {
+   "key": "kz-zallum-democracy",
+   "country_code": "KZ",
+   "year": 2009,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Democracy Is a System of Kufr",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abdul Qadeem Zallum"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 02.12.2009) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Брошюра «Демократия күпір системасы оны қабылдау, тарату және оған шақыру харам», Абдул-Қадим Заллума",
+     "supports": "listed as extremist, court decision of 02.12.2009"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-azzam-signs",
+   "country_code": "KZ",
+   "year": 2012,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Signs of Ar-Rahman in the Afghan Jihad",
+   "title_english_meaningful": "Знамения Ар-Рахмана в Афганистане",
+   "authors": [
+    {
+     "display_name": "Abdullah Azzam"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 18.09.2012) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "распечатка «Знамения Ар-Рахмана в Афганистане» автор Абдуллах Азам в количестве 18 стр",
+     "supports": "listed as extremist, court decision of 18.09.2012"
+    }
+   ],
+   "review_notes": "Printout of 18 pages per the entry."
+  },
+  {
+   "key": "kz-maqdisi-millat-ibrahim",
+   "country_code": "KZ",
+   "year": 2012,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Millat Ibrahim",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Abu Muhammad al-Maqdisi"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 06.05.2013, 14.12.2012) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "распечатка из книги «Религия Ибрахима, призыв Пророков и Посланников, Абу Муххаммад Макдиси»",
+     "supports": "listed as extremist, court decision of 14.12.2012"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "распечатка «Религия Ибрахима, призывы Пророков и Посланников и методы с помощью которых тираны искажают суть Призыва» автора Абу Мухаммад Асым аль-Макдиси»",
+     "supports": "listed as extremist, court decision of 06.05.2013"
+    }
+   ],
+   "review_notes": "Entries are printouts of the book.",
+   "book_id": 17185
+  },
+  {
+   "key": "kz-istarkhov-udar",
+   "country_code": "KZ",
+   "year": 2013,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Udar russkikh bogov",
+   "title_english_meaningful": "Strike of the Russian Gods",
+   "authors": [
+    {
+     "display_name": "Valery Istarkhov"
+    }
+   ],
+   "original_language": "ru",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 15.07.2013) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "книга «Удар русских богов», автор В.Истархов",
+     "supports": "listed as extremist, court decision of 15.07.2013"
+    }
+   ],
+   "review_notes": null,
+   "book_id": 17123
+  },
+  {
+   "key": "kz-trekhlebov-koshchuny",
+   "country_code": "KZ",
+   "year": 2014,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Koshchuny Finista",
+   "title_english_meaningful": "Blasphemies of Finist",
+   "authors": [
+    {
+     "display_name": "Aleksei Trekhlebov"
+    }
+   ],
+   "original_language": "ru",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 31.07.2014) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "книга под названием «Кощуны Финиста», автор Трехлебов Алексей Васильевич, Пермь 2010г., текст на русском языке на 656 листах",
+     "supports": "listed as extremist, court decision of 31.07.2014"
+    }
+   ],
+   "review_notes": null,
+   "book_id": 17095
+  },
+  {
+   "key": "kz-hitler-mein-kampf",
+   "country_code": "KZ",
+   "year": 2014,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "racial",
+   "title": "Mein Kampf",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Adolf Hitler"
+    }
+   ],
+   "original_language": "de",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 31.07.2014) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "книга А.Гитлера под названием «Майн Кампф»",
+     "supports": "listed as extremist, court decision of 31.07.2014"
+    }
+   ],
+   "review_notes": null,
+   "book_id": 557
+  },
+  {
+   "key": "kz-kandhlawi-fazail-amal",
+   "country_code": "KZ",
+   "year": 2014,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Fazail-e-Amaal",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Zakariyya Kandhlawi"
+    }
+   ],
+   "original_language": "ur",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 25.02.2020, 31.07.2014) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Фазаил-а'мәл.Амалдардың құндылықтары» автор Шейхүл-Хадис Мауләна Мухаммада Зәкәрия Кәндехләуи",
+     "supports": "listed as extremist, court decision of 31.07.2014"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Фазаил-аъмал», автор Шейхул-Хадис Маулана Мухаммад Закария Кандехлеви на русском языке (на 528 стр.)",
+     "supports": "listed as extremist, court decision of 25.02.2020"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Фазаил амал», автор Шейхул Хадис Мавлана Закария Кендехлави на киргизском языке (на 555 стр.)",
+     "supports": "listed as extremist, court decision of 25.02.2020"
+    }
+   ],
+   "review_notes": null,
+   "book_id": 7420
+  },
+  {
+   "key": "kz-ibn-abd-wahhab-sharh-usul",
+   "country_code": "KZ",
+   "year": 2014,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Sharh al-usul as-salasa",
+   "title_english_meaningful": "Explanation of the Three Fundamental Principles",
+   "authors": [
+    {
+     "display_name": "Muhammad ibn Abd al-Wahhab"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 31.07.2014) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Шарх аль-усуль ас-саляса» на 79 страницах автор Мухаммад бин Абдуль Уаххаб, издательство «Дар аль-мауадда», Каир-АРЕ – 2009",
+     "supports": "listed as extremist, court decision of 31.07.2014"
+    }
+   ],
+   "review_notes": "Author as named in the entry."
+  },
+  {
+   "key": "kz-donskoy-tumannyi-virus",
+   "country_code": "KZ",
+   "year": 2018,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "other",
+   "title": "Tumannyi virus",
+   "title_english_meaningful": "The Foggy Virus",
+   "authors": [
+    {
+     "display_name": "Sergei Donskoi"
+    }
+   ],
+   "original_language": "ru",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 10.05.2018) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга под названием «Туманный вирус» из серии «Группа антитеррор - Спецназ», автор Сергей Донской, издательство «Эксмо» Москва, 2013 года",
+     "supports": "listed as extremist, court decision of 10.05.2018"
+    }
+   ],
+   "review_notes": "Entry gives publisher Eksmo, Moscow 2013; thriller from the series \"Gruppa antiterror — Spetsnaz\"."
+  },
+  {
+   "key": "kz-gumus-confessions",
+   "country_code": "KZ",
+   "year": 2018,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Confessions of a British Spy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Muhammad Siddiq Gumus"
+    }
+   ],
+   "original_language": "tr",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 13.09.2018) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга под названием «Ағылшын тыңшысының мойындаулары», автор М.Саддык Гүміш",
+     "supports": "listed as extremist, court decision of 13.09.2018"
+    }
+   ],
+   "review_notes": "Kazakh title \"Ағылшын тыңшысының мойындаулары\"; entry names M. Saddyk Gümüş as author."
+  },
+  {
+   "key": "kz-kandhlawi-hayat-sahaba",
+   "country_code": "KZ",
+   "year": 2020,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Hayat as-Sahaba",
+   "title_english_meaningful": "Lives of the Companions",
+   "authors": [
+    {
+     "display_name": "Muhammad Yusuf Kandhlawi"
+    }
+   ],
+   "original_language": "ar",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 25.02.2020) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Хайату-с-сахаба» автор Хазрат Мауляна Мухаммад Йусуф Кандехлави на русском языке (на 1080 стр.)",
+     "supports": "listed as extremist, court decision of 25.02.2020"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Сахабалар салған сара жол», автор Мұхаммед Юсуф Кандахлауи на казахском языке (в двух томах: 1 том на 496 стр., 2 том на 560 стр.)",
+     "supports": "listed as extremist, court decision of 25.02.2020"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-kandhlawi-amali-dawat",
+   "country_code": "KZ",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Amali Dawat",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Muhammad Saad Kandhlawi"
+    }
+   ],
+   "original_language": "ur",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 08.05.2019) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга с обложкой голубого цвета с наименованием «Амалий Даават» на тему «Важность пророческих качеств в пророческом труде», Мауляна Мухамад Саад Кандехлеви, на 90-36 стр",
+     "supports": "listed as extremist, court decision of 08.05.2019"
+    },
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга с бумажной обложкой белого цвета с наименованием «Амалий Даават», на тему «Важность пророческих качеств в пророческом труде», Мулана Мухаммад Саад Кандехлеви, на 90-36 стр., имеющую признаки религиозной",
+     "supports": "listed as extremist, court decision of 08.05.2019"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-munajjid-repent",
+   "country_code": "KZ",
+   "year": 2026,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Ya khochu pokayat’sya, no…",
+   "title_english_meaningful": "I Want to Repent, but…",
+   "authors": [
+    {
+     "display_name": "Muhammad Salih al-Munajjid"
+    }
+   ],
+   "original_language": "ru",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 13.01.2026) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Я хочу покаяться, но...» (автор:Мухаммад Салих аль Мунаджид)",
+     "supports": "listed as extremist, court decision of 13.01.2026"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-maududi-islam-today",
+   "country_code": "KZ",
+   "year": 2026,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Islam segodnya",
+   "title_english_meaningful": "Islam Today",
+   "authors": [
+    {
+     "display_name": "Abul A’la Maududi"
+    }
+   ],
+   "original_language": "ru",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 13.01.2026) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Абу аль-аля аль Маудиди Ислам сегодня» (автор: Абу аль-аля аль Маудиди)",
+     "supports": "listed as extremist, court decision of 13.01.2026"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-ibn-qayyim-selected-2",
+   "country_code": "KZ",
+   "year": 2026,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Izbrannoe, Tom II",
+   "title_english_meaningful": "Selected Works, Vol. II",
+   "authors": [
+    {
+     "display_name": "Ibn Qayyim al-Jawziyya"
+    }
+   ],
+   "original_language": "ru",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 13.01.2026) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "«Имам ибн Каййим аль-Джаузийя ИЗБРАННОЕ Том II» (автор: Имам ибн Каййим аль-Джаузийя)",
+     "supports": "listed as extremist, court decision of 13.01.2026"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "kz-uthaymeen-rights",
+   "country_code": "KZ",
+   "year": 2025,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Rights That Human Nature Calls For and Sharia Affirms",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Muhammad ibn Salih al-Uthaymeen"
+    }
+   ],
+   "original_language": "kk",
+   "first_published_year": null,
+   "description_ban": "Recognised as extremist by a Kazakh court (decision of 04.06.2025) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru",
+     "name": "Prosecutor General's Office of Kazakhstan (Committee on Legal Statistics), list of materials recognised as extremist",
+     "type": "government",
+     "quote": "Книга «Адамдық болмыс үндейтін әрі шариғат бекіткен құқықтар» автор Мухаммад Солих әл-Усаймин, 56 страница",
+     "supports": "listed as extremist, court decision of 04.06.2025"
+    }
+   ],
+   "review_notes": null
+  }
+ ]
+}
