@@ -7,6 +7,9 @@ import { FRAMING_LABEL, getRegisterLists } from '@/lib/registers'
 
 export const revalidate = 86400
 
+/** Registers that stay reachable by direct link but are not listed on the overview page. */
+const UNLISTED = new Set(['hu-1945'])
+
 export const metadata: Metadata = {
   title: 'Official ban lists — full registers',
   description:
@@ -15,7 +18,7 @@ export const metadata: Metadata = {
 }
 
 export default async function RegistersIndex() {
-  const lists = await getRegisterLists()
+  const lists = (await getRegisterLists()).filter((l) => !UNLISTED.has(l.slug))
   return (
     <main className="max-w-3xl mx-auto px-6 py-10">
       <BreadcrumbJsonLd items={[{ label: 'Home', href: '/' }, { label: 'Registers' }]} />
