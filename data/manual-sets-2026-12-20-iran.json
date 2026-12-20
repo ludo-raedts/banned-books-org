@@ -1,0 +1,568 @@
+{
+ "generated": "2026-12-20",
+ "note": "Iran: HRW 1993, RFE/RL 2010/2011/2015, CHRI 2015/2019. Quotes verified against raw page text 2026-12-20.",
+ "rows": [
+  {
+   "key": "ir-ravanipoor-sanghay",
+   "country_code": "IR",
+   "year": 1990,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "moral",
+   "title": "Sanghay Sheytan",
+   "title_english_meaningful": "Devil's Stones",
+   "authors": [
+    {
+     "display_name": "Moniroo Ravanipoor"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Third printing banned by the Ministry of Culture and Islamic Guidance in 1990 after press attacks (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "A third printing of the book was banned by the Ministry of Culture and Islamic Guidance in 1990.",
+     "supports": "Third printing banned by the Ministry of Culture and Islamic Guidance in 1990 after press "
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "ir-ravanipoor-kanizoo",
+   "country_code": "IR",
+   "year": 1991,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "moral",
+   "title": "Kanizoo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Moniroo Ravanipoor"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Banned at its third printing in December 1991; the Ministry required changes and the third edition appeared in 1993 after twenty months of negotiation (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "her book Kanizoo was banned at its third printing in December 1991",
+     "supports": "Banned at its third printing in December 1991; the Ministry required changes and the third"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "ir-parsipur-dog-winter",
+   "country_code": "IR",
+   "year": 1990,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "moral",
+   "title": "Sagh va Zemestan Boland",
+   "title_english_meaningful": "Dog and a Long Winter",
+   "authors": [
+    {
+     "display_name": "Shahrnush Parsipur"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Printed in June 1990 but never granted the release permit by the Ministry of Culture and Islamic Guidance (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "Sagh va Zemestan Boland (Dog and a Long Winter), which was also printed in June 1990 but had not been granted the permit necessary for its release",
+     "supports": "Printed in June 1990 but never granted the release permit by the Ministry of Culture and I"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "ir-hoghoogi-sher-e-no",
+   "country_code": "IR",
+   "year": 1992,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Sher-e No az Aghaz ta Emrooz",
+   "title_english_meaningful": "Modern Poetry from the Beginning to the Present",
+   "authors": [
+    {
+     "display_name": "Mohammad Hoghoogi"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Anthology banned in November 1992 because it included poems by the exiled poet Nader Naderpour; a new edition appeared without them (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "compiled by Mohammad Hoghoogi, initially included poems by the modern poet Nader Naderpour and was banned in November 1992",
+     "supports": "Anthology banned in November 1992 because it included poems by the exiled poet Nader Nader"
+    }
+   ],
+   "review_notes": "Compiler named as author."
+  },
+  {
+   "key": "ir-saidi-sirjani-ey-kutah-astinan",
+   "country_code": "IR",
+   "year": 1988,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Ey Kutah Astinan",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Binding permit for the first print run withheld from 1988; HRW also calls the book banned, and a censored version appeared in late 1991 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the first print run of Ey Kutah Astinan, pending since 1988",
+     "supports": "Binding permit for the first print run withheld from 1988; HRW also calls the book banned,"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-dar-astin-e-moraqqa",
+   "country_code": "IR",
+   "year": 1985,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Dar Astin-e Moraqqa'",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Permit for the second printing pending from 1985; the printed copies were later confiscated and pulped (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the second printing of Dar Astin-e Moraqqa', pending since 1985",
+     "supports": "Permit for the second printing pending from 1985; the printed copies were later confiscate"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-tafsir-soorabadi",
+   "country_code": "IR",
+   "year": 1990,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Tafsir-e Soorabadi",
+   "title_english_meaningful": "Exegesis of the Koran by Soorabadi",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Initial permit to bind the printed copies withheld by the Ministry after submission in 1990 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the six-volume Tafsir-e Soorabadi (Exegesis of the Koran by Soorabadi) submitted for approval in 1990",
+     "supports": "Initial permit to bind the printed copies withheld by the Ministry after submission in 199"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-bidari-iranian",
+   "country_code": "IR",
+   "year": 1990,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Tarikh-e Bidari-ye Iranian",
+   "title_english_meaningful": "History of the Awakening of Iranians",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Initial permit to bind the fifth edition withheld by the Ministry after submission in 1990 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the fifth edition of the two-volume Tarikh-e Bidari-ye Iranian (History of the Awakening of Iranians) submitted in 1990",
+     "supports": "Initial permit to bind the fifth edition withheld by the Ministry after submission in 1990"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-vaqaye-ettefaqiyy",
+   "country_code": "IR",
+   "year": 1990,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Vaqaye' Ettefaqiyy",
+   "title_english_meaningful": "Incidental Occurrences",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Initial permit to bind the third printing withheld by the Ministry after submission in 1990 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the third printing of the two-volume Vaqaye' Ettefaqiyy (Incidental Occurrences) submitted in 1990",
+     "supports": "Initial permit to bind the third printing withheld by the Ministry after submission in 199"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-sima-ye-do-zan",
+   "country_code": "IR",
+   "year": 1989,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Sima-ye Do Zan",
+   "title_english_meaningful": "Portrait of Two Women",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Printed and bound, but the second permit needed to release the fourth edition was never granted after submission in 1989 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the fourth edition of Sima-ye Do Zan (Portrait of Two Women) submitted in 1989",
+     "supports": "Printed and bound, but the second permit needed to release the fourth edition was never gr"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-zahak-e-mardoosh",
+   "country_code": "IR",
+   "year": 1989,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Zahak-e Mardoosh",
+   "title_english_meaningful": "Zahak the Snake Man",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Printed and bound, but the second permit needed to release the fifth edition was never granted after submission in 1989 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the fifth edition of Zahhak-e Mardoosh (Zahak the Snake Man) submitted in 1989",
+     "supports": "Printed and bound, but the second permit needed to release the fifth edition was never gra"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-bichareh-esfandiyar",
+   "country_code": "IR",
+   "year": 1991,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Bichareh Esfandiyar",
+   "title_english_meaningful": "Poor Esfandiar",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Printed and bound, but the second permit needed to release the first printing was never granted after submission in 1991 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the first printing of Bichareh Esfandiyar (Poor Esfandiar) submitted in 1991",
+     "supports": "Printed and bound, but the second permit needed to release the first printing was never gr"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-saidi-sirjani-tah-basat",
+   "country_code": "IR",
+   "year": 1990,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Tah Basat",
+   "title_english_meaningful": "Remaining Stock",
+   "authors": [
+    {
+     "display_name": "Ali-Akbar Saidi-Sirjani"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Printed and bound, but the second permit needed to release the first printing was never granted after submission in 1990 (HRW 1993).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranrights.org/library/document/88/guardians-of-thought-limits-on-freedom-of-expression-in-iran",
+     "name": "Human Rights Watch/Middle East Watch, Guardians of Thought: Limits on Freedom of Expression in Iran (1993)",
+     "type": "ngo",
+     "quote": "the first printing of Tah Basat (Remaining Stock) submitted in 1990",
+     "supports": "Printed and bound, but the second permit needed to release the first printing was never gr"
+    }
+   ],
+   "review_notes": "HRW: the Ministry \"had not officially banned\" these books but left permits unanswered; counted as restricted."
+  },
+  {
+   "key": "ir-najmabadi-women-mustaches",
+   "country_code": "IR",
+   "year": 2019,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Women With Mustaches and Men Without Beards: Gender and Sexual Anxieties Of Iranian Modernity",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Afsaneh Najmabadi"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "Banned from display at the 2019 Tehran International Book Fair after the Ministry had permitted its publication in Persian (CHRI, May 2019).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2019/05/interview-with-literary-figure-alireza-behnam-on-censorship/",
+     "name": "Center for Human Rights in Iran, Interview with Alireza Behnam on censorship, 13 May 2019",
+     "type": "ngo",
+     "quote": "Women with Mustaches and Men without Beards by Harvard academic Afsaneh Najmabadi",
+     "supports": "Banned from display at the 2019 Tehran International Book Fair after the Ministry had perm"
+    }
+   ],
+   "review_notes": "Persian translation; English-language catalogue entry pinned.",
+   "book_id": 23704
+  },
+  {
+   "key": "ir-adib-moghaddam-khomeini",
+   "country_code": "IR",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "A Critical Introduction to Khomeini",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Afshin Adib-Moghaddam"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "Collected and banned from the 2015 Tehran International Book Fair (CHRI, May 2015).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://iranhumanrights.org/2015/05/book-fair-publisher/",
+     "name": "Center for Human Rights in Iran, Tehran Book Fair, 14 May 2015",
+     "type": "ngo",
+     "quote": "A Critical Introduction to Khomeini,” written by Afshin Adib-Moghaddam",
+     "supports": "Collected and banned from the 2015 Tehran International Book Fair (CHRI, May 2015)."
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "ir-acemoglu-why-nations-fail",
+   "country_code": "IR",
+   "year": 2015,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Why Nations Fail",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Daron Acemoglu"
+    },
+    {
+     "display_name": "James A. Robinson"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "Seized at the 2015 Tehran International Book Fair (Persian translation) (RFE/RL, 14 May 2015).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.rferl.org/a/tehran-book-fair-confiscation-censorship-iran/27016149.html",
+     "name": "RFE/RL, 'Why Nations Fail' Among Works Seized At Tehran Book Fair, 14 May 2015",
+     "type": "news",
+     "quote": "They include Why Nations Fail , a 2012 treatise by Daren Acemoglu and James Robinson",
+     "supports": "Seized at the 2015 Tehran International Book Fair (Persian translation) (RFE/RL, 14 May 20"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "ir-pezeshkzad-nik-akhtar",
+   "country_code": "IR",
+   "year": 2011,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The Nik-Akhtar Family",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Iraj Pezeshkzad"
+    }
+   ],
+   "original_language": "fa",
+   "first_published_year": null,
+   "description_ban": "Removed from the 2011 Tehran International Book Fair after the Ministry had approved it (RFE/RL, 12 May 2011).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.rferl.org/a/iran_ministry_bans_books_fair/24099710.html",
+     "name": "RFE/RL, Iran Ministry Bans Books At Tehran Book Fair, 12 May 2011",
+     "type": "news",
+     "quote": "The Nik-Akhtar Family,\" a novel by distinguished Iranian satirist Iraj Pezeshkzad",
+     "supports": "Removed from the 2011 Tehran International Book Fair after the Ministry had approved it (R"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "ir-suzuki-zen-mind",
+   "country_code": "IR",
+   "year": 2010,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "religious",
+   "title": "Zen Mind, Beginner’s Mind",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Shunryu Suzuki"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "Named among the books banned at the 2010 Tehran International Book Fair (RFE/RL, 10 May 2010, citing Tabnak).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.rferl.org/a/Books_About_Zen_Bahai_Faiths_Banned_At_Tehran_Book_Fair_/2038046.html",
+     "name": "RFE/RL, Books About Zen, Baha’i Faiths Banned At Tehran Book Fair, 10 May 2010",
+     "type": "news",
+     "quote": "a book titled \"Zen, Mind, Beginner's Mind.\"",
+     "supports": "Named among the books banned at the 2010 Tehran International Book Fair (RFE/RL, 10 May 20"
+    }
+   ],
+   "review_notes": "RFE/RL gives the title only; author identified from the title."
+  }
+ ]
+}

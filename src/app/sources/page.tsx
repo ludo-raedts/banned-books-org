@@ -213,6 +213,13 @@ const CATEGORIES: readonly Category[] = [
           'Regional PEN centre; its country notes on banned books are used as a cross-check for Myanmar titles.',
         match: ['penperth.com'],
       },
+      {
+        name: 'Abdorrahman Boroumand Center — Iran Human Rights Documentation Center library',
+        url: 'https://iranrights.org/library',
+        description:
+          'Hosts the full text of the 1993 Human Rights Watch/Middle East Watch report Guardians of Thought: Limits on Freedom of Expression in Iran, the title-level source for Iranian book bans of 1988–1992 (Ravanipoor, Parsipour, Saidi-Sirjani and others).',
+        match: ['iranrights.org'],
+      },
     ],
   },
   {
