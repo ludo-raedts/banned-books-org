@@ -192,6 +192,27 @@ const CATEGORIES: readonly Category[] = [
           'Norwegian religious-freedom watchdog; the cite-of-record for title-level court bans of specific religious books in Central Asia and the Caucasus (Kazakhstan, etc.), often with case dates and court names.',
         match: ['forum18.org'],
       },
+      {
+        name: 'Afghanistan Analysts Network',
+        url: 'https://www.afghanistan-analysts.org',
+        description:
+          'Independent Kabul-based research network; its report on what Afghans may read under the Taliban is the title-level source for the Afghan bans we list.',
+        match: ['afghanistan-analysts.org'],
+      },
+      {
+        name: 'Center for Human Rights in Iran',
+        url: 'https://iranhumanrights.org',
+        description:
+          'Documents specific titles pulled or restricted at the Tehran International Book Fair; cited for the Iranian restrictions we list.',
+        match: ['iranhumanrights.org'],
+      },
+      {
+        name: 'PEN Perth',
+        url: 'https://penperth.com',
+        description:
+          'Regional PEN centre; its country notes on banned books are used as a cross-check for Myanmar titles.',
+        match: ['penperth.com'],
+      },
     ],
   },
   {
@@ -318,6 +339,13 @@ const CATEGORIES: readonly Category[] = [
     blurb:
       'Statutory censorship authorities and customs registers. Where the original gazette is available, we cite it directly so the legal basis for each ban is transparent.',
     entries: [
+      {
+        name: 'Committee on Legal Statistics and Special Records, Prosecutor General\'s Office of Kazakhstan — materials recognised as extremist',
+        url: 'https://www.gov.kz/org/pravstat/press/article/details/17669?lang=ru',
+        description:
+          'The official, continuously updated list of religious literature and information materials that Kazakh courts have recognised as extremist and banned from import, publication and distribution (court decisions from 2009 onwards). Most entries are leaflets, audio, video and web pages; we import only the identifiable books, with the court-decision date as ban year.',
+        match: ['gov.kz'],
+      },
       {
         name: 'New Zealand Office of Film and Literature Classification',
         url: 'https://www.classificationoffice.govt.nz',
@@ -860,6 +888,34 @@ const CATEGORIES: readonly Category[] = [
     blurb:
       'Reporting on bans in jurisdictions without a public register. Used as the citation of record when the originating ministry hasn\'t published the title list itself.',
     entries: [
+      {
+        name: 'DVB (Democratic Voice of Burma)',
+        url: 'https://english.dvb.no',
+        description:
+          'Exile Burmese broadcaster; reported the junta\'s 2025 bans of LGBTQ+ themed books.',
+        match: ['dvb.no'],
+      },
+      {
+        name: 'The Cambodia Daily',
+        url: 'https://english.cambodiadaily.com',
+        description:
+          'English-language Cambodian daily; reported the 2004 ban of Who Is Angkar?.',
+        match: ['cambodiadaily.com'],
+      },
+      {
+        name: 'Al-Monitor',
+        url: 'https://www.al-monitor.com',
+        description:
+          'Syndicates AFP and regional reporting; cited for the 2024 Algiers Book Fair exclusion of Houris.',
+        match: ['al-monitor.com'],
+      },
+      {
+        name: 'Amu TV',
+        url: 'https://amu.tv',
+        description:
+          'Afghan exile broadcaster; reported Taliban book confiscations in Kabul.',
+        match: ['amu.tv'],
+      },
       {
         name: 'Hong Kong Free Press',
         url: 'https://hongkongfp.com',
