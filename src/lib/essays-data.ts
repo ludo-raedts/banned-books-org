@@ -16,6 +16,15 @@ export type Essay = {
 
 export const ESSAYS: Essay[] = [
   {
+    slug: 'banned-books-made-into-movies',
+    href: '/essays/banned-books-made-into-movies',
+    title: 'Banned twice: what happened when the most-banned books became films',
+    dek: 'Fourteen of the twenty most widely banned books in this catalogue became films or series. Ten of those were banned, refused or pulled somewhere too. The trailers, the sources, and what the authors, directors and actors said about it, plus the six books nobody has filmed, including the two at the top of the list.',
+    publishedAt: '2026-12-20',
+    readingTimeMin: 17,
+    relatedBookSlugs: ['the-satanic-verses', 'lolita', 'lady-chatterleys-lover', 'all-quiet-on-the-western-front', 'ulysses', 'the-da-vinci-code'],
+  },
+  {
     slug: 'when-a-list-becomes-a-warning-label',
     href: '/essays/when-a-list-becomes-a-warning-label',
     title: 'When a banned-books list becomes a warning label',

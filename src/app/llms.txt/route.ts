@@ -19,6 +19,8 @@ const BASE = 'https://www.banned-books.org'
 // neutral summary works better. Falls back to dek when a slug isn't listed
 // so newly-added essays don't disappear from /llms.txt until updated here.
 const ESSAY_DESCRIPTIONS: Record<string, string> = {
+  'banned-books-made-into-movies':
+    'The twenty most widely banned books and their screen adaptations: which were filmed, which films were themselves banned, refused a certificate or pulled (ten of fourteen), and which were never filmed. Sourced per title, with verified quotes; film bans are context and not part of the book dataset.',
   'when-a-list-becomes-a-warning-label':
     'How AI scanners and lists of past bans can steer new book removals (Mason City, BLOCKADE, Bookmarked, Palm Beach), the attention effect of bans, and what the archive can and cannot show about who files challenges.',
   'the-line-we-pretend-not-to-draw':

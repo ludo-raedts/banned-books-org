@@ -141,7 +141,8 @@ export default function PrivacyPage() {
           </p>
           <ul>
             <li>
-              <strong>YouTube videos</strong> (on the film and history pages) use a click-to-load facade in
+              <strong>YouTube videos</strong> (on the film and history pages, some book and author pages, and the{' '}
+              <Link href="/essays/banned-books-made-into-movies">essay on banned books made into films</Link>) use a click-to-load facade in
               privacy-enhanced mode (<code>youtube-nocookie.com</code>): no YouTube player or cookie loads
               until you press play. The still thumbnail shown before you click is fetched from YouTube&apos;s
               image CDN, so your IP address does reach Google for that one image.

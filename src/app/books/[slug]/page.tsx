@@ -45,6 +45,7 @@ import { bansForInstitutionContext, institutionContextsForBans } from '@/lib/ins
 import { equivalentTitles } from '@/lib/native-title'
 import { explainerForReasonSlugs } from '@/lib/reason-explainers'
 import { videoForBook } from '@/lib/featured-videos'
+import { screenEntryForBook, screenAnchorHref } from '@/lib/screen-adaptations'
 import YouTubeEmbed from '@/components/youtube-embed'
 import BanTimeline, { type TimelineRow } from '@/components/ban-timeline'
 import { countryFlag } from '@/lib/country-flag'
@@ -1161,6 +1162,10 @@ export default async function BookPage({
   // Hand-curated primary-source clip for this title, if any (e.g. the author
   // discussing the ban). Privacy-safe facade embed. See lib/featured-videos.ts.
   const featuredVideo = videoForBook(slug)
+
+  // The book's section in the essay on screen adaptations, if it has one
+  // (top-20 titles only). See lib/screen-adaptations.ts.
+  const screenEntry = screenEntryForBook(slug)
 
   // Distinct country count across all bans (includes bans with NULL year_started,
   // unlike timelineRows which filters those). Used for the headline label and
@@ -2286,6 +2291,28 @@ export default async function BookPage({
           heading="Background on these bans"
           items={[...eventBackground, ...otherBackground]}
         />
+      )}
+
+      {/* On screen — deep link to this book's section of the adaptations essay
+          (lib/screen-adaptations.ts; the anchor is the book slug). Sits after
+          the book's own records and background: it is about the film, and film
+          bans are not part of the catalogue. */}
+      {screenEntry && (
+        <Link
+          href={screenAnchorHref(screenEntry.slug)}
+          className="group mb-8 block rounded-xl border border-neutral-200 bg-white px-5 py-4 transition-colors hover:border-oxblood"
+        >
+          <span className="text-xs font-semibold uppercase tracking-wide text-neutral-500">
+            {screenEntry.works.length > 0 ? 'On screen' : 'Never filmed'}
+          </span>
+          <span className="mt-1 block font-serif text-lg font-semibold text-gray-900 group-hover:text-oxblood">
+            {screenEntry.bookPageLinkText}
+          </span>
+          <span className="mt-1 block text-sm leading-relaxed text-gray-600">{screenEntry.verdictLine}.</span>
+          <span className="mt-2 block text-sm font-medium text-oxblood">
+            Read the essay <span aria-hidden="true">→</span>
+          </span>
+        </Link>
       )}
 
       {/* What next — after everything that belongs to THIS book: the answer, the
