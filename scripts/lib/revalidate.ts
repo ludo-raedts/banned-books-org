@@ -50,8 +50,10 @@ async function post(base: string, token: string, body: unknown): Promise<Respons
 // fail-soft like the rest of this file.
 const CF_URLS_PER_CALL = 30
 // Past this many URLs one purge-everything is kinder to the API rate limit
-// than ~70 calls; Vercel's ISR cache still shields the database.
-const CF_PURGE_ALL_THRESHOLD = 2000
+// than a long run of prefix calls; Vercel's ISR cache still shields the
+// database. Was 2000 until 2026-12-20, when a 1,893-page bust got HTTP 429
+// after 25 calls (750 URLs) and left the rest stale at the edge.
+const CF_PURGE_ALL_THRESHOLD = 600
 
 async function cfPurge(body: unknown): Promise<boolean> {
   const zone = process.env.CLOUDFLARE_ZONE_ID
