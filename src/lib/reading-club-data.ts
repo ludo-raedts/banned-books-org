@@ -150,6 +150,33 @@ function projectJoinedBook(b: JoinedBook): {
 }
 
 // ── Currently Challenged ────────────────────────────────────────────────────
+//
+// `year` on reading_club_currently_challenged is the EDITION year: the year
+// ALA released the list (each April, during National Library Week). The list
+// itself covers challenges recorded in the PREVIOUS calendar year — the
+// edition stored as 2026 is ALA's "Most Challenged Books of 2025". Pages
+// used to print the edition year as if it were the data year ("36 ALA
+// challenges in 2026"), which was a year off.
+
+export function alaDataYear(editionYear: number): number {
+  return editionYear - 1
+}
+
+// ALA ranks tied titles together ("5. (TIE)"), so a list can run past ten
+// entries. `position` is only our display order; this maps it to the rank ALA
+// published. Keyed by edition year; an edition without an entry shows plain
+// positions.
+const ALA_TIED_RANKS: Record<number, Record<number, number>> = {
+  // Most Challenged Books of 2025 (released 20 April 2026): eleven titles,
+  // ties at 5 and at 8. Checked against ala.org/bbooks/frequentlychallengedbooks/top10.
+  2026: { 5: 5, 6: 5, 8: 8, 9: 8, 10: 8, 11: 8 },
+}
+
+export function alaRankLabel(editionYear: number, position: number): string {
+  const rank = ALA_TIED_RANKS[editionYear]?.[position]
+  return rank != null ? `${rank} (tie)` : String(position)
+}
+
 
 export async function getCurrentlyChallenged(year: number, opts?: { admin?: boolean }): Promise<ReadingClubCard[]> {
   const supabase = opts?.admin ? adminClient() : serverClient()

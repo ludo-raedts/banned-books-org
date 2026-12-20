@@ -96,9 +96,11 @@ export async function GET() {
     lines.push(`- [Banned Books Week](${BASE}/banned-books-week): Annual awareness week — current edition.`)
   }
   lines.push(`- [Reading Club](${BASE}/reading-club): Curated tracks for reading banned and challenged books.`)
-  lines.push(`- [Currently challenged](${BASE}/reading-club/currently-challenged): Today's most-contested titles.`)
-  lines.push(`- [International](${BASE}/reading-club/international): Banned literature from outside the English-speaking world.`)
+  lines.push(`- [Currently challenged](${BASE}/reading-club/currently-challenged): The American Library Association's latest list of the most challenged books in US libraries and schools, each with a discussion guide.`)
+  lines.push(`- [International](${BASE}/reading-club/international): Hand-picked cases of books banned outside the United States, each with a discussion guide.`)
   lines.push(`- [Classics](${BASE}/reading-club/classics): Long-banned works that shaped the canon.`)
+  lines.push(`- [For young readers](${BASE}/reading-club/young-readers): Picture books, middle grade and YA that adults tried to keep from children, with the publisher's own audience category.`)
+  lines.push(`- [By theme](${BASE}/reading-club/by-theme): LGBTQ+, political dissent, religious censorship, race and racism, sexuality.`)
   lines.push(`- [Discover — Pick me a banned book](${BASE}/discover): Interactive wheel that recommends one of the most-banned books in the catalogue, filtered by reason (LGBTQ+, political, religious, …), genre, region of ban, and whether a free reading-club PDF is available.`)
   lines.push('')
 

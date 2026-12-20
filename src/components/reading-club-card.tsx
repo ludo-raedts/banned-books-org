@@ -16,6 +16,7 @@ export default function ReadingClubBookCard({
   track,
   themeSlug,
   year,
+  rankLabel,
 }: {
   card: Card
   showCountries?: boolean
@@ -28,6 +29,9 @@ export default function ReadingClubBookCard({
   track?: 'international' | 'classics' | 'by-theme' | 'currently-challenged' | 'young-readers'
   themeSlug?: string
   year?: number
+  // Rank as the source published it ("5 (tie)") when it differs from our
+  // display order. Falls back to the position.
+  rankLabel?: string
 }) {
   // Always go through the canonical helper: per-ISBN deeplink when
   // bookshop_status='valid', otherwise storefront fallback. Manual URL
@@ -51,7 +55,7 @@ export default function ReadingClubBookCard({
             </p>
           )}
           <div className="flex items-baseline gap-2">
-            <span className="text-xs font-mono text-gray-400">#{card.position}</span>
+            <span className="text-xs font-mono text-gray-400 whitespace-nowrap">#{rankLabel ?? card.position}</span>
             {card.bookSlug ? (
               <Link href={`/books/${card.bookSlug}`} className="font-semibold text-sm hover:text-brand transition-colors">
                 {card.title}
@@ -62,9 +66,9 @@ export default function ReadingClubBookCard({
           </div>
           <div className="text-xs text-gray-500 mt-0.5">
             {card.authors.length > 0 ? card.authors.join(', ') : '—'}
-            {card.challengeCount != null && ` · ${card.challengeCount} ALA challenges`}
-            {card.banCount > 0 && ` · ${card.banCount} bans`}
-            {showCountries && card.countries.length > 0 && ` · ${new Set(card.countries).size} countries`}
+            {card.challengeCount != null && ` · ${card.challengeCount} challenges recorded by ALA`}
+            {card.banCount > 0 && ` · ${card.banCount.toLocaleString('en-US')} ${card.banCount === 1 ? 'ban record' : 'ban records'}`}
+            {showCountries && card.countries.length > 0 && ` · ${new Set(card.countries).size} ${new Set(card.countries).size === 1 ? 'country' : 'countries'}`}
           </div>
           {card.customBlurb ? (
             <p className="text-xs text-gray-700 mt-2 leading-relaxed">{card.customBlurb}</p>

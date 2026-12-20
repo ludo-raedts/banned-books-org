@@ -5,6 +5,7 @@
 
 import { adminClient, serverClient } from './supabase'
 import { reasonPhrase } from './reason-phrases'
+import { alaDataYear, alaRankLabel } from './reading-club-data'
 
 // ── Public shape ────────────────────────────────────────────────────────────
 
@@ -19,6 +20,18 @@ export type ReadingClubBanRow = {
   reasonPhrases: string[] // human noun phrases
   // Upstream citations for this ban (PEN America, Wikipedia, etc.).
   sources: { name: string; url: string }[]
+  // How many raw ban records are folded into this row. A country with many
+  // near-identical district-level records (the US school feeds) is shown as
+  // ONE row with a generated summary instead of dozens of bare year lines.
+  recordCount: number
+  // Of those records, how many are still in force.
+  activeCount: number
+  // Up to two documented cases from the folded records, shown under the
+  // summary so a group has something concrete to talk about.
+  highlights: string[]
+  // The record carries an audit note instead of a ban account ("Source
+  // needed: …" / "Not a ban: …"). Shown last and never counted in the summary.
+  weak: boolean
 }
 
 export type ReadingClubAuthor = {
@@ -64,8 +77,13 @@ export type ReadingClubDetail = {
   // groups can see the ALA challenge total and link back to the source.
   challengeCount?: number | null
   sourceUrl?: string | null
+  // `year` is the edition (release) year used in the URL; `dataYear` is the
+  // calendar year the challenges were recorded in. `rankLabel` is the rank as
+  // ALA published it, ties included ("5 (tie)").
   year?: number
   position?: number
+  dataYear?: number
+  rankLabel?: string
 
   // Young-Readers-only. `audienceAsPublished` is the publisher's audience
   // categorization (citation, not our judgement). `discussionQuestionsBan`
@@ -84,6 +102,7 @@ const BOOK_DETAIL_JOIN = `
     book_authors(authors(display_name, bio, birth_year, death_year, birth_country, photo_url)),
     bans(
       country_code, year_started, year_ended, status, description,
+      region, action_type,
       countries(name_en),
       ban_reason_links(reasons(slug)),
       ban_source_links(ban_sources(source_name, source_url))
@@ -115,6 +134,8 @@ type JoinedBookDetail = {
     year_ended: number | null
     status: string
     description: string | null
+    region?: string | null
+    action_type?: string | null
     countries: { name_en: string } | null
     ban_reason_links: { reasons: { slug: string } | null }[] | null
     ban_source_links: { ban_sources: { source_name: string; source_url: string } | null }[] | null
@@ -179,60 +200,172 @@ function dedupeSources(arr: { name: string; url: string }[]): { name: string; ur
 
 // Aggregate every unique source across a ban list — used for the
 // citation/attribution block at the bottom of the detail page + PDF.
+// Rows are already ordered strongest-first, and within a folded row the
+// sources are ordered by how many records cite them, so the head of this
+// list is the handful of sources that carry most of the record.
 export function aggregateSources(bans: ReadingClubBanRow[]): { name: string; url: string }[] {
   return dedupeSources(bans.flatMap(b => b.sources))
 }
 
+// The detail page and the PDF list at most this many sources; the full set
+// lives on /books/<slug>. A heavily challenged US title can carry 20+
+// district-level source URLs, which buried the guide and broke the PDF layout.
+export const READING_CLUB_MAX_SOURCES = 8
+
+// A country with this many records or more is folded into one summary row.
+const FOLD_THRESHOLD = 4
+
+// Audit notes written by the source-verification pass. They are honest
+// statements about the record, but they are not ban accounts.
+function isWeakDescription(d: string | null): boolean {
+  return !!d && /^\s*(source needed|not a ban)\b/i.test(d)
+}
+
+function plural(n: number, one: string, many: string): string {
+  return `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`
+}
+
+type RawBan = NonNullable<NonNullable<JoinedBookDetail>['bans']>[number]
+
+function foldCountry(countryCode: string, countryName: string, rows: RawBan[]): ReadingClubBanRow {
+  const years = rows.map(r => r.year_started).filter((y): y is number => y != null)
+  const first = years.length > 0 ? Math.min(...years) : null
+  const last = years.length > 0 ? Math.max(...years) : null
+  const activeCount = rows.filter(r => r.status === 'active').length
+
+  const reasonCount = new Map<string, number>()
+  const sourceCount = new Map<string, { name: string; url: string; n: number }>()
+  for (const r of rows) {
+    for (const l of r.ban_reason_links ?? []) {
+      const slug = l.reasons?.slug
+      if (slug) reasonCount.set(slug, (reasonCount.get(slug) ?? 0) + 1)
+    }
+    for (const l of r.ban_source_links ?? []) {
+      const src = l.ban_sources
+      if (!src) continue
+      const key = `${src.source_name}|${src.source_url}`
+      const cur = sourceCount.get(key)
+      if (cur) cur.n++
+      else sourceCount.set(key, { name: src.source_name, url: src.source_url, n: 1 })
+    }
+  }
+  const reasons = [...reasonCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([slug]) => slug)
+  const sources = [...sourceCount.values()].sort((a, b) => b.n - a.n).map(({ name, url }) => ({ name, url }))
+
+  const act = (t: string) => rows.filter(r => r.action_type === t).length
+  const parts: string[] = []
+  if (act('banned') + act('removed') > 0) parts.push(plural(act('banned') + act('removed'), 'removal', 'removals'))
+  if (act('restricted') > 0) parts.push(plural(act('restricted'), 'restriction', 'restrictions'))
+  if (act('challenged') > 0) parts.push(plural(act('challenged'), 'challenge', 'challenges'))
+  if (act('blocked') > 0) parts.push(plural(act('blocked'), 'blocked edition', 'blocked editions'))
+  const regions = new Set(rows.map(r => r.region?.trim()).filter((x): x is string => !!x))
+  const regionWord = countryCode === 'US' ? ['state', 'states'] : ['region', 'regions']
+  let description = `${plural(rows.length, 'documented action', 'documented actions')}`
+  if (parts.length > 0) description += ` (${parts.join(', ')})`
+  if (regions.size > 1) description += ` across ${plural(regions.size, regionWord[0], regionWord[1])}`
+  description += '.'
+  if (activeCount > 0 && activeCount < rows.length) description += ` ${activeCount.toLocaleString('en-US')} are still in force.`
+  else if (activeCount === rows.length) description += ' All are still in force.'
+
+  // Earliest two written-up cases — the concrete stories behind the count.
+  const highlights = rows
+    .filter(r => r.description?.trim())
+    .sort((a, b) => (a.year_started ?? 9999) - (b.year_started ?? 9999))
+    .slice(0, 2)
+    .map(r => r.description!.trim())
+
+  return {
+    countryCode,
+    countryName,
+    yearStarted: first,
+    yearEnded: last != null && last !== first ? last : null,
+    status: activeCount > 0 ? 'active' : rows[0].status,
+    description,
+    reasons,
+    reasonPhrases: reasons.map(s => reasonPhrase(s)),
+    sources,
+    recordCount: rows.length,
+    activeCount,
+    highlights,
+    weak: false,
+  }
+}
+
 function projectBans(b: JoinedBookDetail): ReadingClubBanRow[] {
   if (!b?.bans) return []
-  const raw = b.bans.map(r => {
-    const slugs = Array.from(new Set(
-      (r.ban_reason_links ?? [])
-        .map(l => l.reasons?.slug)
-        .filter((s): s is string => !!s),
-    ))
-    const sources = (r.ban_source_links ?? [])
-      .map(l => l.ban_sources)
-      .filter((s): s is { source_name: string; source_url: string } => !!s)
-      .map(s => ({ name: s.source_name, url: s.source_url }))
-    return {
-      countryCode: r.country_code,
-      countryName: r.countries?.name_en ?? r.country_code,
-      yearStarted: r.year_started,
-      yearEnded: r.year_ended,
-      status: r.status,
-      description: r.description,
-      reasons: slugs,
-      reasonPhrases: slugs.map(s => reasonPhrase(s)),
-      sources,
-    } satisfies ReadingClubBanRow
-  })
-  // Dedupe entries that share country + start-year + status. PEN America's
-  // per-district feed produces dozens of near-identical rows for a single
-  // book in the same school year; for a book-club PDF we just want one
-  // representative per (country, year) bucket. We keep the row with the
-  // richest description / most reasons so context isn't lost.
-  const groups = new Map<string, ReadingClubBanRow>()
-  for (const row of raw) {
-    const key = `${row.countryCode}|${row.yearStarted ?? ''}|${row.status}`
-    const existing = groups.get(key)
-    if (!existing) {
-      groups.set(key, row)
-      continue
-    }
-    const merged: ReadingClubBanRow = {
-      ...existing,
-      description: pickLonger(existing.description, row.description),
-      reasons: Array.from(new Set([...existing.reasons, ...row.reasons])),
-      reasonPhrases: Array.from(new Set([
-        ...existing.reasonPhrases,
-        ...row.reasonPhrases,
-      ])),
-      sources: dedupeSources([...existing.sources, ...row.sources]),
-    }
-    groups.set(key, merged)
+  const byCountry = new Map<string, RawBan[]>()
+  for (const r of b.bans) {
+    const list = byCountry.get(r.country_code)
+    if (list) list.push(r)
+    else byCountry.set(r.country_code, [r])
   }
-  return Array.from(groups.values())
+
+  const out: ReadingClubBanRow[] = []
+  for (const [countryCode, all] of byCountry) {
+    const countryName = all[0].countries?.name_en ?? countryCode
+    const weakRows = all.filter(r => isWeakDescription(r.description))
+    const solidRows = all.filter(r => !isWeakDescription(r.description))
+
+    if (solidRows.length >= FOLD_THRESHOLD) {
+      out.push(foldCountry(countryCode, countryName, solidRows))
+    }
+    const single = solidRows.length >= FOLD_THRESHOLD ? weakRows : all
+    // Dedupe entries that share country + start-year + status, keeping the
+    // richest description so context isn't lost.
+    const groups = new Map<string, ReadingClubBanRow>()
+    for (const r of single) {
+      const slugs = Array.from(new Set(
+        (r.ban_reason_links ?? [])
+          .map(l => l.reasons?.slug)
+          .filter((s): s is string => !!s),
+      ))
+      const sources = (r.ban_source_links ?? [])
+        .map(l => l.ban_sources)
+        .filter((s): s is { source_name: string; source_url: string } => !!s)
+        .map(s => ({ name: s.source_name, url: s.source_url }))
+      const weak = isWeakDescription(r.description)
+      const row: ReadingClubBanRow = {
+        countryCode,
+        countryName,
+        yearStarted: r.year_started,
+        yearEnded: r.year_ended != null && r.year_ended !== r.year_started ? r.year_ended : null,
+        status: r.status,
+        description: r.description?.trim() || null,
+        reasons: slugs,
+        reasonPhrases: slugs.map(s => reasonPhrase(s)),
+        sources,
+        recordCount: 1,
+        activeCount: r.status === 'active' ? 1 : 0,
+        highlights: [],
+        weak,
+      }
+      const key = `${r.year_started ?? ''}|${r.status}|${weak ? 'w' : 's'}`
+      const existing = groups.get(key)
+      if (!existing) {
+        groups.set(key, row)
+        continue
+      }
+      groups.set(key, {
+        ...existing,
+        description: pickLonger(existing.description, row.description),
+        reasons: Array.from(new Set([...existing.reasons, ...row.reasons])),
+        reasonPhrases: Array.from(new Set([...existing.reasonPhrases, ...row.reasonPhrases])),
+        sources: dedupeSources([...existing.sources, ...row.sources]),
+        recordCount: existing.recordCount + 1,
+        activeCount: existing.activeCount + row.activeCount,
+      })
+    }
+    out.push(...groups.values())
+  }
+
+  // Strongest first: written-up bans, then bare records, then audit notes.
+  const tier = (r: ReadingClubBanRow) => (r.weak ? 2 : r.description ? 0 : 1)
+  return out.sort((a, b) =>
+    tier(a) - tier(b)
+    || b.recordCount - a.recordCount
+    || (a.yearStarted ?? 9999) - (b.yearStarted ?? 9999)
+    || a.countryName.localeCompare(b.countryName),
+  )
 }
 
 // Some editor-pasted question lists already carry a "1. " / "1) " prefix.
@@ -241,48 +374,65 @@ export function normalizeQuestion(q: string): string {
   return q.replace(/^\s*\d+\s*[.)]\s+/, '').trim()
 }
 
-// Human-readable one-paragraph summary of the ban context, mirroring the
-// lead sentence on the /books/<slug> detail page but without the FAQ list.
+// Country names that read wrong without a definite article in running text.
+const ARTICLE_COUNTRIES = new Set([
+  'United States', 'United Kingdom', 'Netherlands', 'Philippines', 'Soviet Union',
+  'Czech Republic', 'United Arab Emirates', 'Vatican', 'Holy See', 'Dominican Republic',
+  'German Democratic Republic', 'Central African Republic', 'Maldives', 'Bahamas', 'Gambia',
+])
+function inCountry(name: string): string {
+  return ARTICLE_COUNTRIES.has(name) ? `the ${name}` : name
+}
+
+function joinList(items: string[]): string {
+  if (items.length <= 1) return items.join('')
+  return `${items.slice(0, -1).join(', ')} and ${items[items.length - 1]}`
+}
+
+// Human-readable one-paragraph summary of the ban context. Only records
+// that hold up count: rows that carry an audit note ("Source needed", "Not a
+// ban") are listed below the summary but never added to its numbers.
 function buildBanSummary(book: ReadingClubDetail['book'], bans: ReadingClubBanRow[]): string | null {
   if (bans.length === 0) return null
   const author = book.authors.join(', ')
   const baseTitle = author ? `${book.title} by ${author}` : book.title
 
-  const countries = Array.from(new Set(bans.map(b => b.countryName)))
-  const dated = bans.filter(b => b.yearStarted != null).map(b => b.yearStarted!)
+  const solid = bans.filter(b => !b.weak)
+  const weakCountries = new Set(bans.filter(b => b.weak).map(b => b.countryName))
+  if (solid.length === 0) {
+    return `Bans of ${baseTitle} have been reported in ${weakCountries.size === 1 ? inCountry([...weakCountries][0]) : `${weakCountries.size} countries`}, but our source checks have not yet found a record that confirms them. The notes below say what is missing.`
+  }
+
+  const countries = Array.from(new Set(solid.map(b => b.countryName)))
+  const dated = solid.filter(b => b.yearStarted != null).map(b => b.yearStarted!)
   const earliest = dated.length > 0 ? Math.min(...dated) : null
+  const records = solid.reduce((n, b) => n + b.recordCount, 0)
+  const active = solid.reduce((n, b) => n + b.activeCount, 0)
 
   const reasonCount = new Map<string, number>()
-  for (const b of bans) for (const r of b.reasons) {
-    reasonCount.set(r, (reasonCount.get(r) ?? 0) + 1)
+  for (const b of solid) for (const r of b.reasons) {
+    reasonCount.set(r, (reasonCount.get(r) ?? 0) + b.recordCount)
   }
   const topSlug = [...reasonCount.entries()].sort((a, b) => b[1] - a[1])[0]?.[0]
   const topPhrase = topSlug ? reasonPhrase(topSlug) : null
 
-  let lead: string
-  if (countries.length === 1 && earliest && topPhrase) {
-    lead = `${baseTitle} has been banned in ${countries[0]} since ${earliest} for ${topPhrase}.`
-  } else if (countries.length === 1 && topPhrase) {
-    lead = `${baseTitle} has been banned in ${countries[0]} for ${topPhrase}.`
-  } else if (countries.length === 1 && earliest) {
-    lead = `${baseTitle} has been banned in ${countries[0]} since ${earliest}.`
-  } else if (countries.length === 1) {
-    lead = `${baseTitle} has been banned in ${countries[0]}.`
-  } else if (earliest && topPhrase) {
-    lead = `${baseTitle} has been banned in ${countries.length} countries since ${earliest}, most often for ${topPhrase}.`
-  } else if (earliest) {
-    lead = `${baseTitle} has been banned in ${countries.length} countries since ${earliest}.`
-  } else if (topPhrase) {
-    lead = `${baseTitle} has been banned in ${countries.length} countries, most often for ${topPhrase}.`
-  } else {
-    lead = `${baseTitle} has been banned in ${countries.length} countries.`
-  }
+  const where = countries.length === 1 ? inCountry(countries[0]) : `${countries.length} countries`
+  let lead = `${baseTitle} has been banned or restricted in ${where}`
+  if (earliest) lead += ` since ${earliest}`
+  if (topPhrase) lead += countries.length === 1 ? ` for ${topPhrase}` : `, most often for ${topPhrase}`
+  lead += '.'
   if (countries.length >= 3) {
-    lead += ` Documented bans include ${countries.slice(0, 3).join(', ')}, among others.`
+    lead += ` Documented cases include ${joinList(countries.slice(0, 3).map(inCountry))}.`
   }
-  const activeCount = bans.filter(b => b.status === 'active').length
-  if (activeCount > 0 && bans.length > activeCount) {
-    lead += ` ${activeCount} ${activeCount === 1 ? 'ban remains' : 'bans remain'} active today.`
+  if (records > countries.length) {
+    lead += ` Our records hold ${records.toLocaleString('en-US')} separate actions`
+    lead += active > 0 ? `, ${active.toLocaleString('en-US')} of them still in force.` : '.'
+  } else if (active > 0) {
+    lead += active === 1 ? ' One ban is still in force.' : ` ${active} bans are still in force.`
+  }
+  const onlyWeak = [...weakCountries].filter(c => !countries.includes(c))
+  if (onlyWeak.length > 0) {
+    lead += ` Reported bans in ${onlyWeak.length === 1 ? inCountry(onlyWeak[0]) : `${onlyWeak.length} more countries`} could not be confirmed and are marked as such.`
   }
   return lead
 }
@@ -316,6 +466,9 @@ function extractListItems(html: string): string[] {
       .replace(/&quot;/g, '"')
       .replace(/&#39;/g, "'")
       .replace(/\s+/g, ' ')
+      // Stripping an inline tag (<em>for</em>?) leaves a space before the
+      // punctuation that followed it.
+      .replace(/\s+([?!.,;:])/g, '$1')
       .trim()
     if (text) items.push(text)
   }
@@ -326,11 +479,22 @@ function extractListItems(html: string): string[] {
 
 type EntryFetcherOpts = { admin?: boolean }
 
+// Every fetcher below reads through the service-role client. The book join
+// pulls ban_reason_links, which has RLS without a public policy: through the
+// anon client the reasons came back empty, so the guides silently lost their
+// "why" (no reasons per ban, no "most often for …" in the summary). These
+// functions only run server-side (ISR pages + the PDF routes), same as
+// /books/[slug]. Draft rows stay hidden: each query still filters on
+// published_at unless opts.admin is set.
+function detailClient() {
+  return adminClient()
+}
+
 export async function getInternationalEntry(
   bookSlug: string,
   opts?: EntryFetcherOpts,
 ): Promise<ReadingClubDetail | null> {
-  const supabase = opts?.admin ? adminClient() : serverClient()
+  const supabase = detailClient()
   // Find the book by slug first so we can match on its id in the override
   // table. Two-step keeps the supabase typegen happy with the nested join.
   const { data: bookRow } = await supabase
@@ -379,7 +543,7 @@ export async function getClassicsEntry(
   bookSlug: string,
   opts?: EntryFetcherOpts,
 ): Promise<ReadingClubDetail | null> {
-  const supabase = opts?.admin ? adminClient() : serverClient()
+  const supabase = detailClient()
   const { data: bookRow } = await supabase
     .from('books')
     .select('id')
@@ -426,7 +590,7 @@ export async function getYoungReadersEntry(
   bookSlug: string,
   opts?: EntryFetcherOpts,
 ): Promise<ReadingClubDetail | null> {
-  const supabase = opts?.admin ? adminClient() : serverClient()
+  const supabase = detailClient()
   const { data: bookRow } = await supabase
     .from('books')
     .select('id')
@@ -487,7 +651,7 @@ export async function getCurrentlyChallengedEntry(
   position: number,
   opts?: EntryFetcherOpts,
 ): Promise<ReadingClubDetail | null> {
-  const supabase = opts?.admin ? adminClient() : serverClient()
+  const supabase = detailClient()
   let q = supabase
     .from('reading_club_currently_challenged')
     .select(`year, position, title, author, challenge_count, source_url,
@@ -532,7 +696,7 @@ export async function getCurrentlyChallengedEntry(
 
   return {
     track: 'currently-challenged',
-    trackLabel: `Currently challenged (${year})`,
+    trackLabel: `Most challenged of ${alaDataYear(year)}`,
     trackHref: '/reading-club/currently-challenged',
     book,
     authorRecords,
@@ -545,6 +709,8 @@ export async function getCurrentlyChallengedEntry(
     sourceUrl: row.source_url,
     year: row.year,
     position: row.position,
+    dataYear: alaDataYear(row.year),
+    rankLabel: alaRankLabel(row.year, row.position),
   }
 }
 
@@ -553,7 +719,7 @@ export async function getThemeEntry(
   bookSlug: string,
   opts?: EntryFetcherOpts,
 ): Promise<ReadingClubDetail | null> {
-  const supabase = opts?.admin ? adminClient() : serverClient()
+  const supabase = detailClient()
   const { data: bookRow } = await supabase
     .from('books')
     .select('id')
@@ -592,12 +758,25 @@ export async function getThemeEntry(
     discussionQuestions = (row.discussion_questions ?? []).map(normalizeQuestion)
     joinedBook = row.books
   } else {
-    // No override — pull the book directly so we still have something to render.
+    // A curated theme only serves the books its editor listed. Without this
+    // check ANY book slug rendered a "book-club guide" under any theme
+    // (/reading-club/by-theme/lgbtq/<any of ~100k slugs>), including books
+    // an editor had deliberately taken off the list.
+    const { count: curated } = await supabase
+      .from('reading_club_theme_books')
+      .select('book_id', { count: 'exact', head: true })
+      .eq('theme_slug', themeSlug)
+      .not('published_at', 'is', null)
+    if ((curated ?? 0) > 0) return null
+
+    // Theme without a curated list (auto-pull by reason) — read the book
+    // directly so the auto-pulled cards still have a detail page.
     const { data: bookOnly } = await supabase
       .from('books')
       .select(`id, title, slug, cover_url, description_book, isbn13, first_published_year,
                book_authors(authors(display_name, bio, birth_year, death_year, birth_country, photo_url)),
                bans(country_code, year_started, year_ended, status, description,
+                    region, action_type,
                     countries(name_en),
                     ban_reason_links(reasons(slug)),
                     ban_source_links(ban_sources(source_name, source_url)))`)

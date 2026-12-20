@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
 import Link from '@/components/link'
-import { getCurrentlyChallenged } from '@/lib/reading-club-data'
+import { getCurrentlyChallenged, alaDataYear, alaRankLabel } from '@/lib/reading-club-data'
 import { getPublishedBlockMap, REQUIRED_BLOCKS_BY_PAGE } from '@/lib/content-blocks'
 import { ALAAttribution } from '@/components/bbw-disclaimer'
 import ReadingClubBookCard from '@/components/reading-club-card'
 import SectionShell from '@/components/section/SectionShell'
+import ReadingClubOtherTracks from '@/components/reading-club-other-tracks'
 import Eyebrow from '@/components/section/Eyebrow'
 
 // Plain ISR: no searchParams or request-time APIs here, so revalidate works.
@@ -14,7 +15,7 @@ export const revalidate = 86400
 export const metadata: Metadata = {
   title: 'Currently Challenged — Reading Club',
   description:
-    'The ALA Office for Intellectual Freedom annual list of most-challenged books, with discussion questions. Independent of ALA.',
+    'The most challenged books in US libraries and schools, from the ALA Office for Intellectual Freedom annual list, each with a discussion guide. Independent of ALA.',
   alternates: { canonical: '/reading-club/currently-challenged' },
 }
 
@@ -29,7 +30,10 @@ export default async function CurrentlyChallengedPage() {
     getPublishedBlockMap(slugs),
   ])
   const rows = thisYear.length > 0 ? thisYear : lastYear
+  // `yearShown` is the edition (release) year and stays in the URLs; the list
+  // itself covers the calendar year before it.
   const yearShown = thisYear.length > 0 ? currentYear : currentYear - 1
+  const dataYear = alaDataYear(yearShown)
 
   const intro = blocks.get('track-currently-challenged-intro')
 
@@ -45,11 +49,16 @@ export default async function CurrentlyChallengedPage() {
             ← Reading Club
           </Link>
 
-          <Eyebrow>Track · ALA OIF top 10</Eyebrow>
+          <Eyebrow>Track · ALA OIF most-challenged list</Eyebrow>
 
           <h1 className="font-serif text-4xl md:text-5xl font-semibold tracking-tight leading-[1.05] text-gray-900">
-            Currently challenged · {yearShown}.
+            Currently challenged.
           </h1>
+          <p className="mt-4 font-serif text-lg md:text-xl leading-relaxed text-gray-900">
+            The {rows.length > 0 ? `${rows.length} ` : ''}most challenged books of {dataYear} in US libraries and schools, as
+            published by the American Library Association in April {yearShown}. This is the most recent list; the
+            next one is due in April {yearShown + 1}.
+          </p>
 
           <div className="mt-6">
             <ALAAttribution />
@@ -75,39 +84,18 @@ export default async function CurrentlyChallengedPage() {
                   card={r}
                   track="currently-challenged"
                   year={yearShown}
+                  rankLabel={alaRankLabel(yearShown, r.position)}
                   clubHref={`/reading-club/currently-challenged/${yearShown}/${r.position}`}
                 />
               ))}
             </ul>
           ) : (
-            <p className="text-sm text-neutral-500">List for {yearShown} not yet published.</p>
+            <p className="text-sm text-neutral-500">The list for {dataYear} is not published here yet.</p>
           )}
         </div>
       </SectionShell>
 
-      {/* ── Other tracks ──────────────────────────────────────────── */}
-      <SectionShell tone="white" eyebrow="Other tracks">
-        <div className="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <Link href="/reading-club/international" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
-            <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Worldwide</p>
-            <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">
-              International cases →
-            </p>
-          </Link>
-          <Link href="/reading-club/classics" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
-            <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Historical</p>
-            <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">
-              Banned classics →
-            </p>
-          </Link>
-          <Link href="/reading-club/by-theme" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
-            <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Curated</p>
-            <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">
-              By theme →
-            </p>
-          </Link>
-        </div>
-      </SectionShell>
+      <ReadingClubOtherTracks current="currently-challenged" />
     </main>
   )
 }

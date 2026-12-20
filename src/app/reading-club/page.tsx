@@ -21,8 +21,8 @@ export const metadata: Metadata = {
 }
 
 const TRACKS = [
-  { href: '/reading-club/currently-challenged', label: 'Currently Challenged (US)', text: 'The ALA OIF annual list, with discussion prompts.' },
-  { href: '/reading-club/international',         label: 'International cases',       text: 'Engine-curated set spanning regimes and regions.' },
+  { href: '/reading-club/currently-challenged', label: 'Currently Challenged (US)', text: 'The latest ALA most-challenged list, with a discussion guide per book.' },
+  { href: '/reading-club/international',         label: 'International cases',       text: 'Hand-picked cases from Iran to South Korea, one regime at a time.' },
   { href: '/reading-club/classics',              label: 'Banned classics',           text: 'Books that survived the censors of their era.' },
   { href: '/reading-club/young-readers',         label: 'For young readers',         text: 'Picture books, middle grade, and YA that adults tried to keep from children.' },
   { href: '/reading-club/by-theme',               label: 'By theme',                  text: 'LGBTQ+, political dissent, religious censorship, race, sexuality.' },
@@ -186,6 +186,69 @@ export default async function ReadingClubHubPage() {
           </article>
         </SectionShell>
       )}
+
+      {/* ── Leading the conversation ──────────────────────────────── */}
+      <SectionShell tone="white" eyebrow="For whoever hosts">
+        <article className={`max-w-3xl mx-auto ${proseClass}`}>
+          <h2 className="!mt-0">Leading the conversation</h2>
+          <ul>
+            <li>
+              <strong>Say what is in the book before you start.</strong> Several of these titles deal with rape,
+              racism or suicide. One sentence of warning at the invitation stage lets people decide for themselves.
+            </li>
+            <li>
+              <strong>Agree two rules.</strong> People speak for themselves, and nobody has to defend having liked or
+              disliked the book.
+            </li>
+            <li>
+              <strong>Give the objection a fair hearing.</strong> Ask someone to put the case for restricting the book
+              the way its supporters would, before the group answers it. The conversation is better for it.
+            </li>
+            <li>
+              <strong>For a long book, meet twice.</strong> Use the first meeting for the ban: who objected, where,
+              and on what grounds. Use the second, once everyone has finished, to ask whether the objection survives
+              the reading.
+            </li>
+            <li>
+              <strong>Keep the record on the table.</strong> Each guide lists the bans we have documented and marks
+              the ones we could not confirm. Print the PDF so the group argues from the same facts.
+            </li>
+          </ul>
+        </article>
+      </SectionShell>
+
+      {/* ── Beyond the book ───────────────────────────────────────── */}
+      <SectionShell tone="cream" eyebrow="After the last page">
+        <article className={`max-w-3xl mx-auto ${proseClass}`}>
+          <h2 className="!mt-0">Beyond the book</h2>
+          <ul>
+            <li>
+              <strong>Five minutes.</strong> Borrow the book from your public library, or ask for it if it is not on
+              the shelf. A loan is the plainest signal that a book is wanted.
+            </li>
+            <li>
+              <strong>Fifteen minutes.</strong> If a book is being challenged at a school or library near you in the
+              United States, <a href="https://www.ala.org/tools/challengesupport/report" target="_blank" rel="noopener noreferrer">report it to the American Library Association</a>.
+              Reports are confidential and feed the annual list this club reads from.
+            </li>
+            <li>
+              <strong>An hour.</strong> The <a href="https://uniteagainstbookbans.org/toolkit/" target="_blank" rel="noopener noreferrer">Unite Against Book Bans toolkit</a>{' '}
+              explains how to speak at a board meeting, and its{' '}
+              <a href="https://bookresumes.uniteagainstbookbans.org/" target="_blank" rel="noopener noreferrer">book résumés</a>{' '}
+              give you the reviews, awards and earlier challenge outcomes for a title in one printable sheet.
+            </li>
+            <li>
+              <strong>Once a year.</strong> Plan a meeting around{' '}
+              <Link href="/banned-books-week">Banned Books Week</Link> in the United States, or{' '}
+              <a href="https://www.freedomtoread.ca/" target="_blank" rel="noopener noreferrer">Freedom to Read Week</a> in Canada.
+            </li>
+            <li>
+              <strong>Any time.</strong> If you know of a ban we have not recorded,{' '}
+              <Link href="/about#get-in-touch">tell us</Link>. We add it once we can trace it to a source.
+            </li>
+          </ul>
+        </article>
+      </SectionShell>
 
       {/* ── Universal discussion questions ────────────────────────── */}
       {universal && (

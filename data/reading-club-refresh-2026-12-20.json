@@ -1,0 +1,695 @@
+{
+  "_about": "Reading Club refresh, 2026-12-20. Applied by scripts/_reading_club_refresh_2026_12_20.ts. Every discussion question is grounded in our own records (books.description_book, authors.bio, bans.description as they stood on 2026-12-20); ban facts cited in a question are taken from a ban row that carries a written account, never from a row flagged 'Source needed' or 'Not a ban'.",
+  "ala_counts": {
+    "_source": "https://www.ala.org/bbooks/frequentlychallengedbooks/top10 (read 2026-12-20). ALA leaves the count for Storm and Fury (position 11) blank, so it stays null.",
+    "year": 2026,
+    "counts": {
+      "1": 36,
+      "2": 33,
+      "3": 25,
+      "4": 24,
+      "5": 23,
+      "6": 23,
+      "7": 22,
+      "8": 21,
+      "9": 21,
+      "10": 21
+    }
+  },
+  "unpublish": [
+    {
+      "table": "reading_club_international",
+      "match": {
+        "book_id": 72
+      },
+      "title": "The Tin Drum",
+      "why": "All three ban rows (DE, PL, US) are now 'Source needed'; no confirmed ban left to build a guide on."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "race-and-racism",
+        "book_id": 557
+      },
+      "title": "Mein Kampf",
+      "why": "Racist propaganda auto-pulled by ban count; documented in the catalogue, not a reading-club recommendation."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "race-and-racism",
+        "book_id": 559
+      },
+      "title": "The Turner Diaries",
+      "why": "White-supremacist novel auto-pulled by ban count; documented in the catalogue, not a reading-club recommendation."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "race-and-racism",
+        "book_id": 581
+      },
+      "title": "The Protocols of the Elders of Zion",
+      "why": "Antisemitic forgery auto-pulled by ban count; documented in the catalogue, not a reading-club recommendation."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "race-and-racism",
+        "book_id": 814
+      },
+      "title": "Did Six Million Really Die?",
+      "why": "Holocaust-denial pamphlet auto-pulled by ban count; documented in the catalogue, not a reading-club recommendation."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "political-dissent",
+        "book_id": 557
+      },
+      "title": "Mein Kampf",
+      "why": "Not political dissent; see race-and-racism."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "religious-censorship",
+        "book_id": 682
+      },
+      "title": "God Dies by the Nile",
+      "why": "Both ban rows (EG, SA) are now 'Source needed'; no confirmed ban left."
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "sexuality",
+        "book_id": 951
+      },
+      "title": "The Story of Zahra",
+      "why": "Two of three ban rows are 'Source needed'; the third names no country or year."
+    }
+  ],
+  "international": [
+    {
+      "book_id": 125,
+      "position": 1,
+      "featured": true,
+      "title": "Persepolis",
+      "questions": [
+        "Satrapi tells the story of a revolution through the eyes of a child growing up in Tehran. What does a child's point of view let her show about political upheaval that an adult narrator would explain away?",
+        "The memoir keeps returning to the gap between private life at home and public life on the street. Where did that double life strike you most, and what does it cost the people who have to live it?",
+        "Why might Satrapi have chosen to tell this story as a comic, and how would it read differently as a prose memoir?",
+        "After her teenage years in Vienna, Marjane returns to Iran and later leaves for good. What does the book suggest about belonging to a country you cannot live in?",
+        "Our records show the book banned in Iran, and in March 2013 the head of Chicago Public Schools ordered it removed from seventh-grade classrooms over graphic language and images. What do two such different authorities have in common when they decide a book about a childhood is not for children?",
+        "Satrapi has defended the book as personal testimony. Can one person's account of living through a revolution be \"inappropriate\" — and who gets to decide that on behalf of readers?"
+      ]
+    },
+    {
+      "book_id": 56,
+      "position": 2,
+      "featured": false,
+      "title": "Doctor Zhivago",
+      "questions": [
+        "The novel follows Yuri Zhivago, a physician and poet, through the Russian Revolution and its aftermath. Why might a story about one man's private life and loves have looked like a political threat to the state?",
+        "Zhivago is a doctor and a poet, not a fighter or a politician. What does the novel gain by placing someone like him at the centre of a revolution?",
+        "Soviet authorities never seem to have issued a formal ban order. The journal Novyi Mir rejected the manuscript in 1956, the domestic publishing contract was cancelled, and foreign copies went into restricted library collections. Is a book that is simply never allowed to appear any less banned than one prohibited by decree?",
+        "Letters were sent in Pasternak's name demanding that his Italian and French publishers stop work. What does it tell you about censorship when it speaks in the author's own voice?",
+        "Pasternak was awarded the Nobel Prize in Literature in 1958 and turned it down. Does knowing that change the way you read the book — and should it?",
+        "The novel was first published in Italy in 1957 and reached Soviet readers officially only in 1988, when Novyi Mir began serialising it. What happens to a book, and to its readers, when it reaches its own country thirty years late?"
+      ]
+    },
+    {
+      "book_id": 23408,
+      "position": 3,
+      "featured": false,
+      "title": "The Vegetarian",
+      "questions": [
+        "Yeong-hye's refusal to eat meat is told by her husband, her brother-in-law and her sister, never by herself. What is the effect of hearing about a woman's choice only from the people around her?",
+        "Her decision begins with a dream and is never fully explained. Did you want an explanation — and what does her family's demand for one reveal about them?",
+        "A small private act, declining to eat meat, escalates into a family crisis. Why does a refusal that harms no one provoke such a forceful response?",
+        "The novel is concerned with control over a body: who may feed it, look at it, decide for it. Where does care end and control begin in this book?",
+        "In 2024, schools in South Korea's Gyeonggi Province discarded thousands of books flagged for sexual content, this novel among them, after parents' groups petitioned the education office. The same year its author received the Nobel Prize in Literature. What does that collision tell you about how a society values its own literature?",
+        "A parents' association asked for the novel to be classified as \"harmful media\" for minors. Is there a difference between deciding a book does not belong in a school library and declaring it harmful — and does this novel help you draw that line?"
+      ]
+    },
+    {
+      "book_id": 877,
+      "position": 4,
+      "featured": false,
+      "title": "A Dry White Season",
+      "questions": [
+        "Ben Du Toit is an ordinary white schoolteacher who starts asking questions only after a man he knows dies following his arrest. Why might Brink have chosen a comfortable insider, not a victim of apartheid, to carry this story?",
+        "The more Ben learns, the more he loses. What does the novel suggest it costs to stop looking away — and who pays that price with him?",
+        "How does a society manage not to know what is happening in plain sight? Which characters in the novel choose not to know, and what do they gain by it?",
+        "South Africa's Committee of Publications banned the novel in September 1979 because it cast a \"very serious reflection\" on the Security Police. What does that wording admit about what the censors thought the book would do?",
+        "The ban was overturned on appeal after about ten weeks. Does a short ban that fails still matter? What might it have changed for the author, the publisher and readers in the meantime?",
+        "Brink wrote in both Afrikaans and English, addressing the community he came from as well as the world outside. Is criticism more dangerous to a regime when it comes from one of its own?"
+      ]
+    },
+    {
+      "book_id": 168,
+      "position": 5,
+      "featured": false,
+      "title": "Dream of Ding Village"
+    },
+    {
+      "book_id": 103,
+      "position": 6,
+      "featured": false,
+      "title": "Children of the Alley",
+      "questions": [
+        "Mahfouz retells sacred history as the story of one family in a Cairo alley. What can an allegory say about religion that a direct treatment could not?",
+        "The father and his descendants stand for God and for successive religious figures. What does it mean to place those figures side by side in one family, as heirs of the same father?",
+        "The figures who stand for prophets are shown as people with ordinary neighbours and ordinary enemies. Why might that be read as an offence — and why might it also be read as respect?",
+        "The novel was banned in Egypt in 1959 on religious grounds. Who do you think the ban was meant to protect: believers, religious authorities, or the state?",
+        "Mahfouz went on to receive the Nobel Prize in Literature in 1988. How should readers weigh a country's pride in an author against its refusal of one of his books?",
+        "Does setting the story in a single poor street make its questions about power and justice smaller, or harder to avoid?"
+      ]
+    },
+    {
+      "book_id": 122,
+      "position": 7,
+      "featured": false,
+      "title": "Maus",
+      "questions": [
+        "Spiegelman tells a Holocaust story with mice and cats. What does that choice make possible, and what are its risks?",
+        "The book tells two stories at once: a father's survival, and a son's struggle to hear and record it. Which of the two affected you more, and why does the book need both?",
+        "The son is a cartoonist trying to come to terms with his father's history. What does Maus suggest the children of survivors inherit?",
+        "In April 2015 major Russian bookshop chains pulled Maus from their shelves, citing a law restricting the display of Nazi symbols — because of the swastika on the cover of a book about the Holocaust. What goes wrong when a rule about symbols is applied without regard to what a work is saying?",
+        "In 2022 a Tennessee school board removed the book from its curriculum over language and imagery. Is there a way to teach the Holocaust that would not disturb — and would you want one?",
+        "Spiegelman has called such removals distortions of historical memory. When a book of testimony is taken out of classrooms, what exactly is lost: information, or something else?"
+      ]
+    },
+    {
+      "book_id": 561,
+      "position": 8,
+      "featured": false,
+      "title": "Spycatcher",
+      "questions": [
+        "Spycatcher is the memoir of a former MI5 officer who hunted for a Soviet mole inside his own service. How far do you trust a narrator whose career was built on secrecy and suspicion?",
+        "Wright names the man he believed was the mole. What responsibility does a memoirist carry when he publicly accuses a named colleague of treason?",
+        "The British government obtained an injunction against publication in England on national-security grounds. The injunction did not apply in Scotland, and the book sold freely abroad. What does a ban protect once the information is available everywhere else?",
+        "The House of Lords lifted the injunction in 1988, and in 1991 the European Court of Human Rights ruled that gagging the press had breached the European Convention on Human Rights. Does it change your view of censorship when the censor is a democratic government acting through its courts?",
+        "Wright was barred from receiving UK royalties. Should a former intelligence officer be able to profit from breaking a duty of confidentiality — and is that a different question from whether the public may read him?",
+        "Where would you draw the line between a state's legitimate secrets and its embarrassments, and who should be trusted to draw it?"
+      ]
+    },
+    {
+      "book_id": 51,
+      "position": 9,
+      "featured": false,
+      "title": "Lolita"
+    }
+  ],
+  "classics": [
+    {
+      "book_id": 4,
+      "position": 1,
+      "featured": true,
+      "title": "1984"
+    },
+    {
+      "book_id": 9,
+      "position": 2,
+      "featured": true,
+      "title": "The Handmaid's Tale"
+    },
+    {
+      "book_id": 24,
+      "position": 3,
+      "featured": false,
+      "title": "Fahrenheit 451",
+      "questions": [
+        "Guy Montag's job is to burn books, and for years it seems to him an ordinary job. What does the novel suggest makes censorship feel normal to the people who carry it out?",
+        "Montag's change begins with doubt, not with knowledge. What is it about books — as objects, as company, as argument — that he comes to think is worth the risk?",
+        "Bradbury imagined a society that destroys books. Which is more recognisable to you today: a government that forbids reading, or a culture that drifts away from it?",
+        "In 1992 students at a California middle school were given copies of this novel in which a teacher had blacked out words. What is the difference between removing a book and editing it — and which does more damage to a novel about censorship?",
+        "In 1987 a Florida school superintendent placed Fahrenheit 451, with dozens of other titles, in a category barred from ordinary classroom use, and parents went to federal court. Why do you think this book keeps being restricted by the very institutions that teach it?",
+        "People who restrict books usually say they are protecting someone. Is there any version of that argument you find hard to dismiss?"
+      ]
+    },
+    {
+      "book_id": 14,
+      "position": 4,
+      "featured": false,
+      "title": "The Catcher in the Rye",
+      "questions": [
+        "Holden tells his own story, in his own voice, over three days in New York. How much of what he tells you do you believe?",
+        "Holden sees superficiality almost everywhere in the adult world. Is he seeing clearly, or protecting himself?",
+        "The novel is preoccupied with innocence and with the wish to keep it from harm. How does that sit with the fact that the book itself has so often been kept from young readers in the name of protecting them?",
+        "Ireland's censorship board prohibited the novel in 1951 and Australian customs listed it as a prohibited import in 1956. In the United States it was challenged again and again by parents, mostly over its language. What is the difference between a state banning a book and a community deciding it should not be taught?",
+        "In 1960 a teacher in Tulsa, Oklahoma, resigned after officials declined to back her when parents objected to the book in her class. Who carries the cost of a book challenge, and is it usually the people who made the decision?",
+        "Generations of readers have met Holden at about his own age. Does the novel need to be read young — and what would be lost by waiting?"
+      ]
+    },
+    {
+      "book_id": 17,
+      "position": 5,
+      "featured": false,
+      "title": "The Grapes of Wrath",
+      "questions": [
+        "The Joads are driven off their land by drought and economic hardship, forces no one in the novel can quite confront. Who, or what, does the book hold responsible?",
+        "The family travels to California expecting work and a better life. How does the novel treat the distance between a promise and the place it describes?",
+        "Steinbeck shows poverty as something done to people, not something wrong with them. Why might that distinction have been the most provocative thing about the book?",
+        "The novel was banned in 1939 in Kern County, California — the kind of place the Joads were heading for — over its portrayal of migrant workers. What does it mean when a community bans a book about itself?",
+        "In 1973 publishers and booksellers in Turkey were tried before a martial-law tribunal for spreading propaganda unfavourable to the state, and Argentina's junta banned the book in 1976. How did an American novel about Oklahoma farmers come to look like a threat to governments half a world away?",
+        "Is The Grapes of Wrath a political book? Does your answer change how you think it should be taught?"
+      ]
+    },
+    {
+      "book_id": 64,
+      "position": 6,
+      "featured": false,
+      "title": "All Quiet on the Western Front",
+      "questions": [
+        "Paul Bäumer enlists straight from school, alongside his classmates. Who in the novel bears responsibility for sending them?",
+        "The soldiers find they can no longer talk to the people at home. What exactly is it that they cannot say?",
+        "Remarque describes the war from the German side, without heroes and without an enemy to hate. Why might that be harder for a government to tolerate than a story of defeat?",
+        "Austria banned the book as anti-war propaganda in 1929, Czechoslovakia removed it from military libraries, fascist Italy banned it from 1930, and Germany banned it in 1933. Is \"anti-war\" a political position? What was each of these governments protecting?",
+        "In 1929 the novel was also banned in Boston for obscenity, even though the American edition had already been cut. What does it tell you when one country bans a book for its politics and another for its language?",
+        "The novel is about one war, but it has been read by soldiers and civilians of many others. What in it belongs to 1914–1918, and what does not?"
+      ]
+    },
+    {
+      "book_id": 74,
+      "position": 7,
+      "featured": false,
+      "title": "The Picture of Dorian Gray"
+    },
+    {
+      "book_id": 59,
+      "position": 8,
+      "featured": false,
+      "title": "Madame Bovary",
+      "questions": [
+        "Emma Bovary wants a life as large as the ones she has imagined. Is the novel on her side, against her, or neither?",
+        "Emma's escape takes two forms, love affairs and spending. Which does the novel treat as the more dangerous, and why?",
+        "Flaubert tells the story without telling the reader what to think of Emma. Why might a narrator who refuses to condemn have seemed more offensive than the adultery itself?",
+        "Flaubert was indicted in France for an outrage to good manners, and acquitted. What do you think the prosecution wanted the novel to do that it does not do?",
+        "The Catholic Church placed the book on its Index of Prohibited Books by a decree of 1864, Portugal's Estado Novo banned it, and in 1954 a US decency organisation put it on its blacklist. What does a novel about a provincial marriage say that three such different authorities did not want heard?",
+        "Our records show the novel still being removed or restricted in US schools in 2023, more than a century and a half after its trial. Does the book seem dangerous to you — and if so, to whom?"
+      ]
+    },
+    {
+      "book_id": 10,
+      "position": 9,
+      "featured": false,
+      "title": "Lady Chatterley's Lover",
+      "questions": [
+        "The affair at the centre of the novel crosses a class line as well as a marriage. Which of the two transgressions do you think troubled the book's first opponents more?",
+        "Lawrence writes about sex plainly and treats it as something serious. Does the novel still read as daring, or has the frankness that got it banned become ordinary?",
+        "The unexpurgated text could not be sold openly in Britain for more than thirty years, until Penguin Books was cleared at trial in 1960. What is lost, and what is revealed, when a novel circulates only in cut versions?",
+        "In Japan the translator and the editor of the 1950 translation were prosecuted, and the Supreme Court upheld their convictions in 1957. Why does censorship so often land on translators and publishers, not on the book's author?",
+        "Our records show bans or seizures in Britain, Ireland, Latvia, Italy, Japan and South Africa, among others — democracies and authoritarian states alike. What does that breadth suggest about what the novel was really accused of?",
+        "Courts in Britain and Italy eventually cleared the book. Should literary merit be a defence for a book — and what happens to books that are judged to have none?"
+      ]
+    },
+    {
+      "book_id": 52,
+      "position": 10,
+      "featured": false,
+      "title": "Ulysses",
+      "questions": [
+        "Ulysses follows three Dubliners through a single day, 16 June 1904. What does Joyce gain by giving an epic's attention to one ordinary day?",
+        "The novel shadows Homer's Odyssey. Did knowing that help you read it, get in your way, or make no difference?",
+        "The novel treats human sexuality as part of an ordinary day. Is that where the offence lay — not in anything extraordinary, but in refusing to leave the ordinary out?",
+        "In 1921 two magazine editors, Margaret Anderson and Jane Heap, were convicted in New York and fined for publishing episodes of the novel. What does it mean that the first people punished for Ulysses were not its author but the editors who printed it?",
+        "US customs kept the book out until a federal judge ruled in December 1933 that it was not obscene; Britain's import ban lasted until 1936. The text did not change in those years. What did?",
+        "Ulysses has a reputation for difficulty. Does a book's difficulty protect it from censors, or make it easier to condemn unread?"
+      ]
+    },
+    {
+      "book_id": 58,
+      "position": 11,
+      "featured": false,
+      "title": "The Trial"
+    },
+    {
+      "book_id": 6,
+      "position": 12,
+      "featured": false,
+      "title": "The Satanic Verses"
+    },
+    {
+      "book_id": 576,
+      "position": 13,
+      "featured": false,
+      "title": "The Story of O"
+    }
+  ],
+  "theme_books": [
+    {
+      "theme_slug": "race-and-racism",
+      "book_id": 124,
+      "position": 1,
+      "title": "The Hate U Give",
+      "questions": [
+        "Starr is the only witness to the police shooting of her friend Khalil. What makes speaking about it so costly for her, and who is asking her to stay silent?",
+        "Starr comes from a poor neighbourhood and has to work out who she is in the aftermath of the shooting. What does the novel show about holding an identity together under that kind of pressure?",
+        "As a book about race and racism, The Hate U Give tells its story from inside one family and one community. How does that change what you see, compared with a news report of the same events?",
+        "Our records hold nearly a hundred removals and restrictions of this novel in US schools, across twenty states, since 2017, most often citing racial content, violence and political viewpoint. When a novel about a police shooting is removed for being political, what is the objection really to?",
+        "The book was written for teenagers, about a teenager. Who is protected when it is taken out of a school — and who is left without it?"
+      ]
+    },
+    {
+      "theme_slug": "race-and-racism",
+      "book_id": 26,
+      "position": 5,
+      "title": "Native Son",
+      "questions": [
+        "Bigger Thomas commits a terrible act, and Wright does not excuse him. Why might an author writing against racism choose a protagonist who is so hard to defend?",
+        "The novel argues that the conditions of Bigger's life shaped what he became. How far does that explanation go for you, and where does it stop?",
+        "Wright set the book on Chicago's South Side in the 1930s — in the North, not the segregated South. What does that choice say about where he located American racism?",
+        "Our records show the novel removed or restricted in US schools in seven states between 1988 and 2026, most often for racial content, political viewpoint and violence. Is a book that depicts racial violence in order to indict it different from one that simply contains it — and do school challenges make that distinction?",
+        "Native Son was published in 1940 and is still being challenged. What does it mean when a book stays controversial for more than eighty years?"
+      ]
+    },
+    {
+      "theme_slug": "race-and-racism",
+      "book_id": 49,
+      "position": 6,
+      "title": "Their Eyes Were Watching God",
+      "questions": [
+        "Janie Crawford begins the novel as a voiceless teenager and ends it in charge of her own destiny. What does she have to leave behind to get there?",
+        "Hurston set the novel in early twentieth-century Florida and wrote it during the Harlem Renaissance. What picture of Black life does she give, and what does she choose not to make the centre of the story?",
+        "The novel met mixed reviews in 1937 and was later recognised as a classic. What changes in a culture between overlooking a book and needing it?",
+        "In 1997 a parent in Virginia objected to the novel's language and sexual explicitness, and the school kept it on its advanced reading list. Since 2021 our records show it removed or restricted in schools in seven US states. What do you think changed between those two moments?",
+        "On this theme the book sits among those restricted for what they say about race. Reading it, did race seem to you the heart of the objection — or a woman deciding for herself?"
+      ]
+    },
+    {
+      "theme_slug": "race-and-racism",
+      "book_id": 275,
+      "position": 8,
+      "title": "All American Boys",
+      "questions": [
+        "The novel alternates between Rashad, who is beaten, and Quinn, who watches. Why does the story need both voices, and whose did you find harder to read?",
+        "Quinn knows the officer: he is the older brother of his best friend. What does the book show about how loyalty makes it difficult to say what you saw?",
+        "Rashad is accused by mistake, and the mistake is made in an instant. What does the novel suggest about where such instant judgements come from?",
+        "As a book about race and racism written for teenagers, it asks different things of different readers. What did it ask of you?",
+        "Our records show the novel removed or restricted in schools in eleven US states since 2021, usually citing violence and racial content. The violence in the book is the incident it asks readers to think about. Can a school discuss that incident without the book — and would it?"
+      ]
+    },
+    {
+      "theme_slug": "political-dissent",
+      "book_id": 86,
+      "position": 3,
+      "title": "One Day in the Life of Ivan Denisovich",
+      "questions": [
+        "The novella covers one day in the life of one prisoner in a Soviet labour camp. What does that narrow frame show that a history of the camps could not?",
+        "Shukhov's struggle is to keep his dignity. Which moments of that struggle stayed with you, and why do they matter so much in a place like this?",
+        "As a work of political dissent, the book was first published legally, in a Soviet magazine, in 1962 — and then withdrawn from Soviet libraries and bookshops by a secret order in 1974. What does that reversal tell you about how a state decides what its citizens may know about their own past?",
+        "In East Germany a translation was ready and had official backers, but in 1964 the party leader decided the print permit must not be granted, and as \"camp literature\" the book stayed unpublished there until the state ended. Why would an allied government refuse a book that Moscow itself had printed?",
+        "The novella makes no speeches and argues for nothing; it describes. Can plain description be an act of dissent?"
+      ]
+    },
+    {
+      "theme_slug": "religious-censorship",
+      "book_id": 93,
+      "position": 11,
+      "title": "The Decameron",
+      "questions": [
+        "Ten young people flee the Black Death and pass ten days telling stories. Why might Boccaccio have framed a hundred tales with a catastrophe?",
+        "The Church objected to the book's satirical portraits of lecherous clergy as well as to its sexual content. Is satire of the clergy an attack on religion, or on hypocrisy — and did the censors see a difference?",
+        "The Decameron was on the Catholic Church's Index of Prohibited Books from its first edition in 1559. An approved, expurgated version turned monks into \"hermits\" and abbesses into \"noblewomen\". What does that edit tell you about what the censors were actually protecting?",
+        "As a case of religious censorship, the book was condemned by the institution it satirised. How should we weigh an authority's judgement of a book in which it is the target?",
+        "Centuries later the same book was banned in Japan and Australia on moral grounds, and in 2024 it was named among titles pulled by Russian online retailers under a law against \"LGBT propaganda\". Why does a fourteenth-century story collection keep finding new censors with new reasons?"
+      ]
+    },
+    {
+      "theme_slug": "sexuality",
+      "book_id": 577,
+      "position": 11,
+      "title": "Fanny Hill",
+      "questions": [
+        "Fanny Hill is forced into prostitution by poverty, and the novel is told as her memoirs. What does the book gain, and what does it avoid, by letting her tell her own story?",
+        "Cleland wrote the book in debtors' prison. Does knowing that an author wrote for money change how you judge what he wrote?",
+        "As a book on the theme of sexuality, Fanny Hill is described as the first original English prose pornography. Is \"pornography\" a description of a book's content, its purpose, or its readers?",
+        "In 1964, more than two hundred years after the novel first appeared, London police seized 171 copies of a paperback edition and a magistrate ordered them destroyed. What do you think the authorities feared from a paperback of a book that was by then two centuries old?",
+        "A Danish publisher was acquitted over the book in 1964, a step toward Denmark ending its ban on literary pornography in 1967; Singapore kept its ban until 2015. What does it take for a society to decide a long-banned book is no longer a danger?"
+      ]
+    }
+  ],
+  "theme_blurbs": [
+    {
+      "theme_slug": "race-and-racism",
+      "book_id": 793,
+      "title": "The Adventures of Tintin in the Congo",
+      "custom_blurb": "On this list as a book objected to as racist, not one restricted for discussing racism. Since 2007 libraries and bookshops in several countries have moved it out of their children's sections, and in 2012 a Brussels court declined to ban it."
+    }
+  ],
+  "question_fixes": [
+    {
+      "table": "reading_club_classics",
+      "match": {
+        "book_id": 4
+      },
+      "column": "discussion_questions",
+      "title": "1984 (classics)",
+      "old_starts": "The novel was banned both by the Soviet Union it seems to indict and, in 1976, by Argentina's military junta",
+      "why": "The Argentina 1976 row is now 'Source needed'.",
+      "new": "In the Soviet Union the novel could not be published until 1988, yet a translation was printed in a few hundred numbered copies for senior officials in 1958. What does it tell you that the people who kept the book from the public made sure they could read it themselves?"
+    },
+    {
+      "table": "reading_club_theme_books",
+      "match": {
+        "theme_slug": "political-dissent",
+        "book_id": 4
+      },
+      "column": "discussion_questions",
+      "title": "1984 (political dissent)",
+      "old_starts": "Banned by the Soviet Union and Argentina's junta alike",
+      "why": "The Argentina 1976 row is now 'Source needed'.",
+      "new": "Kept from Soviet and Polish readers until 1988, and removed from school libraries in the United States in recent years, the book unsettles authorities of very different kinds. What makes a critique of power itself, not of one side, so widely unwelcome?"
+    },
+    {
+      "table": "reading_club_classics",
+      "match": {
+        "book_id": 9
+      },
+      "column": "discussion_questions",
+      "title": "The Handmaid's Tale (classics)",
+      "old_starts": "Iran banned the book in 1985",
+      "why": "Our Iran row now reads 'Not a ban': a Persian translation has circulated since 2003, with passages reported missing.",
+      "new": "A Persian translation has circulated in Iran since 2003, but a scholar who compared it with the original reports that passages on women's activism were left out. Is a book that is published with parts missing banned, censored, or something else — and which is hardest for a reader to detect?"
+    },
+    {
+      "table": "reading_club_young_readers",
+      "match": {
+        "book_id": 150
+      },
+      "column": "discussion_questions_ban",
+      "title": "The Story of Ferdinand (ban set)",
+      "old_starts": "This gentle story about a bull who won't fight was banned as \"political\" — burned in Nazi Germany and forbidden in Franco's Spain",
+      "why": "Our records hold one ban, Germany 1936 (political). Burning and a Spanish ban are not in the record.",
+      "new": "This gentle story about a bull who won't fight was banned in Nazi Germany as political. How can a picture book about smelling flowers be seen as dangerous to a government?"
+    }
+  ],
+  "blocks": [
+    {
+      "slug": "reading-club-intro",
+      "body_markdown": "The Reading Club is a place to read banned books together. There is no registration, no email capture, and no fixed schedule.\n\nPick a track below. Each track is a short, hand-picked list, and every book on it has its own guide: what the book is, who wrote it, where and why it was banned according to our records, and discussion questions written for that book. Each guide can be downloaded as a PDF to print or pass around. The five tracks differ in scope: the books most challenged in the United States right now, cases from the rest of the world, classics that outlived their censors, books written for children and teenagers, and thematic paths for deeper reading.\n\nYou can read at any pace, on your own or with a group of three or thirty."
+    },
+    {
+      "slug": "reading-club-how-to-start",
+      "body_markdown": "1. **Pick a track.** Currently Challenged is the place to start if you want to understand the debate in US schools and libraries today. International shows what censorship looks like elsewhere. Classics is the most familiar ground. For Young Readers is for reading with children and teenagers. Themes help when you have a question you want to think through.\n2. **Get the book.** Your public library is the first place to look, in print, as an e-book or as an audiobook. Many of the classics are out of copyright and free to read at [Project Gutenberg](https://www.gutenberg.org) or [Standard Ebooks](https://standardebooks.org). To buy, [Bookshop.org](https://bookshop.org) supports independent bookshops, and a second-hand copy works just as well.\n3. **Set a pace.** Four to six weeks suits most groups for a novel. A picture book or a short novel fits a single meeting.\n4. **Meet to discuss.** An hour is enough. Start with what people noticed, move to the questions in the guide, and keep the last ten minutes for the ban itself: who objected, and what they said.\n5. **Read the next one.** Following a book from the United States with one from another track shows quickly how differently censorship works from one country to the next."
+    },
+    {
+      "slug": "bbw-reading-intro",
+      "body_markdown": "The most direct response to a book ban is to read the book. There is no metaphor in this — the act that the censor specifically wanted to prevent is the act that, in aggregate, refutes the censorship.\n\nReading alone is fine. Reading with someone else, even casually, is more powerful: a banned book read together is a small civic act, and it tends to produce better conversations than the same book read in isolation.\n\nWe have organised five reading paths below, ranging from the current ALA challenged list to the deep international archive. Pick whichever fits your week."
+    },
+    {
+      "slug": "track-currently-challenged-intro",
+      "body_markdown": "Each April the American Library Association's Office for Intellectual Freedom (OIF) publishes a list of the books most challenged in US libraries and schools during the previous calendar year. The list below covers 2025 and was released on 20 April 2026. It runs to eleven titles, not ten, because of ties.\n\nA challenge is an attempt to have a book removed or restricted. It is not the same as a removal, and several books on the list remain on most US library shelves. For 2025 ALA documented 487 attempts to censor books at libraries, schools and universities, involving 4,235 unique titles. It reports that nearly 92% of censorship attempts were initiated by pressure groups and the decision makers swayed by them; parents accounted for about 3%.\n\nThe list is a US-only signal, and it reflects what gets reported: many challenges never reach the OIF. ALA did not publish reasons per title for this list, so the reasons shown in each guide come from our own ban records.\n\nEach book has its own guide with discussion questions. ALA's source page is linked at the top."
+    },
+    {
+      "slug": "track-international-intro",
+      "body_markdown": "The Currently Challenged track follows a single national signal — the US ALA list — well, but a single national signal is not the whole story. Outside the United States, book censorship looks different in shape and in stakes: state-level bans, theocratic restrictions, post-coup blacklistings, hereditary national taboos. Many of these are better documented elsewhere and worse documented in mainstream English-language coverage.\n\nThe books on this track were chosen by hand from our dataset, for geographic spread and for the variety of ways a book can be stopped: an import ban, a publishing permit that never comes, a court injunction, a bookshop that quietly clears its shelves, a school purge. Each one has at least one ban in our records that held up when we re-checked our sources, and each guide marks the records we could not confirm. The list deliberately leaves out the US-focused titles that already dominate English-language reading lists.\n\nIf you have only read banned books from the United States, this is the track that will most change how you think about the category."
+    },
+    {
+      "slug": "theme-race-and-racism-intro",
+      "body_markdown": "Two sharply different kinds of book sit under this theme, and the distinction matters.\n\nThe first is books restricted because they discuss racism — slave narratives, civil-rights histories, novels that frankly portray racial violence, and the contemporary US wave of \"anti-CRT\" school challenges. These books are typically restricted by people who would prefer the topic discussed less, or differently.\n\nThe second is books restricted because they were judged racist by later readers — older novels with caricatures, older travel writing, older children's books — sometimes shelved differently, sometimes withdrawn from school curricula, occasionally banned outright. These restrictions are typically made by people who consider the books harmful to readers.\n\nThese are not equivalent acts and should not be flattened into each other, even though both end up on this theme. The list below contains both, and each guide gives the documented reasons, so you can see which kind of objection a book met.\n\nA third kind — racist propaganda banned under hate-speech laws — is documented in our catalogue but is not part of this reading list."
+    },
+    {
+      "slug": "theme-lgbtq-intro",
+      "body_markdown": "Books with LGBTQ+ characters and themes have been among the most frequently challenged in US public and school libraries since 2020, on the ALA's annual record. The pattern is recent, sharp, and concentrated in books for younger readers. Most of these challenges are about presence, not content — that the book exists in the catalogue, not what it specifically depicts.\n\nInternationally the picture is more severe. Around sixty countries criminalise same-sex relations to varying degrees, and many of those criminalise the publication or distribution of \"homosexual content\" alongside the conduct itself. A book that is a school-board challenge in one country can carry prison time in another. Both belong on this theme."
+    }
+  ],
+  "young_reader_blurb_fixes": [
+    {
+      "book_id": 150,
+      "title": "The Story of Ferdinand",
+      "why": "Our record holds one ban (Germany 1936, political). The blurb had Franco burning it and Stalin banning it; neither is in the record and the Soviet claim contradicts the usual account.",
+      "old": "became a global bestseller within two years — and was promptly burned by Franco's regime as pacifist propaganda, banned in Nazi Germany, and banned in Stalin's Soviet Union (where it was also denounced as fascist propaganda). Three regimes that agreed on little agreed that a story about a bull who would not fight was dangerous enough to suppress. The book was published for four-year-olds.",
+      "new": "appeared a few months after the Spanish Civil War began, and readers on every side took it for a statement about that war. Nazi Germany banned it as political. A story about a bull who would not fight was judged dangerous enough to suppress. The book was published for four-year-olds."
+    },
+    {
+      "book_id": 7,
+      "title": "And Tango Makes Three",
+      "why": "'More years on the ALA top ten than any other title' is not something we can source; replaced with cases from our own record.",
+      "old": "From 2006 onward it has appeared on the ALA top-ten most-challenged list more years than any other title, almost always for “homosexuality.”",
+      "new": "It has been challenged in the United States and Canada since 2006, Singapore's National Library Board pulled it from its children's section in 2014, and Venice withdrew it from municipal preschools in 2015."
+    },
+    {
+      "book_id": 41,
+      "title": "Bridge to Terabithia",
+      "why": "'On the ALA's most-challenged list almost every year since 1990' is not supported.",
+      "old": "The book has been on the ALA's most-challenged list almost every year since 1990, cited variously for:",
+      "new": "The book has been challenged in US schools for decades, cited variously for:"
+    },
+    {
+      "book_id": 10288,
+      "title": "Where the Wild Things Are",
+      "why": "The Sendak quotation and the 'every list since' claim are not in our record.",
+      "old": "Sendak said the early reviews were “practically all terrible” and that the book sat off shelves for its first decade. It has been on every list of most-challenged children's books since.",
+      "new": "What unsettled adults was a child who is angry, is not sorry, and gets his supper anyway."
+    },
+    {
+      "book_id": 33,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "why": "'Thousands of US school districts', 'Catholic schools across the US' and the Vatican line are not in our record; the Nashville quotation was attributed to the wrong person.",
+      "old": "J. K. Rowling's first novel triggered the most coordinated and durable censorship campaign in modern children's publishing. From 2000 onward it has been challenged or restricted in thousands of US school districts on grounds that depicting witchcraft promotes occultism; Catholic schools across the US have removed it (“the curses and spells used in the books are actual curses and spells,” a Nashville school librarian said in 2019); the Vatican has issued conflicting statements. The objection is consistently religious. The book is consistently a story about being kind.",
+      "new": "J. K. Rowling's first novel has been challenged in US schools for more than two decades on the grounds that depicting witchcraft promotes the occult, and in 2002 the United Arab Emirates banned it from private schools as contrary to Islamic and Arab values. The objection is consistently religious. The book is consistently a story about being kind."
+    },
+    {
+      "book_id": 30,
+      "title": "Speak",
+      "why": "Neither the anonymous-letter origin nor the quoted author response could be sourced.",
+      "old": "Laurie Halse Anderson based the novel on a survivor's anonymous letter she received. Speak has been challenged in school libraries for decades; in 2010 a Missouri State University professor called it “soft pornography” in a Springfield newspaper, citing the rape scene. The author's response: “Speak is not pornography. It is a novel about rape.” A book",
+      "new": "Speak has been challenged in school libraries for decades; in 2010 a Missouri State University professor called it “soft pornography” in a Springfield newspaper, citing the rape scene. A book"
+    },
+    {
+      "book_id": 82,
+      "title": "The Absolutely True Diary of a Part-Time Indian",
+      "why": "'Every year since publication' is not something we can show; our record starts in 2010.",
+      "old": "and has been challenged in school districts every year since publication.",
+      "new": "and has been one of the most frequently challenged books in US schools since 2010."
+    },
+    {
+      "book_id": 83,
+      "title": "The Giver",
+      "why": "The book is more commonly taught in middle school than in fourth and fifth grade.",
+      "old": "is taught in fourth- and fifth-grade classrooms across the US — and challenged in many of them.",
+      "new": "is taught in middle-school classrooms across the US — and challenged in many of them."
+    },
+    {
+      "book_id": 40,
+      "title": "James and the Giant Peach",
+      "why": "The Florida quotation could not be sourced, and it was not Dahl's first children's book.",
+      "old": "Roald Dahl's first children's book has been challenged regularly since publication: for the wine drunk inside the peach, for the lonely-orphan opening, for stray rude words, for what one Florida school called “encouraging children to disobey parents and other authority figures.” It is, on most readings, a book about exactly that — escaping cruelty through imagination.",
+      "new": "Roald Dahl's 1961 novel has been challenged regularly since publication: for the wine drunk inside the peach, for the lonely-orphan opening, for stray rude words, and for encouraging children to defy the adults in charge of them. It is, on most readings, a book about exactly that — escaping cruelty through imagination."
+    },
+    {
+      "book_id": 84,
+      "title": "A Wrinkle in Time",
+      "why": "'Every major publisher for two years' overstates what we can support.",
+      "old": "sat in the rejection pile of every major publisher for two years (too strange, too religious, too feminist, too scientific for children).",
+      "new": "was turned down by one publisher after another before it appeared (too strange, too religious, too scientific for children)."
+    }
+  ],
+  "young_reader_audience_note": "Each line was re-read on the publisher's own site on 2026-12-20. HarperCollins' pages give a category but no age range, so none is claimed. Harry Potter (Bloomsbury) could not be loaded and is left as it was.",
+  "young_reader_audience": [
+    {
+      "book_id": 1363,
+      "title": "In the Night Kitchen",
+      "audience_as_published": "Picture book (juvenile fiction, per HarperCollins)",
+      "audience_source_url": "https://www.harperstacks.com/9780060266684/in-the-night-kitchen/"
+    },
+    {
+      "book_id": 10288,
+      "title": "Where the Wild Things Are",
+      "audience_as_published": "Picture book (juvenile fiction, per HarperCollins)",
+      "audience_source_url": "https://www.harperstacks.com/9780060254926/where-the-wild-things-are/"
+    },
+    {
+      "book_id": 7,
+      "title": "And Tango Makes Three",
+      "audience_as_published": "Picture book (ages 4-8, grades P-3, per Simon & Schuster)",
+      "audience_source_url": "https://www.simonandschuster.net/books/And-Tango-Makes-Three/Justin-Richardson/9780689878459"
+    },
+    {
+      "book_id": 150,
+      "title": "The Story of Ferdinand",
+      "audience_as_published": "Picture book (ages 3-5, per Penguin Random House)",
+      "audience_source_url": "https://www.penguinrandomhouse.com/books/323491/the-story-of-ferdinand-by-munro-leaf/"
+    },
+    {
+      "book_id": 10289,
+      "title": "Charlotte's Web",
+      "audience_as_published": "Middle grade (juvenile fiction, per HarperCollins)",
+      "audience_source_url": "https://www.harperstacks.com/9780064400558/charlottes-web-full-color-edition/"
+    },
+    {
+      "book_id": 40,
+      "title": "James and the Giant Peach",
+      "audience_as_published": "Middle grade (ages 8-12, grades 3-7, per Penguin Random House)",
+      "audience_source_url": "https://www.penguinrandomhouse.com/books/289651/james-and-the-giant-peach-by-roald-dahl/"
+    },
+    {
+      "book_id": 84,
+      "title": "A Wrinkle in Time",
+      "audience_as_published": "Middle grade (ages 10-14, per Square Fish / Macmillan)",
+      "audience_source_url": "https://www.mackidsschoolandlibrary.com/educators-guide-a-wrinkle-in-time-by-madeleine-lengle/"
+    },
+    {
+      "book_id": 41,
+      "title": "Bridge to Terabithia",
+      "audience_as_published": "Middle grade (juvenile fiction, per HarperCollins)",
+      "audience_source_url": "https://www.harperstacks.com/9780064401845/bridge-to-terabithia/"
+    },
+    {
+      "book_id": 83,
+      "title": "The Giver",
+      "audience_as_published": "Young adult (per Clarion Books / HarperCollins)",
+      "audience_source_url": "https://www.harperstacks.com/9780544336261/the-giver/"
+    },
+    {
+      "book_id": 35,
+      "title": "The Outsiders",
+      "audience_as_published": "Young adult (ages 12 and up, per Penguin Random House)",
+      "audience_source_url": "https://www.penguinrandomhouse.com/books/301182/the-outsiders-by-s-e-hinton/9780142407332/"
+    },
+    {
+      "book_id": 25,
+      "title": "I Know Why the Caged Bird Sings",
+      "audience_as_published": "Adult memoir read in high schools (no age range given by Random House)",
+      "audience_source_url": "https://www.penguinrandomhouse.com/books/3924/i-know-why-the-caged-bird-sings-by-maya-angelou/"
+    },
+    {
+      "book_id": 80,
+      "title": "The Chocolate War",
+      "audience_as_published": "Young adult (ages 12 and up, per Penguin Random House)",
+      "audience_source_url": "https://www.penguinrandomhouse.com/books/32032/the-chocolate-war-by-robert-cormier/"
+    },
+    {
+      "book_id": 30,
+      "title": "Speak",
+      "audience_as_published": "Young adult (ages 12-18, per Macmillan)",
+      "audience_source_url": "https://us.macmillan.com/books/9780312674397/speak"
+    },
+    {
+      "book_id": 82,
+      "title": "The Absolutely True Diary of a Part-Time Indian",
+      "audience_as_published": "Young adult (per Little, Brown Books for Young Readers)",
+      "audience_source_url": "https://www.hachettebookgroup.com/titles/sherman-alexie/the-absolutely-true-diary-of-a-part-time-indian/9780316013680/"
+    }
+  ],
+  "ban_note_fixes": [
+    {
+      "ban_id": 1093,
+      "book": "Persepolis",
+      "country": "LB",
+      "why": "The row is a verification note about the film, worded outside the 'Not a ban:' convention, so the guides listed Lebanon as a documented ban of the book.",
+      "old": "Wikipedia: the film Persepolis was initially banned in Lebanon after clerics objected; ban lifted March 2008 (LA Times). Book not mentioned.",
+      "new": "Not a ban: the film Persepolis was initially banned in Lebanon after clerics objected, and that ban was lifted in March 2008 (LA Times, via Wikipedia). No ban on the book has been found."
+    },
+    {
+      "ban_id": 1139,
+      "book": "The Color Purple",
+      "country": "ZA",
+      "why": "Same: a note about the film, counted in the guides as a South African ban of the book.",
+      "old": "Reported: Alice Walker refused to let the film be shown in apartheid South Africa (Wikipedia, citing the New York Times, 2012). A state ban on the book is not documented.",
+      "new": "Not a ban: Alice Walker refused to let the film be shown in apartheid South Africa (Wikipedia, citing the New York Times, 2012). A state ban on the book is not documented."
+    }
+  ]
+}

@@ -34,9 +34,10 @@ export const metadata: Metadata = {
 }
 
 const TRACKS = [
-  { href: '/reading-club/currently-challenged', label: 'Currently challenged (US)', text: 'The ALA OIF annual list, with discussion questions.' },
-  { href: '/reading-club/international',        label: 'International cases',        text: 'Engine-curated set spanning regimes and regions.' },
+  { href: '/reading-club/currently-challenged', label: 'Currently challenged (US)', text: 'The latest ALA most-challenged list, with a discussion guide per book.' },
+  { href: '/reading-club/international',        label: 'International cases',        text: 'Hand-picked cases from Iran to South Korea, one regime at a time.' },
   { href: '/reading-club/classics',              label: 'Banned classics',            text: 'Books that survived the censors of their era.' },
+  { href: '/reading-club/young-readers',         label: 'For young readers',          text: 'Picture books, middle grade, and YA that adults tried to keep from children.' },
   { href: '/reading-club/by-theme',               label: 'By theme',                   text: 'LGBTQ+, political dissent, religious censorship, race, sexuality.' },
 ] as const
 
@@ -317,7 +318,7 @@ function FactsPanel({
           </p>
           <ul className="space-y-1 text-gray-700">
             <li><a href="#featured" className="text-oxblood hover:underline">{featuredAnchorLabel(year)}</a></li>
-            <li><a href="#reading" className="text-oxblood hover:underline">Four reading paths</a></li>
+            <li><a href="#reading" className="text-oxblood hover:underline">Five reading paths</a></li>
             <li><a href="#elsewhere" className="text-oxblood hover:underline">The week outside the US</a></li>
           </ul>
         </div>

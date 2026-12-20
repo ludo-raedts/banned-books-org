@@ -13,7 +13,8 @@ import { getBookshopUrl, getBookshopLinkType, BOOKSHOP_REL } from '@/lib/booksho
 import TrackedOutboundLink from '@/components/tracked-outbound-link'
 import TrackedPdfDownload from '@/components/tracked-pdf-download'
 import type { ReadingClubDetail } from '@/lib/reading-club-detail'
-import { aggregateSources } from '@/lib/reading-club-detail'
+import { aggregateSources, READING_CLUB_MAX_SOURCES } from '@/lib/reading-club-detail'
+import { getReadingClubResources } from '@/lib/reading-club-resources'
 
 type Props = {
   detail: ReadingClubDetail
@@ -46,9 +47,10 @@ export default function ReadingClubDetailView({ detail, pageHref }: Props) {
               {detail.book.firstPublishedYear != null && (
                 <p className="mt-1 text-sm text-neutral-500">First published {detail.book.firstPublishedYear}</p>
               )}
-              {detail.challengeCount != null && (
+              {detail.track === 'currently-challenged' && detail.dataYear != null && (
                 <p className="mt-1 text-sm text-neutral-500">
-                  {detail.challengeCount} ALA challenges in {detail.year}
+                  {detail.rankLabel ? `No. ${detail.rankLabel} on ALA’s list of the most challenged books of ${detail.dataYear}` : `On ALA’s list of the most challenged books of ${detail.dataYear}`}
+                  {detail.challengeCount != null && ` · ${detail.challengeCount} challenges recorded by ALA that year`}
                 </p>
               )}
 
@@ -200,11 +202,11 @@ export default function ReadingClubDetailView({ detail, pageHref }: Props) {
               </p>
             )}
             {detail.bans.length > 0 && (
-              <ul className="space-y-3">
+              <ul className="space-y-4">
                 {detail.bans.slice(0, 10).map((b, i) => (
-                  <li key={i} className="border-l-2 border-oxblood/30 pl-4">
+                  <li key={i} className={`border-l-2 pl-4 ${b.weak ? 'border-neutral-300' : 'border-oxblood/30'}`}>
                     <div className="flex flex-wrap items-baseline gap-x-3">
-                      <span className="font-semibold text-gray-900">{b.countryName}</span>
+                      <span className={`font-semibold ${b.weak ? 'text-neutral-600' : 'text-gray-900'}`}>{b.countryName}</span>
                       {(b.yearStarted || b.yearEnded) && (
                         <span className="text-sm text-neutral-500">
                           {b.yearStarted && b.yearEnded
@@ -219,10 +221,16 @@ export default function ReadingClubDetailView({ detail, pageHref }: Props) {
                           {b.reasons.map(r => reasonLabel(r)).join(' · ')}
                         </span>
                       )}
+                      {b.weak && (
+                        <span className="text-[10px] uppercase tracking-wider text-neutral-500">Not confirmed</span>
+                      )}
                     </div>
                     {b.description && (
-                      <p className="text-sm text-neutral-700 mt-1 leading-relaxed">{b.description}</p>
+                      <p className={`text-sm mt-1 leading-relaxed ${b.weak ? 'text-neutral-500' : 'text-neutral-700'}`}>{b.description}</p>
                     )}
+                    {b.highlights.map((h, j) => (
+                      <p key={j} className="text-sm text-neutral-700 mt-2 leading-relaxed">{h}</p>
+                    ))}
                   </li>
                 ))}
                 {detail.bans.length > 10 && detail.book.slug && (
@@ -296,6 +304,8 @@ export default function ReadingClubDetailView({ detail, pageHref }: Props) {
         </SectionShell>
       )}
 
+      <MoreGuides bookSlug={detail.book.slug} />
+
       <SourcesAndAttribution detail={detail} />
 
       <SectionShell tone="white">
@@ -334,19 +344,54 @@ export default function ReadingClubDetailView({ detail, pageHref }: Props) {
   )
 }
 
+// Free guides by publishers, libraries and Unite Against Book Bans. They
+// cover what ours do not (chapter-level teaching notes, author interviews,
+// reviews and age ranges), so the section sends readers out on purpose.
+function MoreGuides({ bookSlug }: { bookSlug: string | null }) {
+  const resources = getReadingClubResources(bookSlug)
+  if (resources.length === 0) return null
+  return (
+    <SectionShell tone="white" eyebrow="Elsewhere">
+      <div className="max-w-3xl mx-auto">
+        <h2 className="font-serif text-2xl md:text-3xl font-semibold tracking-tight text-gray-900 mb-5 pb-3 border-b border-oxblood/30">
+          More free guides for this book
+        </h2>
+        <ul className="space-y-2 text-base text-gray-800 leading-relaxed">
+          {resources.map(r => (
+            <li key={r.url}>
+              <a href={r.url} target="_blank" rel="noopener noreferrer" className="text-oxblood hover:underline">
+                {r.label}
+              </a>
+              <span className="text-neutral-600"> — {r.by}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-sm text-neutral-600 leading-relaxed">
+          These are other organisations&apos; guides, checked in December 2026. A book résumé collects reviews, awards,
+          the publisher&apos;s age range and the outcome of earlier challenges, for anyone defending a title before a
+          school or library board.
+        </p>
+      </div>
+    </SectionShell>
+  )
+}
+
 // Per-ban upstream sources + ALA OIF credit + CC-BY notice for the
 // curated text. Mirrors the same block embedded in the PDF so the HTML
 // and PDF tell the reader the same story about provenance.
 function SourcesAndAttribution({ detail }: { detail: ReadingClubDetail }) {
-  const sources = aggregateSources(detail.bans)
+  const allSources = aggregateSources(detail.bans)
+  const sources = allSources.slice(0, READING_CLUB_MAX_SOURCES)
+  const moreSources = allSources.length - sources.length
   const isAla = detail.track === 'currently-challenged'
   return (
     <SectionShell tone="cream" eyebrow="Sources & attribution">
       <div className="max-w-3xl mx-auto text-sm text-neutral-700 space-y-2">
         {isAla && (
           <p>
-            ALA Office for Intellectual Freedom — Top 10 Most Challenged Books
-            {detail.year ? ` (${detail.year})` : ''}.
+            ALA Office for Intellectual Freedom — Most Challenged Books
+            {detail.dataYear ? ` of ${detail.dataYear}` : ''}
+            {detail.year ? ` (released April ${detail.year})` : ''}.
             {detail.sourceUrl && (
               <>
                 {' '}
@@ -378,6 +423,14 @@ function SourcesAndAttribution({ detail }: { detail: ReadingClubDetail }) {
               </li>
             ))}
           </ul>
+        )}
+        {moreSources > 0 && detail.book.slug && (
+          <p>
+            + {moreSources} more {moreSources === 1 ? 'source' : 'sources'}, listed per ban on the{' '}
+            <Link href={`/books/${detail.book.slug}`} className="text-oxblood hover:underline">
+              full ban record
+            </Link>.
+          </p>
         )}
         <p className="text-xs text-neutral-500 pt-2">
           Discussion questions and curated text © banned-books.org, licensed{' '}
@@ -416,16 +469,20 @@ export function buildReadingClubJsonLd(detail: ReadingClubDetail) {
         ...(detail.book.coverUrl ? { image: detail.book.coverUrl } : {}),
         ...(detail.book.slug ? { url: `https://www.banned-books.org/books/${detail.book.slug}` } : {}),
       },
+      // The guide itself. Earlier this emitted a FAQPage whose every
+      // "answer" was the same placeholder sentence — markup for answers the
+      // page does not contain. A discussion guide is a learning resource
+      // about the book, so describe it as that.
       ...(allQuestions.length > 0 ? [{
-        '@type': 'FAQPage',
-        mainEntity: allQuestions.slice(0, 10).map(q => ({
-          '@type': 'Question',
-          name: q,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Open discussion question — bring your reading group’s own perspective.',
-          },
-        })),
+        '@type': 'LearningResource',
+        name: `${detail.book.title} — book club guide`,
+        learningResourceType: 'Discussion guide',
+        about: { '@type': 'Book', name: detail.book.title },
+        inLanguage: 'en',
+        isAccessibleForFree: true,
+        license: 'https://creativecommons.org/licenses/by/4.0/',
+        publisher: { '@type': 'Organization', name: 'banned-books.org', url: 'https://www.banned-books.org' },
+        description: `${allQuestions.length} discussion questions and the documented censorship history of ${detail.book.title}.`,
       }] : []),
     ],
   }

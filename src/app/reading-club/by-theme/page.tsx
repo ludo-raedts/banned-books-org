@@ -3,6 +3,7 @@ import Link from '@/components/link'
 import { getThemes } from '@/lib/reading-club-data'
 import { getPublishedBlockMap, REQUIRED_BLOCKS_BY_PAGE } from '@/lib/content-blocks'
 import SectionShell from '@/components/section/SectionShell'
+import ReadingClubOtherTracks from '@/components/reading-club-other-tracks'
 import Eyebrow from '@/components/section/Eyebrow'
 
 // Plain ISR: no searchParams or request-time APIs here, so revalidate works.
@@ -70,28 +71,7 @@ export default async function ByThemePage() {
         </div>
       </SectionShell>
 
-      <SectionShell tone="white" eyebrow="Other tracks">
-        <div className="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <Link href="/reading-club/currently-challenged" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
-            <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">This year</p>
-            <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">
-              Currently challenged →
-            </p>
-          </Link>
-          <Link href="/reading-club/international" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
-            <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Worldwide</p>
-            <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">
-              International cases →
-            </p>
-          </Link>
-          <Link href="/reading-club/classics" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
-            <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Historical</p>
-            <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">
-              Banned classics →
-            </p>
-          </Link>
-        </div>
-      </SectionShell>
+      <ReadingClubOtherTracks current="by-theme" />
     </main>
   )
 }
