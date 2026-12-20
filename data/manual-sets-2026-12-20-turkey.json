@@ -1,0 +1,486 @@
+{
+ "generated": "2026-12-20",
+ "note": "Turkey: Güner 2022 (Cabinet bans 1980–87, Zenannâme 1837), Kurdistan24 2018 (Idil court ruling 2017). Quotes verified against raw text 2026-12-20. Already in catalogue and skipped: PEN 2023 cases.",
+ "rows": [
+  {
+   "key": "tr-enderunlu-zenanname",
+   "country_code": "TR",
+   "year": 1837,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "moral",
+   "title": "Zenannâme",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Enderunlu Fazıl"
+    }
+   ],
+   "original_language": "tr",
+   "first_published_year": null,
+   "description_ban": "Printed in 1837 and collected and destroyed on the order of Foreign Minister Mustafa Reşid Pasha because it was held to be against marriage (Güner 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "nikaha karşı olduğu gerekçesi ile dönemin Dışişleri Bakanı Mustafa Reşid Paşa’nın emriyle toplatılıp imha edilmiş",
+     "supports": "Printed in 1837 and collected and destroyed on the order of Foreign Minister Mustafa Reşid"
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "tr-guney-boynu-bukuk",
+   "country_code": "TR",
+   "year": 1983,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Boynu Bükük Öldüler",
+   "title_english_meaningful": "Les Champs de Yuréghir (French edition)",
+   "authors": [
+    {
+     "display_name": "Yılmaz Güney"
+    }
+   ],
+   "original_language": "tr",
+   "first_published_year": null,
+   "description_ban": "The French edition, printed in France, was banned by decision of the Council of Ministers of 9 May 1983 as separatist and subversive (Güner 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "Les Champs De Yuréghir (Yüreğir Tarlaları) adlı roman da 9 Mayıs 1983 tarihinde alınan kararla yasaklanmıştır",
+     "supports": "The French edition, printed in France, was banned by decision of the Council of Ministers "
+    },
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "Boynu Bükük Öldüler adlı kitabın Fransızca halidir",
+     "supports": "The French edition, printed in France, was banned by decision of the Council of Ministers "
+    }
+   ],
+   "review_notes": null
+  },
+  {
+   "key": "tr-hayes-midnight-express",
+   "country_code": "TR",
+   "year": 1982,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Midnight Express",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Billy Hayes"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "The German edition (Nacht Express) was banned by decision of the Council of Ministers of 22 June 1982 as insulting to Turkish society, courts and police and untrue (Güner 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "22 Haziran 1982 tarihinde alınan karar ise sinemaya uyarlanması sonrasında Türkiye’nin uluslararası imajını uzunca bir süre karalamış olan Nacht Express (Gece Yarısı Ekspresi) adlı kitap ile ilgilidir",
+     "supports": "The German edition (Nacht Express) was banned by decision of the Council of Ministers of 2"
+    }
+   ],
+   "review_notes": "Co-author William Hoffer not named in the source; the banned item is the German edition."
+  },
+  {
+   "key": "tr-may-bagdad-stambul",
+   "country_code": "TR",
+   "year": 1984,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Von Bagdad nach Stambul",
+   "title_english_meaningful": "Bağdat’tan İstanbul’a",
+   "authors": [
+    {
+     "display_name": "Karl May"
+    }
+   ],
+   "original_language": "de",
+   "first_published_year": null,
+   "description_ban": "Banned by decision of the Council of Ministers of 2 May 1984 for insulting moral values and spreading Kurdish separatist propaganda (Güner 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "Von Bağdat Nach Stambul (Bağdat’tan İstanbul’a)",
+     "supports": "Banned by decision of the Council of Ministers of 2 May 1984 for insulting moral values an"
+    },
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "2 Mayıs 1984 tarihinde",
+     "supports": "Banned by decision of the Council of Ministers of 2 May 1984 for insulting moral values an"
+    }
+   ],
+   "review_notes": "Güner names only the titles (printed in Austria); the author Karl May is identified from the titles."
+  },
+  {
+   "key": "tr-may-durchs-wilde-kurdistan",
+   "country_code": "TR",
+   "year": 1984,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Durchs wilde Kurdistan",
+   "title_english_meaningful": "Vahşi Kürdistan’dan Geçerken",
+   "authors": [
+    {
+     "display_name": "Karl May"
+    }
+   ],
+   "original_language": "de",
+   "first_published_year": null,
+   "description_ban": "Banned by decision of the Council of Ministers of 2 May 1984 for insulting moral values and spreading Kurdish separatist propaganda (Güner 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "Durchs Wilde Kurdistan (Vahşi Kürdistan’dan Geçerken)",
+     "supports": "Banned by decision of the Council of Ministers of 2 May 1984 for insulting moral values an"
+    },
+    {
+     "url": "https://dergipark.org.tr/en/download/article-file/3613271",
+     "name": "Deniz Güner, 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022), based on Council of Ministers decisions in the Presidential State Archives",
+     "type": "academic",
+     "quote": "2 Mayıs 1984 tarihinde",
+     "supports": "Banned by decision of the Council of Ministers of 2 May 1984 for insulting moral values an"
+    }
+   ],
+   "review_notes": "Güner names only the titles (printed in Austria); the author Karl May is identified from the titles."
+  },
+  {
+   "key": "tr-kreyenbroek-sheikh-adi",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "God and Sheikh Adi Are Perfect: Sacred Poems and Religious Narratives from the Yezidi Tradition",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Philip G. Kreyenbroek"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "Turkish translation ordered seized, collected and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "God and Sheikh Adi Are Perfect: Sacred Poems and Religious Narratives from the Yezidi Tradition” has been in circulation since 2011",
+     "supports": "Turkish translation ordered seized, collected and banned from printing, distribution and s"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "“To be seized, collected, and be banned from printing, distribution, and sale,” read a copy of the ruling",
+     "supports": "Turkish translation ordered seized, collected and banned from printing, distribution and s"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017 (“September last year” in a 13 May 2018 article); notified to the publisher Avesta in May 2018."
+  },
+  {
+   "key": "tr-schmidt-journey-brave-men",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Journey Among Brave Men",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Dana Adams Schmidt"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Journey Among Brave Men” by the American journalist Dana Adams Schmidt",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  },
+  {
+   "key": "tr-babekr-under-the-flag",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Under the Flag of Kurdistan",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Khoshewi Babekr"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Under the flag of Kurdistan” by authors Khoshewi Babekr and Pauel Shehtman",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  },
+  {
+   "key": "tr-eliassi-contesting",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Contesting Kurdish Identities in Sweden: Quest for Belonging among Middle Eastern Youth",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Barzoo Eliassi"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Contesting Kurdish Identities in Sweden, Quest for Belonging among Middle Eastern Youth,” a 2013 Ph.D. thesis by the Swedish-Kurdish academic Barzoo Eliassi",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  },
+  {
+   "key": "tr-khayati-victim-diaspora",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "From Victim Diaspora to Transborder Citizenship?",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Khalid Khayati"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "From Victim Diaspora to Transborder Citizenship?” by sociologist Khalid Khayati",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  },
+  {
+   "key": "tr-ciwan-chaldiran",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Ottomans, Safavids and the Kurds in the Battle of Chaldiran",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Murad Ciwan"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Battle of Chaldiran,” a study of the 16th-century regional war by Kurdish author Murad Ciwan",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  },
+  {
+   "key": "tr-yassin-vision-reality",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Vision or Reality: The Kurds in the Policy of the Great Powers, 1941–1947",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Borhaneddin Yassin"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Borhaneddin Yassin’s “Vision or Reality: The Kurds in the Policy of the Great Powers, 1941-1947",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  },
+  {
+   "key": "tr-olson-blood-beliefs",
+   "country_code": "TR",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Blood, Beliefs, and Ballots: The Management of Kurdish Nationalism in Turkey, 2007–2009",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Robert Olson"
+    }
+   ],
+   "original_language": "en",
+   "first_published_year": null,
+   "description_ban": "One of nine books ordered seized and banned from printing, distribution and sale by the Idil court (Şırnak) in September 2017 as ‘terrorist propaganda’ (Kurdistan24, May 2018).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Blood, Beliefs, and Ballots: The Management of Kurdish Nationalism in Turkey, 2007-2009” by the American researcher Robert Olson",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    },
+    {
+     "url": "https://www.kurdistan24.net/en/story/375873",
+     "name": "Kurdistan24, Turkish court bans nine books on Kurdish and Yezidi subjects, 13 May 2018",
+     "type": "news",
+     "quote": "Idil district of the Kurdish province of Sirnak",
+     "supports": "One of nine books ordered seized and banned from printing, distribution and sale by the Id"
+    }
+   ],
+   "review_notes": "Ruling dated September 2017; notified to the publisher Avesta in May 2018. Only one of the nine concerns Kurds in Turkey."
+  }
+ ]
+}

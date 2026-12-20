@@ -462,6 +462,13 @@ const CATEGORIES: readonly Category[] = [
         register: { href: '/registers/hu-1945', label: 'Browse the full register' },
       },
       {
+        name: 'Deniz Güner — 12 Eylül 1980 Sonrası Bakanlar Kurulu Kararıyla Yasaklanan Yayınlar (1980–1987), History Studies 14/2 (2022)',
+        url: 'https://dergipark.org.tr/en/download/article-file/3613271',
+        description:
+          'Peer-reviewed study of the publications banned by decision of the Turkish Council of Ministers after the 1980 coup, drawn from the Presidential State Archives; it also records the earliest known Ottoman book bans (Enderunlu Fazıl, 1837). Source of the Turkish title-level bans dated 1837 and 1982–1984.',
+        match: ['dergipark.org.tr'],
+      },
+      {
         name: 'Utah State Board of Education — Sensitive Materials Removed Statewide',
         url: 'https://usbe-my.sharepoint.com/:x:/g/personal/davina_sauthoff_schools_utah_gov/IQC62f_kkhOUTKg8QYRsa5glAf1N_fdVRalq8tPXL4FkQWY',
         description:
@@ -922,6 +929,13 @@ const CATEGORIES: readonly Category[] = [
         description:
           'Afghan exile broadcaster; reported Taliban book confiscations in Kabul.',
         match: ['amu.tv'],
+      },
+      {
+        name: 'Kurdistan24',
+        url: 'https://www.kurdistan24.net',
+        description:
+          'Kurdish news outlet in Erbil; reported the 2017 Idil court ruling that banned nine books on Kurdish and Yezidi subjects in Turkey.',
+        match: ['kurdistan24.net'],
       },
       {
         name: 'Hong Kong Free Press',
