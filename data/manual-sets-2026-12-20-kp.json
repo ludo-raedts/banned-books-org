@@ -1,0 +1,287 @@
+{
+ "generated": "2026-12-20",
+ "note": "North Korea (DPRK): title-level censorship acts documented by scholars, UN/government reports and North Korea watchers. The DPRK has no published list of banned titles — everything not issued by the state is prohibited by default — so only cases where a source names the work (or the author's whole oeuvre) and a dated act are imported. Every quote was re-checked against the raw page/PDF text on 2026-12-20. Leads that did not meet the bar are in data/manual-sets-2026-12-20-kp-held.json.",
+ "rows": [
+  {
+   "key": "kp-eunghyang-1946",
+   "country_code": "KP",
+   "year": 1946,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Eunghyang",
+   "title_native": "응향",
+   "title_english_meaningful": "Congealed Fragrance",
+   "authors": [
+    { "display_name": "Ku Sang", "name_native": "구상", "original_language": "ko" },
+    { "display_name": "Kang Hong-un", "name_native": "강홍운", "original_language": "ko" },
+    { "display_name": "So Chang-hun", "name_native": "서창훈", "original_language": "ko" },
+    { "display_name": "Yi Jong-min", "name_native": "이종민", "original_language": "ko" },
+    { "display_name": "No Yang-gun", "name_native": "노양근", "original_language": "ko" }
+   ],
+   "original_language": "ko",
+   "first_published_year": 1946,
+   "description_ban": "Poetry anthology published in Wonsan in 1946 by the Wonsan Writers' League. On 20 December 1946 the standing committee of the North Korean Federation of Literature and Arts condemned it as decadent and reactionary, banned its sale and sent inspectors to Wonsan; the decision was printed in Rodong Sinmun on 24 December 1946. Poet Ku Sang fled to the South in early 1947.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.kinu.or.kr/main/module/report/download.do?id=FHbFxGGwXUOw",
+     "name": "Kim Seong-su, article on North Korean literary control 1946–53, Unification Policy Studies 33-1 (KINU, 2024)",
+     "type": "academic",
+     "quote": "3) 『응향』의 발매를 금지할 것",
+     "supports": "the Federation's decision ordered the sale of the anthology banned"
+    },
+    {
+     "url": "https://korea.inha.ac.kr/sites/inhakorea/upfiles/tb_kor_study/76/14.pdf",
+     "name": "Kim Seong-su, Journal of Korean Studies (Inha University) 76 (2025)",
+     "type": "academic",
+     "quote": "판금조치, 책임자 처벌 등 조직 개편",
+     "supports": "emergency standing committee of 20 December 1946: criticism, sales ban, punishment of those responsible"
+    },
+    {
+     "url": "https://ko.wikipedia.org/wiki/응향_사건",
+     "name": "Korean Wikipedia, 응향 사건",
+     "type": "wikipedia",
+     "quote": "퇴폐적, 반인민적, 반동주의적인 것으로 규정한 결정서를 발표하였고",
+     "supports": "contributors (Kang Hong-un, Ku Sang, So Chang-hun, Yi Jong-min, No Yang-gun) and the wording of the condemnation"
+    }
+   ],
+   "review_notes": "Most sources date the decision 20 Dec 1946; it was printed in Rodong Sinmun on 24 Dec. No source found that orders copies seized — the decision bans sale."
+  },
+  {
+   "key": "kp-mokmin-simseo-1967",
+   "country_code": "KP",
+   "year": 1967,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Mokmin simseo",
+   "title_native": "목민심서",
+   "title_english_meaningful": "Admonitions on Governing the People",
+   "authors": [
+    { "display_name": "Jeong Yak-yong", "name_native": "정약용", "original_language": "ko" }
+   ],
+   "original_language": "ko",
+   "first_published_year": 1818,
+   "description_ban": "Jeong Yak-yong's 1818 handbook for local magistrates was branded a reactionary, feudal-Confucian book in the 1967 purge of the Kapsan faction: Pak Kum-chol and his associates were accused of making party cadres study it, and Kim Il Sung attacked the book by name in a speech of 3 July 1967. The Encyclopedia of Korean Culture describes it as stigmatised as North Korea's 'banned book no. 1'.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://encykorea.aks.ac.kr/Article/E0007830",
+     "name": "Encyclopedia of Korean Culture (Academy of Korean Studies), entry 금서 (banned books)",
+     "type": "reference",
+     "quote": "‘금서1호’로 낙인찍어 희생양으로 삼았던 것이다",
+     "supports": "Mokmin simseo singled out as the representative banned book in the 1960s purge"
+    },
+    {
+     "url": "https://www.marxists.org/archive/kim-il-sung/cw/21.pdf",
+     "name": "Kim Il Sung, Works vol. 21 (Foreign Languages Publishing House), concluding speech at the 16th Plenary Meeting of the Fourth Central Committee, 3 July 1967",
+     "type": "government",
+     "quote": "they have all been influenced by the book Mokmin Simso",
+     "supports": "Kim Il Sung attacking the book by name in 1967"
+    },
+    {
+     "url": "https://www.rfa.org/korean/weekly_program/ae40c528c77cac00c758-c228aca8c9c4-c9c4c2e4/20180724_2-07242018081755.html",
+     "name": "Radio Free Asia (Korean), Kim Ju-won, 24 July 2018",
+     "type": "press",
+     "quote": "목민심서라는 반동적인 책을 주면서",
+     "supports": "the charge against Pak Kum-chol: giving a provincial party secretary the 'reactionary book' to study"
+    }
+   ],
+   "review_notes": "Kim Il Sung repeated the charge on 6 July 1970 (Works vol. 25: 'read Mokmin Simso as their fundamental book'). A 2001 Chosun Ilbo NK Report says distributed copies were recalled; page not re-opened, so not cited."
+  },
+  {
+   "key": "kp-im-hwa-all-works-1953",
+   "country_code": "KP",
+   "year": 1953,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Im Hwa — All works",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "is_blanket_works": true,
+   "authors": [
+    { "display_name": "Im Hwa", "name_native": "임화", "original_language": "ko" }
+   ],
+   "original_language": "ko",
+   "first_published_year": null,
+   "description_ban": "Poet and critic Im Hwa was denounced in early 1953 as a member of a 'reactionary group' of writers; a CIA information report of 2 June 1953 records that the North Korean Ministry of Education banned his writings from the schools. Advertisements for his literary-history booklet Choson munhak had already disappeared from the journal Munhak yesul after November 1952. He was tried and executed in August 1953.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://archive.org/download/cia-readingroom-document-cia-rdp80-00810a001400420006-4/cia-rdp80-00810a001400420006-4_djvu.txt",
+     "name": "CIA Information Report, 'Purge of High North Korean Labor Party Officials', 2 June 1953 (CIA-RDP80-00810A001400420006-4)",
+     "type": "government",
+     "quote": "The Ministry of Education banned the writings of",
+     "supports": "writings of Yi Tae-jun and Im Hwa banned from the schools"
+    },
+    {
+     "url": "https://korea.inha.ac.kr/sites/inhakorea/upfiles/tb_kor_study/73/14.pdf",
+     "name": "Kim Seong-su, Journal of Korean Studies (Inha University) 73 (2024)",
+     "type": "academic",
+     "quote": "광고가 다음호부터 슬그머니 사라졌다",
+     "supports": "the advertisement for Im Hwa's booklet Choson munhak vanished from Munhak yesul after November 1952"
+    }
+   ],
+   "review_notes": "Author-level ('all works') row. The CIA document is an unevaluated information report; the school ban is not confirmed by a second independent source. No source names a single title as banned."
+  },
+  {
+   "key": "kp-yi-tae-jun-all-works-1953",
+   "country_code": "KP",
+   "year": 1953,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Yi Tae-jun — All works",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "is_blanket_works": true,
+   "authors": [
+    { "display_name": "Yi Tae-jun", "name_native": "이태준", "original_language": "ko" }
+   ],
+   "original_language": "ko",
+   "first_published_year": null,
+   "description_ban": "Novelist Yi Tae-jun was denounced in early 1953 as a member of a 'reactionary group' of writers; a CIA information report of 2 June 1953 records that the North Korean Ministry of Education banned his writings from the schools. A memoir quoted in Weekly Kyunghyang recalls that one day in 1954 all of his books disappeared from the library.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://archive.org/download/cia-readingroom-document-cia-rdp80-00810a001400420006-4/cia-rdp80-00810a001400420006-4_djvu.txt",
+     "name": "CIA Information Report, 'Purge of High North Korean Labor Party Officials', 2 June 1953 (CIA-RDP80-00810A001400420006-4)",
+     "type": "government",
+     "quote": "The Ministry of Education banned the writings of",
+     "supports": "writings of Yi Tae-jun and Im Hwa banned from the schools"
+    },
+    {
+     "url": "https://weekly.khan.co.kr/article/19747",
+     "name": "Weekly Kyunghyang, Kim Seong-dong, 28 April 2009 (quoting Kim Jin-gye's memoir)",
+     "type": "press",
+     "quote": "1954년 어느 날 그의 책 모두가 도서실에서 사라지게 됐다",
+     "supports": "all his books vanished from the library in 1954"
+    }
+   ],
+   "review_notes": "Author-level ('all works') row. Tatiana Gabroussenko cautions that some of his writing stayed in use without his name. No source names a single title as banned."
+  },
+  {
+   "key": "kp-north-korea-confidential-2017",
+   "country_code": "KP",
+   "year": 2017,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "North Korea Confidential",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "authors": [
+    { "display_name": "Daniel Tudor" },
+    { "display_name": "James Pearson" }
+   ],
+   "original_language": "en",
+   "first_published_year": 2015,
+   "description_ban": "On 31 August 2017 North Korea's Central Court, in a statement carried by state media, sentenced two South Korean journalists (Dong-A Ilbo and Chosun Ilbo) and the heads of their newspapers to death in absentia for reviewing the newly published Korean edition of this book, which it called a propaganda book that insulted the dignity of the DPRK. The authors themselves were not sentenced.",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://cpj.org/2017/09/north-korea-sentences-two-south-korean-journalists/",
+     "name": "Committee to Protect Journalists, 1 September 2017",
+     "type": "ngo",
+     "quote": "The charge is related to their coverage earlier this month of a book called",
+     "supports": "death sentences in absentia tied to coverage of North Korea Confidential"
+    },
+    {
+     "url": "https://rsf.org/en/north-korea-sentences-south-korean-journalists-death-absentia",
+     "name": "Reporters Without Borders, 7 September 2017",
+     "type": "ngo",
+     "quote": "The offending book, published in English in 2015",
+     "supports": "identifies the book and its 2017 Korean translation"
+    },
+    {
+     "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20170901/n-korea-threatens-to-kill-s-korean-journalists",
+     "name": "The Korea Times, 1 September 2017",
+     "type": "press",
+     "quote": "the propaganda book authored by two British journalists",
+     "supports": "wording of the Central Court statement about the book"
+    }
+   ],
+   "review_notes": "The act targets reviewers of the book rather than circulation inside the DPRK (where no foreign book on the country may be imported)."
+  },
+  {
+   "key": "kp-puyi-first-half-of-my-life-2012",
+   "country_code": "KP",
+   "year": 2012,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "The First Half of My Life",
+   "title_native": null,
+   "title_english_meaningful": null,
+   "book_id": 11004,
+   "authors": [
+    { "display_name": "Henry Pu Yi" }
+   ],
+   "original_language": "zh",
+   "first_published_year": 1964,
+   "description_ban": "In North Korea the memoir of China's last emperor exists only as a '100-copy book' — a restricted edition printed for officials and not for sale. Radio Free Asia reported that in June 2012 state security in Ryanggang Province raided private lending libraries and market booksellers in Hyesan on an order from the party's Propaganda and Agitation Department and confiscated their stock; this title was among the restricted editions seized.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.rfa.org/korean/in_focus/bookstore-06282012101934.html",
+     "name": "Radio Free Asia (Korean), Moon Sung-hui, 28 June 2012",
+     "type": "press",
+     "quote": "부의가 쓴 ‘나의 전반생’ 일본소설 ‘파도’, ‘소련정탐역사’ 등이 백부도서라고",
+     "supports": "Puyi's memoir named among the restricted 100-copy books confiscated in the Hyesan raids"
+    }
+   ],
+   "review_notes": "Single outlet, anonymous sources inside North Korea. Pinned to existing book #11004 (Henry Pu Yi, MY ban)."
+  },
+  {
+   "key": "kp-morimura-proof-of-the-man-2014",
+   "country_code": "KP",
+   "year": 2014,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "active",
+   "reason_slug": "political",
+   "title": "Proof of the Man",
+   "title_native": "人間の証明",
+   "title_english_meaningful": null,
+   "authors": [
+    { "display_name": "Seiichi Morimura", "name_native": "森村誠一", "original_language": "ja" }
+   ],
+   "original_language": "ja",
+   "first_published_year": 1976,
+   "description_ban": "Morimura's detective novel circulates in North Korea only as a restricted edition printed for the State Security Department. Seoul Shinmun reported in November 2014 that it was among the foreign novels designated as banned books that university students were passing around in secret; Radio Free Asia listed it in July 2015 among the prohibited 'non-public books' being copied and sold illegally in markets.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "url": "https://www.seoul.co.kr/news/newsView.php?id=20141119006013",
+     "name": "Seoul Shinmun, 19 November 2014",
+     "type": "press",
+     "quote": "일본 소설인 ‘인간의 증명’ 등 증명 시리즈가 인기",
+     "supports": "named among the banned foreign novels read by students"
+    },
+    {
+     "url": "https://www.rfa.org/korean/in_focus/food_international_org/copybook-07212015101856.html",
+     "name": "Radio Free Asia (Korean), Moon Sung-hui, 21 July 2015",
+     "type": "press",
+     "quote": "국가보위부 도서인 12부작 ‘비밀전쟁’, ‘인간이 증명’",
+     "supports": "listed as a prohibited State Security edition sold illegally (title printed with a typo)"
+    }
+   ],
+   "review_notes": "Status reports, not a dated decree; ban year = year of the first report. Both rest on anonymous sources. RFA notes punishment is lighter because the state itself printed the edition."
+  }
+ ]
+}

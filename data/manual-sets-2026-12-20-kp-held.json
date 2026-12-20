@@ -1,0 +1,137 @@
+{
+ "generated": "2026-12-20",
+ "note": "North Korea research 2026-12-20: leads that were checked but NOT imported, with the reason. Not an importer seed (no 'rows' in the commit-lib shape). Sources marked [verified] were re-opened and the fact re-read in the raw page text; [relayed] came from a research summary only.",
+ "held": [
+  {
+   "title": "The Fog Creeps over a New Hill (안개 흐르는 새 언덕)",
+   "author": "Chon Se-bong (천세봉)",
+   "year": 1967,
+   "what": "Kim Il Sung condemned the 1966 novel by name on 10 January 1967 ('the novel The Fog Creeps over a New Hill was a failure'); Kim Jae-yong notes that North Korea no longer mentions the work at all.",
+   "why_held": "Condemnation and erasure from literary history are verified; the word 'banned' (판금) rests on a search snippet of a page that returned 403. Import once a source states a withdrawal.",
+   "sources": [
+    "https://www.marxists.org/archive/kim-il-sung/cw/21.pdf [verified]",
+    "http://img.kbs.co.kr/email/tongil/080724/culture.pdf [verified]",
+    "https://kiss.kstudy.com/Detail/Ar?key=3467792 [relayed]"
+   ]
+  },
+  {
+   "title": "Reminiscences of the Anti-Japanese Guerillas (항일빨치산 참가자들의 회상기), 12 vols, 1959–1970",
+   "author": "collective (no personal author)",
+   "year": 1967,
+   "what": "After each purge the chapters of purged contributors were cut out or inked over in household copies; earlier editions were recalled; a 2003 reissue kept only surviving authors.",
+   "why_held": "Expurgation rather than a ban, and no personal author (commit-lib requires one). Could be imported under an organization author if wanted.",
+   "sources": [
+    "https://www.donga.com/news/Politics/article/all/20250705/131934020/1 [verified]",
+    "https://www.rfa.org/korean/in_focus/nk_nuclear_talks/study-03162017091816.html [verified]",
+    "https://www.sandtimes.co.kr/news/articleView.html?idxno=1032 [relayed]"
+   ]
+  },
+  {
+   "title": "In the Days of the Transport Revolution (수송혁명의 나날에)",
+   "author": "Kim Yong-sam (김용삼), railways minister 1998–2008",
+   "year": 2010,
+   "what": "A Kim Jong Il directive of 2 July 2010 ordered photos and writings of executed officials handed to office 79 of the publication censorship bureau for destruction; RFA names this book among those collected.",
+   "why_held": "Namesake risk (South Korean president Kim Young-sam) for author enrichment, the book is not found in any catalogue, and RFA's English and Korean versions give different titles. Single outlet, anonymous sources.",
+   "sources": [
+    "https://www.rfa.org/korean/in_focus/remove_pictures-07132010112100.html [verified]",
+    "https://www.rfa.org/english/news/korea/purge-07192010155954.html [verified]"
+   ]
+  },
+  {
+   "title": "Yalu River (압록강), Chinese documentary novel on the Korean War",
+   "author": "printed only in Korean transcription as 여위명; Chinese original not identified",
+   "year": 2013,
+   "what": "A Propaganda and Agitation Department directive ordered university party committees to recall the book, which had spread as an e-book; it was declared an illegal book.",
+   "why_held": "Author and original cannot be identified, so the row would not point at a real book.",
+   "sources": ["https://www.rfa.org/korean/in_focus/yaluriver-01312013091355.html [verified]"]
+  },
+  {
+   "title": "3층 서기실의 암호 (Passcode to the Third Floor)",
+   "author": "Thae Yong-ho",
+   "year": 2018,
+   "what": "KCNA cited the book-launch press conference at the National Assembly when it called off inter-Korean talks on 16 May 2018.",
+   "why_held": "KCNA named neither the author nor the title; a denunciation of the event, not an act against the book.",
+   "sources": ["https://www.koreajoongangdaily.com/korea/pyongyang-reconsiders-summit-with-us-cancels-talks-with-south/10195519 [verified]"]
+  },
+  {
+   "title": "Dear Leader (Burmese-language biography of Kim Jong Il)",
+   "author": "Hein Latt",
+   "year": 2010,
+   "what": "Two North Korean embassy officials took 310 copies from the publisher's office in Rangoon on 6 July 2010 and asked for the book to be withdrawn.",
+   "why_held": "The act took place in Myanmar and was carried out by diplomats; neither a KP nor an MM ban in the usual sense. Editorial decision needed.",
+   "sources": ["https://www.rfa.org/english/news/myanmar/biography-07302010141427.html [verified]"]
+  },
+  {
+   "title": "조선로동당 건설이론 / 주체의 당 건설이론 (party-building theory textbooks)",
+   "author": "institutional",
+   "year": 2013,
+   "what": "Teaching stopped from 2013 and the internal editions were recalled from Communist University and provincial libraries.",
+   "why_held": "No personal author; internal textbooks.",
+   "sources": ["https://www.rfa.org/korean/in_focus/nk_nuclear_talks/partyestablish-06172015093957.html [verified]"]
+  },
+  {
+   "title": "President's Time (대통령의 시간)",
+   "author": "Lee Myung-bak",
+   "year": 2015,
+   "what": "Rodong Sinmun and the Committee for the Peaceful Reunification of the Fatherland denounced the memoir.",
+   "why_held": "A rebuttal, not a ban.",
+   "sources": ["https://www.koreaherald.com/article/367895 [relayed]"]
+  },
+  {
+   "title": "Works of Kim So-wol, Paek Sok, Chong Chi-yong, Han Yong-un, Pak Phal-yang, Yi Yong-ak, Yi Kwang-su, Choe Nam-son",
+   "author": "various",
+   "year": 1967,
+   "what": "Erased from North Korean literature after 1967 and rehabilitated in 1984.",
+   "why_held": "No source names an act or a single work; could become 'all works' rows if a dated act is found.",
+   "sources": [
+    "https://korea.inha.ac.kr/sites/inhakorea/upfiles/tb_kor_study/76/24.pdf [relayed]",
+    "https://korea.inha.ac.kr/sites/inhakorea/upfiles/tb_kor_study/67/1.pdf [relayed]"
+   ]
+  },
+  {
+   "title": "Category-level only: works of Marx and Lenin; foreign fiction (c. 1960s–1984); guidebooks and books about Korea carried by visitors",
+   "author": "—",
+   "year": null,
+   "what": "Restricted or prohibited as categories; UK travel advice records travel guides being confiscated at the airport.",
+   "why_held": "No source names a title (Das Kapital and the Communist Manifesto are asserted without an act or date).",
+   "sources": [
+    "https://encykorea.aks.ac.kr/Article/E0007830 [verified]",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20080210/252-literary-scene-in-n-korea [relayed]",
+    "https://www.gov.uk/foreign-travel-advice/north-korea/entry-requirements [verified]"
+   ]
+  },
+  {
+   "title": "Unidentifiable titles named by RFA 2011–2015",
+   "author": "unknown",
+   "year": null,
+   "what": "파도 (Japanese novel), 소련정탐역사, 비밀전쟁, 세계 육담집, 기자활동상식, 인간의 한계, 육식동물, 아버지의 휴가, 나의 한평생, 인간관계론, 전쟁과 인간.",
+   "why_held": "No author and no identifiable original.",
+   "sources": [
+    "https://www.rfa.org/korean/in_focus/bookstore-06282012101934.html [verified]",
+    "https://www.rfa.org/korean/in_focus/food_international_org/copybook-07212015101856.html [verified]"
+   ]
+  }
+ ],
+ "existing_rows_to_correct": [
+  {
+   "ban_id": 693,
+   "book": "The Bible",
+   "finding": "1948 is not supported by any decree. UN Commission of Inquiry 2014 (A/HRC/25/CRP.1): religious persecution 'commenced before the Korean War' (phase 1946–1950); people caught with Bibles were tortured and in some cases executed; one witness's sister got 13 years. Jeffrey Fowle was detained May–October 2014 for leaving a Bible in Chongjin. South Korean Ministry of Unification report 2023: a public trial in Pyongsong in 2018 ended in an execution for possessing a Bible. The state-controlled Korean Christian Federation itself printed Bibles (1983/84) for its showcase churches.",
+   "sources": [
+    "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc [verified]",
+    "https://www.pbs.org/newshour/nation/american-released-north-korea [verified]",
+    "https://www.kinu.or.kr/nkhr/board/boardFileCustom/download/PD96kZ5JWX/1/0/313.do [verified in extracted text]"
+   ]
+  },
+  {
+   "ban_id": 691,
+   "book": "Escape from Camp 14 (Blaine Harden)",
+   "finding": "No DPRK act against the book found. The 2014 Uriminzokkiri video and 2015 statements attack Shin Dong-hyuk personally; neither the book nor Harden is named."
+  },
+  {
+   "ban_id": 692,
+   "book": "The Girl with Seven Names (Hyeonseo Lee)",
+   "finding": "No DPRK act of any kind found, in English or Korean."
+  }
+ ]
+}

@@ -54,6 +54,7 @@ interface Row {
   original_language?: string | null
   reason_slug: string
   title: string
+  title_native?: string | null
   title_english_meaningful: string | null
   authors: AuthorInput[]
   first_published_year: number | null
@@ -61,6 +62,8 @@ interface Row {
   sources: Source[]
   book_id?: number
   force_create?: boolean
+  /** author-level row ("<Author> — All works"): sets books.is_blanket_works after the create */
+  is_blanket_works?: boolean
 }
 
 const tokens = (s: string) => new Set(slugify(s).split('-').filter(t => t.length > 2))
@@ -145,7 +148,7 @@ async function main() {
         if (!APPLY) continue
         const res = await commitParsedRow(
           {
-            title: row.title, title_english_meaningful: row.title_english_meaningful ?? null,
+            title: row.title, title_native: row.title_native ?? null, title_english_meaningful: row.title_english_meaningful ?? null,
             authors: row.authors, original_language: row.original_language ?? null, year: row.year, first_published_year: row.first_published_year ?? null,
             country_code: row.country_code, scope_slug: row.scope_slug, action_type: row.action_type, ban_status: row.ban_status,
             reason_slug: row.reason_slug, description_ban: row.description_ban, inclusion_rationale: row.description_ban,
@@ -154,6 +157,7 @@ async function main() {
           pg,
         )
         for (const id of res.ban_ids) await finishBan(pg, id, row)
+        if (row.is_blanket_works) await pg.query(`update books set is_blanket_works = true where id = $1`, [res.book_id])
       }
     }
   } finally {
