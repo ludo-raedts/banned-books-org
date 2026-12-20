@@ -419,6 +419,14 @@ const CATEGORIES: readonly Category[] = [
         register: { href: '/registers/sbz-1946', label: 'Browse the full register' },
       },
       {
+        name: 'A fasiszta, szovjetellenes és antidemokratikus sajtótermékek jegyzéke, I–IV — Hungarian Prime Minister\'s Office, 1945–1946 (MEK / OSZK scans)',
+        url: 'https://www.mek.oszk.hu/16200/16256/',
+        description:
+          'The four official lists of fascist, anti-Soviet and anti-democratic printed matter drawn up under the Hungarian Prime Minister\'s Press Department in 1945–1946 and digitised by the Hungarian Electronic Library (MEK). Denazification-era removal lists, so they are kept as a register and not counted in our ban totals. Lists I and IV were machine-read from the scans, so single entries can contain reading errors; every entry links to its page of the scan.',
+        match: ['mek.oszk.hu'],
+        register: { href: '/registers/hu-1945', label: 'Browse the full register' },
+      },
+      {
         name: 'Utah State Board of Education — Sensitive Materials Removed Statewide',
         url: 'https://usbe-my.sharepoint.com/:x:/g/personal/davina_sauthoff_schools_utah_gov/IQC62f_kkhOUTKg8QYRsa5glAf1N_fdVRalq8tPXL4FkQWY',
         description:
