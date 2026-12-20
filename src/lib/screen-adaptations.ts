@@ -406,6 +406,11 @@ export const SCREEN_ENTRIES: ScreenEntry[] = [
       'Just Jaeckin’s film, with Corinne Cléry in the title role, was submitted to the British Board of Film Censors and marked “unsuitable for classification” on 27 November 1975. It stayed that way for a quarter of a century. On 11 February 2000 the board passed it with an 18 certificate, and the BBC reported its television premiere that autumn as the end of a film “effectively banned for 25 years”.',
       'Britain had banned the novel too, in 1956. Cléry, attacked at the time for taking the part, still defends it.',
     ],
+    video: {
+      videoId: '3ufrnI9k6FM',
+      title: 'Histoire d’O (1975): opening sequence',
+      credit: 'MultiCathyU (fan upload, not an official channel) · opening two minutes of the 1975 film',
+    },
     quotes: [
       {
         text: 'I am an actress, and for me nudity too is a stage costume.',
