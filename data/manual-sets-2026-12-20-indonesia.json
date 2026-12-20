@@ -1,0 +1,84 @@
+{
+ "generated": "2026-12-20",
+ "note": "Indonesia: two further decrees from Hanafi (2022). The HRW 1998 and Hukumonline 2010 titles were already in the catalogue. Quotes verified against the thesis text.",
+ "rows": [
+  {
+   "key": "id-soedirman-tingkah-laku-politik",
+   "country_code": "ID",
+   "year": 1984,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Tingkah Laku Politik Panglima Besar Soedirman",
+   "title_english_meaningful": "The Political Behavior of General Soedirman",
+   "authors": [
+    {
+     "display_name": "Abdul Haris Nasution"
+    },
+    {
+     "display_name": "Roeslan Abdulgani"
+    },
+    {
+     "display_name": "S.I. Poeradisastra"
+    },
+    {
+     "display_name": "Sides Sudyarto"
+    }
+   ],
+   "original_language": "id",
+   "first_published_year": null,
+   "description_ban": "Banned by Attorney General's decree KEP-167/JA/8/1984 because it hinted that General Soedirman had been involved in Tan Malaka's Persatuan Perjuangan coalition, which was thought to damage his reputation (Hanafi 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hdl.handle.net/1887/3281344",
+     "name": "Taufiq Hanafi, Writing Novels under the New Order: State Censorship, Complicity, and Literary Production in Indonesia, 1977–1986 (Leiden University doctoral thesis, 2022), citing the Attorney General's Himpunan Surat Keputusan",
+     "type": "academic",
+     "quote": "Tingkah Laku Politik Panglima Besar Soedirman (The Political Behavior of General Soedirman, 1983). The book, which was written by General Abdul Haris Nasution, Roeslan Abdulgani, S.I. Poeradisastra, and Sides Sudyarto",
+     "supports": "Banned by Attorney General's decree KEP-167/JA/8/1984 because it hinted that General Soedi"
+    },
+    {
+     "url": "https://hdl.handle.net/1887/3281344",
+     "name": "Taufiq Hanafi, Writing Novels under the New Order: State Censorship, Complicity, and Literary Production in Indonesia, 1977–1986 (Leiden University doctoral thesis, 2022), citing the Attorney General's Himpunan Surat Keputusan",
+     "type": "academic",
+     "quote": "KEP-167/JA/8/1984 tentang Larangan Peredaran Barang Cetakan/Buku Berjudul Tingkah Laku Politik Panglima Besar Soedirman",
+     "supports": "Banned by Attorney General's decree KEP-167/JA/8/1984 because it hinted that General Soedi"
+    }
+   ],
+   "review_notes": "Published 1983; the thesis names four authors."
+  },
+  {
+   "key": "id-pramoedya-hikayat-siti-mariah",
+   "country_code": "ID",
+   "year": 1988,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hikayat Siti Mariah",
+   "title_english_meaningful": "The Story of Siti Mariah",
+   "authors": [
+    {
+     "display_name": "Pramoedya Ananta Toer"
+    }
+   ],
+   "original_language": "id",
+   "first_published_year": null,
+   "description_ban": "Banned by an Attorney General's decree of 3 August 1988, together with Gadis Pantai, as part of the ban on Pramoedya Ananta Toer's publications (Hanafi 2022).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://hdl.handle.net/1887/3281344",
+     "name": "Taufiq Hanafi, Writing Novels under the New Order: State Censorship, Complicity, and Literary Production in Indonesia, 1977–1986 (Leiden University doctoral thesis, 2022), citing the Attorney General's Himpunan Surat Keputusan",
+     "type": "academic",
+     "quote": "Gadis Pantai (The Girl from the Coast) and Siti Mariah (Siti Mariah), immediately after the decree to ban Rumah Kaca was issued, the Attorney General signed another decree on August 3, 1988 that banned Gadis Pantai and Siti Mariah",
+     "supports": "Banned by an Attorney General's decree of 3 August 1988, together with Gadis Pantai, as pa"
+    }
+   ],
+   "review_notes": "The thesis says Pramoedya \"published and edited\" Siti Mariah (the 1987 reprint of the 1910s novel Hikayat Siti Mariah); credited to him as editor."
+  }
+ ]
+}

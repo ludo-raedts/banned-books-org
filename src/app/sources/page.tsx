@@ -354,6 +354,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['gov.kz'],
       },
       {
+        name: 'Kejaksaan Agung — JDIH (legal documentation network)',
+        url: 'https://jdih.kejaksaan.go.id',
+        description:
+          'The Indonesian Attorney General\'s office publishes its decrees here, including decisions that ban individual books under Law 4/PNPS/1963 (struck down by the Constitutional Court in 2010). The site sits behind bot protection, so we cite the decree PDFs it lists but do not crawl it.',
+        match: ['jdih.kejaksaan.go.id'],
+      },
+      {
         name: 'New Zealand Office of Film and Literature Classification',
         url: 'https://www.classificationoffice.govt.nz',
         description:
@@ -467,6 +474,13 @@ const CATEGORIES: readonly Category[] = [
         description:
           'Peer-reviewed study of the publications banned by decision of the Turkish Council of Ministers after the 1980 coup, drawn from the Presidential State Archives; it also records the earliest known Ottoman book bans (Enderunlu Fazıl, 1837). Source of the Turkish title-level bans dated 1837 and 1982–1984.',
         match: ['dergipark.org.tr'],
+      },
+      {
+        name: 'Taufiq Hanafi — Writing Novels under the New Order: State Censorship, Complicity, and Literary Production in Indonesia, 1977–1986 (Leiden, 2022)',
+        url: 'https://hdl.handle.net/1887/3281344',
+        description:
+          'Open-access doctoral thesis based on the Indonesian Attorney General\'s own archive of banning decrees (Himpunan Surat Keputusan); gives decree numbers and dates for the New Order bans of Pramoedya Ananta Toer\'s novels and of other titles, such as the 1984 ban of a book on General Soedirman.',
+        match: ['hdl.handle.net/1887/', 'universiteitleiden.nl'],
       },
       {
         name: 'Utah State Board of Education — Sensitive Materials Removed Statewide',
@@ -936,6 +950,13 @@ const CATEGORIES: readonly Category[] = [
         description:
           'Kurdish news outlet in Erbil; reported the 2017 Idil court ruling that banned nine books on Kurdish and Yezidi subjects in Turkey.',
         match: ['kurdistan24.net'],
+      },
+      {
+        name: 'Hukumonline',
+        url: 'https://www.hukumonline.com',
+        description:
+          'Indonesian legal news service; its January 2010 report on the Attorney General\'s decree of 22 December 2009 names the five books banned that day.',
+        match: ['hukumonline.com'],
       },
       {
         name: 'Hong Kong Free Press',
