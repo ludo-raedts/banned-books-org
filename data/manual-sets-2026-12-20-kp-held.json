@@ -126,7 +126,7 @@
   {
    "ban_id": 693,
    "book": "The Bible",
-   "status": "re-sourced 2026-12-20; year 1948 still open",
+   "status": "re-sourced 2026-12-20; year 1948 → 1946 (first phase of religious persecution per the UN Commission of Inquiry); the matching sentence in countries.description (KP) reworded",
    "origin": "scripts/add-books-batch7.ts (commit 0176c54, 2026-04-24): hand-written batch, every row linked to the Index on Censorship homepage; 1948 = founding year of the DPRK, not a dated act.",
    "finding": "No decree found for any year. UN Commission of Inquiry 2014 (A/HRC/25/CRP.1): religious persecution 'commenced before the Korean War' (phase 1946-1950); people caught with Bibles tortured and in some cases executed. Jeffrey Fowle detained May-October 2014 for leaving a Bible in Chongjin. Ministry of Unification 2023: execution for Bible possession at a 2018 public trial in Pyongsong.",
    "sources_now_linked": [
