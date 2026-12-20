@@ -43,7 +43,9 @@
    "year": 2013,
    "what": "A Propaganda and Agitation Department directive ordered university party committees to recall the book, which had spread as an e-book; it was declared an illegal book.",
    "why_held": "Author and original cannot be identified, so the row would not point at a real book.",
-   "sources": ["https://www.rfa.org/korean/in_focus/yaluriver-01312013091355.html [verified]"]
+   "sources": [
+    "https://www.rfa.org/korean/in_focus/yaluriver-01312013091355.html [verified]"
+   ]
   },
   {
    "title": "3층 서기실의 암호 (Passcode to the Third Floor)",
@@ -51,7 +53,9 @@
    "year": 2018,
    "what": "KCNA cited the book-launch press conference at the National Assembly when it called off inter-Korean talks on 16 May 2018.",
    "why_held": "KCNA named neither the author nor the title; a denunciation of the event, not an act against the book.",
-   "sources": ["https://www.koreajoongangdaily.com/korea/pyongyang-reconsiders-summit-with-us-cancels-talks-with-south/10195519 [verified]"]
+   "sources": [
+    "https://www.koreajoongangdaily.com/korea/pyongyang-reconsiders-summit-with-us-cancels-talks-with-south/10195519 [verified]"
+   ]
   },
   {
    "title": "Dear Leader (Burmese-language biography of Kim Jong Il)",
@@ -59,7 +63,9 @@
    "year": 2010,
    "what": "Two North Korean embassy officials took 310 copies from the publisher's office in Rangoon on 6 July 2010 and asked for the book to be withdrawn.",
    "why_held": "The act took place in Myanmar and was carried out by diplomats; neither a KP nor an MM ban in the usual sense. Editorial decision needed.",
-   "sources": ["https://www.rfa.org/english/news/myanmar/biography-07302010141427.html [verified]"]
+   "sources": [
+    "https://www.rfa.org/english/news/myanmar/biography-07302010141427.html [verified]"
+   ]
   },
   {
    "title": "조선로동당 건설이론 / 주체의 당 건설이론 (party-building theory textbooks)",
@@ -67,7 +73,9 @@
    "year": 2013,
    "what": "Teaching stopped from 2013 and the internal editions were recalled from Communist University and provincial libraries.",
    "why_held": "No personal author; internal textbooks.",
-   "sources": ["https://www.rfa.org/korean/in_focus/nk_nuclear_talks/partyestablish-06172015093957.html [verified]"]
+   "sources": [
+    "https://www.rfa.org/korean/in_focus/nk_nuclear_talks/partyestablish-06172015093957.html [verified]"
+   ]
   },
   {
    "title": "President's Time (대통령의 시간)",
@@ -75,7 +83,9 @@
    "year": 2015,
    "what": "Rodong Sinmun and the Committee for the Peaceful Reunification of the Fatherland denounced the memoir.",
    "why_held": "A rebuttal, not a ban.",
-   "sources": ["https://www.koreaherald.com/article/367895 [relayed]"]
+   "sources": [
+    "https://www.koreaherald.com/article/367895 [relayed]"
+   ]
   },
   {
    "title": "Works of Kim So-wol, Paek Sok, Chong Chi-yong, Han Yong-un, Pak Phal-yang, Yi Yong-ak, Yi Kwang-su, Choe Nam-son",
@@ -116,22 +126,40 @@
   {
    "ban_id": 693,
    "book": "The Bible",
-   "finding": "1948 is not supported by any decree. UN Commission of Inquiry 2014 (A/HRC/25/CRP.1): religious persecution 'commenced before the Korean War' (phase 1946–1950); people caught with Bibles were tortured and in some cases executed; one witness's sister got 13 years. Jeffrey Fowle was detained May–October 2014 for leaving a Bible in Chongjin. South Korean Ministry of Unification report 2023: a public trial in Pyongsong in 2018 ended in an execution for possessing a Bible. The state-controlled Korean Christian Federation itself printed Bibles (1983/84) for its showcase churches.",
-   "sources": [
-    "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc [verified]",
-    "https://www.pbs.org/newshour/nation/american-released-north-korea [verified]",
-    "https://www.kinu.or.kr/nkhr/board/boardFileCustom/download/PD96kZ5JWX/1/0/313.do [verified in extracted text]"
+   "status": "re-sourced 2026-12-20; year 1948 still open",
+   "origin": "scripts/add-books-batch7.ts (commit 0176c54, 2026-04-24): hand-written batch, every row linked to the Index on Censorship homepage; 1948 = founding year of the DPRK, not a dated act.",
+   "finding": "No decree found for any year. UN Commission of Inquiry 2014 (A/HRC/25/CRP.1): religious persecution 'commenced before the Korean War' (phase 1946-1950); people caught with Bibles tortured and in some cases executed. Jeffrey Fowle detained May-October 2014 for leaving a Bible in Chongjin. Ministry of Unification 2023: execution for Bible possession at a 2018 public trial in Pyongsong.",
+   "sources_now_linked": [
+    "https://www.ohchr.org/sites/default/files/Documents/HRBodies/HRCouncil/CoIDPRK/Report/A.HRC.25.CRP.1_ENG.doc",
+    "https://www.ecoi.net/en/document/2111933.html",
+    "https://www.pbs.org/newshour/nation/american-released-north-korea",
+    "https://www.kinu.or.kr/nkhr/board/boardFileCustom/download/PD96kZ5JWX/1/0/313.do"
    ]
   },
   {
    "ban_id": 691,
    "book": "Escape from Camp 14 (Blaine Harden)",
-   "finding": "No DPRK act against the book found. The 2014 Uriminzokkiri video and 2015 statements attack Shin Dong-hyuk personally; neither the book nor Harden is named."
+   "status": "re-sourced 2026-12-20",
+   "origin": "Same batch7 script; ban year = publication year. The earlier research note (docs/research/compass_artifact_…) called it 'banned and contraband; smuggled by Human Rights Foundation flash-drive program' with only hrw.org as source — that smuggling claim could not be confirmed.",
+   "finding": "No decree names the book. Category rule: books about North Korea published in the West may not be imported (RFA 2024; Koryo Tours). Reaction against its subject: propaganda video of October 2014 (Korea Times/Yonhap) and Uriminzokkiri article of January 2015 (Reuters).",
+   "sources_now_linked": [
+    "https://www.rfa.org/english/news/korea/tourists-03012024163336.html",
+    "https://koryogroup.com/blog/faq-south-korean-stamp-in-passport-for-travel-to-north-korea",
+    "https://www.koreatimes.co.kr/southkorea/others/20141030/nk-defector-shin-dong-hyuk-says-father-a-hostage-of-regime",
+    "https://sg.news.yahoo.com/n-korean-website-says-recanted-defector-testimony-mocks-093557145.html"
+   ]
   },
   {
    "ban_id": 692,
    "book": "The Girl with Seven Names (Hyeonseo Lee)",
-   "finding": "No DPRK act of any kind found, in English or Korean."
+   "status": "re-sourced 2026-12-20",
+   "origin": "Same batch7 script; ban year = publication year.",
+   "finding": "No decree names the book. Same category rule. Reuters, 2 November 2015: the author says the book made her a target; South Korean intelligence told her in August 2015 that North Korea had sent a letter to its embassies abroad about her.",
+   "sources_now_linked": [
+    "https://www.rfa.org/english/news/korea/tourists-03012024163336.html",
+    "https://koryogroup.com/blog/faq-south-korean-stamp-in-passport-for-travel-to-north-korea",
+    "https://www.irrawaddy.com/news/asia/north-koreas-girl-with-seven-names-still-feels-hunted.html"
+   ]
   }
  ]
 }
