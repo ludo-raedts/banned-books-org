@@ -5,6 +5,11 @@
 // full rationale. Same cadence as book detail pages.
 export const revalidate = 604800
 
+// Pen names whose bio should link to the real author's page (curated, tiny).
+const PEN_NAME_OF: Record<string, { name: string; slug: string }> = {
+  'sheldon-lord': { name: 'Lawrence Block', slug: 'lawrence-block' },
+}
+
 import { cache } from 'react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
@@ -881,6 +886,14 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
           ) : a.bio ? (
             <div className="mt-1 max-w-2xl">
               <p className="text-sm text-gray-700 leading-relaxed">{a.bio}</p>
+              {PEN_NAME_OF[a.slug] && (
+                <p className="mt-2 text-sm text-gray-700">
+                  See also:{' '}
+                  <Link href={`/authors/${PEN_NAME_OF[a.slug].slug}`} className="underline">
+                    {PEN_NAME_OF[a.slug].name}
+                  </Link>
+                </p>
+              )}
               {/* Bio provenance — same component as description_book on the
                   book page. Legacy bios (bio_source_type NULL) show nothing. */}
               {a.bio_source_type && (
