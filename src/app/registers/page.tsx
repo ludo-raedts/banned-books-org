@@ -7,18 +7,15 @@ import { FRAMING_LABEL, getRegisterLists } from '@/lib/registers'
 
 export const revalidate = 86400
 
-/** Registers that stay reachable by direct link but are not listed on the overview page. */
-const UNLISTED = new Set(['hu-1945'])
-
 export const metadata: Metadata = {
   title: 'Official ban lists — full registers',
   description:
-    'Complete transcriptions of very large historical ban lists — the Soviet-zone "Liste der auszusondernden Literatur" (1946–1953) and the 1877 Index of forbidden books — entry by entry, linked to the original source.',
+    'Complete transcriptions of very large historical ban lists — the Soviet-zone "Liste der auszusondernden Literatur" (1946–1953), the 1877 Index of forbidden books and the Hungarian denazification lists of 1945–46 — entry by entry, linked to the original source.',
   alternates: { canonical: '/registers' },
 }
 
 export default async function RegistersIndex() {
-  const lists = (await getRegisterLists()).filter((l) => !UNLISTED.has(l.slug))
+  const lists = await getRegisterLists()
   return (
     <main className="max-w-3xl mx-auto px-6 py-10">
       <BreadcrumbJsonLd items={[{ label: 'Home', href: '/' }, { label: 'Registers' }]} />
