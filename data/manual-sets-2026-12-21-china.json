@@ -1,0 +1,51 @@
+{
+ "generated": "2026-12-21",
+ "note": "China: Ruined City (Jia Pingwa). Quotes verified against raw page text (gb18030).",
+ "rows": [
+  {
+   "key": "cn-jia-pingwa-ruined-city",
+   "country_code": "CN",
+   "year": 1993,
+   "year_ended": 2009,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "sexual",
+   "title": "Ruined City",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jia Pingwa"
+    }
+   ],
+   "original_language": "zh",
+   "first_published_year": 1993,
+   "description_ban": "Banned after its 1993 publication, reportedly for its explicit sex scenes; it was reissued by Writers Publishing House in 2009 after 17 years, in a revised edition, without the publisher calling it an official lifting of the ban (China News Service, 2009).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://www.chinanews.com/cul/news/2009/07-30/1796891.shtml",
+     "name": "China News Service (中新网), 30 July 2009: 专家:《废都》是知识分子的镜子",
+     "type": "news",
+     "quote": "被禁17年的长篇小说《废都》获准由作家出版社再版",
+     "supports": "banned for 17 years, reissued 2009"
+    },
+    {
+     "url": "https://www.chinanews.com/cul/news/2009/07-30/1796891.shtml",
+     "name": "China News Service (中新网), 30 July 2009: 专家:《废都》是知识分子的镜子",
+     "type": "news",
+     "quote": "评论界一直认为,《废都》当年被禁与“过激”的性描写有关",
+     "supports": "reason: explicit sex"
+    },
+    {
+     "url": "https://www.chinanews.com/cul/news/2009/07-30/1796891.shtml",
+     "name": "China News Service (中新网), 30 July 2009: 专家:《废都》是知识分子的镜子",
+     "type": "news",
+     "quote": "1993年,贾平凹的《废都》在《十月》杂志连载,后由北京出版社出版",
+     "supports": "published 1993"
+    }
+   ],
+   "review_notes": "Ban year inferred: published 1993, \"banned 17 years\" in July 2009. Original title 废都 (Fei Du). Banning body not named in this source (Wikipedia says the State Publishing Administration)."
+  }
+ ]
+}

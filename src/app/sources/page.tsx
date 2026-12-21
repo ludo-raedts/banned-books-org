@@ -959,6 +959,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['hukumonline.com'],
       },
       {
+        name: 'China News Service (中新网)',
+        url: 'https://www.chinanews.com',
+        description:
+          'Chinese state-run news agency; its 30 July 2009 report on the reissue of Jia Pingwa\'s Ruined City (废都) after a 17-year ban is the source for that ban.',
+        match: ['chinanews.com'],
+      },
+      {
         name: 'Hong Kong Free Press',
         url: 'https://hongkongfp.com',
         description:
