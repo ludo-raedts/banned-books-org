@@ -53,6 +53,15 @@ const nextConfig: NextConfig = {
         destination: '/get-banned-books',
         permanent: true,
       },
+      // Retired 2026-12-21: the /film page (a two-minute world-map documentary
+      // built on mid-2026 numbers) was out of date. Its footer and menu slot now
+      // points at the essay on banned books and their film adaptations; send
+      // old links there too.
+      {
+        source: '/film',
+        destination: '/essays/banned-books-made-into-movies',
+        permanent: true,
+      },
       // /reasons/blasphemy collapsed into /reasons/religious on 2026-05-20
       // (see migration 20260520150000_merge_blasphemy_into_religious). The
       // standalone page no longer exists; preserve any external links.

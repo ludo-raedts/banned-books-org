@@ -153,7 +153,7 @@ export default function RootLayout({
               <div>
                 <h2 className="text-[11px] uppercase tracking-wider font-semibold text-gray-700 mb-2">Read</h2>
                 <ul className="space-y-1.5">
-                  <li><Link href="/film" className="hover:text-gray-800 transition-colors">Film</Link></li>
+                  <li><Link href="/essays/banned-books-made-into-movies" className="hover:text-gray-800 transition-colors">Banned books on film</Link></li>
                   <li><Link href="/essays" className="hover:text-gray-800 transition-colors">Essays</Link></li>
                   <li><Link href="/podcasts" className="hover:text-gray-800 transition-colors">Podcasts</Link></li>
                   <li><Link href="/history" className="hover:text-gray-800 transition-colors">History</Link></li>

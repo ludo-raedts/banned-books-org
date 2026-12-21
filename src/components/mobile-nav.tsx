@@ -27,7 +27,7 @@ const SECTIONS: NavSection[] = [
   {
     heading: 'Read',
     links: [
-      { href: '/film', label: 'Film' },
+      { href: '/essays/banned-books-made-into-movies', label: 'Banned books on film' },
       { href: '/history', label: 'History' },
       { href: '/essays', label: 'Essays' },
       { href: '/news', label: 'News' },
