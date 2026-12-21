@@ -1,0 +1,591 @@
+{
+ "note": "Pre-change values.",
+ "books": [
+  {
+   "id": "283",
+   "slug": "jesus-land-a-memoir",
+   "title": "Jesus Land: A Memoir",
+   "description_book": "\"Sibling bond is at the core of Jesus Land, Scheeres’s gritty, heart-wrenching memoir...A lesser writer would have buckled under the weight of this story...A page turner...Heart-stopping and enraging...There is much praise, these days, for the detached, quietly elegant narrative. But there is little mention of the power a well-tended rage can bring to a good story...Focused, justified and without a trace of self-pity. Shot through with poignancy.\" —New York Times Book Review",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL8945256W",
+   "ai_drafted": false,
+   "first_published_year": 2005,
+   "openlibrary_work_id": "OL8945256W",
+   "isbn13": "9781640092167",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/845280-L.jpg",
+   "genres": [
+    "memoir"
+   ]
+  },
+  {
+   "id": "350",
+   "slug": "unravel-me",
+   "title": "Unravel Me",
+   "description_book": "X-Men meets The Handmaid's Tale in the second instalment in an epic and romantic YA fantasy trilogy perfect for fans of Sarah J. Maas, Victoria Aveyard's The Red Queen, Netflix's Stranger Things and Leigh Bardugo's Six of Crows. They want to find me. I will find them first.",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=CkbMEAAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2013,
+   "openlibrary_work_id": "OL19963111W",
+   "isbn13": "9781780318578",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/12727567-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "606",
+   "slug": "peyton-place",
+   "title": "Peyton Place",
+   "description_book": "Considered scandalous when first published, this story is now a modern classic. 'Peyton Place' has sold over 10,000,000 copies worldwide and remains the fourth bestselling novel of all time.",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL11981W",
+   "ai_drafted": false,
+   "first_published_year": 1956,
+   "openlibrary_work_id": "OL11981W",
+   "isbn13": "9781844086214",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/13006635-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "665",
+   "slug": "sexual-ethics-forel",
+   "title": "Sexual Ethics",
+   "description_book": "**Die Sexualität im Kulturkampf** (\"sexuality in the culture war\"), 1936 (published later in English as **The Sexual Revolution**), is a work by Wilhelm Reich. The subtitle is \"zur sozialistischen Umstrukturierung des Menschen\" (\"for the socialist restructuring of humans\"), the double title reflecting the two-part structure of the work.\r\n\r\nThe first part \"analyzes the crisis of the bourgeois sexual morality\" and the failure of the attempts of \"sexual reform\" that preserved the frame of capitalist society (marriage and family). The second part reconstructs the history of the sexual revolution that took place with the establishment of the Soviet Union since 1922, and which was opposed by Joseph Stalin in the late 1920s.\r\n\r\n(Source: [Wikipedia](https://en.wikipedia.org/wiki/Die_Sexualit%C3%A4t_im_Kulturkampf))",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL1992673W",
+   "ai_drafted": false,
+   "first_published_year": 1908,
+   "openlibrary_work_id": "OL1992673W",
+   "isbn13": "9780671787653",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/7941401-L.jpg",
+   "genres": [
+    "non-fiction"
+   ]
+  },
+  {
+   "id": "693",
+   "slug": "on-clowns-norman-manea",
+   "title": "On Clowns: The Dictator and the Artist",
+   "description_book": "Survivor of the Nazi camps and Ceausescu's Romania, winner of the National Book Award, recipient of a MacArthur Award and a Guggenheim Fellowship, Norman Manea, an extraordinary man of letters, \"gives us a taste of something beyond the scope of even our twentieth-century imagination. . . . Manea is too profound a witness to place his gift for observation in the service of another sensualist account. . . . What matters for him is the phenomenon of an entire nation's life under this simultaneously grotesque and terrifying rule.\" -- The New Republic",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=HlC4LVvVPFMC&dq=intitle:On+Clowns:+The+Dictator+and+the+Artist+inauthor:Norman+Manea&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 1992,
+   "openlibrary_work_id": "OL982634W",
+   "isbn13": "9780802133755",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/7954393-L.jpg",
+   "genres": [
+    "non-fiction",
+    "memoir"
+   ]
+  },
+  {
+   "id": "1066",
+   "slug": "the-tale-of-steven",
+   "title": "The Tale of Steven",
+   "description_book": "**The Secret Agent: A Simple Tale** is a novel by Joseph Conrad, first published in 1907. The story is set in London in 1886 and deals with Mr. Adolf Verloc and his work as a spy for an unnamed country (presumably Russia). The Secret Agent is one of Conrad's later political novels in which he moved away from his former tales of seafaring. The novel is dedicated to H. G. Wells and deals broadly with anarchism, espionage, and terrorism. It also deals with exploitation of the vulnerable in Verloc's relationship with his brother-in-law Stevie, who has an intellectual disability. Conrad’s gloomy portrait of London depicted in the novel was influenced by Charles Dickens’ *Bleak House*.\r\n\r\n(Source: [Wikipedia](https://en.wikipedia.org/wiki/The_Secret_Agent))",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL39108W",
+   "ai_drafted": false,
+   "first_published_year": 2022,
+   "openlibrary_work_id": null,
+   "isbn13": "9781425050337",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/8239401-L.jpg",
+   "genres": [
+    "political-fiction",
+    "thriller"
+   ]
+  },
+  {
+   "id": "1414",
+   "slug": "she-gets-the-girl",
+   "title": "She Gets the Girl",
+   "description_book": "\"She’s All That meets What If It’s Us in this New York Times bestselling hate-to-love YA romantic comedy from the coauthor of Five Feet Apart Rachael Lippincott and debut writer Alyson Derrick.\"--Publisher.",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=5dI7EAAAQBAJ&dq=intitle:She+Gets+the+Girl+inauthor:Rachael+Lippincott&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2022,
+   "openlibrary_work_id": null,
+   "isbn13": "9781398502635",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/14797179-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "1958",
+   "slug": "this-winter-a-heartstopper-novella",
+   "title": "This Winter - A Heartstopper Novella",
+   "description_book": "A short novella based on the beloved characters from Alice Oseman’s acclaimed debut novel Solitaire and graphic novel series Heartstopper – now a major Netflix series. From the author of the 2021 YA Book Prize winning Loveless.",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=eYwzCgAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2015,
+   "openlibrary_work_id": null,
+   "isbn13": "9781338885132",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://books.google.com/books/content?id=eYwzCgAAQBAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "3106",
+   "slug": "i-was-born-for-this",
+   "title": "I Was Born for This",
+   "description_book": "The third novel by the phenomenally talented Alice Oseman, the author of the 2021 YA Book Prize winning Loveless, Solitaire and graphic novel series Heartstopper – now a major Netflix series.",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=rZwFDgAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2018,
+   "openlibrary_work_id": null,
+   "isbn13": "9780008244101",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://books.google.com/books/content?id=ySuiEAAAQBAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "4595",
+   "slug": "long-way-home",
+   "title": "Long Way Home",
+   "description_book": "Don't miss the next stunning Thunder Road novel from acclaimed author Katie McGarry!",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=Wmp3DAAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2017,
+   "openlibrary_work_id": null,
+   "isbn13": "9781474068895",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://books.google.com/books/content?id=mC37DQAAQBAJ&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "5378",
+   "slug": "a-midsummer-tights-dream",
+   "title": "A Midsummer Tights Dream",
+   "description_book": "The sequel to Withering Tights – winner of the Roald Dahl Funny Prize 2010 – The second book in the hilarious series from the original Queen of Teen. You’ll laugh your tights off . . .",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=bXlFw1K2rz8C&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2012,
+   "openlibrary_work_id": null,
+   "isbn13": "9780007156856",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://books.google.com/books/content?id=bXlFw1K2rz8C&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "5659",
+   "slug": "how-not-to-disappear",
+   "title": "How Not to Disappear",
+   "description_book": "The brand new novel from Clare Furniss, author of the critically acclaimed The Year of The Rat. Perfect for fans of Jo Jo Moyes, Meg Rosoff, Jodi Picoult and Maggie O'Farrell.",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL20828561W",
+   "ai_drafted": false,
+   "first_published_year": 2015,
+   "openlibrary_work_id": null,
+   "isbn13": "9781481421041",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/10133199-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "5837",
+   "slug": "paragons-and-paragone-van-eyck-raphael-michelangelo-caravaggio-bernini",
+   "title": "Paragons and Paragone: Van Eyck, Raphael, Michelangelo, Caravaggio, Bernini",
+   "description_book": "\"Preimesberger's incisive and erudite analysis of social history, biography, rhetoric, art theory, wordplay, and history illuminates these works anew, thus affording a modern audience a better understanding of the subtleties of their composition and meaning.\"--Jacket.",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=iXytpsqchLkC&dq=intitle:Paragons+and+Paragone:+Van+Eyck,+Raphael,+Michelangelo,+Caravaggio,+Bernini+inauthor:Rudolf+Preimesberger&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2011,
+   "openlibrary_work_id": null,
+   "isbn13": "9780892369645",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://books.google.com/books/content?id=iXytpsqchLkC&printsec=frontcover&img=1&zoom=3&source=gbs_api",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "6247",
+   "slug": "one-mans-bible",
+   "title": "One Man's Bible",
+   "description_book": "The second novel in English translation by 2000 Nobel Prize-winning author Gao Xingjian, after his *Soul Mountain*",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL263113W",
+   "ai_drafted": false,
+   "first_published_year": 1999,
+   "openlibrary_work_id": "OL263113W",
+   "isbn13": "9780060516956",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/41336-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "6416",
+   "slug": "gone-with-the-wind",
+   "title": "Gone with the Wind",
+   "description_book": "Margaret Mitchell's monumental epic of the South won a Pulitzer Prize, gave rise to the most popular motion picture of our time, and inspired a sequel that became the fastest selling novel of the century. It is one of the most popular books ever written: more than 28 million copies of the book have been sold in more than 37 countries. Today, more than 60 years after its initial publication, its achievements are unparalleled, and it remains the most revered American saga and the most beloved work by an American writer...",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL267933W",
+   "ai_drafted": false,
+   "first_published_year": 1936,
+   "openlibrary_work_id": "OL267933W",
+   "isbn13": "9780785940548",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/14817133-L.jpg",
+   "genres": [
+    "historical-fiction",
+    "romance",
+    "coming-of-age"
+   ]
+  },
+  {
+   "id": "7860",
+   "slug": "blackout",
+   "title": "Blackout",
+   "description_book": "The irresistible blockbuster YA romance of summer 2021 by six of the biggest voices in YA, as featured on ITV News. Soon to be a major film & TV franchise for Netflix and produced by Barack and Michelle Obama! Perfect for fans of Jenny Han, Netflix's Let it Snow and Bolu Babalola's Love in Colour",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=gBkaEAAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2019,
+   "openlibrary_work_id": "OL24136457W",
+   "isbn13": "9781665098274",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/11328047-L.jpg",
+   "genres": [
+    "young-adult",
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "7945",
+   "slug": "the-vanquishers",
+   "title": "The Vanquishers",
+   "description_book": "New York Times bestselling author Kalynn Bayron brings readers the world of The Vanquishers, the first book in an exciting debut middle-grade series perfect for fans of The Breakfast Club Adventures, Goosebumps and Stranger Things",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=V5WYEAAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2022,
+   "openlibrary_work_id": "OL27172690W",
+   "isbn13": "9781547612710",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/13011373-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "8888",
+   "slug": "final-appeal",
+   "title": "Final Appeal",
+   "description_book": "Hard-hitting and unforgettable, Lisa Scottoline’s Edgar Award winning second novel Final Appeal shines with her characteristic wit and gift for inventive plot.",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=5yShAgAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 1994,
+   "openlibrary_work_id": "OL14914154W",
+   "isbn13": "9781568954899",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/28326-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "9415",
+   "slug": "the-center-of-everything",
+   "title": "The Center of Everything",
+   "description_book": "Critics and readers everywhere stood up and took notice when Laura Moriarty's captivating debut novel hit the stores in June '03. Janet Maslin of the New York Times praised The Center of Everything as “warm” and “beguiling.” USA Today compared the scrappy yet tenderhearted Evelyn Bucknow to Scout Finch in To Kill a Mockingbird. It garnered extensive national attention; from Entertainment Weekly to the Boston Globe and the San Francisco Chronicle, the press raved about the wisdom and poignancy of Moriarty's writing. The Book-of-the-Month Club snatched it up as a Main Selection, as did the Literary Guild. It was a USA Today Summer Reading Pick, a BookSense Top 10 Pick, and a BN.com book club feature title. And still, months after The Center of Everything's original publication date, reviews and features of the book continue to run nationwide.",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL5958991W",
+   "ai_drafted": false,
+   "first_published_year": 2003,
+   "openlibrary_work_id": "OL5958991W",
+   "isbn13": "9781401300319",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/546413-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "9474",
+   "slug": "the-true-and-outstanding-adventures-of-the-hunt-sisters",
+   "title": "The True and Outstanding Adventures of the Hunt Sisters",
+   "description_book": "The bestselling status (and subsequent blockbuster film adaptations) of \"Bridget Jones's Diary\" and \"Divine Secrets of the Ya-Ya Sisterhood\" is proof of the enduring strength of this category. Although the novel is invented, Robinson is a successful Hollywood producer whose credits include \"Braveheart\" and \"Last Orders.\"",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL6034058W",
+   "ai_drafted": false,
+   "first_published_year": 2004,
+   "openlibrary_work_id": "OL6034058W",
+   "isbn13": "9780316735025",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/188503-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "10009",
+   "slug": "the-truth-about-sexual-behavior-and-unplanned-pregnancy",
+   "title": "The Truth About Sexual Behavior and Unplanned Pregnancy",
+   "description_book": "Praise for the previous edition: ..\".user-friendly...there's plenty of solid information here.\"--Booklist",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=QcW3ix_Plz4C&dq=intitle:The+Truth+About+Sexual+Behavior+and+Unplanned+Pregnancy+inauthor:Mark+J.+Kittleson&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2005,
+   "openlibrary_work_id": "OL13768254W",
+   "isbn13": "9780816076345",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/12366060-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "12693",
+   "slug": "the-multiorgasmic-man",
+   "title": "The Multiorgasmic Man",
+   "description_book": "From the co-authors of The Multi-Orgasmic Couple (also available from PerfectBound):",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL2856674W",
+   "ai_drafted": false,
+   "first_published_year": 1997,
+   "openlibrary_work_id": "OL2856674W",
+   "isbn13": "9780060541316",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/3820727-L.jpg",
+   "genres": [
+    "non-fiction"
+   ]
+  },
+  {
+   "id": "17605",
+   "slug": "the-love-curse-of-melody-mcintyre",
+   "title": "The Love Curse of Melody McIntyre",
+   "description_book": "The brilliant new romcom from 2020 CILIP Carnegie medal nominee and New York Times bestseller, Robin Talley. *************************************************************",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=0y_dDwAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2019,
+   "openlibrary_work_id": "OL21227911W",
+   "isbn13": "9781799945970",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/10394024-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "18924",
+   "slug": "faith-ringgold",
+   "title": "Faith Ringgold",
+   "description_book": "Features: - Format of the series is unique, with a blend of full-color reproductions by the masters along with entertaining cartoon-like original illustrations from the author, displaying his humor. - This series is printed in a dozen different languages worldwide; more than two million copies of the English editions have been sold since its initial publication - Special sales potential in museum gift shops - Includes listing of where featured works of art can be viewed - Excellent preparation for a museum trip - Perfect for art appreciation studies",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=olnRPAAACAAJ&dq=intitle:Faith+Ringgold+inauthor:Mike+Venezia&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2007,
+   "openlibrary_work_id": "OL106290W",
+   "isbn13": "9780531185261",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/1272573-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "24454",
+   "slug": "behind-my-eyes",
+   "title": "Behind My Eyes",
+   "description_book": "“Lee’s lyrics have a tidal sweep as he moves between the universe within and the world without.” —<em>Booklist</em>, starred review",
+   "description_source_type": "openlibrary",
+   "description_source_url": "https://openlibrary.org/works/OL3511206W",
+   "ai_drafted": false,
+   "first_published_year": 2008,
+   "openlibrary_work_id": "OL3511206W",
+   "isbn13": "9780393065428",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/2412743-L.jpg",
+   "genres": []
+  },
+  {
+   "id": "24846",
+   "slug": "zenith",
+   "title": "Zenith",
+   "description_book": "From a #1 \"New York Times\"-bestselling author duo comes the first book in a sci-fi new series, full of action, fantastical intrigue, and steamy star-crossed romance.",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=cspUvgAACAAJ&dq=intitle:Zenith+inauthor:Sasha+Alsberg&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2016,
+   "openlibrary_work_id": "OL20180672W",
+   "isbn13": "9780008278595",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/8828295-L.jpg",
+   "genres": [
+    "young-adult",
+    "science-fiction"
+   ]
+  },
+  {
+   "id": "25615",
+   "slug": "an-honest-president-the-life-and-presidencies-of-grover-cleveland",
+   "title": "An honest president: the life and presidencies of Grover Cleveland",
+   "description_book": "Praise for H. Paul Jeffers An Honest President: The Life and Presidencies of GroverCleveland \"A well-written and timely book that reminds us of GroverCleveland?s courage, commitment, and honesty at a time when thesequalities seem so lacking in so much of American politics.\" ?JamesMacGregor Burns, winner of the Pulitzer Prize and the National BookAward Colonel Roosevelt: Theodore Roosevelt Goes to War, 1879-1898 \"A handsome narrative of a crucial period in the career of one ofour country?s most colorful politicians.\" ?Publishers Weekly Commissioner Roosevelt: The Story of Theodore Roosevelt and the NewYork City Police, 1895-1897 \"A lively, entertaining, and well-researched portrait of a zealousreformer during the historic crusade that successfully launched hiscareer in government.\" ?Publishers Weekly",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=UmjGUt3_pOIC&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": null,
+   "openlibrary_work_id": null,
+   "isbn13": null,
+   "isbn_status": null,
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/237868-L.jpg",
+   "genres": [
+    "non-fiction"
+   ]
+  },
+  {
+   "id": "26230",
+   "slug": "the-arsonists-city",
+   "title": "The Arsonists' City",
+   "description_book": "From the award-winning author of Salt Houses, a rich family story, a personal look at the legacy of war in the Middle East, and an indelible rendering of how we hold on to the people and places we call home.",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=jO7JDwAAQBAJ&dq=intitle:The+Arsonists%27+City+inauthor:Hala+Alyan&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2021,
+   "openlibrary_work_id": "OL21887188W",
+   "isbn13": "9780358695233",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://covers.openlibrary.org/b/id/10835610-L.jpg",
+   "genres": [
+    "literary-fiction"
+   ]
+  },
+  {
+   "id": "26938",
+   "slug": "a-reaper-at-the-gates-bk-3",
+   "title": "A reaper at the gates/ BK 3",
+   "description_book": "The highly anticipated third book in Sabaa Tahir's New York Times bestselling Ember Quartet.",
+   "description_source_type": "google_books",
+   "description_source_url": "https://play.google.com/store/books/details?id=oxA9DwAAQBAJ&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": 2018,
+   "openlibrary_work_id": "OL27393254W",
+   "isbn13": "9780008288778",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://eapmnfvgfeyclywyiiza.supabase.co/storage/v1/object/public/book-covers/a-reaper-at-the-gates-bk-3.jpg",
+   "genres": [
+    "young-adult",
+    "fantasy"
+   ]
+  },
+  {
+   "id": "27129",
+   "slug": "death-note-vol-7-zero",
+   "title": "Death note. Vol. 7, Zero",
+   "description_book": "The bestselling and award-winning manga series Death Note continues with volume 7.",
+   "description_source_type": "google_books",
+   "description_source_url": "http://books.google.nl/books?id=EPlXAAAAYAAJ&dq=intitle:Death+note.+Vol.+7,+Zero+inauthor:Tsugumi+%C5%8Cba&hl=&source=gbs_api",
+   "ai_drafted": false,
+   "first_published_year": null,
+   "openlibrary_work_id": null,
+   "isbn13": "9781421544908",
+   "isbn_status": "valid",
+   "gutenberg_id": null,
+   "gutenberg_status": "not_found",
+   "cover_url": "https://eapmnfvgfeyclywyiiza.supabase.co/storage/v1/object/public/book-covers/death-note-vol-7-zero.jpg",
+   "genres": [
+    "graphic-novel",
+    "thriller"
+   ]
+  }
+ ],
+ "authorLinks": {
+  "bookId": 1066,
+  "links": [
+   {
+    "id": "33",
+    "slug": "anonymous",
+    "role": "author"
+   }
+  ]
+ }
+}
