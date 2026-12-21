@@ -1,0 +1,632 @@
+[
+ {
+  "id": 39725,
+  "slug": "speed-demon",
+  "title": "Speed Demon",
+  "wid": "OL25903764W",
+  "ban": 1958,
+  "authors": [
+   "Jim Bosworth"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL25903764W",
+  "olTitle": "Speed Demon",
+  "editionYears": [
+   2020
+  ]
+ },
+ {
+  "id": 38926,
+  "slug": "model-for-murder",
+  "title": "Model for Murder",
+  "wid": "OL28667648W",
+  "ban": 1958,
+  "authors": [
+   "Stephen Marlowe"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL28667648W",
+  "olTitle": "Model for Murder",
+  "editionYears": [
+   2015
+  ]
+ },
+ {
+  "id": 37632,
+  "slug": "cora-potts",
+  "title": "Cora Potts",
+  "wid": "OL5034110W",
+  "ban": 1956,
+  "authors": [
+   "Ward Greene"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1966,
+  "workKey": "/works/OL5034110W",
+  "olTitle": "Cora Potts",
+  "editionYears": [
+   2005
+  ]
+ },
+ {
+  "id": 37834,
+  "slug": "die-moralisten",
+  "title": "Die Moralisten",
+  "wid": "OL20844682W",
+  "ban": 1969,
+  "authors": [
+   "Harold Robbins"
+  ],
+  "birth": 1916,
+  "status": "editions-all-outside-window",
+  "floor": 1931,
+  "ceiling": 1979,
+  "workKey": "/works/OL20844682W",
+  "olTitle": "Die Moralisten",
+  "editionYears": [
+   2016
+  ]
+ },
+ {
+  "id": 38969,
+  "slug": "murder-on-the-side",
+  "title": "Murder on the Side",
+  "wid": "OL4460175W",
+  "ban": 1957,
+  "authors": [
+   "Day Keene"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1967,
+  "workKey": "/works/OL4460175W",
+  "olTitle": "Murder on the Side",
+  "editionYears": [
+   1991
+  ]
+ },
+ {
+  "id": 37746,
+  "slug": "dead-in-bed",
+  "title": "Dead in Bed",
+  "wid": "OL27708945W",
+  "ban": 1959,
+  "authors": [
+   "Day Keene"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1969,
+  "workKey": "/works/OL27708945W",
+  "olTitle": "Dead in Bed & Bones Will Tell",
+  "editionYears": [
+   2017
+  ]
+ },
+ {
+  "id": 40240,
+  "slug": "a-woman-of-bangkok",
+  "title": "A Woman of Bangkok",
+  "wid": "OL5607810W",
+  "ban": 1959,
+  "authors": [
+   "Jack Reynolds"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1969,
+  "workKey": "/works/OL5607810W",
+  "olTitle": "A woman of Bangkok",
+  "editionYears": [
+   1974
+  ]
+ },
+ {
+  "id": 38465,
+  "slug": "the-integration-of-maybelle-brown",
+  "title": "The Integration of Maybelle Brown",
+  "wid": "OL28583557W",
+  "ban": 1961,
+  "authors": [
+   "Bonnie Golightly"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1971,
+  "workKey": "/works/OL28583557W",
+  "olTitle": "Integration of Maybelle Brown",
+  "editionYears": [
+   2022
+  ]
+ },
+ {
+  "id": 39432,
+  "slug": "run-for-your-life",
+  "title": "Run for Your Life",
+  "wid": "OL25887689W",
+  "ban": 1958,
+  "authors": [
+   "Sterling Noel"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL25887689W",
+  "olTitle": "Run for Your Life",
+  "editionYears": [
+   2017,
+   2020
+  ]
+ },
+ {
+  "id": 39281,
+  "slug": "portrait-of-a-mobster",
+  "title": "Portrait of a Mobster",
+  "wid": "OL8459907W",
+  "ban": 1958,
+  "authors": [
+   "Harry Grey"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL8459907W",
+  "olTitle": "Portrait of a Mobster",
+  "editionYears": [
+   1992
+  ]
+ },
+ {
+  "id": 39107,
+  "slug": "one-deadly-dawn",
+  "title": "One Deadly Dawn",
+  "wid": "OL26540360W",
+  "ban": 1957,
+  "authors": [
+   "Harry Whittington"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1967,
+  "workKey": "/works/OL26540360W",
+  "olTitle": "One Deadly Dawn",
+  "editionYears": [
+   2012
+  ]
+ },
+ {
+  "id": 39108,
+  "slug": "on-education",
+  "title": "On Education",
+  "wid": "OL2090148W",
+  "ban": 1958,
+  "authors": [
+   "N. K. Krupskaya"
+  ],
+  "birth": null,
+  "status": "namesake-or-mismatch",
+  "floor": 1800,
+  "ceiling": 1968,
+  "olTitle": "On labour-oriented education and instruction"
+ },
+ {
+  "id": 38967,
+  "slug": "murder-mistress",
+  "title": "Murder Mistress",
+  "wid": "OL26782701W",
+  "ban": 1959,
+  "authors": [
+   "Robert Colby"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1969,
+  "workKey": "/works/OL26782701W",
+  "olTitle": "Murder Mistress",
+  "editionYears": [
+   2011,
+   2012
+  ]
+ },
+ {
+  "id": 39846,
+  "slug": "take-a-murder-darling",
+  "title": "Take a Murder, Darling",
+  "wid": "OL2374709W",
+  "ban": 1958,
+  "authors": [
+   "Richard S. Prather"
+  ],
+  "birth": null,
+  "status": "proposed-strong",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL2374709W",
+  "olTitle": "Take a Murder, Darling",
+  "editionYears": [
+   1958,
+   1962,
+   1988,
+   2002
+  ],
+  "proposed": 1958
+ },
+ {
+  "id": 40173,
+  "slug": "whip-hand",
+  "title": "Whip Hand",
+  "wid": "OL26321707W",
+  "ban": 1961,
+  "authors": [
+   "W. Franklin Sanders"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1971,
+  "workKey": "/works/OL26321707W",
+  "olTitle": "Whip Hand",
+  "editionYears": [
+   2006,
+   2014
+  ]
+ },
+ {
+  "id": 38572,
+  "slug": "killer-in-silk",
+  "title": "Killer in Silk",
+  "wid": "OL28678177W",
+  "ban": 1957,
+  "authors": [
+   "H. Vernor Dixon"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1967,
+  "workKey": "/works/OL28678177W",
+  "olTitle": "Killer in Silk",
+  "editionYears": [
+   2019,
+   2025
+  ]
+ },
+ {
+  "id": 38504,
+  "slug": "jagua-nana",
+  "title": "Jagua Nana",
+  "wid": "OL946924W",
+  "ban": 1963,
+  "authors": [
+   "Cyprian Ekwensi"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1973,
+  "workKey": "/works/OL946924W",
+  "olTitle": "Jagua Nana's daughter",
+  "editionYears": [
+   1985,
+   1986,
+   2000,
+   2005
+  ]
+ },
+ {
+  "id": 37788,
+  "slug": "der-agent-der-aus-wolken-fiel",
+  "title": "Der Agent, Der Aus Wolken Fiel",
+  "wid": "OL20852491W",
+  "ban": 1968,
+  "authors": [
+   "John Gardner"
+  ],
+  "birth": 1933,
+  "status": "editions-all-outside-window",
+  "floor": 1948,
+  "ceiling": 1978,
+  "workKey": "/works/OL20852491W",
+  "olTitle": "Der Agent, der aus den Wolken fiel",
+  "editionYears": [
+   2016
+  ]
+ },
+ {
+  "id": 40133,
+  "slug": "woman-hunt",
+  "title": "Woman Hunt",
+  "wid": "OL26546407W",
+  "ban": 1960,
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1970,
+  "workKey": "/works/OL26546407W",
+  "olTitle": "Woman Hunt",
+  "editionYears": [
+   2012
+  ]
+ },
+ {
+  "id": 40231,
+  "slug": "without-shame",
+  "title": "Without Shame",
+  "wid": "OL8998155W",
+  "ban": 1958,
+  "authors": [
+   "Hillary Newton"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL8998155W",
+  "olTitle": "Without Shame",
+  "editionYears": [
+   2006
+  ]
+ },
+ {
+  "id": 40104,
+  "slug": "web-of-murder",
+  "title": "Web of Murder",
+  "wid": "OL13422726W",
+  "ban": 1958,
+  "authors": [
+   "Harry Whittington"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL13422726W",
+  "olTitle": "Web of Murder",
+  "editionYears": [
+   1993
+  ]
+ },
+ {
+  "id": 37658,
+  "slug": "the-crazy-ladies",
+  "title": "The Crazy Ladies",
+  "wid": "OL6707996W",
+  "ban": 1969,
+  "authors": [
+   "Joyce Elbert"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1979,
+  "workKey": "/works/OL6707996W",
+  "olTitle": "The Return of the Crazy Ladies",
+  "editionYears": [
+   1984
+  ]
+ },
+ {
+  "id": 38148,
+  "slug": "the-girl-from-midnight",
+  "title": "The Girl from Midnight",
+  "wid": "OL4321328W",
+  "ban": 1962,
+  "authors": [
+   "Wade Miller"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1972,
+  "workKey": "/works/OL4321328W",
+  "olTitle": "The girl from midnight",
+  "editionYears": [
+   1981
+  ]
+ },
+ {
+  "id": 39737,
+  "slug": "a-spy-in-the-house-of-love",
+  "title": "A Spy in the House of Love",
+  "wid": "OL278320W",
+  "ban": 1957,
+  "authors": [
+   "Anaïs Nin"
+  ],
+  "birth": 1903,
+  "status": "proposed-strong",
+  "floor": 1918,
+  "ceiling": 1967,
+  "workKey": "/works/OL278320W",
+  "olTitle": "A Spy in the House of Love",
+  "editionYears": [
+   1954,
+   1955,
+   1959,
+   1964,
+   1968,
+   1971,
+   1972,
+   1973,
+   1974,
+   1977,
+   1978,
+   1980,
+   1982,
+   1984,
+   1985,
+   1986,
+   1994,
+   1995,
+   1998,
+   2001,
+   2003,
+   2004,
+   2006,
+   2008,
+   2011,
+   2013,
+   2023
+  ],
+  "proposed": 1954
+ },
+ {
+  "id": 37555,
+  "slug": "che-guevara-and-other-captured-documents",
+  "title": "Che Guevara and Other Captured Documents",
+  "wid": "OL8323155W",
+  "ban": 1961,
+  "authors": [
+   "Daniel James"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1971,
+  "workKey": "/works/OL8323155W",
+  "olTitle": "The Complete Bolivian Diaries of Che Guevara, and Other Captured Documents",
+  "editionYears": [
+   2000
+  ]
+ },
+ {
+  "id": 39979,
+  "slug": "two-gun-fury",
+  "title": "Two Gun Fury",
+  "wid": "OL3296749W",
+  "ban": 1957,
+  "authors": [
+   "Chuck Martin"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1967,
+  "workKey": "/works/OL3296749W",
+  "olTitle": "Two-gun fury",
+  "editionYears": [
+   1988
+  ]
+ },
+ {
+  "id": 37667,
+  "slug": "the-crimes-of-love",
+  "title": "The Crimes of Love",
+  "wid": "OL962222W",
+  "ban": 1966,
+  "authors": [
+   "Marquis de Sade"
+  ],
+  "birth": 1740,
+  "status": "proposed-strong",
+  "floor": 1755,
+  "ceiling": 1976,
+  "workKey": "/works/OL962222W",
+  "olTitle": "The crimes of love",
+  "editionYears": [
+   1928,
+   1950,
+   1961,
+   1964,
+   1965,
+   1967,
+   1971,
+   1972,
+   1974,
+   1987,
+   1991,
+   1993,
+   1994,
+   1995,
+   1996,
+   2001,
+   2003,
+   2005,
+   2007,
+   2008,
+   2014,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022
+  ],
+  "proposed": 1928
+ },
+ {
+  "id": 38495,
+  "slug": "its-cold-out-there",
+  "title": "It's Cold Out There",
+  "wid": "OL5947595W",
+  "ban": 1966,
+  "authors": [
+   "Malcolm Braly"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1976,
+  "workKey": "/works/OL5947595W",
+  "olTitle": "Shake Him Till He Rattles / It's Cold Out There",
+  "editionYears": [
+   2006
+  ]
+ },
+ {
+  "id": 38417,
+  "slug": "i-am-a-marked-woman",
+  "title": "I Am a Marked Woman",
+  "wid": "OL25835550W",
+  "ban": 1958,
+  "authors": [
+   "Anonymous"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1968,
+  "workKey": "/works/OL25835550W",
+  "olTitle": "I Am a Marked Woman",
+  "editionYears": [
+   2011
+  ]
+ },
+ {
+  "id": 37516,
+  "slug": "carole",
+  "title": "Carole",
+  "wid": "OL43092589W",
+  "ban": 1961,
+  "authors": [
+   "Charles Frank"
+  ],
+  "birth": null,
+  "status": "editions-all-outside-window",
+  "floor": 1800,
+  "ceiling": 1971,
+  "workKey": "/works/OL43092589W",
+  "olTitle": "Carole",
+  "editionYears": [
+   1973
+  ]
+ }
+]
