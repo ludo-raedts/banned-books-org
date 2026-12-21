@@ -1,5 +1,288 @@
 [
  {
+  "id": 37158,
+  "title": "Add Flesh to the Fire",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37232,
+  "title": "Alone at Night",
+  "authors": [
+   "Vin Packer"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1963,
+  "evidence": [
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1963: Vol 17 No 1",
+    "snip": "See O'REILLY TAX SERVICE. MEAKER, MARIJANE. {{{Alone at night}}}, by Vin Packer, pseud. Greenwich, Conn., Fawcett"
+   }
+  ],
+  "allYears": [
+   1963
+  ]
+ },
+ {
+  "id": 37263,
+  "title": "Anne Bonny, Pirate Queen",
+  "authors": [
+   "Douglas Brown"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "Gibson; 20Mar62; A558357. GIBSON, WALTER, {{{Anne Bonny, pirate queen}}}, by Douglas Brown, pseud, Monarch Books"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 37275,
+  "title": "Apache Rising",
+  "authors": [
+   "Marvin H. Albert"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "Conroy; 27Jun57; A2Q4IN3. ALBERT, MARVIN H. {{{Apache rising}}}. Fawcett Publica- tions. (Gold medal book, 696)"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 37288,
+  "title": "As Bad as They Come",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37310,
+  "title": "Awakening of Jenny",
+  "authors": [
+   "Lillian Colter"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37314,
+  "title": "The Baby Doll Murders",
+  "authors": [
+   "James O. Causey"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "Geiger, May- nard J. CAUSEY, JAMES 0. The {{{baby doll murders}}}. (Gold medal book, 698) © Fawcett Publications"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 37331,
+  "title": "The Bad Girls",
+  "authors": [
+   "Bud Clifton"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1958: Vol 12 No 2",
+    "snip": "encyclopedia. Davis, Henry P., ed. STACTON, DAVID. The {{{bad girls}}}, by Bud Clifton, pseud, Pyramid Books. (Pyramid"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 37335,
+  "title": "Beautiful but Bad",
+  "authors": [
+   "Robert Colby"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37346,
+  "title": "Bed of Fear",
+  "authors": [
+   "Doug Duperrault"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37351,
+  "title": "The Bedside Corpse",
+  "authors": [
+   "Stuart Friedman"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37356,
+  "title": "The Before Midnight Scholar",
+  "authors": [
+   "Li Yu"
+  ],
+  "ban": 1964,
+  "floor": 1800,
+  "ceiling": 1974,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37405,
+  "title": "Black Opium",
+  "authors": [
+   "Claude Farrère"
+  ],
+  "ban": 1959,
+  "floor": 1891,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37428,
+  "title": "Body for Sale",
+  "authors": [
+   "Richard Deming"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 5,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37497,
+  "title": "The Camp",
+  "authors": [
+   "Gordon M. Williams"
+  ],
+  "ban": 1967,
+  "floor": 1800,
+  "ceiling": 1977,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37508,
+  "title": "The Captive",
+  "authors": [
+   "Norman Daniels"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37512,
+  "title": "Carla",
+  "authors": [
+   "Sheldon Lord"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
   "id": 37516,
   "title": "Carole",
   "authors": [
@@ -8,6 +291,64 @@
   "ban": 1961,
   "floor": 1800,
   "ceiling": 1971,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37517,
+  "title": "Caroline Chérie",
+  "authors": [
+   "Cecil Saint-Laurent"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1954,
+  "evidence": [
+   {
+    "year": 1954,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1954: Vol 8 No 2",
+    "snip": "Stevenson, LAURENT, JACQUES. The affairs of {{{Caroline Chérie}}}, by Cecil Saint-Laurent [pseud. ] Translated"
+   },
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1956: Vol 10 No 1",
+    "snip": "A227099. GILMAN, COBURN, tr. The secrets of {{{Caroline cherie}}}. SEE Saint-Laurent, Cecil. GILMAN, GLENN, Human"
+   }
+  ],
+  "allYears": [
+   1954,
+   1956,
+   1958
+  ]
+ },
+ {
+  "id": 37552,
+  "title": "The Cheaters",
+  "authors": [
+   "Ledru Baker"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37553,
+  "title": "The Cheat",
+  "authors": [
+   "Robert Dietrich"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
   "hits": 10,
   "status": "hits-but-no-title+author",
   "evidence": [],
@@ -26,6 +367,95 @@
   "status": "no-cce-hit",
   "evidence": [],
   "allYears": []
+ },
+ {
+  "id": 37577,
+  "title": "City Limits",
+  "authors": [
+   "Nick Marino"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37589,
+  "title": "Coffin for a Hood",
+  "authors": [
+   "Lionel White"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1958: Vol 12 No 2",
+    "snip": "Turner White; 20Aus58; AS53581. WHITE, LIONEL. {{{Coffin for a hood}}}. (Gold medal book, 775) © Fawcett Publications"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 37590,
+  "title": "A Cold Wind in August",
+  "authors": [
+   "Burton Wohl"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 9,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1960: Vol 14 No 2",
+    "snip": "SEE Dept. of Education, WOHL, BURTON. A {{{cold wind in August}}}. (A Dell First Edition, B180) © Burton Wohl;"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 37631,
+  "title": "Cop Hater",
+  "authors": [
+   "Ed McBain"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1956,
+  "evidence": [
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1956: Vol 10 No 1",
+    "snip": "national Society of Christian Endeavor. MCBAIN, ED. {{{Cop hater}}}. Permabooks. 166 p. © Ed McBain; 20Mar56; A228506"
+   },
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "M-3055) © Ed McBain; 15Mar57; A275815. Du balai! ({{{Cop hater}}}) Traduit de l'americain par Jacques Chabot et"
+   }
+  ],
+  "allYears": [
+   1956,
+   1957
+  ]
  },
  {
   "id": 37632,
@@ -79,6 +509,103 @@
   ]
  },
  {
+  "id": 37675,
+  "title": "Cruel Lips",
+  "authors": [
+   "Marcus van Heller"
+  ],
+  "ban": 1956,
+  "floor": 1945,
+  "ceiling": 1966,
+  "hits": 5,
+  "status": "cce-only-outside-window",
+  "evidence": [
+   {
+    "year": 1967,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1967: Vol 21 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "Stevenson; 28Jun67; A924796. STEVENSON, JOHN. {{{Cruel lips}}}. By Marcus van Heller, pseud. Introd. by Jack"
+   },
+   {
+    "year": 1971,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1971: Vol 25 No 2 Sec 2 Title Index",
+    "snip": "Crucifixion. MASUCCI, RALPH. MILLER, MARY BRITTON. (R) {{{Cruel lips}}}. VAN HELLER, MARCUS. Cruélty and suffering in"
+   }
+  ],
+  "allYears": [
+   1967,
+   1971
+  ]
+ },
+ {
+  "id": 37685,
+  "title": "Cry Me a Killer",
+  "authors": [
+   "Garrity"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "VRIENDT. SEE Komt vrienden. GERRITY, DAVID. {{{Cry me a killer}}}, by Garrity, pseud. (A Gold medal book, 311703"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 37701,
+  "title": "Dance with the Dead",
+  "authors": [
+   "Richard S. Prather"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "SEE Central Plumbing PRATHER, RICHARD S. {{{Dance with the dead}}}. (Gold Medal book, S990) © Fawcett Publications"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 37744,
+  "title": "Dead Dolls Don't Talk",
+  "authors": [
+   "Day Keene"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "S. Day of the gun. SH Jessup, Richard. {{{Dead dolls don't talk}}}. SER Keene, Day. CURRENT REGISTRATIONS Tne"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
   "id": 37746,
   "title": "Dead in Bed",
   "authors": [
@@ -93,6 +620,74 @@
   "allYears": []
  },
  {
+  "id": 37747,
+  "title": "Deadlier Than the Male",
+  "authors": [
+   "James Gunn"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "cce-only-outside-window",
+  "evidence": [
+   {
+    "year": 1970,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1970: Vol 24 No 1 Sec 1-2 Current and Renewal Registrations/Name Index",
+    "snip": "Freddie. See REILLY, FRANK A. GUNN, JAMES. {{{Deadlier than the male}}}. © 23Apr4e2; 4163591. James Gunn (A); 19Mar70;"
+   }
+  ],
+  "allYears": [
+   1970
+  ]
+ },
+ {
+  "id": 37752,
+  "title": "The Deadly Desire",
+  "authors": [
+   "Robert Colby"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "plan. SEE Smith, Stewart H. COLBY, ROBERT. The {{{deadly desire}}}. Gold Medal Books. (Gold medal book, 940) ©"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 37775,
+  "title": "Death Takes the Bus",
+  "authors": [
+   "Lionel White"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "The deadly dames. SEE Sanderson, Douglas. {{{Death takes the bus}}}- SEE White, Lionele Dig my grave deep. SEE"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
   "id": 37788,
   "title": "Der Agent, Der Aus Wolken Fiel",
   "authors": [
@@ -101,6 +696,57 @@
   "ban": 1968,
   "floor": 1948,
   "ceiling": 1978,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37798,
+  "title": "The Spy Who Loved Me",
+  "authors": [
+   "Ian Fleming"
+  ],
+  "ban": 1961,
+  "floor": 1923,
+  "ceiling": 1971,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "Inc.; llMay62; A571100. FLEMING, IAN. The {{{spy who loved me}}}. SEE Holden, By Ian Fleming with Vivienne"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 37802,
+  "title": "The Desired",
+  "authors": [
+   "Carter Brown"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37828,
+  "title": "Die Erotik im Film",
+  "authors": [
+   "Lo Duca"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
   "hits": 0,
   "status": "no-cce-hit",
   "evidence": [],
@@ -121,6 +767,394 @@
   "allYears": []
  },
  {
+  "id": 37837,
+  "title": "Die Playboys",
+  "authors": [
+   "Harold Robbins"
+  ],
+  "ban": 1967,
+  "floor": 1931,
+  "ceiling": 1977,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37843,
+  "title": "Dig My Grave Deep",
+  "authors": [
+   "Peter Rabe"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": " Death takes the bus- SEE White, Lionele {{{Dig my grave deep}}}. SEE Rabe, Peter. Down there. SEE Goodis,"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 37874,
+  "title": "Don't Scare Easy",
+  "authors": [
+   "Hank Janson"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 2,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37876,
+  "title": "Doorway to Death",
+  "authors": [
+   "Dan Marlowe"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 6,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "foire- SEE Delahaye, Gilbert. MARLOWE, DAN. {{{Doorway to death}}}. Avon Publica- tions. (An Avon original, T-307)"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 37880,
+  "title": "Down There",
+  "authors": [
+   "David Goodis"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37891,
+  "title": "Dressed to Kill",
+  "authors": [
+   "Milton Ozaki"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37932,
+  "title": "Ein Talisman, der Unglück Bringt",
+  "authors": [
+   "Bill S. Ballinger"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37934,
+  "title": "Empty Trap",
+  "authors": [
+   "John D. MacDonald"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1958: Vol 12 No 1",
+    "snip": "batone SEE Laudan, Stanley. MACDONALD, JOHN D. The {{{empty trap}}}. Popular Library. (Popular library, 830) © John"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 37947,
+  "title": "Epitaph for a Dead Beat",
+  "authors": [
+   "David Markson"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "guide. 25Jan61; A482477. MARKSON, DAVID. {{{Epitaph for a dead beat}}}. (Dell First Edition, B178) © David Markson;"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 37948,
+  "title": "Epitaph for a Tramp",
+  "authors": [
+   "David Markson"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "Corp.; 18Apr60; A440136. MARKSON, DAVID. {{{Epitaph for a tramp}}}. (A Dell first edition, A195) © David Markson;"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 37981,
+  "title": "The Extortioners",
+  "authors": [
+   "Ovid Demaris"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 3,
+  "status": "proposed-weak",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "30Jun59; AF17 363. Paris. DESMARIS, OVIDE E, _ The {{{extortioners}}}, by Ovid Demaris, pseud. (Gold medal book, 960)"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 37993,
+  "title": "Fall Girl",
+  "authors": [
+   "Richard Deming"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 7,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38040,
+  "title": "Flight to Takla-Ma",
+  "authors": [
+   "Tedd Thomey"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1961: Vol 15 No 2",
+    "snip": " Oct61. © 15Sep; aA522944. THOMEY, TEDD. {{{Flight to Takla-Ma}}}. Monarch Books. (Monarch books, 216) © Tedd"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 38055,
+  "title": "For Marx",
+  "authors": [
+   "Louis Althusser"
+  ],
+  "ban": 1969,
+  "floor": 1933,
+  "ceiling": 1979,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1970,
+  "evidence": [
+   {
+    "year": 1970,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1970: Vol 24 No 1 Sec 1-2 Current and Renewal Registrations/Name Index",
+    "snip": "Co., Ine.; 29J3an70; A153132. ALTHUSSER, LOUIS. {{{For Marx}}}. Translated by Ben Brewster. London, A. Lane the"
+   }
+  ],
+  "allYears": [
+   1970
+  ]
+ },
+ {
+  "id": 38056,
+  "title": "Forever Ecstasy",
+  "authors": [
+   "Tor Kung"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1969,
+  "evidence": [
+   {
+    "year": 1969,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1969: Vol 23 No 1 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "Narayan Kundargi; 31Jan69; A56696. KUNG, TOR. {{{Forever ecstasy}}}. Ophelia Press (OPH-119) 182 p. © Ophelia Press"
+   }
+  ],
+  "allYears": [
+   1969
+  ]
+ },
+ {
+  "id": 38090,
+  "title": "Frisco Flat",
+  "authors": [
+   "Stuart James"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "A424259. JAMES, STUART. The enemy general. Louis. {{{Frisco flat}}}. Monarch Books. books, 153) . © Stuart James;"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 38112,
+  "title": "Fyodor Dostoyevsky (1821–1881)",
+  "authors": [
+   "V. Yermilov"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38121,
+  "title": "The Garden",
+  "authors": [
+   "Kathrin Perutz"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38124,
+  "title": "The Gay Place",
+  "authors": [
+   "William Brammer"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "1Mar61; A492037. BRAMMER, Be Le The {{{gay place}}}. BRAMMER, WILLIAM, The {{{gay place}}}; being three related novels,"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 38130,
+  "title": "Gentleman Junkie",
+  "authors": [
+   "Harlan Ellison"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "compilation. © Harlan Ellison; 14Jun62; A571756. {{{Gentleman junkie}}} and other stories of the hung-up generation"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
   "id": 38148,
   "title": "The Girl from Midnight",
   "authors": [
@@ -135,6 +1169,206 @@
   "allYears": []
  },
  {
+  "id": 38192,
+  "title": "Godfather",
+  "authors": [
+   "M. Puzo"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38197,
+  "title": "Going to Meet the Man",
+  "authors": [
+   "James Baldwin"
+  ],
+  "ban": 1965,
+  "floor": 1939,
+  "ceiling": 1975,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1966,
+  "evidence": [
+   {
+    "year": 1966,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1966: Vol 20 No 1 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "Baldwin; 21Feb66; A819212. BALDWIN, JAMES. {{{Going to meet the man}}}. WNew York, Dial Press. 249 p. Five stories"
+   }
+  ],
+  "allYears": [
+   1966
+  ]
+ },
+ {
+  "id": 38226,
+  "title": "The Grass Harp and a Tree of Night and Other Stories",
+  "authors": [
+   "Truman Capote"
+  ],
+  "ban": 1957,
+  "floor": 1939,
+  "ceiling": 1967,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38246,
+  "title": "The Guilty Bystander",
+  "authors": [
+   "Mike Brett"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "kindness. (With, in- verted, Brett, Mike. The {{{guilty bystander}}}) Ace Books. (Ace double novel books, D-349)"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 38278,
+  "title": "Heat of Night",
+  "authors": [
+   "Harry Whittington"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "AiResearch Manufacturing Co. Overhual manual. {{{Heat of night}}}. Whittington, Harry. Heat transfer. California"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 38287,
+  "title": "Hell",
+  "authors": [
+   "Henri Barbusse"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38347,
+  "title": "The Hoods Take Over",
+  "authors": [
+   "Ovid Demaris"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "AFO=25913. SEE Cannon, DESMARAIS, OVID. The {{{hoods take over}}}, by Ovid Demaris, pseud. Cover painting by"
+   },
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1958: Vol 12 No 2",
+    "snip": " DEMARIS, OVID. Un homme a rectifier (The {{{hoods take over}}}) Traduit de l'americain par J. Herisson. Paris"
+   }
+  ],
+  "allYears": [
+   1957,
+   1958
+  ]
+ },
+ {
+  "id": 38353,
+  "title": "Hostage for a Hood",
+  "authors": [
+   "Lionel White"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "The hoods take over. SEE Desmarais, Ovid. {{{Hostage for a hood}}}. SEER White, Lionel. How to bowl better."
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 38356,
+  "title": "Hot Blood",
+  "authors": [
+   "John B. Thompson"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38409,
+  "title": "Hunting Wolf",
+  "authors": [
+   "Ann Ahlswede"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "Follett Pub. Co.; 28Apr61; A499187. AHLSWEDE, ANN. {{{Hunting Wolf}}}. Ballantine Books. (Ballantine books, 448 K)"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
   "id": 38417,
   "title": "I Am a Marked Woman",
   "authors": [
@@ -147,6 +1381,29 @@
   "status": "no-cce-hit",
   "evidence": [],
   "allYears": []
+ },
+ {
+  "id": 38437,
+  "title": "I Like 'Em Tough",
+  "authors": [
+   "Curt Cannon"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1958: Vol 12 No 1",
+    "snip": "Hunter; 1O0Apr57; A3Z3Z0740. HUNTER, EVAN. {{{I like 'em tough}}}, by Curt Cannon, pseud. (Gold medal book,"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
  },
  {
   "id": 38465,
@@ -170,6 +1427,20 @@
   "allYears": [
    1962
   ]
+ },
+ {
+  "id": 38479,
+  "title": "Irina",
+  "authors": [
+   "Stuart Friedman"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
  },
  {
   "id": 38495,
@@ -201,6 +1472,29 @@
   ]
  },
  {
+  "id": 38503,
+  "title": "Jack's Return Home",
+  "authors": [
+   "T. Lewis"
+  ],
+  "ban": 1970,
+  "floor": 1800,
+  "ceiling": 1980,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1970,
+  "evidence": [
+   {
+    "year": 1970,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1970: Vol 24 No 1 Sec 1-2 Current and Renewal Registrations/Name Index",
+    "snip": "See JOHNSON, CORWIN WAGGONER. LEWIS, TED. {{{Jack's return home}}}. 223 p. © Ted Lewis; AFO-60384. LEWIS, VIRGINIA"
+   }
+  ],
+  "allYears": [
+   1970
+  ]
+ },
+ {
   "id": 38504,
   "title": "Jagua Nana",
   "authors": [
@@ -211,6 +1505,122 @@
   "ceiling": 1973,
   "hits": 0,
   "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38518,
+  "title": "Jezebel",
+  "authors": [
+   "Jefferson Cooper"
+  ],
+  "ban": 1964,
+  "floor": 1800,
+  "ceiling": 1974,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38538,
+  "title": "The Jungle Kids",
+  "authors": [
+   "Evan Hunter"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1956,
+  "evidence": [
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1956: Vol 10 No 2",
+    "snip": "Hunter; 27Sep56; Al-5255. HUNTER, EVAN. The {{{jungle kids}}}, a collection of stories. Pocket Books. 165 p"
+   }
+  ],
+  "allYears": [
+   1956
+  ]
+ },
+ {
+  "id": 38547,
+  "title": "Kama Houri",
+  "authors": [
+   "Ataullah Mardaan"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 2,
+  "status": "cce-only-outside-window",
+  "evidence": [
+   {
+    "year": 1967,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1967: Vol 21 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "MARCIA. Incest today. See MATTHEWS, CLAYTON. {{{Kama houri}}}. See MARDAAN, ATAULLAH. Kidnap. See STEVENSON"
+   },
+   {
+    "year": 1968,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1968: Vol 22 No 1 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "SADE, DONATIEN ALPHONSE FRANCOIS, MARQUIS DE. {{{Kama Houri}}}. See MARDAAN, ATAULLAH. Listen, the loon sings"
+   }
+  ],
+  "allYears": [
+   1967,
+   1968
+  ]
+ },
+ {
+  "id": 38550,
+  "title": "The Kandy-Kolored Tangerine-Flake Streamline Baby",
+  "authors": [
+   "Tom Wolfe"
+  ],
+  "ban": 1967,
+  "floor": 1945,
+  "ceiling": 1977,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1965,
+  "evidence": [
+   {
+    "year": 1965,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1965: Vol 19 No 2",
+    "snip": " WOLFE, THOMAS K., JR. The {{{kandy-kolored tangerine-flake streamline baby}}}, by Tom Wolfe. New York, Farrar"
+   }
+  ],
+  "allYears": [
+   1965
+  ]
+ },
+ {
+  "id": 38562,
+  "title": "Kept",
+  "authors": [
+   "Sheldon Lord"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38565,
+  "title": "The Key",
+  "authors": [
+   "Junichiro Tanizaki"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
   "evidence": [],
   "allYears": []
  },
@@ -238,6 +1648,382 @@
   ]
  },
  {
+  "id": 38574,
+  "title": "Killer's Wedge",
+  "authors": [
+   "Ed McBain"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "Macmillan Co.; 31Mar59; A385455. MCBAIN, ED, {{{Killer's wedge}}}. Simon & Schuster. (An Inner Sanctum mystery"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 38575,
+  "title": "Kill Me a Fortune",
+  "authors": [
+   "Robert Colby"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1961: Vol 15 No 2",
+    "snip": " Colby; 15Nov61; A531909. COLBY, ROBERT. {{{Kill me a fortune}}}. Ace Books. ee double novel books, D-515)"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 38585,
+  "title": "The Kill-Off",
+  "authors": [
+   "Jim Thompson"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 7,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "Co., Inc.; 1Mar57; A277307. THOMPSON, JIM. The {{{kill-off}}}. Lion Books. (Lion library edition, 142) © Jim"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 38614,
+  "title": "Ladies' Man",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38620,
+  "title": "Lady, Here's Your Wreath",
+  "authors": [
+   "James Hadley Chase"
+  ],
+  "ban": 1967,
+  "floor": 1800,
+  "ceiling": 1977,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38631,
+  "title": "Lament for Julie",
+  "authors": [
+   "Robert Colby"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "Colby; The Surfside caper) 13Apr61; A500035. {{{Lament for Julie}}}. Monarch Books. (Monarch books, 196) © Robert"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 38637,
+  "title": "Lash",
+  "authors": [
+   "Ruth Lesse"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38638,
+  "title": "The Lash of Desire",
+  "authors": [
+   "Marcos Spinelli"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "; i5May57; AFO-22905. SPINELLI, MARCOS. The {{{lash of desire}}}. Ace Books. (Ace book, D-254) © Marcos Spinelli;"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 38643,
+  "title": "The Last Enchantment",
+  "authors": [
+   "Neville Dawes"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38665,
+  "title": "L'Érotisme au Cinéma",
+  "authors": [
+   "Lo Duca"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "SEE Dehoi, Enver F, LO DUCA, JOSEPH MARIE. {{{L'erotisme au cinema}}}. T.2. Paris. (De Erotica,.3) © J. J. Pauvert;"
+   },
+   {
+    "year": 1968,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1968: Vol 22 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "Corp.; 22Jan68; A4765. LO-DUCA, JEAN MARIE. {{{L'erotisme au cinema}}}; supplement. Paris, J.-J. Pauvert. 181 p"
+   }
+  ],
+  "allYears": [
+   1961,
+   1968
+  ]
+ },
+ {
+  "id": 38731,
+  "title": "Love Camp",
+  "authors": [
+   "Louis Charles Royer"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38793,
+  "title": "Lust for Youth",
+  "authors": [
+   "Warner Jackson"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38795,
+  "title": "The Lustful Turk",
+  "authors": [
+   "Anonymous"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38797,
+  "title": "The Lusting Drive",
+  "authors": [
+   "Ovid Demaris"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38804,
+  "title": "The Lusty Men",
+  "authors": [
+   "William R. Cox"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "American Management Assn., Inc. COX, WILLIAM R, The {{{lusty men}}}, Pyramid Books. (Pyramid books, G254) © William"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 38844,
+  "title": "The Man from O.R.G.Y.",
+  "authors": [
+   "Ted Mark"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38856,
+  "title": "Man on the Run",
+  "authors": [
+   "Charles Williams"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "magazine. I am a woman. SEE Holmquist, Ann. {{{Man on the run}}}. SEE Williams, Charles. Mechanix illustrated"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 38867,
+  "title": "Massacre Creek",
+  "authors": [
+   "Gordon D. Shirreffs"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1958: Vol 12 No 1",
+    "snip": "Massachusetts school law, Robinson, Joseph, {{{Massacre Creek}}}, Shirreffs, G. D. Massey-Ferguson, For titles"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 38869,
+  "title": "The Master Masochist",
+  "authors": [
+   "L. von Sacher-Masoch"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38922,
+  "title": "Mistress to Murder",
+  "authors": [
+   "Robert Dietrich"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1960: Vol 14 No 2",
+    "snip": "A197) © Robert Dietrich; 14Jun60; A458352. {{{Mistress to murder}}}. (A Dell First Edition, B162) (A Steve Bentley"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
   "id": 38926,
   "title": "Model for Murder",
   "authors": [
@@ -259,6 +2045,20 @@
   "allYears": [
    1955
   ]
+ },
+ {
+  "id": 38957,
+  "title": "Murder Absolutely Murder",
+  "authors": [
+   "Helen Cloutier"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
  },
  {
   "id": 38967,
@@ -307,6 +2107,253 @@
   ]
  },
  {
+  "id": 38971,
+  "title": "The Murder Specialist",
+  "authors": [
+   "Bud Clifton"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39002,
+  "title": "The Naked Country",
+  "authors": [
+   "Michael East"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1961: Vol 15 No 2",
+    "snip": "Morrow. © Morris L. West; 8Sep61; A524205. The {{{naked country}}}, by Michael East, pseud. (A Dell First Edition"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 39011,
+  "title": "The Naked Lunch",
+  "authors": [
+   "William Burroughs"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1963,
+  "evidence": [
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1963: Vol 17 No 1",
+    "snip": "AMERICAN RACE HORSES, 1962. BURROUGHS, WILLIAM S. {{{Naked lunch}}}. New York, Grove Press. 255 p. Appl. states prev"
+   }
+  ],
+  "allYears": [
+   1963,
+   1977
+  ]
+ },
+ {
+  "id": 39021,
+  "title": "Naked Under Capricorn",
+  "authors": [
+   "Olaf Ruhen"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1958: Vol 12 No 1",
+    "snip": "Rugol Co.; 16Feb58; A326210. RUHEN, OLAF. {{{Naked under Capricorn}}}. Il1st ed. J. B. Lippincott. Appl. states"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 39023,
+  "title": "The Name of the Game Is Death",
+  "authors": [
+   "Dan J. Marlowe"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "Alben. Meroe slay ride. SEE Ballard, The {{{name of the game is death}}}. SEE Marlowe, Dan J. _ The new breed."
+   },
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1963: Vol 17 No 2",
+    "snip": "in the Simmons family. Howe, D. D. W. {{{Name of the game is death}}}, Marlowe, Dan, Jeu de quilles. Name that"
+   }
+  ],
+  "allYears": [
+   1962,
+   1963
+  ]
+ },
+ {
+  "id": 39034,
+  "title": "Negative of a Nude",
+  "authors": [
+   "Charles E. Fritch"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39040,
+  "title": "A Nice Girl Like You",
+  "authors": [
+   "Richard Wormser"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1963,
+  "evidence": [
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1963: Vol 17 No 1",
+    "snip": "CURRENT REGISTRATIONS WORMSER, RICHARD. A {{{nice girl like you}}}. Greenwich, Conn., Fawcett Publications."
+   }
+  ],
+  "allYears": [
+   1963
+  ]
+ },
+ {
+  "id": 39051,
+  "title": "Night Jump—Cuba",
+  "authors": [
+   "Poke Runyon"
+  ],
+  "ban": 1964,
+  "floor": 1800,
+  "ceiling": 1974,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1965,
+  "evidence": [
+   {
+    "year": 1965,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1965: Vol 19 No 1",
+    "snip": "Millionaire nurse. See CHANDLER, KATHERINE, {{{Night jump, Cuba}}}. See RUNYON, C. R. See HORNER, LANCE, Space"
+   }
+  ],
+  "allYears": [
+   1965
+  ]
+ },
+ {
+  "id": 39059,
+  "title": "Night of Violence",
+  "authors": [
+   "Louis Charbonneau"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 9,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "Steel foundry practice. CHARBONNEAU, LOUIS. {{{Night of violence}}}. Distributed by Dodd, Mead. (A Torquil book)"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 39064,
+  "title": "No Law Against Angels",
+  "authors": [
+   "Carter Brown"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39069,
+  "title": "North Beach Girl",
+  "authors": [
+   "John Trinian"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1960: Vol 14 No 2",
+    "snip": "(Pyramid, G548) © John Trinian; 130ct60; A469227. {{{North beach girl}}}. (Gold medal book, $1000) © Fawcett Publications"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 39084,
+  "title": "Nurse Durand's Affair",
+  "authors": [
+   "Peggy Gaddis"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
   "id": 39107,
   "title": "One Deadly Dawn",
   "authors": [
@@ -344,6 +2391,215 @@
   "allYears": []
  },
  {
+  "id": 39128,
+  "title": "One Wife's Ways",
+  "authors": [
+   "Gardner F. Fox"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1963,
+  "evidence": [
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1963: Vol 17 No 1",
+    "snip": "to God for all--nations. Green, H. D., Jr. {{{One wife's ways}}}. Fox, G. F. One world under God. Kolbe, H."
+   }
+  ],
+  "allYears": [
+   1963
+  ]
+ },
+ {
+  "id": 39136,
+  "title": "On Religion",
+  "authors": [
+   "K. Marx and F. Engels"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "proposed-weak",
+  "proposed": 1964,
+  "evidence": [
+   {
+    "year": 1964,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1964: Vol 18 No 2",
+    "snip": "ENGELS, FRIEDRICH. The Communist Manifesto. KARL. {{{On religion}}}. ENGELS, JOHANNES. Strom und Norm, Hand- und"
+   }
+  ],
+  "allYears": [
+   1964
+  ]
+ },
+ {
+  "id": 39150,
+  "title": "The Other Woman",
+  "authors": [
+   "Charles Burgess"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39153,
+  "title": "The Out Is Death",
+  "authors": [
+   "Peter Rabe"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "R. Milton. Odd girl out. SEE Bannon, A. The {{{out is death}}}. SEE Rabe, Peter. Outboard boating handbook"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 39162,
+  "title": "The Pack",
+  "authors": [
+   "Brian Black"
+  ],
+  "ban": 1967,
+  "floor": 1800,
+  "ceiling": 1977,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39223,
+  "title": "Peoples of the Soviet North",
+  "authors": [
+   "V. Uvachan"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39224,
+  "title": "Perfect Pigeon",
+  "authors": [
+   "Richard Wormser"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "The outlines of mythology. SEE Spence, Lewis. {{{Perfect pigeon}}}. SES Wormser, Richard. Personal memoirs. SEE"
+   },
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1963: Vol 17 No 2",
+    "snip": "Inc. Perfect giving. Chicago Fund Raising. {{{Perfect pigeon}}}. Wormser, Richard. La parfaite bille. Perfect"
+   }
+  ],
+  "allYears": [
+   1962,
+   1963
+  ]
+ },
+ {
+  "id": 39227,
+  "title": "The Perfect Victim",
+  "authors": [
+   "James McKimmey"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1958: Vol 12 No 2",
+    "snip": "CURRENT REGISTRATIONS MCKIMMEY, JAMES, JR. The {{{perfect victim}}}, A shorter version appeared in Cosmopolitan"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 39263,
+  "title": "Pleasure Ground",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1961: Vol 15 No 2",
+    "snip": "Craig, pseud. Peeping Tom. SEE Hitt, Orrie. {{{Pleasure ground}}}. SEE Hitt, Orrie. Reaped loves. Secrets of"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 39271,
+  "title": "Plunder Range",
+  "authors": [
+   "Homer Hatten"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1955,
+  "evidence": [
+   {
+    "year": 1955,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1955: Vol 9 No 2",
+    "snip": "is missing. SEE Brennan, Frederick Hazlitt. {{{Plunder range}}}. SEE Hatten, Homer. A rage to die. SEE Jessup"
+   }
+  ],
+  "allYears": [
+   1955
+  ]
+ },
+ {
   "id": 39281,
   "title": "Portrait of a Mobster",
   "authors": [
@@ -367,6 +2623,223 @@
   ]
  },
  {
+  "id": 39284,
+  "title": "Posse from Hell",
+  "authors": [
+   "Clair Huffaker"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1958: Vol 12 No 2",
+    "snip": "Peeping Tom murders. SEE Fowler, Bertram, {{{Posse from hell}}}. SEE Huffaker, Clair. Practical electronics"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 39313,
+  "title": "The Promoter",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39330,
+  "title": "The Quaking Widow",
+  "authors": [
+   "Robert Colby"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "Colby; 1Feb57; A270042. COLBY, ROBERT. The {{{quaking widow}}}. (With, inverted. Dudley, Owen. The deep end)"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 39331,
+  "title": "Quarry Road",
+  "authors": [
+   "A. R. Dispaldo"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 8,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39332,
+  "title": "The Queen Is in the Garbage",
+  "authors": [
+   "Lila Karp"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1970,
+  "evidence": [
+   {
+    "year": 1970,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1970: Vol 24 No 1 Sec 1-2 Current and Renewal Registrations/Name Index",
+    "snip": "Corp.; 21May70; A154755. KARP, LILA. The {{{queen is in the garbage}}}. New York, Vanguard Press. 57 ‘pi. Appl"
+   }
+  ],
+  "allYears": [
+   1970
+  ]
+ },
+ {
+  "id": 39336,
+  "title": "Quiet Days in Clichy",
+  "authors": [
+   "Henry Miller"
+  ],
+  "ban": 1956,
+  "floor": 1906,
+  "ceiling": 1966,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39343,
+  "title": "A Rage in Harlem",
+  "authors": [
+   "Chester Himes"
+  ],
+  "ban": 1969,
+  "floor": 1924,
+  "ceiling": 1979,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1965,
+  "evidence": [
+   {
+    "year": 1965,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1965: Vol 19 No 2",
+    "snip": "Chester Himes; 10Ju165; A789486. July—Dec. A {{{rage in Harlem}}}. Avon Books (G1244) 192 p. Appl. states some"
+   }
+  ],
+  "allYears": [
+   1965
+  ]
+ },
+ {
+  "id": 39349,
+  "title": "Ravaged",
+  "authors": [
+   "Stuart Friedman"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "books, 241) © Stuart Friedman; 6Mar62; A550910. {{{Ravaged}}}. Monarch Books. (Monarch books, 257) © Stuart Friedman;"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 39360,
+  "title": "The Rebellion of Yale Marratt",
+  "authors": [
+   "Robert H. Rimmer"
+  ],
+  "ban": 1967,
+  "floor": 1800,
+  "ceiling": 1977,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1964,
+  "evidence": [
+   {
+    "year": 1964,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1964: Vol 18 No 2",
+    "snip": "BONANNI, FILIPPO. RIMMER, ROBERT H. The {{{rebellion of Yale Marratt}}}. Ist ed. Boston, Challenge Press. 532"
+   }
+  ],
+  "allYears": [
+   1964
+  ]
+ },
+ {
+  "id": 39365,
+  "title": "Red-Headed Sinners",
+  "authors": [
+   "Jonathan Craig"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1953,
+  "evidence": [
+   {
+    "year": 1953,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1953: Vol 7 No 2",
+    "snip": "SEE Credit Bureaus who's who. SMITH, FRANK. {{{Red-headed sinners}}}, by Jonathan Craig [pseud.] 128 p. © Croydon"
+   }
+  ],
+  "allYears": [
+   1953
+  ]
+ },
+ {
+  "id": 39409,
+  "title": "Rogue Gentleman",
+  "authors": [
+   "Edison Marshall"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
   "id": 39432,
   "title": "Run for Your Life",
   "authors": [
@@ -376,6 +2849,240 @@
   "floor": 1800,
   "ceiling": 1968,
   "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39454,
+  "title": "The Sam Houston Story",
+  "authors": [
+   "Dean Owen"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": " © Cinemagic, Inc.; 6Jun61; A506756. The {{{Sam Houston story}}}, by Dean Owen, pseud. Monarch Books. (Monarch"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 39464,
+  "title": "The Savage Breast",
+  "authors": [
+   "John Trinian"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "boating handbook, SEE Bowman, Hank Wieand, The {{{savage breast}}}. SEE Trinian, John. Season of assassins. SEE"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 39467,
+  "title": "Savage Love",
+  "authors": [
+   "Whit Harrison"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39483,
+  "title": "Shoot the Piano Player",
+  "authors": [
+   "David Goodis"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39498,
+  "title": "A Season for Violence",
+  "authors": [
+   "Thomas B. Dewey"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1966,
+  "evidence": [
+   {
+    "year": 1966,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1966: Vol 20 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "mystery) © Thomas B. Dewey; 9Sep66; A868832. A {{{season for violence}}}. Greenwich, Conn., Fawcett Publications."
+   }
+  ],
+  "allYears": [
+   1966
+  ]
+ },
+ {
+  "id": 39598,
+  "title": "Shake Him Till He Rattles",
+  "authors": [
+   "Malcolm Braly"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1963,
+  "evidence": [
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1963: Vol 17 No 2",
+    "snip": "Inc.; 290ct63; A660191. BRALY, MALCOLM. {{{Shake him till he rattles}}}. Greenwich, Conn., Fawcett Publications"
+   },
+   {
+    "year": 1965,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1965: Vol 19 No 1",
+    "snip": "BRALY, MALCOLM. La neige etait noire ({{{Shake him till he rattles}}}) Traduit de l'americain par F.-M. Watkins"
+   }
+  ],
+  "allYears": [
+   1963,
+   1965,
+   1976
+  ]
+ },
+ {
+  "id": 39600,
+  "title": "Sheba",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39606,
+  "title": "Shell Scott's Seven Slaughters",
+  "authors": [
+   "Richard S. Prather"
+  ],
+  "ban": 1964,
+  "floor": 1800,
+  "ceiling": 1974,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39617,
+  "title": "Showdown at War Cloud",
+  "authors": [
+   "Lewis B. Patten"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1958: Vol 12 No 2",
+    "snip": "A. Self-made widow. SEE Parsons, E. Me {{{Showdown at War Cloud}}}. SEE Patten, Lewis Be Slab happy. SEE Prather"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 39629,
+  "title": "Sin Doll",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39636,
+  "title": "Sinful Virgin",
+  "authors": [
+   "John B. Thompson"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39660,
+  "title": "69 Barrow Street",
+  "authors": [
+   "Sheldon Lord"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39682,
+  "title": "Solomon's Vineyard",
+  "authors": [
+   "Jonathan Latimer"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
   "status": "hits-but-no-title+author",
   "evidence": [],
   "allYears": []
@@ -393,6 +3100,29 @@
   "status": "hits-but-no-title+author",
   "evidence": [],
   "allYears": []
+ },
+ {
+  "id": 39728,
+  "title": "A Sport and a Pastime",
+  "authors": [
+   "James Salter"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1967,
+  "evidence": [
+   {
+    "year": 1967,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1967: Vol 21 No 1 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "Bakken; 5Mar67; A9037 00. SALTER, JAMES. A {{{sport and a pastime}}}. Garden City, N.Y., Doubleday. 191 p. (Paris"
+   }
+  ],
+  "allYears": [
+   1967
+  ]
  },
  {
   "id": 39737,
@@ -415,6 +3145,49 @@
   ],
   "allYears": [
    1954
+  ]
+ },
+ {
+  "id": 39792,
+  "title": "Strictly for the Boys",
+  "authors": [
+   "Harry Whittington"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39838,
+  "title": "Sweet Cheat",
+  "authors": [
+   "Peter Duncan"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "Gordon; 30Mar59; A38)150. 83 BLASSINGAME, LURTON. {{{Sweet cheat}}}, by Peter Duncan, pseud. (Dell first edition"
+   },
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1960: Vol 14 No 2",
+    "snip": "A455604. DUNCAN, PETER. Je suis un sournois ({{{Sweet cheat}}}) Traduit de l'americain par Antoine Beguin, pseud"
+   }
+  ],
+  "allYears": [
+   1959,
+   1960
   ]
  },
  {
@@ -441,6 +3214,145 @@
   ]
  },
  {
+  "id": 39864,
+  "title": "A Taste of Sin",
+  "authors": [
+   "R. V. Cassill"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 6,
+  "status": "proposed-strong",
+  "proposed": 1956,
+  "evidence": [
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1956: Vol 10 No 1",
+    "snip": " 125 p. ©R. Ve Cassill; 17Jan56; A220523. A {{{taste of sin}}}. 160 p. © Ace Books, Ince; 9Dec55; A217811."
+   }
+  ],
+  "allYears": [
+   1956
+  ]
+ },
+ {
+  "id": 39884,
+  "title": "Temple of Lust",
+  "authors": [
+   "John B. Thompson"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39888,
+  "title": "Ten Against the Third Reich",
+  "authors": [
+   "Stan Smith"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "Winkler, Herald We SMITH, STANLEY E. {{{Ten against the Third Reich}}}, by Stan Smith. Belmont Books. (Belmont"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 39893,
+  "title": "3-Day Terror",
+  "authors": [
+   "Vin Packer"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "America; 1Aug57; A300077. MEAKER, MARIJANE. {{{3 day terror}}}, by Vin Packer, pseud. (Gold medal book, 689)"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 39902,
+  "title": "Thunderclap",
+  "authors": [
+   "Jack Sheridan"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39963,
+  "title": "Turn Again Tiger",
+  "authors": [
+   "Samuel Selvon"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39965,
+  "title": "21 Gay Street",
+  "authors": [
+   "Sheldon Lord"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39970,
+  "title": "Twilight Girl",
+  "authors": [
+   "Della Martin"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
   "id": 39979,
   "title": "Two Gun Fury",
   "authors": [
@@ -461,6 +3373,276 @@
   ],
   "allYears": [
    1954
+  ]
+ },
+ {
+  "id": 39989,
+  "title": "This Time We Love",
+  "authors": [
+   "Mack Reynolds"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "Reynolds; 14Dec61; A545060, REYNOLDS, MACK. {{{This time we love}}}. Monarch Books. (Monarch books, 259) © Mack"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 40001,
+  "title": "Understrike",
+  "authors": [
+   "John Gardner"
+  ],
+  "ban": 1966,
+  "floor": 1948,
+  "ceiling": 1976,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1965,
+  "evidence": [
+   {
+    "year": 1965,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1965: Vol 19 No 1",
+    "snip": "Alexander Gardner; 31Aug64 ; A768656. GARDNER, JOHN. {{{Understrike}}}. 198 p. AF23018. London, F. Muller. © John Gardner;"
+   }
+  ],
+  "allYears": [
+   1965
+  ]
+ },
+ {
+  "id": 40035,
+  "title": "Utopian Socialism of the Nineteenth Century",
+  "authors": [
+   "G.V. Plekhanov"
+  ],
+  "ban": 1964,
+  "floor": 1871,
+  "ceiling": 1974,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40039,
+  "title": "Virgin Cay",
+  "authors": [
+   "Basil Heatter"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1963,
+  "evidence": [
+   {
+    "year": 1963,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1963: Vol 17 No 2",
+    "snip": "Congo. See BURNS, ARTHUR LEE, HEATTER, BASIL, {{{Virgin Cay}}}. Greenwich, Conn., Faw- cett Publications. 142"
+   }
+  ],
+  "allYears": [
+   1963
+  ]
+ },
+ {
+  "id": 40044,
+  "title": "The Virgin Soldiers",
+  "authors": [
+   "Leslie Thomas"
+  ],
+  "ban": 1964,
+  "floor": 1800,
+  "ceiling": 1974,
+  "hits": 5,
+  "status": "proposed-weak",
+  "proposed": 1966,
+  "evidence": [
+   {
+    "year": 1966,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1966: Vol 20 No 1 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "notice: 1965); A813607. THOMAS, LESLIE, The {{{virgin soldiers}}}. London, Constable. 256 p. © Leslie Thomas;"
+   },
+   {
+    "year": 1972,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1972: Vol 26 No 2 Sec 3 Title Index",
+    "snip": "problem of evil. NASSER, ALAN GEORGE. Onward {{{virgin soldiers}}}. THOMAS, LESLIE. Opelousas (St. Landry Parish"
+   }
+  ],
+  "allYears": [
+   1966,
+   1972
+  ]
+ },
+ {
+  "id": 40060,
+  "title": "The Vengeance Man",
+  "authors": [
+   "Dan J. Marlowe"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1966,
+  "evidence": [
+   {
+    "year": 1966,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1966: Vol 20 No 1 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "entertainment cook book. See O'CONNOR, HYLA. The {{{vengeance man}}}. See MARLOWE, DAN J. World War II. See MARTIN"
+   },
+   {
+    "year": 1967,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1967: Vol 21 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "WORTHINGTON. Venezuela. ALLEN, HENRY J. (R) {{{Vengeance man}}}. MARLOWE, DAN J. Vengeance rides a black horse"
+   }
+  ],
+  "allYears": [
+   1966,
+   1967
+  ]
+ },
+ {
+  "id": 40070,
+  "title": "Vice Cop",
+  "authors": [
+   "Richard Deming"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "book, G450) © Richard Deming; 22Sep60; A500043. 2 {{{Vice-cop}}}. Belmont Books. books, 221) © Richard Deming;"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 40082,
+  "title": "A Violent Life",
+  "authors": [
+   "Pier Paolo Pasolini"
+  ],
+  "ban": 1967,
+  "floor": 1937,
+  "ceiling": 1977,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40089,
+  "title": "Wake Up With a Stranger",
+  "authors": [
+   "Fletcher Flora"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1960: Vol 14 No 1",
+    "snip": "2Mar60; A435146. 242 FLORA, FLETCHER. -Con. {{{Wake up with a stranger}}}. New American Library. (Signet books, 1688"
+   }
+  ],
+  "allYears": [
+   1960
+  ]
+ },
+ {
+  "id": 40090,
+  "title": "A Walk on the Wild Side",
+  "authors": [
+   "Nelson Algren"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1956,
+  "evidence": [
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1956: Vol 10 No 1",
+    "snip": "etc.) © Nelson Algren; 27Mar56; BB1662. A {{{walk on the wild side}}}. Farrar, Straus & Cudahy. 346 p. © Nelson"
+   }
+  ],
+  "allYears": [
+   1956
+  ]
+ },
+ {
+  "id": 40098,
+  "title": "Way of the Wicked",
+  "authors": [
+   "William Woolfolk"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 5,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "pseud. SEE Adair, Edwin M, WOOLFOLK, WILLIAM. {{{Way of the wicked}}}. Monarch Books, (Monarch books, 118) © William"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 40103,
+  "title": "The Way We Love",
+  "authors": [
+   "Stuart Friedman"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 8,
+  "status": "proposed-strong",
+  "proposed": 1960,
+  "evidence": [
+   {
+    "year": 1960,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1960: Vol 14 No 2",
+    "snip": "CURRENT REGISTRATIONS FRIEDMAN, STUART. The {{{way we love}}}. Monarch Books. (Monarch books, 170) © Stuart"
+   }
+  ],
+  "allYears": [
+   1960
   ]
  },
  {
@@ -487,6 +3669,34 @@
   ]
  },
  {
+  "id": 40116,
+  "title": "Wheels of Terror",
+  "authors": [
+   "Sven Hassel"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40130,
+  "title": "Woman from Another Planet",
+  "authors": [
+   "Frank Long"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
   "id": 40133,
   "title": "Woman Hunt",
   "authors": [
@@ -497,6 +3707,34 @@
   "ceiling": 1970,
   "hits": 9,
   "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40163,
+  "title": "What Is Good and What Is Bad",
+  "authors": [
+   "V. Mayakovsky"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40170,
+  "title": "When Serfs Stood Up in Tibet",
+  "authors": [
+   "Anna Louise Strong"
+  ],
+  "ban": 1961,
+  "floor": 1900,
+  "ceiling": 1971,
+  "hits": 0,
+  "status": "no-cce-hit",
   "evidence": [],
   "allYears": []
  },
@@ -513,6 +3751,119 @@
   "status": "hits-but-no-title+author",
   "evidence": [],
   "allYears": []
+ },
+ {
+  "id": 40175,
+  "title": "The Whip Mistress",
+  "authors": [
+   "Marcus van Heller"
+  ],
+  "ban": 1970,
+  "floor": 1945,
+  "ceiling": 1980,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1969,
+  "evidence": [
+   {
+    "year": 1969,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1969: Vol 23 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "HELLER, MARCUS. Yum-yum. See KEENAN, JAMES. The {{{whip mistress}}}. See STANNARD, DAVID E. OPHIEL, pseud. See PEACH"
+   }
+  ],
+  "allYears": [
+   1969
+  ]
+ },
+ {
+  "id": 40190,
+  "title": "Why Are We in Vietnam?",
+  "authors": [
+   "Norman Mailer"
+  ],
+  "ban": 1969,
+  "floor": 1938,
+  "ceiling": 1979,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1967,
+  "evidence": [
+   {
+    "year": 1967,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1967: Vol 21 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "intercessor. © 15Dec67; A959381. MAILER, NORMAN. {{{Why are we in Vietnam}}}? New York, Putnam. 208 p. © Norman Mailer;"
+   },
+   {
+    "year": 1968,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1968: Vol 22 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "CALIF. Why & how of meditation. y are RUSS. {{{Why are We in Vietnam}}}. MAILER) NORMAN. Why be a Christian, HAUGHTON"
+   }
+  ],
+  "allYears": [
+   1967,
+   1968,
+   1977
+  ]
+ },
+ {
+  "id": 40198,
+  "title": "The Wicked, Wicked Women",
+  "authors": [
+   "James Kendricks"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1961,
+  "evidence": [
+   {
+    "year": 1961,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1961: Vol 15 No 1",
+    "snip": "© Joseph Chadwick; TNov60; A479540. The {{{wicked, wicked women}}}, by James Kendricks, pseud. Monarch Books"
+   }
+  ],
+  "allYears": [
+   1961
+  ]
+ },
+ {
+  "id": 40208,
+  "title": "The Wild Coast",
+  "authors": [
+   "Jan Carew"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 4,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40209,
+  "title": "Wild Country",
+  "authors": [
+   "Noel M. Loomis"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 10,
+  "status": "proposed-strong",
+  "proposed": 1956,
+  "evidence": [
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1956: Vol 10 No 2",
+    "snip": "Jack. Tomorrow and tomorrow. SEE Collins, Hunt. {{{Wild country}}}. SEE Loomis, Noel M. Women and vodka. SEE Merrili"
+   }
+  ],
+  "allYears": [
+   1956
+  ]
  },
  {
   "id": 40231,
@@ -550,5 +3901,19 @@
   "allYears": [
    1956
   ]
+ },
+ {
+  "id": 40258,
+  "title": "World Without Arms, World Without Wars",
+  "authors": [
+   "N. S. Khrushchev"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
  }
 ]

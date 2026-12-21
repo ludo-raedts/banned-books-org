@@ -8,6 +8,7 @@
 //     not a cross-reference line ("… {{{title}}}. SEE Marlowe, Stephen")
 //   • skip classics/reissues: author born before 1880 (the CCE year is then a US
 //     edition, not first publication — e.g. Sade's Crimes of Love)
+//   • skip translated works (original_language set and ≠ en): the CCE year is the US edition
 //   • the year must still satisfy pub-year-guard's ZA ceiling (ban+10)
 // Rows that fail stay NULL and are listed in data/za-index-pub-year-cce-skipped-<date>.md.
 // Writes a CSV backup before changing anything. Re-runnable (only touches NULL years).
@@ -19,6 +20,15 @@ import { isApply, flagValue } from './lib/cli'
 
 const APPLY = isApply()
 const FILE = flagValue('file') ?? 'data/za-index-pub-year-cce-2026-12-21.json'
+// Hand review of the 66 candidates (2026-12-21): foreign/earlier-first-edition works whose CCE year is a US edition.
+const MANUAL_SKIP: Record<number, string> = {
+  37517: 'Caroline Chérie: French original 1947',
+  38055: 'For Marx (Althusser): French original 1965',
+  38665: "L'Érotisme au Cinéma: French original",
+  39136: 'On Religion (Marx/Engels): older Moscow edition',
+  39011: 'Naked Lunch: first published Paris 1959, CCE 1963 = US Grove edition',
+  39002: 'The Naked Country: first edition 1960 (Australia/UK)',
+}
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '')
 
 function isMainEntry(snip: string, authors: string[]): boolean {
@@ -36,7 +46,7 @@ async function main() {
   const props: any[] = JSON.parse(readFileSync(FILE, 'utf8'))
   const pg = newPgClient(); await pg.connect()
   const { rows } = await pg.query(`
-    select b.id, b.slug, b.first_published_year as cur,
+    select b.id, b.slug, b.first_published_year as cur, b.original_language as lang,
       (select min(a.birth_year) from book_authors ba join authors a on a.id = ba.author_id where ba.book_id = b.id) as min_birth
     from books b where b.id = any($1::bigint[])`, [props.map((p) => p.id)])
   const db = new Map(rows.map((r) => [Number(r.id), r]))
@@ -44,17 +54,19 @@ async function main() {
   for (const p of props) {
     const r = db.get(p.id)
     let why = ''
-    if (!r) why = 'book gone'
+    if (MANUAL_SKIP[p.id]) why = 'manual review: ' + MANUAL_SKIP[p.id]
+    else if (!r) why = 'book gone'
     else if (r.cur != null) why = `year already set (${r.cur})`
     else if (!String(p.status).startsWith('proposed')) why = p.status
     else if (!p.evidence?.some((e: any) => e.year === p.proposed && isMainEntry(e.snip, p.authors))) why = 'cross-reference / non-main-entry evidence'
     else if (r.min_birth != null && Number(r.min_birth) < 1880) why = `classic author (born ${r.min_birth}): CCE year = US edition`
+    else if (r.lang && r.lang !== 'en') why = `translated work (original_language ${r.lang}): CCE year = US edition`
     else if (p.proposed > p.ban + 10) why = 'above ZA ceiling'
     if (why) skip.push({ p, why }); else ok.push({ ...p, slug: r.slug })
   }
   console.log(`${APPLY ? 'APPLY' : 'DRY-RUN'}: ${ok.length} to write, ${skip.length} skipped (of ${props.length})`)
   const why = new Map<string, number>(); skip.forEach((s) => why.set(s.why, (why.get(s.why) ?? 0) + 1)); console.log('skipped by reason', Object.fromEntries(why))
-  for (const o of ok.slice(0, 12)) console.log(`  #${o.id} ${o.title}: ${o.proposed} (ZA ban ${o.ban})`)
+  for (const o of ok.slice(0, 100)) console.log(`  #${o.id} ${o.title} — ${o.authors.join("; ")}: ${o.proposed} (ban ${o.ban})`)
   const stamp = new Date().toISOString().slice(0, 10)
   if (APPLY && ok.length) {
     writeFileSync(`data/za-index-pub-year-cce-backup-${stamp}.csv`, ['id,slug,old_first_published_year,new', ...ok.map((o) => `${o.id},${o.slug},,${o.proposed}`)].join('\n') + '\n')
