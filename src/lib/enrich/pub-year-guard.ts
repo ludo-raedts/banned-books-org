@@ -5,7 +5,8 @@
 // book published early in Y+1 can legitimately carry a ban dated Y: the
 // ceiling is Y+1. Only US school/public-library bans from 2021 on (the PEN /
 // Magnusson era) count. Government bans can predate publication for real
-// (samizdat, posthumous release) and are ignored.
+// (samizdat, posthumous release) and are ignored — except the South African
+// Customs Act rows below, which carry a 10-year tolerance.
 //
 // Used by enrich-ol-harvest (never writes a year above the ceiling) and by
 // fix-provably-wrong-pub-years (nulls stored years above it).
@@ -18,9 +19,28 @@ export const PUB_YEAR_CEILING_SQL = `
     and n.year_started >= 2021
   group by n.book_id`
 
+// South African Customs Act bans (Jacobsens' Index, ban year inferred from the
+// Gazette list number, 1956-1982): the book must have existed, give or take the
+// inferred year. 10 years of slack keeps genuine posthumous/late first editions
+// out of scope; what it catches is the modern reprint / e-book year (2011-2024
+// on a 1958 pulp title) that OL's work record returned. Nulled 2026-12-21 by
+// fix-za-index-pub-years.ts (203 books); this stops the harvest re-stamping them.
+export const PUB_YEAR_CEILING_ZA_SQL = `
+  select n.book_id, min(n.year_started) + 10 as ceiling
+  from bans n join scopes s on s.id = n.scope_id
+  where n.country_code = 'ZA' and s.slug = 'government' and n.year_started is not null
+  group by n.book_id`
+
 export async function loadPubYearCeilings(pg: Client): Promise<Map<number, number>> {
-  const { rows } = await pg.query(PUB_YEAR_CEILING_SQL)
-  return new Map(rows.map((r) => [Number(r.book_id), Number(r.ceiling)]))
+  const ceilings = new Map<number, number>()
+  for (const sql of [PUB_YEAR_CEILING_SQL, PUB_YEAR_CEILING_ZA_SQL]) {
+    const { rows } = await pg.query(sql)
+    for (const r of rows) {
+      const id = Number(r.book_id), c = Number(r.ceiling)
+      ceilings.set(id, Math.min(ceilings.get(id) ?? c, c))
+    }
+  }
+  return ceilings
 }
 
 export function exceedsPubYearCeiling(ceilings: Map<number, number>, bookId: number, year: number): boolean {
