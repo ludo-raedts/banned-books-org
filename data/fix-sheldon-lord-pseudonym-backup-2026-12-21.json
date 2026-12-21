@@ -1,0 +1,20 @@
+{
+  "taken_at": "2026-12-21T12:50:27.670Z",
+  "author": {
+    "id": "5546",
+    "slug": "sheldon-lord",
+    "display_name": "Sheldon Lord",
+    "bio": null,
+    "bio_source_type": null,
+    "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Lawrence_Block_%28cropped%29.jpeg/500px-Lawrence_Block_%28cropped%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "photo_v2_checked_at": null
+  },
+  "book": {
+    "id": "7243",
+    "title": "Community of Women",
+    "first_published_year": 2019,
+    "isbn13": "9781951939281",
+    "cover_url": "https://covers.openlibrary.org/b/id/10108553-L.jpg",
+    "cover_status": "valid"
+  }
+}
