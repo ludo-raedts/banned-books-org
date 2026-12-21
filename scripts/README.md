@@ -366,6 +366,8 @@ Schrijven **niets** naar de DB; produceren een rapport/worklist. (Dedup-audits s
 | Script | Controleert |
 |---|---|
 | `audit-integrity.ts` | **Staande integriteits-toets** — consolideert de goedkope SQL/regex-detectoren tot één herhaalbare check. Invarianten (image-host, mojibake, boek-zonder-auteur, onmogelijke jaren) → drempel 0, **exit 1** bij overtreding (cron/CI-gate). Drift-metrics (non-person, gedeelde-cover/desc-contaminatie, slug-drift, wezen, cover/description-coverage, landendekking) → vergeleken met `data/integrity-baseline.json`. Vervangt `audit-db.ts` en `check-coverage.ts` (verwijderd 2026-06-11: beide braken op de Supabase 1000-row cap) en `_audit_site_health.ts`. Flags: `--json`, `--verbose`, `--update-baseline`. Dure audits (perceptual-hash, LLM) blijven los — zie footer van het script. |
+| `audit-search-same-ban.ts` | **Read-only regressiecheck:** /search past ban-niveau-filters (land, jaar, scope, status, reden) toe op ÉÉN ban-rij, niet op losse boekensets. |
+| `audit-traffic-quality.ts` | **Read-only:** verkeerskwaliteit uit de ruwe `pageviews` (laatste N dagen, default 14); ontmaskert bots die `document.referrer` vervalsen. Zie `docs/traffic-spike-2026-11-13.md`. |
 | `score-data-quality.ts` | Data-quality classifier over de catalogus |
 | `audit-enrichment-confidence.ts` | **Post-batch confidence + auto-rollback** voor een `enrich-all.ts`-run (laatste fase) (read-only; `--apply` reverteert, CSV-backup vooraf). Native-titels: scoort elke geschreven proposal uit de review-JSON op namesake/leidend-lidwoord-risico (−0.5 geen auteur-gate, −0.2 leidend lidwoord) en reverteert <`--threshold` (default 0.5) — reverteert alléén rijen waarvan `title_native` nog gelijk is aan de proposal (nooit een latere handmatige edit). ISBN/cover: structurele her-verificatie van de this-run writes (`--since=<ISO>`) op host-allowlist + dup-collision. ISBN/cover-semantiek zit al hard-gated vóór de write, dus de echte rollback-waarde zit bij native-titels |
 | `audit-scripts-catalog.ts` | Freshness-check van déze catalogus: flag't scripts die niet in `README.md` staan (draait ook als slot van `enrich-all.ts`) |
@@ -557,6 +559,11 @@ Google Search Console + SEO. OAuth in `~/.gcp/`; data loopt 2–3 dagen achter (
 | `export-bookshop-lists.ts` | Genereert per curated Bookshop.org-lijst een `isbns.csv` + `metadata.md` in `data/bookshop-lists/` (gitignored) voor handmatige upload in het affiliate-dashboard; draai na elke ISBN-enrichmentbatch + probe-sweep |
 | `find-author-interviews.ts` | **Read-only discovery:** zoekt YouTube naar duidelijke auteur-interviews/clips voor de meest-verboden auteurs → ranked kandidatenworklist voor handmatige selectie in `src/lib/featured-videos.ts`; schrijft niets naar DB/registry |
 | `_parse_apm_pdf.py` | Parse APM-PDF (Python) |
+| `bust-changed-since.ts` | Bust detailpagina's van elk boek/auteur gewijzigd sinds `--since=<ts>` (wat `enrich-all` aan het eind doet). Gebruik na een gescopeerde enrichment buiten `enrich-all`. Zonder `--apply` alleen tellen. |
+| `cf-waf-exempt-ai-agents.ts` | Zet AI-zoek/assistent-user-agents uit de datacenter-challenge-regel (WAF #5). Zie `docs/cloudflare-waf.md`. | `--apply` |
+| `classify-book-themes.ts` | Classificeert thema's per boek (`book_themes`: lgbtq, poc, …) met bewijs; voedt `src/lib/themes.ts`. |
+| `flag-restatement-ban-descriptions.ts` | Markeert `description_ban`-teksten die alleen de eigen ban-rijen herhalen (`description_ban_status`); gebruikt door `src/lib/ban-summary.ts`. |
+| `redactie-pack.ts` → `redactie-gate.ts` → `redactie-publish.ts` | Pijplijn van de skill `redactie-herschrijven`: feitenpakket per boek, mechanische feitenpoort (read-only) op conceptteksten, publiceren van `censorship_context`. | publish: `--apply` |
 
 ### Bluesky "banned book of the day" (gepinde rotatie + verjaardagen)
 De dagkeuze is **bevroren** in tabel `bluesky_daily_picks` (datum→boek, `source` = auto\|birthday\|manual) zodat data-edits de rotatie niet meer verschuiven — logica in `src/lib/bluesky-post.ts`.
