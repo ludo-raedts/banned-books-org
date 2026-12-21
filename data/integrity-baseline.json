@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T12:36:04.721Z",
+  "generatedAt": "2026-12-21T12:37:16.493Z",
   "metrics": {
     "non-person-authors": 20,
     "shared-cover-contamination": 3,
-    "shared-desc-contamination": 45,
+    "shared-desc-contamination": 34,
     "slug-drift": 2862,
     "orphan-books": 1,
     "ban-before-publication": 707,
     "no-cover": 19693,
-    "no-description": 23376,
+    "no-description": 23400,
     "country-coverage": 120,
     "cross-language-edition-dupes": 13
   }
