@@ -837,13 +837,14 @@ export const SCREEN_ENTRIES: ScreenEntry[] = [
     verdictLine: 'The 1991 animated series adapted 21 Tintin albums and left this one out',
     works: [],
     paragraphs: [
-      'Here the missing film is the story. The animated series *The Adventures of Tintin* (1991–92), made by the French studio Ellipse with Canada’s Nelvana, adapted twenty-one of the albums. It left out three: *Tintin in the Land of the Soviets*, the unfinished *Tintin and Alph-Art*, and *Tintin in the Congo*.',
+      'Here the missing film is the story. The animated series *The Adventures of Tintin* (1991–92), made by the French studio Ellipse with Canada’s Nelvana, adapted twenty-one of the albums. It left out three: *Tintin in the Land of the Soviets*, the unfinished *Tintin and Alph-Art*, and *Tintin in the Congo*. The one screen version I found is an amateur one: [*Tintin au Congo*](https://www.imdb.com/title/tt35541868/), a Belgian comedy short that IMDb lists for 2025, with nothing there to suggest an official production.',
       'I found no statement from the producers explaining why. The French press gives the usual reason in two words: too colonialist. No court or censor was involved. The people adapting Tintin for children decided not to, sixteen years before a British bookshop chain moved the album to the adult shelves and a Belgian court was asked to ban it.',
     ],
     quotes: [],
     sources: [
       { label: 'VL Média: the 1991 series adapted every album but three', url: 'https://vl-media.fr/5-raisons-de-redecouvrir-le-dessin-anime-les-aventures-de-tintin/' },
       { label: 'Ozap: “Les Aventures de Tintin”, the albums the series left out', url: 'https://www.ozap.com/actu/-un-jour-un-generique-les-aventures-de-tintin/581237' },
+      { label: 'IMDb: “Tintin au Congo” (short, Belgium, 2025)', url: 'https://www.imdb.com/title/tt35541868/' },
     ],
     bookPageLinkText: 'Tintin in the Congo on screen: the album the animated series left out',
   },
