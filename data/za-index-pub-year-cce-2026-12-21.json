@@ -1,0 +1,554 @@
+[
+ {
+  "id": 37516,
+  "title": "Carole",
+  "authors": [
+   "Charles Frank"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37555,
+  "title": "Che Guevara and Other Captured Documents",
+  "authors": [
+   "Daniel James"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37632,
+  "title": "Cora Potts",
+  "authors": [
+   "Ward Greene"
+  ],
+  "ban": 1956,
+  "floor": 1800,
+  "ceiling": 1966,
+  "hits": 3,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37658,
+  "title": "The Crazy Ladies",
+  "authors": [
+   "Joyce Elbert"
+  ],
+  "ban": 1969,
+  "floor": 1800,
+  "ceiling": 1979,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37667,
+  "title": "The Crimes of Love",
+  "authors": [
+   "Marquis de Sade"
+  ],
+  "ban": 1966,
+  "floor": 1755,
+  "ceiling": 1976,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1964,
+  "evidence": [
+   {
+    "year": 1964,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1964: Vol 18 No 2",
+    "snip": "Chicago; 1Mar64; A7 26507. BATR, LOWELL. The {{{crimes of love}}}. See SADE, DONA- Rape ALPHONSE FRANCOIS, MARQUIS"
+   }
+  ],
+  "allYears": [
+   1964
+  ]
+ },
+ {
+  "id": 37746,
+  "title": "Dead in Bed",
+  "authors": [
+   "Day Keene"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 5,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37788,
+  "title": "Der Agent, Der Aus Wolken Fiel",
+  "authors": [
+   "John Gardner"
+  ],
+  "ban": 1968,
+  "floor": 1948,
+  "ceiling": 1978,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 37834,
+  "title": "Die Moralisten",
+  "authors": [
+   "Harold Robbins"
+  ],
+  "ban": 1969,
+  "floor": 1931,
+  "ceiling": 1979,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38148,
+  "title": "The Girl from Midnight",
+  "authors": [
+   "Wade Miller"
+  ],
+  "ban": 1962,
+  "floor": 1800,
+  "ceiling": 1972,
+  "hits": 1,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38417,
+  "title": "I Am a Marked Woman",
+  "authors": [
+   "Anonymous"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38465,
+  "title": "The Integration of Maybelle Brown",
+  "authors": [
+   "Bonnie Golightly"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1962,
+  "evidence": [
+   {
+    "year": 1962,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1962: Vol 16 No 1",
+    "snip": "Giesler. The horror expert. Frank B. The {{{integration of Maybelle Brown}}}. SEE Golightly, Bonnie. Khrushchev's"
+   }
+  ],
+  "allYears": [
+   1962
+  ]
+ },
+ {
+  "id": 38495,
+  "title": "It's Cold Out There",
+  "authors": [
+   "Malcolm Braly"
+  ],
+  "ban": 1966,
+  "floor": 1800,
+  "ceiling": 1976,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1966,
+  "evidence": [
+   {
+    "year": 1966,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1966: Vol 20 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "GORDON, JULIAN A. BOOKS BRALY, MALCOLM. {{{It's cold out there}}}. Greenwich, Conn., Faweett Publications."
+   },
+   {
+    "year": 1967,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1967: Vol 21 No 2 Sec 1-2 Current and Renewal Registrations/Title Index",
+    "snip": "Braly; 40ct67; AQ43361. Un temps de chien ({{{It's cold out there}}}) Traduit de l'americain par N. Shklar. [Paris]"
+   }
+  ],
+  "allYears": [
+   1966,
+   1967
+  ]
+ },
+ {
+  "id": 38504,
+  "title": "Jagua Nana",
+  "authors": [
+   "Cyprian Ekwensi"
+  ],
+  "ban": 1963,
+  "floor": 1800,
+  "ceiling": 1973,
+  "hits": 0,
+  "status": "no-cce-hit",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 38572,
+  "title": "Killer in Silk",
+  "authors": [
+   "H. Vernor Dixon"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": " Inc.; 31Dec56; A269332. DIXON, H. VERNOR. {{{Killer in silk}}}. Cover painting by Mitchell Hooks. (Gold medal"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 38926,
+  "title": "Model for Murder",
+  "authors": [
+   "Stephen Marlowe"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1955,
+  "evidence": [
+   {
+    "year": 1955,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1955: Vol 9 No 1",
+    "snip": "Richard. Gun lightning! SEE Thurman, Steve. {{{Model for murder}}}. SEE Marlowe, Stephen. Murder has many faces"
+   }
+  ],
+  "allYears": [
+   1955
+  ]
+ },
+ {
+  "id": 38967,
+  "title": "Murder Mistress",
+  "authors": [
+   "Robert Colby"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "book, 854) © Robert Colby; 16Jun59; A394333. {{{Murder mistress}}}. (With, inverted, Duff, James P. Dangerous"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 38969,
+  "title": "Murder on the Side",
+  "authors": [
+   "Day Keene"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1957: Vol 11 No 1",
+    "snip": "Dunlap, Inc.; 31Dec56; A269334. KEENE, DAY. {{{Murder on the side}}}. Cover painting by Barye Phillips. (Gold"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 39107,
+  "title": "One Deadly Dawn",
+  "authors": [
+   "Harry Whittington"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1957,
+  "evidence": [
+   {
+    "year": 1957,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jul-Dec 1957: Vol 11 No 2",
+    "snip": "target. (With, inverted, Whittington, Harry. {{{One deadly dawn}}}) Ace Books. (Ace double novel books, D-241)"
+   }
+  ],
+  "allYears": [
+   1957
+  ]
+ },
+ {
+  "id": 39108,
+  "title": "On Education",
+  "authors": [
+   "N. K. Krupskaya"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39281,
+  "title": "Portrait of a Mobster",
+  "authors": [
+   "Harry Grey"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 4,
+  "status": "proposed-strong",
+  "proposed": 1959,
+  "evidence": [
+   {
+    "year": 1959,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1959: Vol 13 No 1",
+    "snip": "University; 18Feb59; A377891. GREY, HARRY. {{{Portrait of a mobster}}}. New Ameri- ean Library. (Signet books,"
+   }
+  ],
+  "allYears": [
+   1959
+  ]
+ },
+ {
+  "id": 39432,
+  "title": "Run for Your Life",
+  "authors": [
+   "Sterling Noel"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39725,
+  "title": "Speed Demon",
+  "authors": [
+   "Jim Bosworth"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 39737,
+  "title": "A Spy in the House of Love",
+  "authors": [
+   "Anaïs Nin"
+  ],
+  "ban": 1957,
+  "floor": 1918,
+  "ceiling": 1967,
+  "hits": 2,
+  "status": "proposed-strong",
+  "proposed": 1954,
+  "evidence": [
+   {
+    "year": 1954,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets July-Dec 1954: Vol 8 No 2",
+    "snip": "story. SEE Cowell, Roberta Elizabeth. A {{{spy,in the house of love}}}. SEE Nin, “Anais. BRITTAN, JOHN LEE, Radio"
+   }
+  ],
+  "allYears": [
+   1954
+  ]
+ },
+ {
+  "id": 39846,
+  "title": "Take a Murder, Darling",
+  "authors": [
+   "Richard S. Prather"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1958: Vol 12 No 1",
+    "snip": "Pransky; 4Aug57; AZ34254, PRATHER, RICHARD S {{{Take a murder, darling}}}. (Gold medal book, 745) © Faweett Publica-"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 39979,
+  "title": "Two Gun Fury",
+  "authors": [
+   "Chuck Martin"
+  ],
+  "ban": 1957,
+  "floor": 1800,
+  "ceiling": 1967,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1954,
+  "evidence": [
+   {
+    "year": 1954,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1954: Vol 8 No 1",
+    "snip": "Milton K. Say it with murder. SEE Aarons, Edward. {{{Two-gun fury}}}. SEE Martin, Charles M. GRAPHIC SYSTEMS. You"
+   }
+  ],
+  "allYears": [
+   1954
+  ]
+ },
+ {
+  "id": 40104,
+  "title": "Web of Murder",
+  "authors": [
+   "Harry Whittington"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 3,
+  "status": "proposed-strong",
+  "proposed": 1958,
+  "evidence": [
+   {
+    "year": 1958,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1958: Vol 12 No 1",
+    "snip": "Will. We, too, mst lovee SEE Meaker, Marijanee {{{Web of murder}}}. Harry. SEE Deal, SEE Prather, SEE Whittington"
+   }
+  ],
+  "allYears": [
+   1958
+  ]
+ },
+ {
+  "id": 40133,
+  "title": "Woman Hunt",
+  "authors": [
+   "Orrie Hitt"
+  ],
+  "ban": 1960,
+  "floor": 1800,
+  "ceiling": 1970,
+  "hits": 9,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40173,
+  "title": "Whip Hand",
+  "authors": [
+   "W. Franklin Sanders"
+  ],
+  "ban": 1961,
+  "floor": 1800,
+  "ceiling": 1971,
+  "hits": 10,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40231,
+  "title": "Without Shame",
+  "authors": [
+   "Hillary Newton"
+  ],
+  "ban": 1958,
+  "floor": 1800,
+  "ceiling": 1968,
+  "hits": 7,
+  "status": "hits-but-no-title+author",
+  "evidence": [],
+  "allYears": []
+ },
+ {
+  "id": 40240,
+  "title": "A Woman of Bangkok",
+  "authors": [
+   "Jack Reynolds"
+  ],
+  "ban": 1959,
+  "floor": 1800,
+  "ceiling": 1969,
+  "hits": 1,
+  "status": "proposed-strong",
+  "proposed": 1956,
+  "evidence": [
+   {
+    "year": 1956,
+    "vol": "Catalog of Copyright Entries, Third Series. Part 1: Books and Pamphlets Jan-June 1956: Vol 10 No 1",
+    "snip": "Reynolds; 15Nov55; A229793. REYNCLDS, JACK. A {{{woman of Bangkok}}}, by Jack Reynolds, pseud. of Jack Jones. Ballantine"
+   }
+  ],
+  "allYears": [
+   1956
+  ]
+ }
+]
