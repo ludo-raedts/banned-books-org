@@ -1,0 +1,283 @@
+{
+ "books": [
+  {
+   "id": 13961,
+   "slug": "problemas-y-metodos-de-la-historia-economica",
+   "first_published_year": 1977
+  },
+  {
+   "id": 14200,
+   "slug": "la-internacional-comunista-y-el-problema-colonial",
+   "first_published_year": 1977
+  },
+  {
+   "id": 13948,
+   "slug": "capitalismo-y-desarrollo-en-america-latina",
+   "first_published_year": 1978
+  },
+  {
+   "id": 13812,
+   "slug": "la-vida-es-un-tango",
+   "first_published_year": 1981
+  },
+  {
+   "id": 13820,
+   "slug": "actas-tupamaras",
+   "first_published_year": 1982
+  },
+  {
+   "id": 14229,
+   "slug": "cuarteles-de-invierno",
+   "first_published_year": 1982
+  },
+  {
+   "id": 14167,
+   "slug": "phantasmes",
+   "first_published_year": 1983
+  },
+  {
+   "id": 14047,
+   "slug": "las-hienas",
+   "first_published_year": 1986
+  },
+  {
+   "id": 13894,
+   "slug": "humanismo-socialista",
+   "first_published_year": 1988
+  },
+  {
+   "id": 14030,
+   "slug": "introduccion-a-la-critica-de-la-economia-politica",
+   "first_published_year": 1989
+  },
+  {
+   "id": 13942,
+   "slug": "guia-de-pecadores",
+   "first_published_year": 1990
+  },
+  {
+   "id": 14155,
+   "slug": "gramsci-y-el-bloque-historico",
+   "first_published_year": 1991
+  },
+  {
+   "id": 14072,
+   "slug": "mi-amigo-el-pespir",
+   "first_published_year": 1992
+  },
+  {
+   "id": 13730,
+   "slug": "la-epoca-de-las-revoluciones-europeas-1780-1848",
+   "first_published_year": 1994
+  },
+  {
+   "id": 13917,
+   "slug": "violin-y-otras-cuestiones",
+   "first_published_year": 1994
+  },
+  {
+   "id": 13711,
+   "slug": "los-romanos",
+   "first_published_year": 1997
+  },
+  {
+   "id": 13813,
+   "slug": "la-introduccion-a-la-logica",
+   "first_published_year": 1998
+  },
+  {
+   "id": 14235,
+   "slug": "tecnicas-sexuales-modernas",
+   "first_published_year": 1998
+  },
+  {
+   "id": 14116,
+   "slug": "filosofia-peronista",
+   "first_published_year": 2005
+  },
+  {
+   "id": 13936,
+   "slug": "viajando-con-los-rolling-stones",
+   "first_published_year": 2006
+  },
+  {
+   "id": 13926,
+   "slug": "sociologia-de-la-explotacion",
+   "first_published_year": 2009
+  },
+  {
+   "id": 14186,
+   "slug": "el-nacimiento-los-ninos-y-el-amor",
+   "first_published_year": 2010
+  },
+  {
+   "id": 14038,
+   "slug": "la-ideologia-alemana",
+   "first_published_year": 2016
+  }
+ ],
+ "bans": [
+  {
+   "id": 27342,
+   "book_id": 13697,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Azancot, Leopoldo."
+  },
+  {
+   "id": 27419,
+   "book_id": 13774,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Capelle, Anne."
+  },
+  {
+   "id": 27452,
+   "book_id": 13807,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Consuegra, José."
+  },
+  {
+   "id": 27459,
+   "book_id": 13814,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Córdova Claure, Ted."
+  },
+  {
+   "id": 27460,
+   "book_id": 13815,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Cortázar, Julio."
+  },
+  {
+   "id": 27472,
+   "book_id": 13827,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: De Holte – Castello, Jorge Daniel."
+  },
+  {
+   "id": 27567,
+   "book_id": 13922,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Gluscksman, A.-Grasset, B.."
+  },
+  {
+   "id": 27694,
+   "book_id": 14049,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Medina, Enrique."
+  },
+  {
+   "id": 27702,
+   "book_id": 14057,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Mieli, M.."
+  },
+  {
+   "id": 27863,
+   "book_id": 14218,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Sidorov, M.."
+  },
+  {
+   "id": 27901,
+   "book_id": 14256,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Vargas Llosa, Mario."
+  },
+  {
+   "id": 27406,
+   "book_id": 13761,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Bukowski, Charles."
+  },
+  {
+   "id": 27417,
+   "book_id": 13772,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Calvany, Condesa."
+  },
+  {
+   "id": 27601,
+   "book_id": 13956,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Krantz, J.."
+  },
+  {
+   "id": 27875,
+   "book_id": 14230,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Soriano, Osvaldo."
+  },
+  {
+   "id": 27514,
+   "book_id": 13869,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Etchenique, Nira."
+  },
+  {
+   "id": 27888,
+   "book_id": 14243,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Thompson, Edward."
+  },
+  {
+   "id": 27354,
+   "book_id": 13709,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Barbieri, R.."
+  },
+  {
+   "id": 27461,
+   "book_id": 13816,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Cortázar, Julio."
+  },
+  {
+   "id": 27600,
+   "book_id": 13955,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Krantz, J.."
+  },
+  {
+   "id": 27791,
+   "book_id": 14146,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Plaza Molina."
+  },
+  {
+   "id": 27457,
+   "book_id": 13812,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Copi."
+  },
+  {
+   "id": 27669,
+   "book_id": 14024,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Martini, Juan Carlos."
+  },
+  {
+   "id": 27807,
+   "book_id": 14162,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Puig, Manuel."
+  },
+  {
+   "id": 27874,
+   "book_id": 14229,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Soriano, Osvaldo."
+  },
+  {
+   "id": 27331,
+   "book_id": 13686,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Arévalo, Oscar."
+  },
+  {
+   "id": 27812,
+   "book_id": 14167,
+   "year_started": 1976,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Reiser."
+  }
+ ]
+}
