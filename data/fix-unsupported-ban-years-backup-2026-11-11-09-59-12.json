@@ -1,0 +1,126 @@
+{
+  "at": "2026-11-11T09:59:12.314Z",
+  "wikipediaYears": [
+    {
+      "ban_id": "402",
+      "year_started": 1988
+    },
+    {
+      "ban_id": "4923",
+      "year_started": 2015
+    },
+    {
+      "ban_id": "4926",
+      "year_started": 2000
+    },
+    {
+      "ban_id": "4927",
+      "year_started": 1991
+    },
+    {
+      "ban_id": "4931",
+      "year_started": 1991
+    },
+    {
+      "ban_id": "4933",
+      "year_started": 1985
+    },
+    {
+      "ban_id": "4942",
+      "year_started": 2000
+    },
+    {
+      "ban_id": "4947",
+      "year_started": 2021
+    },
+    {
+      "ban_id": "4948",
+      "year_started": 1996
+    },
+    {
+      "ban_id": "4949",
+      "year_started": 1974
+    },
+    {
+      "ban_id": "4951",
+      "year_started": 1993
+    },
+    {
+      "ban_id": "4960",
+      "year_started": 1995
+    },
+    {
+      "ban_id": "4964",
+      "year_started": 1974
+    },
+    {
+      "ban_id": "4969",
+      "year_started": 1972
+    },
+    {
+      "ban_id": "4972",
+      "year_started": 1991
+    },
+    {
+      "ban_id": "4983",
+      "year_started": 1974
+    },
+    {
+      "ban_id": "4984",
+      "year_started": 1974
+    },
+    {
+      "ban_id": "4987",
+      "year_started": 1970
+    },
+    {
+      "ban_id": "4992",
+      "year_started": 1995
+    },
+    {
+      "ban_id": "4997",
+      "year_started": 1958
+    },
+    {
+      "ban_id": "4998",
+      "year_started": 2015
+    },
+    {
+      "ban_id": "4999",
+      "year_started": 1994
+    },
+    {
+      "ban_id": "5004",
+      "year_started": 2001
+    },
+    {
+      "ban_id": "5893",
+      "year_started": 2005
+    },
+    {
+      "ban_id": "5908",
+      "year_started": 2004
+    },
+    {
+      "ban_id": "5946",
+      "year_started": 1997
+    }
+  ],
+  "kranenburg": {
+    "ban": {
+      "id": "29738",
+      "book_id": "16970",
+      "year_started": null,
+      "description": "Placed on the German occupation's list of prohibited publications in the Netherlands as number 65. The source says this happened early in the occupation and gives no exact date and no reason.",
+      "description_ban": null,
+      "description_ban_status": null
+    },
+    "reasons": [
+      {
+        "reason_id": "2",
+        "slug": "political",
+        "basis": "inferred"
+      }
+    ]
+  }
+}

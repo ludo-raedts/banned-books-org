@@ -1,0 +1,101 @@
+{
+  "at": "2026-11-11T10:03:36.382Z",
+  "wikipediaYears": [],
+  "kranenburg": {
+    "ban": {
+      "id": "29738",
+      "book_id": "16970",
+      "year_started": null,
+      "description": "Placed on the German occupation's list of prohibited publications in the Netherlands as number 65. The source says this happened early in the occupation and gives no exact date and no reason.",
+      "description_ban": null,
+      "description_ban_status": null
+    },
+    "reasons": [
+      {
+        "reason_id": "2",
+        "slug": "political",
+        "basis": "inferred"
+      }
+    ]
+  },
+  "textStatuses": [
+    {
+      "id": "6399",
+      "slug": "annie-on-my-mind",
+      "description_ban_status": null,
+      "censorship_context_status": "insufficient_evidence"
+    },
+    {
+      "id": "6406",
+      "slug": "daddys-roommate",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6415",
+      "slug": "the-goats",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6435",
+      "slug": "revolutionary-voices",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6438",
+      "slug": "sex",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6464",
+      "slug": "deenie",
+      "description_ban_status": null,
+      "censorship_context_status": "insufficient_evidence"
+    },
+    {
+      "id": "6468",
+      "slug": "goosebumps-series",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6470",
+      "slug": "harry-potter-series",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6472",
+      "slug": "julie-of-the-wolves",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6479",
+      "slug": "nasreens-secret-school",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6481",
+      "slug": "a-prayer-for-owen-meany",
+      "description_ban_status": null,
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6487",
+      "slug": "wheres-waldo",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    },
+    {
+      "id": "6488",
+      "slug": "the-wish-giver",
+      "description_ban_status": "auto_rejected_low_quality",
+      "censorship_context_status": "pending_review"
+    }
+  ]
+}
