@@ -1,0 +1,41 @@
+{
+  "taken_at": "2026-12-21T10:59:20.763Z",
+  "authors": [
+    {
+      "id": "9439",
+      "slug": "peron-eva-d",
+      "display_name": "Perón, Eva D.",
+      "birth_year": null,
+      "death_year": null,
+      "birth_month": null,
+      "birth_day": null,
+      "birth_country": null,
+      "name_native": null,
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Evita_color.jpg",
+      "photo_v2_checked_at": null,
+      "wikidata_id": null,
+      "openlibrary_author_id": null,
+      "bio": null,
+      "bio_source_type": null,
+      "bio_source_url": null
+    },
+    {
+      "id": "9441",
+      "slug": "peron-maria-e-m-de",
+      "display_name": "Eva Perón",
+      "birth_year": 1919,
+      "death_year": 1952,
+      "birth_month": null,
+      "birth_day": null,
+      "birth_country": null,
+      "name_native": "Eva de Perón",
+      "photo_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Evita_color.jpg",
+      "photo_v2_checked_at": null,
+      "wikidata_id": null,
+      "openlibrary_author_id": "OL278512A",
+      "bio": null,
+      "bio_source_type": null,
+      "bio_source_url": null
+    }
+  ]
+}
