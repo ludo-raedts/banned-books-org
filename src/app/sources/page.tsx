@@ -966,6 +966,13 @@ const CATEGORIES: readonly Category[] = [
         match: ['chinanews.com'],
       },
       {
+        name: 'Martina Spáčilová — Zmizelé knihy (Charles University, 2014)',
+        url: 'https://dspace.cuni.cz/handle/20.500.11956/72113',
+        description:
+          'Master\'s thesis listing Czech books that were banned, stopped or pulped around 1968–72 during early normalisation in Czechoslovakia, compiled from Brabec\'s Slovník zakázaných autorů (1991) and other sources; used for 112 domestic titles.',
+        match: ['dspace.cuni.cz'],
+      },
+      {
         name: 'Hong Kong Free Press',
         url: 'https://hongkongfp.com',
         description:

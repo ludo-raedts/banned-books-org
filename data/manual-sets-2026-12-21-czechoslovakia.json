@@ -1,0 +1,3543 @@
+{
+ "generated": "2026-12-21",
+ "note": "Czechoslovakia 1968-72 vanished books: domestic books from the Spáčilová thesis table, hand-filtered (books only; reference works kept as books; uncertain/merged table rows dropped).",
+ "rows": [
+  {
+   "key": "cs-zk-aškenazy-ludvík-cestopis-s-jezevčíkem",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Cestopis s jezevčíkem",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ludvík Aškenazy"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Cestopis s jezevčíkem",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"poznámka u titulu Náklad z části zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-blažek-bohuslav-spasitelé",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Spasitelé",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bohuslav Blažek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Spasitelé",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"zničena Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-bodlák-karel-myšlenkový-svět-ladislava-klímy",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Myšlenkový svět Ladislava Klímy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Bodlák"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Myšlenkový svět",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-branald-adolf-valčík-z-lohengrina",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Valčík z Lohengrina",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Adolf Branald"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Valčík z Lohengrina",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-boukal-vítězslav-mládež-a-sexualita",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Mládež a sexualita",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vítězslav Boukal"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Mládež a sexualita",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-bondy-egon-básně-a-legendy",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Básně a legendy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Egon Bondy"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Básně a legendy",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-brousek-antonín-nouzový-východ",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Nouzový východ",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Antonín Brousek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Nouzový východ",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-brož-václav-kdo-je-kdo-v-československu-2-díl",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Kdo je kdo v Československu, 2. díl",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Václav Brož"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Kdo je kdo",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-brukner-josef-říkadla-k-obrázkům-j-lady",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Říkadla, k obrázkům J. Lady",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Brukner"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Říkadla, k obrázkům J.",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-březan-václav-deník-eugena-černína",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Deník Eugena Černína",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Václav Březan"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Deník Eugena Černína",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-čep-jan-modrá-a-zlatá",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Modrá a zlatá",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Čep"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Modrá a zlatá",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-čep-jan-sebrané-spisy",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Sebrané spisy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Čep"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: it was banned at proof stage for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Sebrané spisy",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Zakázán v korekturách\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-černá-jana-adresát-milena-jesenská",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Adresát Milena Jesenská",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jana Černá"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: its distribution was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Adresát Milena Jesenská",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Distribuce zakázána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-černý-jiří-hvězdy-světových-mikrofonů-2",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hvězdy světových mikrofonů 2",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Černý"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Hvězdy světových",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-černý-rudolf-jak-se-dělá-kontrarevoluce",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jak se dělá kontrarevoluce",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rudolf Černý"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was confiscated for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Jak se dělá kontrarevoluce",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad skonfiskován\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-černý-václav-křik-koruny-české-1-sešit",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Křik koruny české, 1. sešit",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Václav Černý"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Křik koruny české, 1.",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-červinka-františek-hlasy-bez-rámů",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hlasy bez rámů",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "František Červinka"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Hlasy bez rámů",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-čivrný-lumír-černá-paměť-stromu",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Černá paměť stromu",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lumír Čivrný"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Černá paměť stromu",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-daněk-wabi-podivnej-weekend",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Podivnej weekend",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Wabi Daněk"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Podivnej weekend",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-diviš-ivan-noé-vypouští-krkavce",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Noé vypouští krkavce",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ivan Diviš"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Noé vypouští krkavce",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-diviš-ivan-teorie-spolehlivosti",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Teorie spolehlivosti",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ivan Diviš"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Teorie spolehlivosti",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-dolista-karel-dějiny-milevského-kláštera",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Dějiny milevského kláštera",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Dolista"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Dějiny milevského",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-drozd-jan-člověk-pro-jeden-život",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Člověk pro jeden život",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Drozd"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Člověk pro jeden život",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-eichler-karel-hosté-od-svatého-diviše",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hosté od svatého Diviše",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Eichler"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: it was printed and the print run destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Hosté od svatého Diviše",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vytištěno, náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-emmert-františek-průvodce-českými-dějinami-20-století",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Průvodce českými dějinami 20. století",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "František Emmert"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Průvodce českými dějinami 20.",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-fárová-anna-současná-fotografie-v-česko-slovensku",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Současná fotografie v Česko/Slovensku",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Anna Fárová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Současná fotografie",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-filip-ota-blázen-ve-městě",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Blázen ve městě",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ota Filip"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Blázen ve městě",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-fischer-josef-glosy-k-české-otázce",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Glosy k české otázce",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Fischer"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Glosy k české otázce",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-fischl-viktor-hovory-s-janem-masarykem",
+   "country_code": "CS",
+   "year": 1968,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hovory s Janem Masarykem",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Viktor Fischl"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1968: the book edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Hovory s Janem Masarykem",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Knižní vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-florian-miroslav-květen-45",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Květen ‘45",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Miroslav Florian"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Květen ‘45",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-foglar-jaroslav-poklad-černého-delfína",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Poklad černého delfína",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jaroslav Foglar"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: most of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Poklad černého delfína",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Převážná část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-fulín-miloslav-tvář-moderního-jazzu",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Tvář moderního jazzu",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Miloslav Fulín"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Tvář moderního jazzu",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hajný-pavel-kde-teče-tennessee",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Kde teče Tennessee",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pavel Hajný"
+    },
+    {
+     "display_name": "Miloslav Šimek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Kde teče Tennessee",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hanzlík-josef-krajina-eufórie",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Krajina Eufórie",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Hanzlík"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Krajina Eufórie",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hauková-jiřina-letorosty",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Letorosty",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiřina Hauková"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: part of the print run was sent to the pulping mill for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Letorosty",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu do stoupy\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hejda-jiří-útěk",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Útěk",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Hejda"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Útěk",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hejda-zbyněk-blízkosti-smrti",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Blízkosti smrti",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Zbyněk Hejda"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Blízkosti smrti",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-holub-miroslav-stručné-úvahy",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Stručné úvahy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Miroslav Holub"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Stručné úvahy",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-holeček-josef-šlechtic-a-sedlák",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Šlechtic a sedlák",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Holeček"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Šlechtic a sedlák",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hochman-jiří-kronika-místodržení-v-čechách",
+   "country_code": "CS",
+   "year": 1968,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Kronika místodržení v Čechách",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Hochman"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1968: the edition was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Kronika místodržení v Čechách",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zničeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-horst-bernard-osamělá-jizba",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Osamělá jizba",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bernard Horst"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Osamělá jizba",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-homolka-jaromír-jihočeská-pozdně-gotická-plastika",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jihočeská pozdně gotická plastika",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jaromír Homolka"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Jihočeská pozdně",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hrabal-bohumil-domácí-úkoly",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Domácí úkoly",
+   "title_english_meaningful": "Homework",
+   "authors": [
+    {
+     "display_name": "Bohumil Hrabal"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the book never reached the market and the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Domácí úkoly",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Kniha nepřišla na trh, náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hrabal-bohumil-poupata",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Poupata",
+   "title_english_meaningful": "Buds",
+   "authors": [
+    {
+     "display_name": "Bohumil Hrabal"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Poupata",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-hrabal-bohumil-postřižiny",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Postřižiny",
+   "title_english_meaningful": "Cutting It Short",
+   "authors": [
+    {
+     "display_name": "Bohumil Hrabal"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Postřižiny",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-chalupný-emanuel-paměti",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Paměti",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Emanuel Chalupný"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Paměti",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-jestřáb-vojtěch-tvrdá-sláva-bodyčeků",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Tvrdá sláva bodyčeků",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vojtěch Jestřáb"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was scrapped for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Tvrdá sláva bodyčeků",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad sešrotován\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-juliš-emil-nová-země",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Nová země",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Emil Juliš"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Nová země",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-jungmann-milan-černé-hodinky-nad-knihami",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Černé hodinky nad knihami",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Milan Jungmann"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Černé hodinky nad",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kabeš-petr-odklad-krajiny",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Odklad krajiny",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Petr Kabeš"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Odklad krajiny",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kadlec-jaroslav-dějiny-vyšebrodského-kláštera",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Dějiny vyšebrodského kláštera",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jaroslav Kadlec"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Dějiny vyšebrodského",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kantůrková-eva-pozůstalost-pana-ábela",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Pozůstalost pana Ábela",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Eva Kantůrková"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Pozůstalost pana Ábela",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-karbusický-vladimír-podstata-umění",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Podstata umění",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vladimír Karbusický"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Podstata umění",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-klíma-ivan-milenci-na-jeden-den",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Milenci na jeden den",
+   "title_english_meaningful": "Lovers for a Day",
+   "authors": [
+    {
+     "display_name": "Ivan Klíma"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Milenci na jeden den",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-klíma-ladislav-cholupický-den",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Cholupický den",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ladislav Klíma"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Cholupický den",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-klímová-helena-studenti-a-moc",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Studenti a moc",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Helena Klímová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Studenti a moc",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-knap-josef-čas-kopřiv",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Čas kopřiv",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Knap"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Čas kopřiv",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kohout-pavel-z-deníku-kontrarevolucionáře",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Z deníku kontrarevolucionáře",
+   "title_english_meaningful": "From the Diary of a Counter-Revolutionary",
+   "authors": [
+    {
+     "display_name": "Pavel Kohout"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the prepared edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Z deníku kontrarevolucionáře",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Připravené vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kolář-jiří-prométheova-játra",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Prométheova játra",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Kolář"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Prométheova játra",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kolář-jiří-očitý-svědek",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Očitý svědek",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Kolář"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Očitý svědek",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kolář-jiří-básně-ticha",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Básně ticha",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Kolář"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Básně ticha",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kolář-jiří-dny-v-roce-a-roky-ve-dnech",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Dny v roce a Roky ve dnech",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Kolář"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Dny v roce a Roky ve",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"zkonfiskována Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-krátký-radoslav-jihočeské-pověsti",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jihočeské pověsti",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Radoslav Krátký"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Jihočeské pověsti",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kratochvíl-jiří-případ-se-chatnoirem",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Případ se Chatnoirem",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Kratochvíl"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Případ se Chatnoirem",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-krumbachová-ester-vražda-ing-čerta",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Vražda ing. Čerta",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ester Krumbachová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Vražda ing. Čerta",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kryl-karel-bratříčku-zavírej-vrátka",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Bratříčku, zavírej vrátka",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Kryl"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Bratříčku, zavírej vrátka",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kryštofek-oldřich-děti-knížka-a-my",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Děti, knížka a my",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Oldřich Kryštofek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Děti, knížka a my",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kubíček-ivan-modrýma-očima",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Modrýma očima",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ivan Kubíček"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Modrýma očima",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kuncíř-ladislav-život-pro-knihu",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Život pro knihu",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ladislav Kuncíř"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Život pro knihu",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kutnar-františek-dějiny-brambor",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Dějiny brambor",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "František Kutnar"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Dějiny brambor",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-kyncl-karel-menu-a-la-novináři",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Menu a la novináři",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Kyncl"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Menu a la novináři",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-lamač-miroslav-jiří-kolář-výtvarná-monografie",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jiří Kolář – výtvarná monografie",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Miroslav Lamač"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Jiří Kolář – výtvarná",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-lederer-jiří-psáno-do-daleka",
+   "country_code": "CS",
+   "year": 1968,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Psáno do daleka",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Lederer"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1968: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Psáno do daleka",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-lazecký-františek-stálice",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Stálice",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "František Lazecký"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Stálice",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-linhartová-věra-nastolení-krále",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Nastolení krále",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Věra Linhartová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Nastolení krále",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-loewenstein-bedřich-středověk-20-století",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Středověk 20. století",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bedřich Loewenstein"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Středověk 20. století",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-lopatka-jan-předpoklady-tvorby",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Předpoklady tvorby",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Lopatka"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Předpoklady tvorby",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-louda-jiří-česká-šlechtická-heraldika",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Česká šlechtická heraldika",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Louda"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Česká šlechtická",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-lustig-arnošt-modlitba-pro-kateřinu-horowitzovou",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Modlitba pro Kateřinu Horowitzovou",
+   "title_english_meaningful": "A Prayer for Katerina Horovitzova",
+   "authors": [
+    {
+     "display_name": "Arnošt Lustig"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Modlitba pro Kateřinu",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-mandler-emanuel-metropole",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Metropole",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Emanuel Mandler"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Metropole",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-mikulášek-oldřich-agogh",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Agogh",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Oldřich Mikulášek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Agogh",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-molnár-amedeo-valdenští-ve-středověku",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Valdenští ve středověku",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Amedeo Molnár"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Valdenští ve středověku",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-mráz-bohumír-mikuláš-medek-výtvarná-monografie",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Mikuláš Medek – výtvarná monografie",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bohumír Mráz"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: most of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Mikuláš Medek –",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad z velké části zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-otradovicová-jarmila-básnický-profil-jaroslava-durycha",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Básnický profil Jaroslava Durycha",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jarmila Otradovicová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Básnický profil",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-patočka-jan-o-smysl-dneška",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "O smysl dneška",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Patočka"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "O smysl dneška",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-pekař-josef-postavy-a-problémy-českých-dějin",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Postavy a problémy českých dějin",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Pekař"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Postavy a problémy českých",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-pinc-zdeněk-encyklopedie-od-a-do-z-a-zase-znova-",
+   "country_code": "CS",
+   "year": 1968,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Encyklopedie od A do Z (A zase znova)",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Zdeněk Pinc"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1968: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Encyklopedie od A do Z",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-reinerová-lenka-barva-slunce-a-noci",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Barva slunce a noci",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lenka Reinerová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Barva slunce a noci",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-reynek-bohuslav-odlet-vlaštovek",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Odlet vlaštovek",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bohuslav Reynek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Odlet vlaštovek",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-salivarová-zdena-honzlová",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Honzlová",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Zdena Salivarová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Honzlová",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-slavík-ivan-lampa-útěchy",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Lampa útěchy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ivan Slavík"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Lampa útěchy",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-seemann-richard-poločas-války",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Poločas války",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Richard Seemann"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Poločas války",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-smíšek-jan-etudy-o-socialismu",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Etudy o socialismu",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Smíšek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Etudy o socialismu",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-součková-milada-případ-poezie",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Případ poezie",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Milada Součková"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Případ poezie",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-stankovič-andrej-patagonie",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Patagonie",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Andrej Stankovič"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Patagonie",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-stoniš-miroslav-mrtví-rezaví-ptáci",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Mrtví rezaví ptáci",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Miroslav Stoniš"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: most of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Mrtví rezaví ptáci",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad z větší části zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-stránský-jiří-štěstí",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Štěstí",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jiří Stránský"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Štěstí",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-svobodová-nina-dům-u-božího-oka",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Dům u božího oka",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nina Svobodová"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Dům u božího oka",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-šiktanc-karel-jak-se-trhá-srdce",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jak se trhá srdce",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Šiktanc"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: publication was made impossible for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Jak se trhá srdce",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"znemožněno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-štorek-břetislav-rodné-zemi",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Rodné zemi",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Břetislav Štorek"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Rodné zemi",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-šusta-josef-léta-dětství-a-jinošství",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Léta dětství a jinošství",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Šusta"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Léta dětství a jinošství",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-švanda-pavel-hodinka-profesora-bojera",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hodinka profesora Bojera",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pavel Švanda"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Hodinka profesora",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-švandrlík-miloslav-hrdinové-a-jiní-podivíni",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Hrdinové a jiní podivíni",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Miloslav Švandrlík"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Hrdinové a jiní podivíni",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-šváb-ludvík-filmy-bez-diváků",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Filmy bez diváků",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ludvík Šváb"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Filmy bez diváků",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-švehla-jaroslav-jan-otto-život-a-dílo",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Jan Otto – Život a dílo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jaroslav Švehla"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Jan Otto – Život a dílo",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-teige-karel-zápasy-o-smysl-moderní-tvorby",
+   "country_code": "CS",
+   "year": 1969,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Zápasy o smysl moderní tvorby",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karel Teige"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1969: the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Zápasy o smysl moderní",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Náklad zničen\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-utitz-bedřich-kuba-exotika-všedního-dne",
+   "country_code": "CS",
+   "year": 1968,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Kuba, exotika všedního dne",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bedřich Utitz"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1968: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Kuba, exotika všedního",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-váchal-josef-očarovaná-šumava",
+   "country_code": "CS",
+   "year": 1971,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Očarovaná Šumava",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Josef Váchal"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1971: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Očarovaná Šumava",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-valenta-edvard-žil-jsem-s-miliardářem",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Žil jsem s miliardářem",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Edvard Valenta"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Žil jsem s miliardářem",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-vladislav-jan-portréty-a-autoportréty",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Portréty a autoportréty",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Vladislav"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Portréty a autoportréty",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-vyskočil-albert-dvojí-svár-duše-s-tělem",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Dvojí svár duše s tělem",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Albert Vyskočil"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the edition was banned for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Dvojí svár duše s tělem",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zakázáno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-werich-jan-bleška-a-veška",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Bleška a veška",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jan Werich"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: part of the print run was destroyed for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Bleška a veška",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Část nákladu zničena\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-wernisch-ivan-král-něviňátek",
+   "country_code": "CS",
+   "year": 1972,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Král něviňátek",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ivan Wernisch"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1972: the edition was cancelled for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Král něviňátek",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Vydání zrušeno\". Table row parsed from PDF layout."
+  },
+  {
+   "key": "cs-zk-zogata-jindřich-oheň-na-horách",
+   "country_code": "CS",
+   "year": 1970,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Oheň na horách",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jindřich Zogata"
+    }
+   ],
+   "original_language": "cs",
+   "first_published_year": null,
+   "description_ban": "Czechoslovakia, 1970: the typeset text was broken up before printing for ideological reasons during early normalisation; one of the \"vanished books\" (\"zmizelé knihy\") of 1968–72 (Spáčilová 2014, after Brabec 1991).",
+   "confidence": "high",
+   "sources": [
+    {
+     "url": "https://dspace.cuni.cz/handle/20.500.11956/72113",
+     "name": "Martina Spáčilová, Zmizelé knihy (Charles University, 2014), table 2, compiled from Brabec, Slovník zakázaných autorů 1948–1980 (1991) and other sources",
+     "type": "academic",
+     "quote": "Oheň na horách",
+     "supports": "listed as a domestic Czech book banned or destroyed 1968–72"
+    }
+   ],
+   "review_notes": "Year = year of the (stopped) edition in the thesis table; status in the source: \"Sazba rozmetána\". Table row parsed from PDF layout."
+  }
+ ]
+}
