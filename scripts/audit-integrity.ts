@@ -34,6 +34,7 @@ import { adminClient } from '../src/lib/supabase'
 import { isAllowedImageUrl } from '../src/lib/allowed-image-hosts'
 import { slugify } from '../src/lib/imports/slugify'
 import { titlesMatch } from '../src/lib/enrich/title-match'
+import { isOrganizationAuthor } from '../src/lib/organization-authors'
 
 const sb = adminClient()
 const THIS_YEAR = new Date().getFullYear()
@@ -261,7 +262,8 @@ async function runChecks(): Promise<Finding[]> {
 
   // 6. non-person authors (publishers / orgs / anon groups misfiled as people)
   const nonPerson = authors.filter(
-    (a) => !NON_PERSON_WHITELIST.has(a.display_name) &&
+    // registered organizations (src/lib/organization-authors.ts) are legitimate corporate credits
+    (a) => !NON_PERSON_WHITELIST.has(a.display_name) && !isOrganizationAuthor(a.slug) &&
       NON_PERSON_PATTERNS.some((re) => re.test(a.display_name)),
   )
   findings.push({

@@ -28,6 +28,21 @@ export const ORGANIZATION_AUTHOR_SLUGS = new Set<string>([
   // Q1412264). Credited as editor of Coming to Power (1981) — a collective
   // credit, not a pen name, so it has no birth year, photo or personal bio.
   'samois',
+  // Corporate / committee credits found by audit-integrity's non-person check
+  // (2026-12-21): government bodies, party committees, study committees, a foundation's
+  // reporters' desk. Real catalogue credits, not people.
+  'born-this-way-foundation-reporters',
+  'institutes-department-of-curriculum-studies',
+  'youth-study-series-committee',
+  'malayan-communist-party-central-committee',
+  'the-general-political-department-of-the-people-liberation-army-china',
+  'study-comm-of-the-c-c-p-tientsin-municipal-council',
+  'all-cordinating-committee-progressive-studens',
+  'the-united-states-department-of-defense',
+  'memorial-service-committee-for-former-revolutionary-warriors-singapore',
+  'russian-literary-advisory-committee',
+  'lpm-prm-perak-state-liaison-committee-secretariat',
+  'united-states-department-of-the-army',
 ])
 
 export function isOrganizationAuthor(slug: string): boolean {

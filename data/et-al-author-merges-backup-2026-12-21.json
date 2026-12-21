@@ -1,0 +1,40 @@
+[
+ {
+  "from": {
+   "id": "9498",
+   "slug": "rubel-maximilien-et-al",
+   "display_name": "Rubel, Maximilien (Et al)"
+  },
+  "to": {
+   "id": "9497",
+   "slug": "rubel-maximilien",
+   "display_name": "Rubel, Maximilien"
+  },
+  "bookAuthors": [
+   {
+    "book_id": "14188",
+    "author_id": "9498",
+    "role": "author"
+   }
+  ]
+ },
+ {
+  "from": {
+   "id": "28249",
+   "slug": "yrjo-et-al-jylha",
+   "display_name": "Yrjö et al. Jylhä"
+  },
+  "to": {
+   "id": "28248",
+   "slug": "yrjo-jylha",
+   "display_name": "Yrjö Jylhä"
+  },
+  "bookAuthors": [
+   {
+    "book_id": "33751",
+    "author_id": "28249",
+    "role": "author"
+   }
+  ]
+ }
+]
