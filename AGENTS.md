@@ -3,9 +3,13 @@
 This is a TypeScript/Next.js project deployed on Vercel with Supabase (Postgres via PostgREST) and Cloudflare in front. Be mindful of s-maxage/ISR caching, service_role query timeouts (~8s), and Supabase egress when making changes.
 
 <!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
 <!-- END:nextjs-agent-rules -->
 
 # Vercel plugin is intentionally disabled
@@ -38,7 +42,13 @@ Always verify data changes with a read-only DB query before AND after applying t
 
 ## Git Workflow
 
-After completing a task, commit AND push to origin unless told otherwise, with a descriptive message summarizing what and why (for data work: counts and scope).
+After completing a task, commit with a descriptive message summarizing what and why (for data work: counts and scope).
+
+**Push is batched, because every push with app-code changes triggers a paid Vercel build** (Standard builds are billed per minute from 2026-12 onwards; `scripts/vercel-ignore.sh` already skips commits that only touch data/docs/scripts/migrations/*.md). So:
+- Commit locally after each task, but do NOT push automatically. Push only when the user says so ("push", "ship it", "klaar") or when a series of related steps is finished.
+- When a commit touches app code (`src/`, `public/`, config, deps), say in the wrap-up that it is committed but not yet pushed, so the user can bundle further ideas first.
+- Data/docs/scripts-only commits never trigger a build, so those may be pushed right away.
+- Before pushing, list the unpushed commits (`git log origin/main..HEAD --oneline`) and push them in one go.
 
 ## Enrichment Pipeline
 
