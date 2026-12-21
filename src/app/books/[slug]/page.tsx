@@ -46,6 +46,7 @@ import { equivalentTitles } from '@/lib/native-title'
 import { explainerForReasonSlugs } from '@/lib/reason-explainers'
 import { videoForBook } from '@/lib/featured-videos'
 import { screenEntryForBook, screenAnchorHref } from '@/lib/screen-adaptations'
+import { BookOpen, Clapperboard } from 'lucide-react'
 import YouTubeEmbed from '@/components/youtube-embed'
 import BanTimeline, { type TimelineRow } from '@/components/ban-timeline'
 import { countryFlag } from '@/lib/country-flag'
@@ -2293,28 +2294,6 @@ export default async function BookPage({
         />
       )}
 
-      {/* On screen — deep link to this book's section of the adaptations essay
-          (lib/screen-adaptations.ts; the anchor is the book slug). Sits after
-          the book's own records and background: it is about the film, and film
-          bans are not part of the catalogue. */}
-      {screenEntry && (
-        <Link
-          href={screenAnchorHref(screenEntry.slug)}
-          className="group mb-8 block rounded-xl border border-neutral-200 bg-white px-5 py-4 transition-colors hover:border-oxblood"
-        >
-          <span className="text-xs font-semibold uppercase tracking-wide text-neutral-500">
-            {screenEntry.works.length > 0 ? 'On screen' : 'Never filmed'}
-          </span>
-          <span className="mt-1 block font-serif text-lg font-semibold text-gray-900 group-hover:text-oxblood">
-            {screenEntry.bookPageLinkText}
-          </span>
-          <span className="mt-1 block text-sm leading-relaxed text-gray-600">{screenEntry.verdictLine}.</span>
-          <span className="mt-2 block text-sm font-medium text-oxblood">
-            Read the essay <span aria-hidden="true">→</span>
-          </span>
-        </Link>
-      )}
-
       {/* What next — after everything that belongs to THIS book: the answer, the
           records, and the background on those records. It first sat between the
           table and the background, where it invited the reader to leave while
@@ -2342,9 +2321,35 @@ export default async function BookPage({
             ))}
           </ul>
         )}
+        {/* On screen — deep link to this book's section of the adaptations
+            essay (lib/screen-adaptations.ts; the anchor is the book slug). It
+            was a card of its own above this panel; as one row here it costs a
+            line instead of a block, and sits with the reading-club guide as
+            the same kind of thing: more about this book elsewhere on the
+            site. The icons tell the two rows apart at a glance. */}
+        {screenEntry && (
+          <div className="mt-5 border-t border-gray-200 pt-4">
+            <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-gray-600">
+              <Clapperboard className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              {screenEntry.works.length > 0 ? 'On screen' : 'Never filmed'}
+            </h3>
+            <p className="mt-1.5 leading-snug">
+              <Link
+                href={screenAnchorHref(screenEntry.slug)}
+                className="font-medium text-oxblood underline underline-offset-2 decoration-oxblood/30 hover:decoration-oxblood"
+              >
+                {screenEntry.bookPageLinkText}<span aria-hidden="true">{'\u00a0'}→</span>
+              </Link>
+            </p>
+            <p className="mt-1 text-sm leading-snug text-gray-600">{screenEntry.verdictLine}.</p>
+          </div>
+        )}
         {readingClubLink && (
           <div className="mt-5 border-t border-gray-200 pt-4">
-            <h3 className="text-xs font-semibold uppercase tracking-wide text-gray-600">Reading club · {readingClubLink.trackLabel}</h3>
+            <h3 className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-gray-600">
+              <BookOpen className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              Reading club · {readingClubLink.trackLabel}
+            </h3>
             <p className="mt-1.5 leading-snug">
               <Link
                 href={readingClubLink.href}
