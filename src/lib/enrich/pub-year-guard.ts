@@ -31,9 +31,19 @@ export const PUB_YEAR_CEILING_ZA_SQL = `
   where n.country_code = 'ZA' and s.slug = 'government' and n.year_started is not null
   group by n.book_id`
 
+// Any ban, any country: a book cannot first appear more than 50 years AFTER it was banned.
+// A gap that large is never samizdat/posthumous release; it is a modern reprint or e-book year
+// (VA Index titles on "2023", MY periodicals on "2021", NZ/ES/JP reprints). 126 books nulled
+// 2026-12-21 by fix-implausible-pub-years.ts; this stops the harvest re-stamping them.
+export const PUB_YEAR_CEILING_ANY_SQL = `
+  select n.book_id, min(n.year_started) + 50 as ceiling
+  from bans n
+  where n.year_started is not null
+  group by n.book_id`
+
 export async function loadPubYearCeilings(pg: Client): Promise<Map<number, number>> {
   const ceilings = new Map<number, number>()
-  for (const sql of [PUB_YEAR_CEILING_SQL, PUB_YEAR_CEILING_ZA_SQL]) {
+  for (const sql of [PUB_YEAR_CEILING_SQL, PUB_YEAR_CEILING_ZA_SQL, PUB_YEAR_CEILING_ANY_SQL]) {
     const { rows } = await pg.query(sql)
     for (const r of rows) {
       const id = Number(r.book_id), c = Number(r.ceiling)
