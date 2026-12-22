@@ -1,14 +1,13 @@
 // Targeted cache bust for the "in the news" block on book pages.
 //
-// books/[slug] runs on a 7-day ISR window and reads its news through ONE
-// shared Data Cache entry (loadPublishedNews in book-relations.ts, tag
-// 'news-items'). Busting that tag would mark every book page stale at once —
-// a route-wide (soft) bust, which on a crawler-swept catalogue means ~20k
-// background regenerations. Instead, after news lands we work out which books
-// the new items actually mention and revalidatePath() only those pages. When
-// such a page regenerates, Next checks the shared news entry against the
-// page's soft (path) tags and refetches it, so the block is fresh for exactly
-// the books that changed and nobody else pays.
+// books/[slug] runs on a 7-day ISR window and caches each book's news matches
+// in its own Data Cache entry (book-relations.ts, tag 'news-items'). Busting
+// that tag would mark every book page stale at once — a route-wide (soft) bust,
+// which on a crawler-swept catalogue means ~20k background regenerations.
+// Instead, after news lands we work out which books the new items actually
+// mention and revalidatePath() only those pages. When such a page regenerates,
+// Next checks its news entry against the page's soft (path) tags and refetches
+// it, so the block is fresh for exactly the books that changed.
 //
 // The match rule mirrors findNewsForTitles(): every title variant, trimmed,
 // lower-cased, ≥ 4 chars, as a case-insensitive substring of title + summary.

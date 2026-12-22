@@ -28,6 +28,7 @@
 // explicitly here for the same reason the similar-books query already was.
 import { unstable_cache } from 'next/cache'
 import { adminClient } from './supabase'
+import { filterNews, newsNeedles, newsOrFilter } from './news-needles'
 
 // Both TTLs equal books/[slug]'s `revalidate` (7 days) ON PURPOSE. Next.js
 // lowers a route's effective ISR window to the shortest unstable_cache/fetch
@@ -39,11 +40,11 @@ import { adminClient } from './supabase'
 //
 // Freshness is event-driven, not time-based:
 //  - relations change on imports/enrichment; enrich-all's end-of-run bust
-//    (scripts/lib/revalidate.ts) and a big-import tag bust (scripts/README.md
-//    §1) cover that;
+//    (scripts/lib/revalidate.ts) covers the changed pages; the rest follows
+//    within the TTL (scripts/README.md §1);
 //  - news: fetch-news + the admin publish action revalidatePath() exactly the
 //    book pages whose titles the new items mention (src/lib/news-book-match.ts).
-//    A page regeneration then refreshes the shared entry below through its
+//    A page regeneration then refreshes that book's entry below through its
 //    soft (path) tags. Do NOT revalidateTag(NEWS_ITEMS_TAG) on the daily cron:
 //    every book page carries that tag, so it is a route-wide (soft) bust and
 //    brings the ~20k/day regenerations straight back.
@@ -157,58 +158,43 @@ export function loadReasonBans(reasonId: number | null): Promise<ReasonBanRow[]>
 
 // ── News ─────────────────────────────────────────────────────────────────────
 //
-// One cached fetch of every published item (~610 KB by 2026-10-31, under the
-// 2 MB Data Cache entry ceiling) replaces a per-book OR-of-ILIKEs.
-const loadPublishedNews = unstable_cache(
-  async (): Promise<NewsItem[]> => {
-    const { data } = await adminClient()
+// One cached entry per set of title variants, filled by a query that returns
+// only that book's matches.
+//
+// Do not call another unstable_cache from inside this one: Next skips the inner
+// cache read when nested. Until 2026-12-22 this function did that with a shared
+// "all published news" entry, so every miss re-read the whole table.
+const _newsForNeedles = unstable_cache(
+  async (key: string, limit: number): Promise<NewsItem[]> => {
+    const needles = key.split('\n')
+    const { data, error } = await adminClient()
       .from('news_items')
       .select('id, title, source_url, source_name, published_at, summary')
       .eq('status', 'published')
+      .or(newsOrFilter(needles))
       .order('published_at', { ascending: false })
-    return (data ?? []) as unknown as NewsItem[]
+      // Above `limit`: the pre-filter is a superset, filterNews() narrows it.
+      .limit(20)
+    // Throw so a failed query is not cached as "no news" for a week.
+    if (error) throw new Error(`book news: ${error.message}`)
+    return filterNews((data ?? []) as unknown as NewsItem[], needles, limit)
   },
-  ['published-news-items'],
+  ['book-news-matches-v2'],
   { revalidate: NEWS_TTL, tags: [NEWS_ITEMS_TAG] },
 )
 
 /**
  * Up to `limit` published news items mentioning any of `titleVariants` in their
- * title or summary, newest first — the in-memory equivalent of the ILIKE OR
- * this replaces. Matching is case-insensitive substring, same as `ilike %…%`.
+ * title or summary, newest first. Matching is case-insensitive substring.
  */
 export function findNewsForTitles(
   titleVariants: string[],
   limit = 3,
 ): Promise<NewsItem[]> {
-  const needles = [...new Set(
-    titleVariants.map(t => t.trim().toLowerCase()).filter(t => t.length >= 4),
-  )].sort()
+  const needles = newsNeedles(titleVariants)
   if (needles.length === 0) return Promise.resolve([])
-  return _newsForNeedles(needles.join('\n'), limit)
-}
-
-// Per-book result cache in front of the shared blob. Runtime Cache bills per
-// 8 KB read unit (from 2027-01-29), so reading the whole table (~80 units) on
-// every book render was the dominant cost; this entry is ~1 unit, and the blob
-// is only read on a miss. Freshness is unchanged: a revalidatePath() of the
-// book page refreshes this entry through the same soft (path) tags.
-const _newsForNeedles = unstable_cache(
-  async (key: string, limit: number): Promise<NewsItem[]> =>
-    matchNews(key.split('\n'), limit),
-  ['book-news-matches'],
-  { revalidate: NEWS_TTL, tags: [NEWS_ITEMS_TAG] },
-)
-
-async function matchNews(needles: string[], limit: number): Promise<NewsItem[]> {
-  const news = await loadPublishedNews()
-  const hits: NewsItem[] = []
-  for (const item of news) {
-    const haystack = `${item.title}\n${item.summary ?? ''}`.toLowerCase()
-    if (needles.some(n => haystack.includes(n))) {
-      hits.push(item)
-      if (hits.length >= limit) break // already sorted newest-first by the query
-    }
-  }
-  return hits
+  return _newsForNeedles(needles.join('\n'), limit).catch((e: unknown) => {
+    console.warn(e instanceof Error ? e.message : e)
+    return []
+  })
 }

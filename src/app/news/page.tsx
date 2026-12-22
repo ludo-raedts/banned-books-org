@@ -14,8 +14,8 @@ import Eyebrow from '@/components/section/Eyebrow'
 // that forces the whole route dynamic, so a `revalidate` export is a dead
 // letter here (it silently never cached anything; /stats had the same bug).
 // The per-request queries are light (one 30-row news page + a count); the
-// heavy part — the linkify reference corpus of every book title — is cached
-// in loadLinkifyRefs below.
+// heavy part — the linkify reference corpus of every book title — is kept
+// in memory by loadLinkifyRefs below.
 export const dynamic = 'force-dynamic'
 
 // Items per page. Tuned so a typical page is ~3–6 daily groups under the
@@ -52,34 +52,45 @@ type CountryRef = { code: string; name_en: string }
 // Reference corpus for linkifying book titles + country names in summaries.
 // Paginated so the FULL catalogue is covered — the previous single
 // .range(0, 9999) fetch silently dropped everything past 10k rows, so half
-// the ~20k books were never linked. Cached 24h: titles/slugs change rarely,
-// and this saves a multi-MB Supabase read per pageview. Sequential pages are
-// fine here — the cold fill runs at most once a day.
-const loadLinkifyRefs = unstable_cache(
-  async (): Promise<{ books: BookRef[]; countries: CountryRef[] }> => {
-    const supabase = adminClient()
-    const books: BookRef[] = []
-    for (let offset = 0; ; offset += 1000) {
-      const { data, error } = await supabase
-        .from('books')
-        .select('slug, title')
-        // Stable total order or .range() pagination skips/dupes rows.
-        .order('id')
-        .range(offset, offset + 999)
-      if (error) throw error
-      books.push(...((data ?? []) as BookRef[]))
-      if (!data || data.length < 1000) break
-    }
-    const { data: countries, error } = await supabase
-      .from('countries')
-      .select('code, name_en')
-      .range(0, 299)
+// the ~20k books were never linked.
+//
+// Held in the function instance's memory for 24h, not in unstable_cache: the
+// corpus is ~3 MB (over the 2 MB entry limit), and it is read from inside
+// loadNewsPage's cache, where Next skips inner cache reads anyway.
+async function fetchLinkifyRefs(): Promise<{ books: BookRef[]; countries: CountryRef[] }> {
+  const supabase = adminClient()
+  const books: BookRef[] = []
+  for (let offset = 0; ; offset += 1000) {
+    const { data, error } = await supabase
+      .from('books')
+      .select('slug, title')
+      // Stable total order or .range() pagination skips/dupes rows.
+      .order('id')
+      .range(offset, offset + 999)
     if (error) throw error
-    return { books, countries: (countries ?? []) as CountryRef[] }
-  },
-  ['news-linkify-refs'],
-  { revalidate: 86400, tags: ['news-linkify-refs'] },
-)
+    books.push(...((data ?? []) as BookRef[]))
+    if (!data || data.length < 1000) break
+  }
+  const { data: countries, error } = await supabase
+    .from('countries')
+    .select('code, name_en')
+    .range(0, 299)
+  if (error) throw error
+  return { books, countries: (countries ?? []) as CountryRef[] }
+}
+
+const LINKIFY_TTL_MS = 86_400_000
+let linkifyRefs: { at: number; value: ReturnType<typeof fetchLinkifyRefs> } | null = null
+
+function loadLinkifyRefs() {
+  if (!linkifyRefs || Date.now() - linkifyRefs.at > LINKIFY_TTL_MS) {
+    const value = fetchLinkifyRefs()
+    linkifyRefs = { at: Date.now(), value }
+    // A failed read must not stick for a day.
+    value.catch(() => { if (linkifyRefs?.value === value) linkifyRefs = null })
+  }
+  return linkifyRefs.value
+}
 
 // "Friday, 8 May 2026" — anchored in UTC so the header is stable regardless
 // of the visitor's timezone (matches how published_at is stored).
@@ -181,7 +192,7 @@ const loadNewsPage = unstable_cache(
         .eq('status', 'published')
         .order('published_at', { ascending: false, nullsFirst: false })
         .range(offset, offset + ITEMS_PER_PAGE - 1),
-      // full book + country corpus for linkify — cached 24h, see loadLinkifyRefs
+      // full book + country corpus for linkify — see loadLinkifyRefs
       loadLinkifyRefs(),
     ])
     const items = (rawItems ?? []) as NewsItem[]
