@@ -1,0 +1,6713 @@
+{
+ "renames": [
+  {
+   "id": 22817,
+   "from": "Johannes Aegidius (Agupacnus)",
+   "to": "Josephus Abudacnus",
+   "page": 2,
+   "kind": "ocr"
+  },
+  {
+   "id": 22835,
+   "from": "Antonio d'Apano",
+   "to": "Antonio d'Adamo",
+   "page": 4,
+   "kind": "ocr"
+  },
+  {
+   "id": 22846,
+   "from": "Aunens H",
+   "to": "H. Ahrens",
+   "page": 5,
+   "kind": "ocr"
+  },
+  {
+   "id": 22865,
+   "from": "Alboize and Maover",
+   "to": "Alboize and A. Mauguet",
+   "page": 6,
+   "kind": "ocr"
+  },
+  {
+   "id": 22864,
+   "from": "Petrus Constantinus Albitius",
+   "to": "Petrus Constantinus Albinius",
+   "page": 6,
+   "kind": "ocr"
+  },
+  {
+   "id": 22875,
+   "from": "Theophilus Aletheus",
+   "to": "Theophilus Alethaeus",
+   "page": 6,
+   "kind": "ocr"
+  },
+  {
+   "id": 22879,
+   "from": "Heron of Alexandria",
+   "to": "Heliodorus Alexicacus",
+   "page": 7,
+   "kind": "attribution"
+  },
+  {
+   "id": 22923,
+   "from": "Gisbertus Voetius",
+   "to": "Gisbertus Amstelius",
+   "page": 9,
+   "kind": "attribution"
+  },
+  {
+   "id": 22907,
+   "from": "Mercurius Ambachius",
+   "to": "Melchior Ambachius",
+   "page": 9,
+   "kind": "ocr"
+  },
+  {
+   "id": 22905,
+   "from": "Michael Amarus",
+   "to": "Michael Amatus",
+   "page": 9,
+   "kind": "ocr"
+  },
+  {
+   "id": 22922,
+   "from": "Nicolaus Auspurt",
+   "to": "Nicolaus Amsdorffius",
+   "page": 9,
+   "kind": "ocr"
+  },
+  {
+   "id": 22915,
+   "from": "Wolfgang Ameling",
+   "to": "Wolfgang Amling",
+   "page": 9,
+   "kind": "ocr"
+  },
+  {
+   "id": 22987,
+   "from": "Axpm Arcolus",
+   "to": "Andreas Argolus",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 22985,
+   "from": "Benedetto Aretino",
+   "to": "Benedictus Aretius",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 22978,
+   "from": "Caesare Aovillinus",
+   "to": "Caesar Aquilinus",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 22983,
+   "from": "Caro Anpvisi",
+   "to": "Carlo Arduini",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 22988,
+   "from": "G. Ancyrophylax",
+   "to": "G. Argyrophylax",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 22986,
+   "from": "Luigi Franci Arcentano",
+   "to": "Luigi Francesco d'Argentano",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 22989,
+   "from": "Perrus de Scudalupis",
+   "to": "Petrus Arlensis de Scudalupis",
+   "page": 14,
+   "kind": "ocr"
+  },
+  {
+   "id": 23015,
+   "from": "Dorota Aszmann",
+   "to": "Dorotheus Ascianus",
+   "page": 17,
+   "kind": "ocr"
+  },
+  {
+   "id": 23041,
+   "from": "Mic. Avenpano",
+   "to": "Michael Avendaño",
+   "page": 18,
+   "kind": "ocr"
+  },
+  {
+   "id": 23043,
+   "from": "Scam. d’Avenstein",
+   "to": "Schmid d'Avenstein",
+   "page": 18,
+   "kind": "ocr"
+  },
+  {
+   "id": 23031,
+   "from": "Auruccio Vic",
+   "to": "Vincenzo Auruccio",
+   "page": 18,
+   "kind": "ocr"
+  },
+  {
+   "id": 23050,
+   "from": "Aurelio Aviro",
+   "to": "Aurelius Avitus",
+   "page": 19,
+   "kind": "ocr"
+  },
+  {
+   "id": 23047,
+   "from": "Joannes Avicenius",
+   "to": "Joannes Avicinius",
+   "page": 19,
+   "kind": "ocr"
+  },
+  {
+   "id": 23060,
+   "from": "Arnoldus Bacmeister",
+   "to": "Arnoldus Bachimius",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23064,
+   "from": "Claudio Bapulellus",
+   "to": "Claudius Baduellus",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23063,
+   "from": "Conrad Bapius",
+   "to": "Conrad Badius",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23067,
+   "from": "Giovanni Battista Baccher",
+   "to": "Giovanni Bonifacio Bagatta",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23065,
+   "from": "Giuseppe Baccanari",
+   "to": "Giuseppe Bagarotti",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23072,
+   "from": "Lupus Bairius",
+   "to": "Louis Bailly",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23071,
+   "from": "Rosinus Barclyus",
+   "to": "Robert Baillie",
+   "page": 20,
+   "kind": "ocr"
+  },
+  {
+   "id": 23090,
+   "from": "Pompeo Barga",
+   "to": "Pompeo Barba",
+   "page": 22,
+   "kind": "ocr"
+  },
+  {
+   "id": 23106,
+   "from": "Bonaventura Bano",
+   "to": "Bonaventura Baro",
+   "page": 23,
+   "kind": "ocr"
+  },
+  {
+   "id": 23100,
+   "from": "Giulio Bartoli",
+   "to": "Giulio Barlow",
+   "page": 23,
+   "kind": "ocr"
+  },
+  {
+   "id": 23113,
+   "from": "Guilielmus Barrer",
+   "to": "Guilielmus Barret",
+   "page": 23,
+   "kind": "ocr"
+  },
+  {
+   "id": 23104,
+   "from": "Iohannes Barnestus",
+   "to": "Iohannes Barnesius",
+   "page": 23,
+   "kind": "ocr"
+  },
+  {
+   "id": 23102,
+   "from": "Ros. Barnes",
+   "to": "Robert Barnes",
+   "page": 23,
+   "kind": "ocr"
+  },
+  {
+   "id": 23120,
+   "from": "Mosè Banzi",
+   "to": "Carlo Mosè Barzi",
+   "page": 24,
+   "kind": "ocr"
+  },
+  {
+   "id": 23121,
+   "from": "Jean-Baptiste-Benoît Bas",
+   "to": "Philippe Le Bas",
+   "page": 24,
+   "kind": "ocr"
+  },
+  {
+   "id": 23136,
+   "from": "Carlo Barcù",
+   "to": "D. Batachi",
+   "page": 25,
+   "kind": "ocr"
+  },
+  {
+   "id": 23142,
+   "from": "Dominicus Baubius",
+   "to": "Dominicus Baudius",
+   "page": 25,
+   "kind": "ocr"
+  },
+  {
+   "id": 23135,
+   "from": "Hieremias Bastincius",
+   "to": "Hieremias Bastingius",
+   "page": 25,
+   "kind": "ocr"
+  },
+  {
+   "id": 23147,
+   "from": "Octavianus Bayandus",
+   "to": "Octavianus Bayardus",
+   "page": 25,
+   "kind": "ocr"
+  },
+  {
+   "id": 23141,
+   "from": "P. L. Bauclai",
+   "to": "P. L. Bauclair",
+   "page": 25,
+   "kind": "ocr"
+  },
+  {
+   "id": 27384,
+   "from": "Étienne Banny",
+   "to": "Étienne Bauny",
+   "page": 25,
+   "kind": "ocr"
+  },
+  {
+   "id": 23158,
+   "from": "Iacobus Pludentinus",
+   "to": "Iacobus Bedrotus",
+   "page": 26,
+   "kind": "ocr"
+  },
+  {
+   "id": 23162,
+   "from": "Gerardo Berruomo",
+   "to": "Gottardo Bell'Huomo",
+   "page": 27,
+   "kind": "ocr"
+  },
+  {
+   "id": 23161,
+   "from": "Luca Berti",
+   "to": "Luca Belli",
+   "page": 27,
+   "kind": "ocr"
+  },
+  {
+   "id": 23171,
+   "from": "Bexiamin Tudelen",
+   "to": "Benjamin of Tudela",
+   "page": 28,
+   "kind": "ocr"
+  },
+  {
+   "id": 23183,
+   "from": "Joseph Anton RercatoLD",
+   "to": "Joseph Anton Berchtold",
+   "page": 28,
+   "kind": "ocr"
+  },
+  {
+   "id": 23172,
+   "from": "Paul Bexius",
+   "to": "Paul Benius",
+   "page": 28,
+   "kind": "ocr"
+  },
+  {
+   "id": 23173,
+   "from": "Pietro Benazar",
+   "to": "Pietro Bennazar",
+   "page": 28,
+   "kind": "ocr"
+  },
+  {
+   "id": 23190,
+   "from": "Martin Brückner",
+   "to": "Matthias Berlichius",
+   "page": 29,
+   "kind": "ocr"
+  },
+  {
+   "id": 23186,
+   "from": "Theophilus Berenicus",
+   "to": "Theodosius Berenicus",
+   "page": 29,
+   "kind": "ocr"
+  },
+  {
+   "id": 23210,
+   "from": "Franciscus Berrus",
+   "to": "Franciscus Bettus",
+   "page": 30,
+   "kind": "ocr"
+  },
+  {
+   "id": 23237,
+   "from": "Gaspare Bice",
+   "to": "Gaspar Bigel",
+   "page": 32,
+   "kind": "ocr"
+  },
+  {
+   "id": 23236,
+   "from": "Johannes Biedenbach",
+   "to": "Johannes Bidenbach",
+   "page": 32,
+   "kind": "ocr"
+  },
+  {
+   "id": 23240,
+   "from": "Manto Bieowi",
+   "to": "Mario de' Bignoni",
+   "page": 32,
+   "kind": "ocr"
+  },
+  {
+   "id": 23243,
+   "from": "Franciscus Bicor",
+   "to": "Franciscus Bigot",
+   "page": 33,
+   "kind": "ocr"
+  },
+  {
+   "id": 23244,
+   "from": "Franciscus Bin",
+   "to": "Franciscus Bihl",
+   "page": 33,
+   "kind": "ocr"
+  },
+  {
+   "id": 23246,
+   "from": "Georgius Binperus",
+   "to": "Georgius Binderus",
+   "page": 33,
+   "kind": "ocr"
+  },
+  {
+   "id": 23245,
+   "from": "Johannes Bitsrenius",
+   "to": "Johannes Bilstenius",
+   "page": 33,
+   "kind": "ocr"
+  },
+  {
+   "id": 23259,
+   "from": "Antonius Fabri Bleyianus",
+   "to": "Antonius Fabri Bleynianus",
+   "page": 34,
+   "kind": "ocr"
+  },
+  {
+   "id": 23266,
+   "from": "Damasus Buys",
+   "to": "Damasus Blyenburgius",
+   "page": 34,
+   "kind": "ocr"
+  },
+  {
+   "id": 23267,
+   "from": "Giorgio Boccalosi",
+   "to": "Girolamo Bocalosi",
+   "page": 34,
+   "kind": "ocr"
+  },
+  {
+   "id": 23260,
+   "from": "Nicolaus Broccius",
+   "to": "Nicolaus Bloccius",
+   "page": 34,
+   "kind": "ocr"
+  },
+  {
+   "id": 23289,
+   "from": "Bernhard Borzano",
+   "to": "Bernhard Bolzano",
+   "page": 35,
+   "kind": "ocr"
+  },
+  {
+   "id": 23272,
+   "from": "Daniel Bopembergius",
+   "to": "Daniel Bodenbergius",
+   "page": 35,
+   "kind": "ocr"
+  },
+  {
+   "id": 23286,
+   "from": "I. A. Boissard",
+   "to": "J. A. Boissonade",
+   "page": 35,
+   "kind": "ocr"
+  },
+  {
+   "id": 23283,
+   "from": "Piero Garro Bossio",
+   "to": "Pier Carlo Boggio",
+   "page": 35,
+   "kind": "ocr"
+  },
+  {
+   "id": 23295,
+   "from": "Antonius Boxerius",
+   "to": "Antonius Bonfinius",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23305,
+   "from": "Beato Bononia",
+   "to": "Bernardus a Bononia",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23296,
+   "from": "Ferdinando Bon",
+   "to": "Filippo de Boni",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23308,
+   "from": "Francesco Borsieri",
+   "to": "Francesco Bonucci",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23303,
+   "from": "Franciscus Bonner",
+   "to": "Franciscus Bonnei",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23290,
+   "from": "Henricus Bometius",
+   "to": "Henricus Bomelius",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23304,
+   "from": "Hermannus Boxerus",
+   "to": "Hermannus Bonnus",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23297,
+   "from": "J. Bonichon",
+   "to": "J. Bonicel",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23301,
+   "from": "Sieur de Boulleu",
+   "to": "Sieur de Bonlieu",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23307,
+   "from": "Sergio Borsicnone",
+   "to": "Stefano Bonsignore",
+   "page": 36,
+   "kind": "ocr"
+  },
+  {
+   "id": 23319,
+   "from": "Charles Borsos",
+   "to": "Charles Emmanuel Borjon",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23326,
+   "from": "Giovanni Boscur",
+   "to": "Giovanni Boschi",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23317,
+   "from": "Henri de Bornier and Édouard Charton",
+   "to": "Henri Bordier and Édouard Charton",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23321,
+   "from": "Iacobus Bonwirius",
+   "to": "Iacobus Bornitius",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23323,
+   "from": "Manuel Bonanatus",
+   "to": "Martinus Borrhaus",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23325,
+   "from": "Marcus Bonrius",
+   "to": "Matthias Bortius",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23313,
+   "from": "Nicolaus Bonsowius",
+   "to": "Nicolaus Borbonius",
+   "page": 37,
+   "kind": "ocr"
+  },
+  {
+   "id": 23336,
+   "from": "Bartolomeo Borraro",
+   "to": "Bartolomeo Bottaro",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23333,
+   "from": "Borra Canto",
+   "to": "Carlo Botta",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23337,
+   "from": "Francesco Maria Borrazzi",
+   "to": "Francesco Maria Bottazzi",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23338,
+   "from": "Giovanni Borrero",
+   "to": "Giovanni Bottero",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23331,
+   "from": "Ioannes Borsaccus",
+   "to": "Ioannes Botsaccus",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23342,
+   "from": "Joseph Bouvier de la Motte",
+   "to": "Joseph Bourdillon",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23339,
+   "from": "Zacharias Bovemius",
+   "to": "Zacharias Boverius",
+   "page": 38,
+   "kind": "ocr"
+  },
+  {
+   "id": 23353,
+   "from": "Brandmuller Gasp",
+   "to": "Gaspar Brandmuller",
+   "page": 39,
+   "kind": "ocr"
+  },
+  {
+   "id": 23355,
+   "from": "Georg BnavpLacht",
+   "to": "Georg Braudlacht",
+   "page": 39,
+   "kind": "ocr"
+  },
+  {
+   "id": 23354,
+   "from": "Guilelmus Brauczer",
+   "to": "Guilelmus Brauczek",
+   "page": 39,
+   "kind": "ocr"
+  },
+  {
+   "id": 23346,
+   "from": "Lupus Bozzeus",
+   "to": "Ludovicus Bouzaeus",
+   "page": 39,
+   "kind": "ocr"
+  },
+  {
+   "id": 23352,
+   "from": "Usario Baaxbr",
+   "to": "Ubaldo Brandi",
+   "page": 39,
+   "kind": "ocr"
+  },
+  {
+   "id": 23373,
+   "from": "Henri de Rohan",
+   "to": "Henricus Breulaeus",
+   "page": 40,
+   "kind": "attribution"
+  },
+  {
+   "id": 23367,
+   "from": "Johann Friedrich von Baer",
+   "to": "Johann Friedrich Le Bret",
+   "page": 40,
+   "kind": "ocr"
+  },
+  {
+   "id": 23364,
+   "from": "Johannes Brentits",
+   "to": "Johannes Brentius",
+   "page": 40,
+   "kind": "ocr"
+  },
+  {
+   "id": 23369,
+   "from": "Paulus Baerranus",
+   "to": "Paulus Brettanus",
+   "page": 40,
+   "kind": "ocr"
+  },
+  {
+   "id": 23388,
+   "from": "Andrew Barlow",
+   "to": "Adolphus Brontius",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23385,
+   "from": "Camillo Brognoli",
+   "to": "Candido Brognolo",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23376,
+   "from": "Eve Bérard",
+   "to": "Eugène Briffault",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23394,
+   "from": "Franciscus Brova",
+   "to": "Franciscus Broya",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23383,
+   "from": "Iacobus Brocarpus",
+   "to": "Iacobus Brocardus",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23395,
+   "from": "Pierre de Brusac",
+   "to": "Petrus Brubachius",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23384,
+   "from": "Victor Broprat, seu Brophaeus",
+   "to": "Victor Brodeau",
+   "page": 41,
+   "kind": "ocr"
+  },
+  {
+   "id": 23403,
+   "from": "Antonius Bruopinus",
+   "to": "Antonius Bruodinus",
+   "page": 42,
+   "kind": "ocr"
+  },
+  {
+   "id": 23410,
+   "from": "Eva de la Brière",
+   "to": "Eugène de la Bryère",
+   "page": 42,
+   "kind": "ocr"
+  },
+  {
+   "id": 23402,
+   "from": "Joris van den Brande",
+   "to": "Giordano Bruno",
+   "page": 42,
+   "kind": "ocr"
+  },
+  {
+   "id": 23401,
+   "from": "Tacitus of Brunswick",
+   "to": "Iacobus Brunsvicensis",
+   "page": 42,
+   "kind": "ocr"
+  },
+  {
+   "id": 23413,
+   "from": "Nicolaus Brungensis",
+   "to": "Nicolaus Buceres",
+   "page": 42,
+   "kind": "ocr"
+  },
+  {
+   "id": 23422,
+   "from": "G. Aman",
+   "to": "G. Amad. Buhle",
+   "page": 43,
+   "kind": "ocr"
+  },
+  {
+   "id": 23421,
+   "from": "Jean-Baptiste-Gottlieb Buchez",
+   "to": "Johann Gottlieb Buhle",
+   "page": 43,
+   "kind": "ocr"
+  },
+  {
+   "id": 23420,
+   "from": "T. R. Buenos",
+   "to": "T. R. Bugnoin",
+   "page": 43,
+   "kind": "ocr"
+  },
+  {
+   "id": 23440,
+   "from": "C. F. Bunpacu",
+   "to": "C. F. Burdach",
+   "page": 44,
+   "kind": "ocr"
+  },
+  {
+   "id": 23435,
+   "from": "Ferdinando Buonaccorsi",
+   "to": "Ferdinando Buongiorni",
+   "page": 44,
+   "kind": "ocr"
+  },
+  {
+   "id": 23438,
+   "from": "Franciscus Buncanpi",
+   "to": "Franciscus Burcardi",
+   "page": 44,
+   "kind": "ocr"
+  },
+  {
+   "id": 23431,
+   "from": "Giuseppe Buzza",
+   "to": "Giuseppe Buniva",
+   "page": 44,
+   "kind": "ocr"
+  },
+  {
+   "id": 23446,
+   "from": "Herman Buscurvs",
+   "to": "Hermann Buschius",
+   "page": 45,
+   "kind": "ocr"
+  },
+  {
+   "id": 23443,
+   "from": "Nicola Bunlawacchi",
+   "to": "Nicola Burlamacchi",
+   "page": 45,
+   "kind": "ocr"
+  },
+  {
+   "id": 23447,
+   "from": "Perr Busccw",
+   "to": "Petrus van Buscum",
+   "page": 45,
+   "kind": "ocr"
+  },
+  {
+   "id": 23451,
+   "from": "Cager M",
+   "to": "M. Cabet",
+   "page": 46,
+   "kind": "ocr"
+  },
+  {
+   "id": 23456,
+   "from": "Michael de Carsena",
+   "to": "Michael de Cesena",
+   "page": 46,
+   "kind": "ocr"
+  },
+  {
+   "id": 23469,
+   "from": "Ave Carrer",
+   "to": "Auguste Callet",
+   "page": 47,
+   "kind": "ocr"
+  },
+  {
+   "id": 23468,
+   "from": "Georgius Caurxrus",
+   "to": "Georg Calixtus",
+   "page": 47,
+   "kind": "ocr"
+  },
+  {
+   "id": 23457,
+   "from": "L. Alphonsus Canacnet",
+   "to": "L. Alphonse Cahagnet",
+   "page": 47,
+   "kind": "ocr"
+  },
+  {
+   "id": 23487,
+   "from": "Eusebius Canipius",
+   "to": "Eusebius Candidus",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23484,
+   "from": "Florian Caxale",
+   "to": "Florian Canale",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23483,
+   "from": "Hieronymus Caucius",
+   "to": "Hieronymus Le Camus",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23491,
+   "from": "Ioannes Caxnerius",
+   "to": "Ioannes Cannerius",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23488,
+   "from": "Johannes Canipius",
+   "to": "Johannes Candidus",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23473,
+   "from": "Johannes Carvisius",
+   "to": "Johannes Kahl",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23472,
+   "from": "Johannes Cavvisus",
+   "to": "John Calvin",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23489,
+   "from": "Caxpipus PANTAL",
+   "to": "Pantaleon Candidus",
+   "page": 48,
+   "kind": "ocr"
+  },
+  {
+   "id": 23504,
+   "from": "Francesco Caputo",
+   "to": "Carlo Francesco Capuro",
+   "page": 49,
+   "kind": "ocr"
+  },
+  {
+   "id": 23495,
+   "from": "Francesco Mania de Capreriis",
+   "to": "Francesco Maria de Capellis",
+   "page": 49,
+   "kind": "ocr"
+  },
+  {
+   "id": 23496,
+   "from": "Lartius Capilupus",
+   "to": "Laelius Capilupus",
+   "page": 49,
+   "kind": "ocr"
+  },
+  {
+   "id": 23497,
+   "from": "Wolfeane Capiro",
+   "to": "Wolfgang Fabricius Capito",
+   "page": 49,
+   "kind": "ocr"
+  },
+  {
+   "id": 23513,
+   "from": "Alexander Canen",
+   "to": "Alexander Carerius",
+   "page": 50,
+   "kind": "ocr"
+  },
+  {
+   "id": 23516,
+   "from": "Eusebius Carlymneshin",
+   "to": "Eusebius Carlymmeshin",
+   "page": 50,
+   "kind": "ocr"
+  },
+  {
+   "id": 23514,
+   "from": "Carlo Carafa",
+   "to": "Ioannes Carion",
+   "page": 50,
+   "kind": "attribution"
+  },
+  {
+   "id": 23515,
+   "from": "Carlo Isingrini",
+   "to": "Isidoro Carli",
+   "page": 50,
+   "kind": "ocr"
+  },
+  {
+   "id": 23537,
+   "from": "Casauicomes Can",
+   "to": "Carolus Casalicchius",
+   "page": 52,
+   "kind": "ocr"
+  },
+  {
+   "id": 23527,
+   "from": "Giuseppe Cannozzi",
+   "to": "Giuseppe Carrozzi",
+   "page": 52,
+   "kind": "ocr"
+  },
+  {
+   "id": 23536,
+   "from": "Juan de Casas",
+   "to": "Joan Casalas",
+   "page": 52,
+   "kind": "ocr"
+  },
+  {
+   "id": 23535,
+   "from": "Ludovicus Canvazarus",
+   "to": "Ludovicus Carvajalus",
+   "page": 52,
+   "kind": "ocr"
+  },
+  {
+   "id": 23534,
+   "from": "Canrwricarus Taom",
+   "to": "Thomas Cartwright",
+   "page": 52,
+   "kind": "ocr"
+  },
+  {
+   "id": 23550,
+   "from": "Giovanni Battista Castalio",
+   "to": "Johannes Baptista Castaldus",
+   "page": 53,
+   "kind": "ocr"
+  },
+  {
+   "id": 23565,
+   "from": "Hieronymus Caraneus",
+   "to": "Hieronymus Cataneus",
+   "page": 54,
+   "kind": "ocr"
+  },
+  {
+   "id": 23559,
+   "from": "Soromator Ioas",
+   "to": "Ioannes del Castillo Sotomayor",
+   "page": 54,
+   "kind": "ocr"
+  },
+  {
+   "id": 23563,
+   "from": "Nicola Cartazano",
+   "to": "Nicola Catalano",
+   "page": 54,
+   "kind": "ocr"
+  },
+  {
+   "id": 23590,
+   "from": "Carlo Hignox",
+   "to": "Hieronymus Cato",
+   "page": 56,
+   "kind": "ocr"
+  },
+  {
+   "id": 23594,
+   "from": "Ioannes Barri",
+   "to": "Ioannes Baptista Catumsyritus",
+   "page": 56,
+   "kind": "ocr"
+  },
+  {
+   "id": 23592,
+   "from": "Carraneus Ocrav",
+   "to": "Octavianus Cattaneus",
+   "page": 56,
+   "kind": "ocr"
+  },
+  {
+   "id": 23601,
+   "from": "Cesare Ansaldi",
+   "to": "Ansaldo Cebà",
+   "page": 57,
+   "kind": "ocr"
+  },
+  {
+   "id": 23604,
+   "from": "Alexander Cevicuitus",
+   "to": "Andreas Celichius",
+   "page": 58,
+   "kind": "ocr"
+  },
+  {
+   "id": 23607,
+   "from": "Ludwig Cettorius",
+   "to": "Ludovicus Cellotius",
+   "page": 58,
+   "kind": "ocr"
+  },
+  {
+   "id": 23609,
+   "from": "Petrus Cessus",
+   "to": "Petrus Cenedo",
+   "page": 58,
+   "kind": "ocr"
+  },
+  {
+   "id": 23621,
+   "from": "Auguste Cuano",
+   "to": "J. Auguste Chaho",
+   "page": 59,
+   "kind": "ocr"
+  },
+  {
+   "id": 23616,
+   "from": "Orno Pabergen",
+   "to": "Otho Cerberus",
+   "page": 59,
+   "kind": "ocr"
+  },
+  {
+   "id": 23633,
+   "from": "M. e G. Larny",
+   "to": "M. de La Châtre",
+   "page": 60,
+   "kind": "ocr"
+  },
+  {
+   "id": 23634,
+   "from": "Martin du Causse",
+   "to": "Martin du Chesne",
+   "page": 60,
+   "kind": "ocr"
+  },
+  {
+   "id": 23648,
+   "from": "Bernardus Cuoveroxius",
+   "to": "Bermondus Choveronius",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23645,
+   "from": "Petrus Crorus",
+   "to": "Firmianus Chlorus",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23641,
+   "from": "Francesco Cucco",
+   "to": "Francesco Chiecco",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23646,
+   "from": "Hyacinthus Cuovetius",
+   "to": "Hyacinthus Choquetius",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23640,
+   "from": "Iohannes Curavetta",
+   "to": "Iohannes Baptista Chiavetta",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23639,
+   "from": "Leonardo Chiaromanni",
+   "to": "Leopoldo Chiaromanni",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23638,
+   "from": "Ster. Ciara",
+   "to": "Stefano di Chiara",
+   "page": 61,
+   "kind": "ocr"
+  },
+  {
+   "id": 23659,
+   "from": "Conradus Cnobloch",
+   "to": "Conradus Churrerus",
+   "page": 62,
+   "kind": "ocr"
+  },
+  {
+   "id": 23663,
+   "from": "Fiorentino Cammaricone",
+   "to": "Fil. Ciammaricone",
+   "page": 62,
+   "kind": "ocr"
+  },
+  {
+   "id": 23658,
+   "from": "Gaspar Cervantes de Gaeta",
+   "to": "Gaspar Churrerus",
+   "page": 62,
+   "kind": "ocr"
+  },
+  {
+   "id": 23651,
+   "from": "Ioannes Christenies",
+   "to": "Ioannes Christenius",
+   "page": 62,
+   "kind": "ocr"
+  },
+  {
+   "id": 23675,
+   "from": "Nicolaus Cisserus",
+   "to": "Nicolaus Cisnerus",
+   "page": 63,
+   "kind": "ocr"
+  },
+  {
+   "id": 23673,
+   "from": "Perrin Ciorrius",
+   "to": "Petrus Cioffius",
+   "page": 63,
+   "kind": "ocr"
+  },
+  {
+   "id": 23678,
+   "from": "Severinus of Arnold",
+   "to": "Arnoldus Clapmarius",
+   "page": 64,
+   "kind": "ocr"
+  },
+  {
+   "id": 23680,
+   "from": "Eva Clartus",
+   "to": "Eugenius Clarius",
+   "page": 64,
+   "kind": "ocr"
+  },
+  {
+   "id": 23677,
+   "from": "Joannes Crasus Hertzbergen",
+   "to": "Joannes Clajus Hertzbergen",
+   "page": 64,
+   "kind": "ocr"
+  },
+  {
+   "id": 23709,
+   "from": "Andreas Clupius",
+   "to": "Andreas Cludius",
+   "page": 65,
+   "kind": "ocr"
+  },
+  {
+   "id": 23715,
+   "from": "Jacob Cock",
+   "to": "Jodocus Cock",
+   "page": 65,
+   "kind": "ocr"
+  },
+  {
+   "id": 23727,
+   "from": "Carolus Cogelius",
+   "to": "Charieus Cogelius",
+   "page": 66,
+   "kind": "ocr"
+  },
+  {
+   "id": 23728,
+   "from": "Gilbert Cocx",
+   "to": "Gilbertus Cognatus",
+   "page": 66,
+   "kind": "ocr"
+  },
+  {
+   "id": 23726,
+   "from": "Ioannes Cocleus",
+   "to": "Ioannes Cogelerus",
+   "page": 66,
+   "kind": "ocr"
+  },
+  {
+   "id": 23723,
+   "from": "Martin Coppen",
+   "to": "Martin Codognat",
+   "page": 66,
+   "kind": "ocr"
+  },
+  {
+   "id": 23724,
+   "from": "Caelius E…",
+   "to": "Michael Caelius",
+   "page": 66,
+   "kind": "ocr"
+  },
+  {
+   "id": 23745,
+   "from": "Heinrich Cortes",
+   "to": "Henricus Collendal",
+   "page": 68,
+   "kind": "ocr"
+  },
+  {
+   "id": 23746,
+   "from": "Iulianus Correus",
+   "to": "Iulianus Collensis",
+   "page": 68,
+   "kind": "ocr"
+  },
+  {
+   "id": 23736,
+   "from": "Nicolaus Cortado",
+   "to": "Nicolaus Collado",
+   "page": 68,
+   "kind": "ocr"
+  },
+  {
+   "id": 23735,
+   "from": "Stern Coretti",
+   "to": "Stephanus Coleti",
+   "page": 68,
+   "kind": "ocr"
+  },
+  {
+   "id": 23753,
+   "from": "Bragio SixctEnico",
+   "to": "Biagio Sinclerico Colonna",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23760,
+   "from": "Bovius Coubasson",
+   "to": "Bonitus Combasson",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23763,
+   "from": "Franciscus Comseris",
+   "to": "François Combefis",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23762,
+   "from": "Franciscus Comge",
+   "to": "François La Combe",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23748,
+   "from": "Giuseppe Corlini",
+   "to": "Giuseppe Collina",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23752,
+   "from": "Johann Wildung von Waldsee",
+   "to": "Johann Colnerus",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23750,
+   "from": "Salvatore Corru",
+   "to": "Salvatore Collu",
+   "page": 69,
+   "kind": "ocr"
+  },
+  {
+   "id": 23765,
+   "from": "Lvici Comerti",
+   "to": "Luigi Cometti",
+   "page": 70,
+   "kind": "ocr"
+  },
+  {
+   "id": 23807,
+   "from": "Nicolaus Coxen",
+   "to": "Nicolaus Conen",
+   "page": 73,
+   "kind": "ocr"
+  },
+  {
+   "id": 23796,
+   "from": "Marianus a Conceptione",
+   "to": "Pius Maria a Conceptione",
+   "page": 73,
+   "kind": "ocr"
+  },
+  {
+   "id": 23816,
+   "from": "Bartholomaeus Conformatus",
+   "to": "Bartholomaeus Conformi",
+   "page": 74,
+   "kind": "ocr"
+  },
+  {
+   "id": 23823,
+   "from": "Stefano Corsalvi",
+   "to": "Stefano Consalvi",
+   "page": 75,
+   "kind": "ocr"
+  },
+  {
+   "id": 23849,
+   "from": "Antonius Googe",
+   "to": "Antonius Cooke",
+   "page": 77,
+   "kind": "ocr"
+  },
+  {
+   "id": 23855,
+   "from": "Jopius Bartu",
+   "to": "Balthasar Copius",
+   "page": 77,
+   "kind": "ocr"
+  },
+  {
+   "id": 23851,
+   "from": "Coopervs Toon",
+   "to": "Thomas Cooper",
+   "page": 77,
+   "kind": "ocr"
+  },
+  {
+   "id": 23877,
+   "from": "Antonius de Corrantes, seu Corro",
+   "to": "Antonius de Corro",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23866,
+   "from": "Corpus Enric",
+   "to": "Enricus Cordus",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23872,
+   "from": "Iacobus Conxerus",
+   "to": "Iacobus Cornerus",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23868,
+   "from": "Connerius Ianus",
+   "to": "Ianus Cornerius",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23881,
+   "from": "Iosephus Corrasse",
+   "to": "Iosephus Ignatius Cortasse",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23865,
+   "from": "Corfelius Marc. Torgen",
+   "to": "Marcus Cordelius",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23864,
+   "from": "Conbeau Thom",
+   "to": "Thomas Corbeau",
+   "page": 78,
+   "kind": "ocr"
+  },
+  {
+   "id": 23887,
+   "from": "Axpr. Corvus",
+   "to": "Andreas Corvus",
+   "page": 79,
+   "kind": "ocr"
+  },
+  {
+   "id": 23898,
+   "from": "Ernest Cormannus",
+   "to": "Ernestus Cothmannus",
+   "page": 79,
+   "kind": "ocr"
+  },
+  {
+   "id": 23884,
+   "from": "G. Corvara",
+   "to": "G. Corvaia",
+   "page": 79,
+   "kind": "ocr"
+  },
+  {
+   "id": 23891,
+   "from": "Ioannes Gosmius",
+   "to": "Ioannes Cosmius",
+   "page": 79,
+   "kind": "ocr"
+  },
+  {
+   "id": 23900,
+   "from": "Ioannes Franciscus Corta",
+   "to": "Ioannes Franciscus Cotta",
+   "page": 79,
+   "kind": "ocr"
+  },
+  {
+   "id": 23911,
+   "from": "Bartolomeo da Crema",
+   "to": "Battista da Crema",
+   "page": 80,
+   "kind": "ocr"
+  },
+  {
+   "id": 23904,
+   "from": "Milo Eboracensis",
+   "to": "Miles Coverdale",
+   "page": 80,
+   "kind": "ocr"
+  },
+  {
+   "id": 23924,
+   "from": "Guilielmus Crowarus",
+   "to": "Guilielmus Crowaeus",
+   "page": 81,
+   "kind": "ocr"
+  },
+  {
+   "id": 23920,
+   "from": "Nicolaus Crocerus",
+   "to": "Nicolaus Crogerus",
+   "page": 81,
+   "kind": "ocr"
+  },
+  {
+   "id": 23929,
+   "from": "Tommaso Crupeli",
+   "to": "Tommaso Crudeli",
+   "page": 81,
+   "kind": "ocr"
+  },
+  {
+   "id": 23944,
+   "from": "Coriolanus Curio",
+   "to": "Coelius Horatius Curio",
+   "page": 82,
+   "kind": "ocr"
+  },
+  {
+   "id": 23942,
+   "from": "Joannes Curaeus",
+   "to": "Joachim Curaeus",
+   "page": 82,
+   "kind": "ocr"
+  },
+  {
+   "id": 23937,
+   "from": "José de los Reyes",
+   "to": "José Anastácio da Cunha",
+   "page": 82,
+   "kind": "ocr"
+  },
+  {
+   "id": 23936,
+   "from": "Leonardus Cuneus (Curaeus)",
+   "to": "Leonardus Culmannus",
+   "page": 82,
+   "kind": "ocr"
+  },
+  {
+   "id": 23941,
+   "from": "Roberto Cermelli",
+   "to": "Roberto Curalt",
+   "page": 82,
+   "kind": "ocr"
+  },
+  {
+   "id": 23956,
+   "from": "Hans Bock",
+   "to": "Hadrianus Damman",
+   "page": 83,
+   "kind": "ocr"
+  },
+  {
+   "id": 23950,
+   "from": "Ioannes Tuom",
+   "to": "Ioannes Thomas a Sancto Cyrillo",
+   "page": 83,
+   "kind": "ocr"
+  },
+  {
+   "id": 23967,
+   "from": "A. Desay",
+   "to": "A. Debay",
+   "page": 84,
+   "kind": "ocr"
+  },
+  {
+   "id": 23966,
+   "from": "Franciscus Datis",
+   "to": "Franciscus Datidis",
+   "page": 84,
+   "kind": "ocr"
+  },
+  {
+   "id": 23960,
+   "from": "Michael Dannemayr",
+   "to": "Matthias Dannemayr",
+   "page": 84,
+   "kind": "ocr"
+  },
+  {
+   "id": 23976,
+   "from": "Philippus Depekindus",
+   "to": "Fridericus Dedekindus",
+   "page": 85,
+   "kind": "ocr"
+  },
+  {
+   "id": 23996,
+   "from": "Iohannes Dexckius",
+   "to": "Iohannes Denckius",
+   "page": 86,
+   "kind": "ocr"
+  },
+  {
+   "id": 24005,
+   "from": "Desovevx mr",
+   "to": "Desqueux",
+   "page": 87,
+   "kind": "ocr"
+  },
+  {
+   "id": 24001,
+   "from": "Descuamps Feuix",
+   "to": "Felix Deschamps",
+   "page": 87,
+   "kind": "ocr"
+  },
+  {
+   "id": 23999,
+   "from": "Dexvs Hexe",
+   "to": "Henricus Denys",
+   "page": 87,
+   "kind": "ocr"
+  },
+  {
+   "id": 24034,
+   "from": "Johannes Conradus Digrerichius",
+   "to": "Johannes Conradus Dieterichius",
+   "page": 90,
+   "kind": "ocr"
+  },
+  {
+   "id": 24048,
+   "from": "Bartolo da Fano",
+   "to": "Bartolomeo Dionigi",
+   "page": 91,
+   "kind": "ocr"
+  },
+  {
+   "id": 24044,
+   "from": "Francesco D'Isì",
+   "to": "Francesco Dini",
+   "page": 91,
+   "kind": "ocr"
+  },
+  {
+   "id": 24043,
+   "from": "Friedrich Dixen",
+   "to": "Fridericus a Dinhein",
+   "page": 91,
+   "kind": "ocr"
+  },
+  {
+   "id": 24047,
+   "from": "G. Diopati",
+   "to": "G. Diodati",
+   "page": 91,
+   "kind": "ocr"
+  },
+  {
+   "id": 24045,
+   "from": "Riccardo Diormus",
+   "to": "Richardus Dinothus",
+   "page": 91,
+   "kind": "ocr"
+  },
+  {
+   "id": 24082,
+   "from": "M. Disrixcrio",
+   "to": "M. Distel",
+   "page": 94,
+   "kind": "ocr"
+  },
+  {
+   "id": 24094,
+   "from": "Leonardo Dolce",
+   "to": "Lodovico Dolce",
+   "page": 95,
+   "kind": "ocr"
+  },
+  {
+   "id": 27399,
+   "from": "Paulus Dorscius",
+   "to": "Paulus Dolscius",
+   "page": 95,
+   "kind": "ocr"
+  },
+  {
+   "id": 24093,
+   "from": "Perrinus Docuinus",
+   "to": "Petrus Dogninus",
+   "page": 95,
+   "kind": "ocr"
+  },
+  {
+   "id": 24099,
+   "from": "Franciscus Low: AvroN",
+   "to": "Anton Francesco Doni",
+   "page": 96,
+   "kind": "ocr"
+  },
+  {
+   "id": 24101,
+   "from": "Bers van Dores",
+   "to": "Bernard van Doren",
+   "page": 96,
+   "kind": "ocr"
+  },
+  {
+   "id": 24102,
+   "from": "Guillaume Doness",
+   "to": "Guillaume Doresses",
+   "page": 96,
+   "kind": "ocr"
+  },
+  {
+   "id": 24098,
+   "from": "Ioannes Dosarus",
+   "to": "Ioannes Paulus Donatus",
+   "page": 96,
+   "kind": "ocr"
+  },
+  {
+   "id": 24108,
+   "from": "Dousa, seu Douza laxus",
+   "to": "Janus Dousa",
+   "page": 96,
+   "kind": "ocr"
+  },
+  {
+   "id": 24123,
+   "from": "E. Dursu, dit de Blanc-Mont",
+   "to": "E. Dufeu",
+   "page": 97,
+   "kind": "ocr"
+  },
+  {
+   "id": 24122,
+   "from": "Henri Dupone",
+   "to": "Henricus Dudone",
+   "page": 97,
+   "kind": "ocr"
+  },
+  {
+   "id": 24119,
+   "from": "Laurentius Dripta",
+   "to": "Laurentius a Dript",
+   "page": 97,
+   "kind": "ocr"
+  },
+  {
+   "id": 24128,
+   "from": "J. A. Dulac",
+   "to": "J. A. Dulaure",
+   "page": 98,
+   "kind": "ocr"
+  },
+  {
+   "id": 24127,
+   "from": "Jacques Dester",
+   "to": "Jacques-Joseph Duguet",
+   "page": 98,
+   "kind": "ocr"
+  },
+  {
+   "id": 24126,
+   "from": "M. Durrenoy",
+   "to": "M. Dufrenoy",
+   "page": 98,
+   "kind": "ocr"
+  },
+  {
+   "id": 24130,
+   "from": "Madame Duxoxer",
+   "to": "Madame Dunoyer",
+   "page": 98,
+   "kind": "ocr"
+  },
+  {
+   "id": 24124,
+   "from": "Patrick Durry",
+   "to": "Patrick Duffy",
+   "page": 98,
+   "kind": "ocr"
+  },
+  {
+   "id": 24141,
+   "from": "Georgius Esovrr",
+   "to": "Georgius Ebouff",
+   "page": 99,
+   "kind": "ocr"
+  },
+  {
+   "id": 24142,
+   "from": "Iustus Eccarpus",
+   "to": "Iustus Eccardus",
+   "page": 99,
+   "kind": "ocr"
+  },
+  {
+   "id": 24139,
+   "from": "EsernaRT Marn",
+   "to": "Matthias Eberhart",
+   "page": 99,
+   "kind": "ocr"
+  },
+  {
+   "id": 24140,
+   "from": "Paulus Eserus",
+   "to": "Paulus Eberus",
+   "page": 99,
+   "kind": "ocr"
+  },
+  {
+   "id": 24156,
+   "from": "Hexer von Einsiedel",
+   "to": "Henricus ab Einsiedel",
+   "page": 100,
+   "kind": "ocr"
+  },
+  {
+   "id": 24160,
+   "from": "Paulus Etcuawox Pragen",
+   "to": "Paulus Elchanon",
+   "page": 100,
+   "kind": "ocr"
+  },
+  {
+   "id": 24174,
+   "from": "Gaspard Erœius",
+   "to": "Gaspar Elogius",
+   "page": 101,
+   "kind": "ocr"
+  },
+  {
+   "id": 24178,
+   "from": "Stephanus Exonerus",
+   "to": "Stephanus Emonerius",
+   "page": 101,
+   "kind": "ocr"
+  },
+  {
+   "id": 24175,
+   "from": "Thomas Elysio",
+   "to": "Thomas Elysius",
+   "page": 101,
+   "kind": "ocr"
+  },
+  {
+   "id": 24189,
+   "from": "Exxopi0 Paria",
+   "to": "Ennodio Papia",
+   "page": 103,
+   "kind": "ocr"
+  },
+  {
+   "id": 24226,
+   "from": "J. C. van Enckel",
+   "to": "J. C. van Erckel",
+   "page": 106,
+   "kind": "ocr"
+  },
+  {
+   "id": 24224,
+   "from": "Nicolaus Enpenius",
+   "to": "Nicolaus Erbenius",
+   "page": 106,
+   "kind": "ocr"
+  },
+  {
+   "id": 24222,
+   "from": "Erastus Tuow",
+   "to": "Thomas Erastus",
+   "page": 106,
+   "kind": "ocr"
+  },
+  {
+   "id": 24230,
+   "from": "Henricus Entzberg",
+   "to": "Henricus Ertzberg",
+   "page": 107,
+   "kind": "ocr"
+  },
+  {
+   "id": 24227,
+   "from": "Johannes Ennesrus",
+   "to": "Johannes August Ernesti",
+   "page": 107,
+   "kind": "ocr"
+  },
+  {
+   "id": 24231,
+   "from": "Paulus Enwachus",
+   "to": "Paulus Erynachus",
+   "page": 107,
+   "kind": "ocr"
+  },
+  {
+   "id": 24273,
+   "from": "Evagrius of Pontus",
+   "to": "Augustinus Eugubinus",
+   "page": 110,
+   "kind": "attribution"
+  },
+  {
+   "id": 24272,
+   "from": "Eugenius Bntcen",
+   "to": "Eugenius Brugensis",
+   "page": 110,
+   "kind": "ocr"
+  },
+  {
+   "id": 24271,
+   "from": "Theophilus Erastus",
+   "to": "Theophilus Eugenius",
+   "page": 110,
+   "kind": "ocr"
+  },
+  {
+   "id": 24282,
+   "from": "Evans Lupov",
+   "to": "Ludovicus Evans",
+   "page": 111,
+   "kind": "ocr"
+  },
+  {
+   "id": 24316,
+   "from": "Annibale Cromaz",
+   "to": "Appio Anneo de Faba Cromaziano",
+   "page": 113,
+   "kind": "ocr"
+  },
+  {
+   "id": 24314,
+   "from": "Michael Eyguen",
+   "to": "Michael Eychlerus",
+   "page": 113,
+   "kind": "ocr"
+  },
+  {
+   "id": 24325,
+   "from": "Andreas Dures",
+   "to": "Erasmus Fabricius",
+   "page": 114,
+   "kind": "ocr"
+  },
+  {
+   "id": 24346,
+   "from": "Giovanni Fanconi",
+   "to": "Giovanni Falconi",
+   "page": 115,
+   "kind": "ocr"
+  },
+  {
+   "id": 24342,
+   "from": "Facius Pauzus",
+   "to": "Paulus Fagius",
+   "page": 115,
+   "kind": "ocr"
+  },
+  {
+   "id": 24356,
+   "from": "Fayus Ant",
+   "to": "Antonius Fayus",
+   "page": 116,
+   "kind": "ocr"
+  },
+  {
+   "id": 24360,
+   "from": "Ioannes Fecurius",
+   "to": "Ioannes Fechtius",
+   "page": 117,
+   "kind": "ocr"
+  },
+  {
+   "id": 24368,
+   "from": "Felsinus Pair",
+   "to": "Philippus Felsinus",
+   "page": 117,
+   "kind": "ocr"
+  },
+  {
+   "id": 24363,
+   "from": "Stanisław Feliks",
+   "to": "Stanislaus Felic",
+   "page": 117,
+   "kind": "ocr"
+  },
+  {
+   "id": 24384,
+   "from": "Christian Freystelius",
+   "to": "Christian Freustelius",
+   "page": 118,
+   "kind": "ocr"
+  },
+  {
+   "id": 24387,
+   "from": "Francesco Ficonori",
+   "to": "Francesco de Ficoroni",
+   "page": 118,
+   "kind": "ocr"
+  },
+  {
+   "id": 24380,
+   "from": "Iohannes Ferts",
+   "to": "Iohannes Ferus",
+   "page": 118,
+   "kind": "ocr"
+  },
+  {
+   "id": 24389,
+   "from": "Jovis Mica de Ficamienes",
+   "to": "Jovis Mich. de Figarieres",
+   "page": 118,
+   "kind": "ocr"
+  },
+  {
+   "id": 24388,
+   "from": "Valentinus Fidlerus",
+   "to": "Valerius Fidlerus",
+   "page": 118,
+   "kind": "ocr"
+  },
+  {
+   "id": 24397,
+   "from": "Ioannes Firolius",
+   "to": "Ioannes Filpotus",
+   "page": 119,
+   "kind": "ocr"
+  },
+  {
+   "id": 24404,
+   "from": "Melchior Fischalinus",
+   "to": "Melchior Fischlinus",
+   "page": 119,
+   "kind": "ocr"
+  },
+  {
+   "id": 24400,
+   "from": "Niccolò da Firenze",
+   "to": "Nicodemo da Firenze",
+   "page": 119,
+   "kind": "ocr"
+  },
+  {
+   "id": 24398,
+   "from": "Wolfgang Fickelthaus",
+   "to": "Wolfgang Finckelthaus",
+   "page": 119,
+   "kind": "ocr"
+  },
+  {
+   "id": 24416,
+   "from": "Maurizio Frisco",
+   "to": "Maurizio de Flisco",
+   "page": 120,
+   "kind": "ocr"
+  },
+  {
+   "id": 24418,
+   "from": "Paul Froben",
+   "to": "Paulus Florenius",
+   "page": 120,
+   "kind": "ocr"
+  },
+  {
+   "id": 24430,
+   "from": "Johannes Foxteins",
+   "to": "Claudius Fonteius",
+   "page": 121,
+   "kind": "ocr"
+  },
+  {
+   "id": 24427,
+   "from": "Johannes Forentius",
+   "to": "Johannes Baptista Folengius",
+   "page": 121,
+   "kind": "ocr"
+  },
+  {
+   "id": 24438,
+   "from": "J. Fossari",
+   "to": "J. Fossati",
+   "page": 122,
+   "kind": "ocr"
+  },
+  {
+   "id": 24445,
+   "from": "Tommaso Fracassi-Pochi",
+   "to": "Tommaso Fracassi-Poggi",
+   "page": 122,
+   "kind": "ocr"
+  },
+  {
+   "id": 24448,
+   "from": "Francesco de Francui",
+   "to": "Francesco de Franchi",
+   "page": 123,
+   "kind": "ocr"
+  },
+  {
+   "id": 24461,
+   "from": "Perrus Fassus",
+   "to": "Petrus Fassus",
+   "page": 123,
+   "kind": "ocr"
+  },
+  {
+   "id": 24474,
+   "from": "Frieprica F",
+   "to": "F. Friedrich",
+   "page": 124,
+   "kind": "ocr"
+  },
+  {
+   "id": 24477,
+   "from": "Nicolaus FriscaLinus",
+   "to": "Nicodemus Frischlinus",
+   "page": 124,
+   "kind": "ocr"
+  },
+  {
+   "id": 24471,
+   "from": "Friperts Perg. Mindanus",
+   "to": "Petrus Friderus",
+   "page": 124,
+   "kind": "ocr"
+  },
+  {
+   "id": 24469,
+   "from": "Zacharias FripENREICH",
+   "to": "Zacharias Fridenreich",
+   "page": 124,
+   "kind": "ocr"
+  },
+  {
+   "id": 24479,
+   "from": "Ahasuerus Frirschius",
+   "to": "Ahasuerus Fritschius",
+   "page": 125,
+   "kind": "ocr"
+  },
+  {
+   "id": 24484,
+   "from": "Johann Georg Fueszinus",
+   "to": "Johann Georg Fueslinus",
+   "page": 125,
+   "kind": "ocr"
+  },
+  {
+   "id": 24512,
+   "from": "Gaupioso Ant",
+   "to": "Antonio Gaudioso",
+   "page": 128,
+   "kind": "ocr"
+  },
+  {
+   "id": 24506,
+   "from": "Garofalo Brac",
+   "to": "Biagio Garofalo",
+   "page": 128,
+   "kind": "ocr"
+  },
+  {
+   "id": 24513,
+   "from": "Gepuarpus laxus",
+   "to": "Janus Gebhardus",
+   "page": 128,
+   "kind": "ocr"
+  },
+  {
+   "id": 24511,
+   "from": "Garrus M. Axr",
+   "to": "M. Antonius Gattus",
+   "page": 128,
+   "kind": "ocr"
+  },
+  {
+   "id": 24505,
+   "from": "Garnier Pair",
+   "to": "Philippe Garnier",
+   "page": 128,
+   "kind": "ocr"
+  },
+  {
+   "id": 24522,
+   "from": "Gellio Groto",
+   "to": "Giovanni Battista Gelli",
+   "page": 129,
+   "kind": "ocr"
+  },
+  {
+   "id": 24520,
+   "from": "M. de Grita",
+   "to": "M. de Geilh",
+   "page": 129,
+   "kind": "ocr"
+  },
+  {
+   "id": 24515,
+   "from": "Simon Gepiccus",
+   "to": "Simon Gediccus",
+   "page": 129,
+   "kind": "ocr"
+  },
+  {
+   "id": 24547,
+   "from": "Bartholomaeus Segnani",
+   "to": "Aegidius Gernuche",
+   "page": 130,
+   "kind": "attribution"
+  },
+  {
+   "id": 24543,
+   "from": "Nicolaus Gensel",
+   "to": "Nicolaus Gerbelius",
+   "page": 130,
+   "kind": "ocr"
+  },
+  {
+   "id": 24554,
+   "from": "Innocenzo Gnaerardi",
+   "to": "Innocenzo Gherardi",
+   "page": 131,
+   "kind": "ocr"
+  },
+  {
+   "id": 24555,
+   "from": "Ranulfus Guerus",
+   "to": "Ranutius Gherus",
+   "page": 131,
+   "kind": "ocr"
+  },
+  {
+   "id": 24564,
+   "from": "Arthur Grey",
+   "to": "Anthony Gilby",
+   "page": 132,
+   "kind": "ocr"
+  },
+  {
+   "id": 24565,
+   "from": "Pierre Grès",
+   "to": "Pierre Gilles",
+   "page": 132,
+   "kind": "ocr"
+  },
+  {
+   "id": 24585,
+   "from": "Giorgio Egidio Mania",
+   "to": "Egidio Maria Giulii",
+   "page": 133,
+   "kind": "ocr"
+  },
+  {
+   "id": 24591,
+   "from": "Franciscus Gizzonius",
+   "to": "Franciscus Glissonius",
+   "page": 133,
+   "kind": "ocr"
+  },
+  {
+   "id": 24610,
+   "from": "Goranı los",
+   "to": "Giuseppe Gorani",
+   "page": 134,
+   "kind": "ocr"
+  },
+  {
+   "id": 24603,
+   "from": "Michael Goltz",
+   "to": "Melchior Goldast",
+   "page": 134,
+   "kind": "ocr"
+  },
+  {
+   "id": 24615,
+   "from": "Alphonsus Conran",
+   "to": "Alphonsus Conrad",
+   "page": 135,
+   "kind": "ocr"
+  },
+  {
+   "id": 24617,
+   "from": "Donatus Gervasius",
+   "to": "Donatus Gotvisus",
+   "page": 135,
+   "kind": "ocr"
+  },
+  {
+   "id": 24622,
+   "from": "Giovanni Maria Grimaldi",
+   "to": "Giovanni Maria Gramaldi",
+   "page": 135,
+   "kind": "ocr"
+  },
+  {
+   "id": 24619,
+   "from": "Johannes Ernestus Gragius",
+   "to": "Johannes Ernestus Grabius",
+   "page": 135,
+   "kind": "ocr"
+  },
+  {
+   "id": 24618,
+   "from": "Josephus Averbacensis",
+   "to": "Josephus Grabius",
+   "page": 135,
+   "kind": "ocr"
+  },
+  {
+   "id": 24648,
+   "from": "Raffaele Gallinzoni",
+   "to": "Raffaele Grilinzoni",
+   "page": 138,
+   "kind": "ocr"
+  },
+  {
+   "id": 24645,
+   "from": "Valentin Greiser",
+   "to": "Valentinus Greserus",
+   "page": 138,
+   "kind": "ocr"
+  },
+  {
+   "id": 24652,
+   "from": "Wigand Griesinger",
+   "to": "Wigand Grischer",
+   "page": 138,
+   "kind": "ocr"
+  },
+  {
+   "id": 24686,
+   "from": "Fra Guidisme",
+   "to": "Fra Guidone",
+   "page": 141,
+   "kind": "ocr"
+  },
+  {
+   "id": 24703,
+   "from": "Antonius Haueus",
+   "to": "Antonius Halieus",
+   "page": 143,
+   "kind": "ocr"
+  },
+  {
+   "id": 24700,
+   "from": "D. F. Hatz",
+   "to": "D. F. Haiz",
+   "page": 143,
+   "kind": "ocr"
+  },
+  {
+   "id": 24696,
+   "from": "Hermann Gutherlet",
+   "to": "Henricus Guthberletus",
+   "page": 143,
+   "kind": "ocr"
+  },
+  {
+   "id": 24704,
+   "from": "Johannes Haccerus",
+   "to": "Johannes Hallerus",
+   "page": 143,
+   "kind": "ocr"
+  },
+  {
+   "id": 24705,
+   "from": "Pierre Harloix",
+   "to": "Pierre Halloix",
+   "page": 143,
+   "kind": "ocr"
+  },
+  {
+   "id": 24698,
+   "from": "Thomas Gysson",
+   "to": "Thomas Gybsonus",
+   "page": 143,
+   "kind": "ocr"
+  },
+  {
+   "id": 24722,
+   "from": "Gedeon Hanveus",
+   "to": "Gedeon Harveus",
+   "page": 144,
+   "kind": "ocr"
+  },
+  {
+   "id": 24718,
+   "from": "Hanno Harkıng",
+   "to": "Harro Harring",
+   "page": 144,
+   "kind": "ocr"
+  },
+  {
+   "id": 24715,
+   "from": "Harpias Hexe",
+   "to": "Henricus Harpius",
+   "page": 144,
+   "kind": "ocr"
+  },
+  {
+   "id": 24724,
+   "from": "Hieronymus Havsolpus (Hamboldus)",
+   "to": "Hieronymus Hauboldus",
+   "page": 144,
+   "kind": "ocr"
+  },
+  {
+   "id": 24721,
+   "from": "Ioannes Hantuncus",
+   "to": "Ioannes Hartungus",
+   "page": 144,
+   "kind": "ocr"
+  },
+  {
+   "id": 24707,
+   "from": "Nicolaus Happe",
+   "to": "Nicolaus Hampelius",
+   "page": 144,
+   "kind": "ocr"
+  },
+  {
+   "id": 24731,
+   "from": "Gaspar Hepro",
+   "to": "Gaspar Hedio",
+   "page": 145,
+   "kind": "ocr"
+  },
+  {
+   "id": 24732,
+   "from": "Ioannes Heplerus",
+   "to": "Ioannes Hedlerus",
+   "page": 145,
+   "kind": "ocr"
+  },
+  {
+   "id": 24729,
+   "from": "Philipp Hepperich",
+   "to": "Philipp Hedderich",
+   "page": 145,
+   "kind": "ocr"
+  },
+  {
+   "id": 24737,
+   "from": "Wolfgang Helm",
+   "to": "Wolfgang Ernest Heidel",
+   "page": 145,
+   "kind": "ocr"
+  },
+  {
+   "id": 24747,
+   "from": "Balthasar Heller",
+   "to": "Balduin Helenocceus",
+   "page": 146,
+   "kind": "ocr"
+  },
+  {
+   "id": 24753,
+   "from": "Georg Henning",
+   "to": "Georg Henninges",
+   "page": 146,
+   "kind": "ocr"
+  },
+  {
+   "id": 24746,
+   "from": "Johann Philipp Heigelin",
+   "to": "Johann Friedrich Hekelius",
+   "page": 146,
+   "kind": "ocr"
+  },
+  {
+   "id": 24752,
+   "from": "Johannes Henckel",
+   "to": "Johannes Libertus Hennebel",
+   "page": 146,
+   "kind": "ocr"
+  },
+  {
+   "id": 24751,
+   "from": "Nicolaus Hering",
+   "to": "Nicolaus Hemmingius",
+   "page": 146,
+   "kind": "ocr"
+  },
+  {
+   "id": 24756,
+   "from": "Sebastian Hennings",
+   "to": "Sebastian Henricpetri",
+   "page": 146,
+   "kind": "ocr"
+  },
+  {
+   "id": 24764,
+   "from": "Antonio Herando",
+   "to": "Antonio Heraudo",
+   "page": 147,
+   "kind": "ocr"
+  },
+  {
+   "id": 24761,
+   "from": "Henriquez Her",
+   "to": "Henricus Henriquez",
+   "page": 147,
+   "kind": "ocr"
+  },
+  {
+   "id": 24767,
+   "from": "Johannes Hersinius",
+   "to": "Johannes Herbinius",
+   "page": 147,
+   "kind": "ocr"
+  },
+  {
+   "id": 24781,
+   "from": "Christian Hessianus",
+   "to": "Christian Hessiander",
+   "page": 148,
+   "kind": "ocr"
+  },
+  {
+   "id": 24783,
+   "from": "Henricus Heüez",
+   "to": "Henricus Heüel",
+   "page": 148,
+   "kind": "ocr"
+  },
+  {
+   "id": 24779,
+   "from": "Jacobus Hentelius",
+   "to": "Jacobus Hertelius",
+   "page": 148,
+   "kind": "ocr"
+  },
+  {
+   "id": 24794,
+   "from": "Guillaume Heros",
+   "to": "Guilelmus Hieron",
+   "page": 149,
+   "kind": "ocr"
+  },
+  {
+   "id": 24796,
+   "from": "Henricus Hipew",
+   "to": "Henricus Hilden",
+   "page": 149,
+   "kind": "ocr"
+  },
+  {
+   "id": 24798,
+   "from": "Michael Himmer",
+   "to": "Michael Himmel",
+   "page": 149,
+   "kind": "ocr"
+  },
+  {
+   "id": 24797,
+   "from": "Oswald Hirtserus",
+   "to": "Oswald Hilligerus",
+   "page": 149,
+   "kind": "ocr"
+  },
+  {
+   "id": 24792,
+   "from": "Thomas Hypponicus",
+   "to": "Thomas Hibernicus",
+   "page": 149,
+   "kind": "ocr"
+  },
+  {
+   "id": 24802,
+   "from": "Ioannes Barr. Hinschueg",
+   "to": "Ioannes Baptist Hirscher",
+   "page": 150,
+   "kind": "ocr"
+  },
+  {
+   "id": 24803,
+   "from": "F. B. Hinschugn",
+   "to": "J. B. Hirscher",
+   "page": 150,
+   "kind": "ocr"
+  },
+  {
+   "id": 24834,
+   "from": "Petrus Hockstetter",
+   "to": "Petrus Paulus Hochstetter",
+   "page": 152,
+   "kind": "ocr"
+  },
+  {
+   "id": 24837,
+   "from": "Bartholomaeus Hormann",
+   "to": "Bartholomaeus Hofmann",
+   "page": 153,
+   "kind": "ocr"
+  },
+  {
+   "id": 24843,
+   "from": "Federico Hortal",
+   "to": "Frederick Hollick",
+   "page": 153,
+   "kind": "ocr"
+  },
+  {
+   "id": 24847,
+   "from": "Johannes Homsurcius",
+   "to": "Johannes Homburgius",
+   "page": 153,
+   "kind": "ocr"
+  },
+  {
+   "id": 24844,
+   "from": "Nicolaus Horrius",
+   "to": "Nicolaus Holtius",
+   "page": 153,
+   "kind": "ocr"
+  },
+  {
+   "id": 24836,
+   "from": "Thomas Horen",
+   "to": "Thomas ab Hofen",
+   "page": 153,
+   "kind": "ocr"
+  },
+  {
+   "id": 24851,
+   "from": "Andreas Hoxporrrivs",
+   "to": "Andreas Hondorff",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24859,
+   "from": "Carolus de Forvaran",
+   "to": "Carolus Hornis",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24856,
+   "from": "Henricus Honcurts",
+   "to": "Henricus Horchius",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24862,
+   "from": "Iohannes Honxuxeus",
+   "to": "Iohannes Hornungus",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24866,
+   "from": "Johann Steinmann",
+   "to": "Johann Hospinian",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24850,
+   "from": "Maddalena Hommerz",
+   "to": "Maddalena Patina Hommetz",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24865,
+   "from": "Zacharias Hoswarius",
+   "to": "Zacharias Hosmarius",
+   "page": 154,
+   "kind": "ocr"
+  },
+  {
+   "id": 24873,
+   "from": "Balthasar Houst",
+   "to": "Balduin de Housta",
+   "page": 155,
+   "kind": "ocr"
+  },
+  {
+   "id": 24878,
+   "from": "F. Huer",
+   "to": "F. Huet",
+   "page": 155,
+   "kind": "ocr"
+  },
+  {
+   "id": 24880,
+   "from": "Johannes Hurssemann",
+   "to": "Johannes Hulsemann",
+   "page": 155,
+   "kind": "ocr"
+  },
+  {
+   "id": 24882,
+   "from": "Laurentius Huwrn",
+   "to": "Laurentius Humfredus",
+   "page": 155,
+   "kind": "ocr"
+  },
+  {
+   "id": 24889,
+   "from": "Pontos sechs",
+   "to": "Elias Hutterus",
+   "page": 156,
+   "kind": "ocr"
+  },
+  {
+   "id": 24890,
+   "from": "Joannes Hurrichius",
+   "to": "Joannes Huttichius",
+   "page": 156,
+   "kind": "ocr"
+  },
+  {
+   "id": 24894,
+   "from": "Leonardo Ippoccaio",
+   "to": "Leonardo Indocchio",
+   "page": 156,
+   "kind": "ocr"
+  },
+  {
+   "id": 24887,
+   "from": "Thomas Henrici",
+   "to": "Thomas Hurtado",
+   "page": 156,
+   "kind": "ocr"
+  },
+  {
+   "id": 24901,
+   "from": "Christophorus Imblerus",
+   "to": "Christophorus Imlerus",
+   "page": 157,
+   "kind": "ocr"
+  },
+  {
+   "id": 24900,
+   "from": "Iacobus Iwelius",
+   "to": "Iacobus Imelius",
+   "page": 157,
+   "kind": "ocr"
+  },
+  {
+   "id": 24906,
+   "from": "Ioannes Inpacino",
+   "to": "Ioannes Indagino",
+   "page": 157,
+   "kind": "ocr"
+  },
+  {
+   "id": 24909,
+   "from": "Ferdinand de Inrantas",
+   "to": "Ferdinand de Infantas",
+   "page": 159,
+   "kind": "ocr"
+  },
+  {
+   "id": 24932,
+   "from": "Interbocensis Amr",
+   "to": "Ambrosius Interbocensis",
+   "page": 161,
+   "kind": "ocr"
+  },
+  {
+   "id": 24953,
+   "from": "Jacobus Fnipe",
+   "to": "Fridericus Jacob",
+   "page": 163,
+   "kind": "ocr"
+  },
+  {
+   "id": 24977,
+   "from": "Alessandro Liserio",
+   "to": "Liberius a Jesu",
+   "page": 164,
+   "kind": "ocr"
+  },
+  {
+   "id": 24975,
+   "from": "Mariano Jesualdo",
+   "to": "Marianus Jesuardus",
+   "page": 164,
+   "kind": "ocr"
+  },
+  {
+   "id": 24988,
+   "from": "Joseph Alphonse",
+   "to": "Alphonse Jobez",
+   "page": 165,
+   "kind": "ocr"
+  },
+  {
+   "id": 24992,
+   "from": "Johannes de Jonsue",
+   "to": "Johannes de Jonghe",
+   "page": 165,
+   "kind": "ocr"
+  },
+  {
+   "id": 24987,
+   "from": "Petrus de Vira",
+   "to": "Petrus Joannis de Villa",
+   "page": 165,
+   "kind": "ocr"
+  },
+  {
+   "id": 25001,
+   "from": "Joannes Jupex",
+   "to": "Joannes Judex",
+   "page": 166,
+   "kind": "ocr"
+  },
+  {
+   "id": 25012,
+   "from": "Joannes Jursanus",
+   "to": "Joannes Julianus",
+   "page": 166,
+   "kind": "ocr"
+  },
+  {
+   "id": 25000,
+   "from": "UDAE Leo",
+   "to": "Leo Judae",
+   "page": 166,
+   "kind": "ocr"
+  },
+  {
+   "id": 24998,
+   "from": "M. de Joux",
+   "to": "M. de Jouy",
+   "page": 166,
+   "kind": "ocr"
+  },
+  {
+   "id": 25032,
+   "from": "Zacharias Kars",
+   "to": "Z. A. Kalb",
+   "page": 168,
+   "kind": "ocr"
+  },
+  {
+   "id": 25051,
+   "from": "Henricus Kippincius",
+   "to": "Henricus Kippingius",
+   "page": 169,
+   "kind": "ocr"
+  },
+  {
+   "id": 25043,
+   "from": "Iacobus Kaurius",
+   "to": "Iacobus Kautius",
+   "page": 169,
+   "kind": "ocr"
+  },
+  {
+   "id": 25048,
+   "from": "Iacobus Kimeponcius",
+   "to": "Iacobus Kimedoncius",
+   "page": 169,
+   "kind": "ocr"
+  },
+  {
+   "id": 25042,
+   "from": "Iohannes Karsch",
+   "to": "Iohannes Katzschius",
+   "page": 169,
+   "kind": "ocr"
+  },
+  {
+   "id": 25050,
+   "from": "Olaus Kiorninsius",
+   "to": "Olaus Kiörningius",
+   "page": 169,
+   "kind": "ocr"
+  },
+  {
+   "id": 25063,
+   "from": "Coran Kuiscius",
+   "to": "Conrad Klingius",
+   "page": 170,
+   "kind": "ocr"
+  },
+  {
+   "id": 25052,
+   "from": "Henricus Kippivgius",
+   "to": "Henricus Kippingius",
+   "page": 170,
+   "kind": "ocr"
+  },
+  {
+   "id": 25060,
+   "from": "Johannes Kueisaw",
+   "to": "Johannes Kleinaw",
+   "page": 170,
+   "kind": "ocr"
+  },
+  {
+   "id": 25056,
+   "from": "Laurentius Kirchnovius",
+   "to": "Laurentius Kirchovius",
+   "page": 170,
+   "kind": "ocr"
+  },
+  {
+   "id": 25055,
+   "from": "Timotheus Kincuxerus",
+   "to": "Timotheus Kirchnerus",
+   "page": 170,
+   "kind": "ocr"
+  },
+  {
+   "id": 25058,
+   "from": "Wilhelm Kiebitius",
+   "to": "Wilhelm Klebitius",
+   "page": 170,
+   "kind": "ocr"
+  },
+  {
+   "id": 25075,
+   "from": "Franciscus Kols(i)us",
+   "to": "Franciscus Kolbius",
+   "page": 171,
+   "kind": "ocr"
+  },
+  {
+   "id": 25076,
+   "from": "Iacobus Koch",
+   "to": "Iacobus Kolch",
+   "page": 171,
+   "kind": "ocr"
+  },
+  {
+   "id": 25074,
+   "from": "Ioannes Fridericus Koene",
+   "to": "Ioannes Fridericus Koenig",
+   "page": 171,
+   "kind": "ocr"
+  },
+  {
+   "id": 25065,
+   "from": "KxewsTUB Ioan",
+   "to": "Ioannes Knewstub",
+   "page": 171,
+   "kind": "ocr"
+  },
+  {
+   "id": 25068,
+   "from": "Ioannes Knipe?",
+   "to": "Ioannes Knipstro",
+   "page": 171,
+   "kind": "ocr"
+  },
+  {
+   "id": 25064,
+   "from": "Kurve los",
+   "to": "Josephus Klug",
+   "page": 171,
+   "kind": "ocr"
+  },
+  {
+   "id": 25085,
+   "from": "Andreas Kreck",
+   "to": "Andreas Kreuch",
+   "page": 172,
+   "kind": "ocr"
+  },
+  {
+   "id": 25088,
+   "from": "Georg Kurelich",
+   "to": "Georg Kuppelich",
+   "page": 172,
+   "kind": "ocr"
+  },
+  {
+   "id": 25089,
+   "from": "Gottlieb Kessel",
+   "to": "Gottlieb Kypseler",
+   "page": 172,
+   "kind": "ocr"
+  },
+  {
+   "id": 25082,
+   "from": "Nicolaus Kapp",
+   "to": "Nicolaus Ambrosius Krapf",
+   "page": 172,
+   "kind": "ocr"
+  },
+  {
+   "id": 25084,
+   "from": "Sebastian Knäzler",
+   "to": "Sebastian Krenzer",
+   "page": 172,
+   "kind": "ocr"
+  },
+  {
+   "id": 25096,
+   "from": "LacukEnRN lac",
+   "to": "Iacobus Lachkern",
+   "page": 173,
+   "kind": "ocr"
+  },
+  {
+   "id": 25097,
+   "from": "Iohannes Lacamannus",
+   "to": "Iohannes Lachmannus",
+   "page": 173,
+   "kind": "ocr"
+  },
+  {
+   "id": 25099,
+   "from": "Lacus Cownap",
+   "to": "Conradus Lagus",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25111,
+   "from": "Franciscus Lamgertus",
+   "to": "Franciscus Lambertus",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25101,
+   "from": "Lacus Iosva",
+   "to": "Iosua Lagus",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25106,
+   "from": "Gérard Lalande",
+   "to": "Jérôme Lalande",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25103,
+   "from": "Mlle de Lasolars",
+   "to": "Mlle de Lajolais",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25109,
+   "from": "Nicolaus Lamsert",
+   "to": "Nicolaus Lambert",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25110,
+   "from": "Lawgenr P",
+   "to": "P. Lambert",
+   "page": 174,
+   "kind": "ocr"
+  },
+  {
+   "id": 25126,
+   "from": "Andreas Lana",
+   "to": "Andreas Lang",
+   "page": 175,
+   "kind": "ocr"
+  },
+  {
+   "id": 25122,
+   "from": "Giuseppe Lanpi",
+   "to": "Giuseppe Landi",
+   "page": 175,
+   "kind": "ocr"
+  },
+  {
+   "id": 25124,
+   "from": "Hortensius Lanpus",
+   "to": "Hortensius Landus",
+   "page": 175,
+   "kind": "ocr"
+  },
+  {
+   "id": 25123,
+   "from": "Petrus Lawpssergius",
+   "to": "Petrus Landsbergius",
+   "page": 175,
+   "kind": "ocr"
+  },
+  {
+   "id": 25125,
+   "from": "Paul Lafargue",
+   "to": "Pierre Lanfrey",
+   "page": 175,
+   "kind": "ocr"
+  },
+  {
+   "id": 25133,
+   "from": "Jacques Launoy",
+   "to": "Andreas Lao",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25130,
+   "from": "Ioannes Laxcus",
+   "to": "Ioannes Langus",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25131,
+   "from": "I. Lansuiais",
+   "to": "J. Lanjuinais",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25138,
+   "from": "Johannes Lannoy",
+   "to": "Johannes Baptista Larrea",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25134,
+   "from": "Johannes Laprvs",
+   "to": "Johannes Lapeus",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25135,
+   "from": "Johannes Cornelius Tansenius",
+   "to": "Johannes a Lapide",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25129,
+   "from": "Josephus Lancius",
+   "to": "Josephus Langius",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25136,
+   "from": "Pacifique de Lapierre",
+   "to": "Pacificus a Lapide",
+   "page": 176,
+   "kind": "ocr"
+  },
+  {
+   "id": 25146,
+   "from": "Christophorus Lasarus",
+   "to": "Christophorus Lasius",
+   "page": 177,
+   "kind": "ocr"
+  },
+  {
+   "id": 25177,
+   "from": "Jacques Leona",
+   "to": "Jacques Legrand",
+   "page": 179,
+   "kind": "ocr"
+  },
+  {
+   "id": 25172,
+   "from": "Lun. Lavaterus",
+   "to": "Ludovicus Lavaterus",
+   "page": 179,
+   "kind": "ocr"
+  },
+  {
+   "id": 25175,
+   "from": "Varenr. Lecparus",
+   "to": "Valentinus Legdaeus",
+   "page": 179,
+   "kind": "ocr"
+  },
+  {
+   "id": 25185,
+   "from": "Maximus Ropelhip",
+   "to": "Rodolphus Lemannus",
+   "page": 180,
+   "kind": "ocr"
+  },
+  {
+   "id": 25199,
+   "from": "Diego de Leoville",
+   "to": "Diego de Lequile",
+   "page": 181,
+   "kind": "ocr"
+  },
+  {
+   "id": 25198,
+   "from": "Leone F. M",
+   "to": "I. F. M. Lequeux",
+   "page": 181,
+   "kind": "ocr"
+  },
+  {
+   "id": 25202,
+   "from": "Johannes Lessius",
+   "to": "Joachim Lesberus",
+   "page": 181,
+   "kind": "ocr"
+  },
+  {
+   "id": 25193,
+   "from": "Livio Leonardi",
+   "to": "Livio Leoni",
+   "page": 181,
+   "kind": "ocr"
+  },
+  {
+   "id": 25203,
+   "from": "Nicolaus Lessius",
+   "to": "Nicolaus Lessaeus",
+   "page": 181,
+   "kind": "ocr"
+  },
+  {
+   "id": 25263,
+   "from": "Ioannes Leypis",
+   "to": "Ioannes a Leydis",
+   "page": 188,
+   "kind": "ocr"
+  },
+  {
+   "id": 25287,
+   "from": "Ioannes Lisurroorus",
+   "to": "Ioannes Lightfootus",
+   "page": 191,
+   "kind": "ocr"
+  },
+  {
+   "id": 25296,
+   "from": "Frivouinus Lixpoverus",
+   "to": "Fridolinus Lindoverus",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25301,
+   "from": "Genaro Listrius",
+   "to": "Gerardus Listrius",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25293,
+   "from": "Henricus Lixgens",
+   "to": "Henricus Linkens",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25294,
+   "from": "Iacobus Lixcron",
+   "to": "Iacobus Linctor",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25304,
+   "from": "Luigi Lirra",
+   "to": "Luigi Litta",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25303,
+   "from": "Michael Lirsica",
+   "to": "Michael Litsich",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25295,
+   "from": "Stephanus Lixprus",
+   "to": "Stephanus Lindius",
+   "page": 192,
+   "kind": "ocr"
+  },
+  {
+   "id": 25315,
+   "from": "Ambrosius Loswasser",
+   "to": "Ambrosius Lobwasser",
+   "page": 193,
+   "kind": "ocr"
+  },
+  {
+   "id": 25314,
+   "from": "Joan Losartus",
+   "to": "Joannes Lobartus",
+   "page": 193,
+   "kind": "ocr"
+  },
+  {
+   "id": 25331,
+   "from": "Antonius de Lorra",
+   "to": "Antonius de Lorea",
+   "page": 195,
+   "kind": "ocr"
+  },
+  {
+   "id": 25330,
+   "from": "Bertrand Loouagus",
+   "to": "Bertrand Loquaeus",
+   "page": 195,
+   "kind": "ocr"
+  },
+  {
+   "id": 25323,
+   "from": "Cars. Loxcinus",
+   "to": "Caesar Longinus",
+   "page": 195,
+   "kind": "ocr"
+  },
+  {
+   "id": 25324,
+   "from": "Francisco Lombardo",
+   "to": "Francisco di Longobardi",
+   "page": 195,
+   "kind": "ocr"
+  },
+  {
+   "id": 25332,
+   "from": "Giovanni Francesco Longepano",
+   "to": "Giovanni Francesco Loredano",
+   "page": 195,
+   "kind": "ocr"
+  },
+  {
+   "id": 25347,
+   "from": "Cano de Luca",
+   "to": "Carlo Antonio de Luca",
+   "page": 196,
+   "kind": "ocr"
+  },
+  {
+   "id": 25335,
+   "from": "Gnerarn Hadamarius",
+   "to": "Gerhardus Lorichius",
+   "page": 196,
+   "kind": "ocr"
+  },
+  {
+   "id": 25337,
+   "from": "Ioannes Hadamarius",
+   "to": "Ioannes Lorichius",
+   "page": 196,
+   "kind": "ocr"
+  },
+  {
+   "id": 25345,
+   "from": "Ioannes Lumicensis",
+   "to": "Ioannes Lubicensis",
+   "page": 196,
+   "kind": "ocr"
+  },
+  {
+   "id": 25343,
+   "from": "Simone de Lessines",
+   "to": "Sibrandus Lubbertus",
+   "page": 196,
+   "kind": "ocr"
+  },
+  {
+   "id": 25358,
+   "from": "Lupovicus Laurent. Leobergen",
+   "to": "Laurentius Ludovicus",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25354,
+   "from": "Lucius Lupus",
+   "to": "Ludovicus Lucius",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25356,
+   "from": "Lupecus, seu Luprke Marra",
+   "to": "Matthaeus Ludecus",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25366,
+   "from": "Orto Lupano",
+   "to": "Otto Lupano",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25365,
+   "from": "Luracius Procor",
+   "to": "Procopius Lupacius",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25361,
+   "from": "Raymond Lumsden",
+   "to": "Raymundus Lumbier",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25360,
+   "from": "Lupoldus Varemund",
+   "to": "Varemundus Luitholdus",
+   "page": 197,
+   "kind": "ocr"
+  },
+  {
+   "id": 25367,
+   "from": "Lurulus Heyr",
+   "to": "Henricus Lupulus",
+   "page": 198,
+   "kind": "ocr"
+  },
+  {
+   "id": 25368,
+   "from": "Lupulus Sebast",
+   "to": "Sebastianus Lupulus",
+   "page": 198,
+   "kind": "ocr"
+  },
+  {
+   "id": 25383,
+   "from": "Andreas Macenpeus",
+   "to": "Andreas Magendeus",
+   "page": 199,
+   "kind": "ocr"
+  },
+  {
+   "id": 25381,
+   "from": "Conradus Maris",
+   "to": "Carolus de Maets",
+   "page": 199,
+   "kind": "ocr"
+  },
+  {
+   "id": 25384,
+   "from": "Francesco Maria Maccio",
+   "to": "Francesco Maria Maggio",
+   "page": 199,
+   "kind": "ocr"
+  },
+  {
+   "id": 25388,
+   "from": "Giovanni Battista Macnante",
+   "to": "Giovanni Battista Magnante",
+   "page": 199,
+   "kind": "ocr"
+  },
+  {
+   "id": 25382,
+   "from": "Iohannes Macpesurgius",
+   "to": "Joachim Magdeburgius",
+   "page": 199,
+   "kind": "ocr"
+  },
+  {
+   "id": 25400,
+   "from": "Augustinus Maivardus",
+   "to": "Augustinus Mainardus",
+   "page": 200,
+   "kind": "ocr"
+  },
+  {
+   "id": 25401,
+   "from": "Filippo Maiseri",
+   "to": "Filippo Maineri",
+   "page": 200,
+   "kind": "ocr"
+  },
+  {
+   "id": 25391,
+   "from": "Johannes Marius",
+   "to": "Johannes Mahusius",
+   "page": 200,
+   "kind": "ocr"
+  },
+  {
+   "id": 25419,
+   "from": "Antonius Mancuerrus",
+   "to": "Antonius Manchettus",
+   "page": 201,
+   "kind": "ocr"
+  },
+  {
+   "id": 25413,
+   "from": "M. C. Mater",
+   "to": "M. C. Mallet",
+   "page": 201,
+   "kind": "ocr"
+  },
+  {
+   "id": 25411,
+   "from": "M. L. Mazet",
+   "to": "M. L. Malet",
+   "page": 201,
+   "kind": "ocr"
+  },
+  {
+   "id": 25418,
+   "from": "Paolo Manasse",
+   "to": "Paolo Manassei",
+   "page": 201,
+   "kind": "ocr"
+  },
+  {
+   "id": 25423,
+   "from": "Furcenzio Manfredi",
+   "to": "Fulgenzio Manfredi",
+   "page": 202,
+   "kind": "ocr"
+  },
+  {
+   "id": 25422,
+   "from": "Iacobus Naclantus",
+   "to": "Iannotius Nanettus",
+   "page": 202,
+   "kind": "ocr"
+  },
+  {
+   "id": 25430,
+   "from": "Ioannes Maxilius",
+   "to": "Ioannes Manlius",
+   "page": 202,
+   "kind": "ocr"
+  },
+  {
+   "id": 25437,
+   "from": "Iohannes Margaomius",
+   "to": "Iohannes Marbachius",
+   "page": 203,
+   "kind": "ocr"
+  },
+  {
+   "id": 25439,
+   "from": "Nicolaus de Margais",
+   "to": "Nicolaus de Marbais",
+   "page": 203,
+   "kind": "ocr"
+  },
+  {
+   "id": 25438,
+   "from": "Pair. Marpacaius",
+   "to": "Philippus Marbachius",
+   "page": 203,
+   "kind": "ocr"
+  },
+  {
+   "id": 25463,
+   "from": "Ioannes Oconen",
+   "to": "Ioannes Marin",
+   "page": 204,
+   "kind": "ocr"
+  },
+  {
+   "id": 25457,
+   "from": "Sicismundus Mania",
+   "to": "Sigismundus a Sancta Maria",
+   "page": 204,
+   "kind": "ocr"
+  },
+  {
+   "id": 25471,
+   "from": "Clemens Manor",
+   "to": "Clemens Marot",
+   "page": 205,
+   "kind": "ocr"
+  },
+  {
+   "id": 25473,
+   "from": "Marta Honar",
+   "to": "Horatius Marta",
+   "page": 205,
+   "kind": "ocr"
+  },
+  {
+   "id": 25482,
+   "from": "Martin Eobanus",
+   "to": "Eucharius Martinius",
+   "page": 206,
+   "kind": "ocr"
+  },
+  {
+   "id": 25486,
+   "from": "Gino Mascagni",
+   "to": "Girolamo Mascagni",
+   "page": 206,
+   "kind": "ocr"
+  },
+  {
+   "id": 25483,
+   "from": "Martin Ruland",
+   "to": "Matthias Martinius",
+   "page": 206,
+   "kind": "ocr"
+  },
+  {
+   "id": 25507,
+   "from": "Christian Marmas",
+   "to": "Christian Mathias",
+   "page": 207,
+   "kind": "ocr"
+  },
+  {
+   "id": 25505,
+   "from": "E. Marrhar",
+   "to": "E. von Matthai",
+   "page": 207,
+   "kind": "ocr"
+  },
+  {
+   "id": 25501,
+   "from": "Johannes Schmalz",
+   "to": "Johannes Matthaeus",
+   "page": 207,
+   "kind": "ocr"
+  },
+  {
+   "id": 25495,
+   "from": "Laurentius Maraesius",
+   "to": "Laurentius Mathesius",
+   "page": 207,
+   "kind": "ocr"
+  },
+  {
+   "id": 25496,
+   "from": "M. F. Marmeu",
+   "to": "M. F. Mathieu",
+   "page": 207,
+   "kind": "ocr"
+  },
+  {
+   "id": 25511,
+   "from": "Maximus Maurus",
+   "to": "Maximilianus Maurus",
+   "page": 208,
+   "kind": "ocr"
+  },
+  {
+   "id": 25520,
+   "from": "Grote Meckard",
+   "to": "Georg Meckard",
+   "page": 209,
+   "kind": "ocr"
+  },
+  {
+   "id": 25517,
+   "from": "Z. P. Mays",
+   "to": "Z. P. Mayst",
+   "page": 209,
+   "kind": "ocr"
+  },
+  {
+   "id": 25538,
+   "from": "Dominicus Melovitius",
+   "to": "Dominicus Melguitius",
+   "page": 210,
+   "kind": "ocr"
+  },
+  {
+   "id": 25525,
+   "from": "Livius Mediolani",
+   "to": "Iulius Mediolanensis",
+   "page": 210,
+   "kind": "ocr"
+  },
+  {
+   "id": 25562,
+   "from": "Hieronymus Meccelius",
+   "to": "Hieronymus Mencelius",
+   "page": 213,
+   "kind": "ocr"
+  },
+  {
+   "id": 25568,
+   "from": "Marcus Mexineus",
+   "to": "Marcus Menningus",
+   "page": 213,
+   "kind": "ocr"
+  },
+  {
+   "id": 25579,
+   "from": "Pipinus Merzitius",
+   "to": "Philippus Merzilius",
+   "page": 214,
+   "kind": "ocr"
+  },
+  {
+   "id": 25584,
+   "from": "Pierre Auguste Méray",
+   "to": "Pierre Auguste Metay",
+   "page": 214,
+   "kind": "ocr"
+  },
+  {
+   "id": 25609,
+   "from": "Muerot Bexrene",
+   "to": "Bénigne Milletot",
+   "page": 216,
+   "kind": "ocr"
+  },
+  {
+   "id": 25602,
+   "from": "Johannes Michaelis",
+   "to": "Johannes Micraelius",
+   "page": 216,
+   "kind": "ocr"
+  },
+  {
+   "id": 25615,
+   "from": "Franco Misrali",
+   "to": "Franco Mistrali",
+   "page": 217,
+   "kind": "ocr"
+  },
+  {
+   "id": 25621,
+   "from": "Axel Fricius Mopper",
+   "to": "Andreas Fricius Modrevius",
+   "page": 218,
+   "kind": "ocr"
+  },
+  {
+   "id": 25619,
+   "from": "Henricus Mopec",
+   "to": "Henricus Modec",
+   "page": 218,
+   "kind": "ocr"
+  },
+  {
+   "id": 25618,
+   "from": "Perrus Mocnivs",
+   "to": "Petrus Mochius",
+   "page": 218,
+   "kind": "ocr"
+  },
+  {
+   "id": 25629,
+   "from": "Arcangelo Mocenigo",
+   "to": "Aegidius Molarcha",
+   "page": 219,
+   "kind": "ocr"
+  },
+  {
+   "id": 25628,
+   "from": "Antonius Moxerius",
+   "to": "Antonius Mokerius",
+   "page": 219,
+   "kind": "ocr"
+  },
+  {
+   "id": 25627,
+   "from": "B. Moron",
+   "to": "B. Moion",
+   "page": 219,
+   "kind": "ocr"
+  },
+  {
+   "id": 25630,
+   "from": "Christophorus Morhusiensis",
+   "to": "Christophorus Molhusensis",
+   "page": 219,
+   "kind": "ocr"
+  },
+  {
+   "id": 25639,
+   "from": "Franciscus Moncagius",
+   "to": "Franciscus Moncaeius",
+   "page": 219,
+   "kind": "ocr"
+  },
+  {
+   "id": 25638,
+   "from": "Jacques de Mongron",
+   "to": "Jacques de Monbron",
+   "page": 219,
+   "kind": "ocr"
+  },
+  {
+   "id": 25645,
+   "from": "Johannes Moxnemius",
+   "to": "Johannes Monhemius",
+   "page": 220,
+   "kind": "ocr"
+  },
+  {
+   "id": 25642,
+   "from": "Pietro Moxeni",
+   "to": "Pietro Mongini",
+   "page": 220,
+   "kind": "ocr"
+  },
+  {
+   "id": 25666,
+   "from": "M. le comte de Montrosier",
+   "to": "M. le comte de Montlosier",
+   "page": 221,
+   "kind": "ocr"
+  },
+  {
+   "id": 25681,
+   "from": "Morcexsrerx Bexen",
+   "to": "Benedictus Morgenstern",
+   "page": 222,
+   "kind": "ocr"
+  },
+  {
+   "id": 25680,
+   "from": "Domenico Morana",
+   "to": "Domenico Morgana",
+   "page": 222,
+   "kind": "ocr"
+  },
+  {
+   "id": 25676,
+   "from": "Filia Mordechai",
+   "to": "Filip Mordechai",
+   "page": 222,
+   "kind": "ocr"
+  },
+  {
+   "id": 25686,
+   "from": "Ioachim Mortinus",
+   "to": "Ioachimus Morlinus",
+   "page": 222,
+   "kind": "ocr"
+  },
+  {
+   "id": 25693,
+   "from": "Fray-Eugène Morronval",
+   "to": "Fray-Eugène Mortonval",
+   "page": 223,
+   "kind": "ocr"
+  },
+  {
+   "id": 25703,
+   "from": "Gaspar Schmalz",
+   "to": "Gaspar Motthaeus",
+   "page": 223,
+   "kind": "ocr"
+  },
+  {
+   "id": 25689,
+   "from": "Mono Maurit",
+   "to": "Maurizio Moro",
+   "page": 223,
+   "kind": "ocr"
+  },
+  {
+   "id": 25698,
+   "from": "Mosxaim (a) Rosent",
+   "to": "Robertus a Moshaim",
+   "page": 223,
+   "kind": "ocr"
+  },
+  {
+   "id": 25690,
+   "from": "Robert Morton",
+   "to": "Rodericus Morsius",
+   "page": 223,
+   "kind": "ocr"
+  },
+  {
+   "id": 25718,
+   "from": "Abraham Muxsnolt",
+   "to": "Abraham a Munsholt",
+   "page": 224,
+   "kind": "ocr"
+  },
+  {
+   "id": 25720,
+   "from": "Carlo Antonio Muratori",
+   "to": "Carlo Antonio Muratore",
+   "page": 224,
+   "kind": "attribution"
+  },
+  {
+   "id": 25716,
+   "from": "F. D. Muxier",
+   "to": "F. D. Munier",
+   "page": 224,
+   "kind": "ocr"
+  },
+  {
+   "id": 25717,
+   "from": "S. Muxx",
+   "to": "S. Munk",
+   "page": 224,
+   "kind": "ocr"
+  },
+  {
+   "id": 25713,
+   "from": "Virgil Mucerus",
+   "to": "Vitus Mullerus",
+   "page": 224,
+   "kind": "ocr"
+  },
+  {
+   "id": 25734,
+   "from": "Gracian Narra",
+   "to": "Giacomo Natta",
+   "page": 225,
+   "kind": "ocr"
+  },
+  {
+   "id": 25730,
+   "from": "Ioannes Leo Nannius",
+   "to": "Ioannes Leo Nardi",
+   "page": 225,
+   "kind": "attribution"
+  },
+  {
+   "id": 25725,
+   "from": "Johannes Musculus",
+   "to": "Johannes Muslerus",
+   "page": 225,
+   "kind": "ocr"
+  },
+  {
+   "id": 25728,
+   "from": "Narr Mancanton",
+   "to": "Marcantonio Nali",
+   "page": 225,
+   "kind": "ocr"
+  },
+  {
+   "id": 25740,
+   "from": "Melchior Neoraxius",
+   "to": "Melchior Neofanius",
+   "page": 226,
+   "kind": "ocr"
+  },
+  {
+   "id": 25742,
+   "from": "Nesexus WinnukLM",
+   "to": "Wilhelm Nesenus",
+   "page": 226,
+   "kind": "ocr"
+  },
+  {
+   "id": 25756,
+   "from": "Adam Nieświecki",
+   "to": "Adam Niesielski",
+   "page": 227,
+   "kind": "ocr"
+  },
+  {
+   "id": 25751,
+   "from": "C. F. Nicop",
+   "to": "C. F. Nicod",
+   "page": 227,
+   "kind": "ocr"
+  },
+  {
+   "id": 25754,
+   "from": "Iohannes Nicolaus",
+   "to": "Iohannes Georg Nicolai",
+   "page": 227,
+   "kind": "ocr"
+  },
+  {
+   "id": 25753,
+   "from": "Iohannes Nicozar",
+   "to": "Iohannes Nicolai",
+   "page": 227,
+   "kind": "ocr"
+  },
+  {
+   "id": 25764,
+   "from": "Christianus Nolbius",
+   "to": "Christianus Noldius",
+   "page": 228,
+   "kind": "ocr"
+  },
+  {
+   "id": 25762,
+   "from": "Franciscus Nora",
+   "to": "Francesco Noia",
+   "page": 228,
+   "kind": "ocr"
+  },
+  {
+   "id": 25763,
+   "from": "Iosias Nolpen",
+   "to": "Iosias Nolden",
+   "page": 228,
+   "kind": "ocr"
+  },
+  {
+   "id": 25795,
+   "from": "Christiani Friderici Franckensteinii",
+   "to": "Christian Friedrich Franckenstein",
+   "page": 230,
+   "kind": "ocr"
+  },
+  {
+   "id": 25801,
+   "from": "Franz Ostertag",
+   "to": "Franz Oberthür",
+   "page": 231,
+   "kind": "ocr"
+  },
+  {
+   "id": 25810,
+   "from": "Onevsacn Ov",
+   "to": "Ioannes Odenbach",
+   "page": 232,
+   "kind": "ocr"
+  },
+  {
+   "id": 25807,
+   "from": "Ocuestus WozrGaxc",
+   "to": "Wolfgang Ochesius",
+   "page": 232,
+   "kind": "ocr"
+  },
+  {
+   "id": 25819,
+   "from": "Feliciano de Souza de Oliveira",
+   "to": "Feliciano de Oliva",
+   "page": 233,
+   "kind": "ocr"
+  },
+  {
+   "id": 25814,
+   "from": "Ocerius Danus",
+   "to": "Ogerius Danus",
+   "page": 233,
+   "kind": "ocr"
+  },
+  {
+   "id": 25815,
+   "from": "Paul Johann Ner",
+   "to": "Paul Johann Nepomuk Oischinger",
+   "page": 233,
+   "kind": "ocr"
+  },
+  {
+   "id": 25817,
+   "from": "Petrus Orrnms",
+   "to": "Petrus Olerius",
+   "page": 233,
+   "kind": "ocr"
+  },
+  {
+   "id": 25834,
+   "from": "Henricus Onaeus",
+   "to": "Henricus Oraeus",
+   "page": 235,
+   "kind": "ocr"
+  },
+  {
+   "id": 25844,
+   "from": "Ioas Orsara",
+   "to": "Ioannes de Orbara",
+   "page": 237,
+   "kind": "ocr"
+  },
+  {
+   "id": 25843,
+   "from": "Moses Orbach",
+   "to": "d'Orbach",
+   "page": 237,
+   "kind": "attribution"
+  },
+  {
+   "id": 25852,
+   "from": "Félix Onésime",
+   "to": "Félix Orsières",
+   "page": 238,
+   "kind": "ocr"
+  },
+  {
+   "id": 25851,
+   "from": "Gnaeus Ioannes",
+   "to": "Ioannes Ornaeus",
+   "page": 238,
+   "kind": "ocr"
+  },
+  {
+   "id": 25876,
+   "from": "Casimir Oupinus",
+   "to": "Casimir Oudin",
+   "page": 239,
+   "kind": "ocr"
+  },
+  {
+   "id": 25877,
+   "from": "Guilielmus Ourramus",
+   "to": "Guilielmus Outramus",
+   "page": 239,
+   "kind": "ocr"
+  },
+  {
+   "id": 25869,
+   "from": "Henri Oro",
+   "to": "Henricus Otho",
+   "page": 239,
+   "kind": "ocr"
+  },
+  {
+   "id": 25875,
+   "from": "Lenard Oupin",
+   "to": "Ignace Oudin",
+   "page": 239,
+   "kind": "ocr"
+  },
+  {
+   "id": 25870,
+   "from": "Johannes Baptista Orrius",
+   "to": "Johannes Baptista Ottius",
+   "page": 239,
+   "kind": "ocr"
+  },
+  {
+   "id": 25871,
+   "from": "Johannes Henricus Orrius",
+   "to": "Johannes Heinrich Ott",
+   "page": 239,
+   "kind": "ocr"
+  },
+  {
+   "id": 25882,
+   "from": "Hermann Pacifich",
+   "to": "Hermannus Pacificus",
+   "page": 240,
+   "kind": "ocr"
+  },
+  {
+   "id": 25884,
+   "from": "Macario de Papua",
+   "to": "Macario Padua Melato",
+   "page": 240,
+   "kind": "ocr"
+  },
+  {
+   "id": 25887,
+   "from": "Manco Pacani",
+   "to": "Marco Pagani",
+   "page": 240,
+   "kind": "ocr"
+  },
+  {
+   "id": 25886,
+   "from": "Mario Pagani",
+   "to": "Mario Paganetti",
+   "page": 240,
+   "kind": "ocr"
+  },
+  {
+   "id": 25885,
+   "from": "Pierro Pacanetti",
+   "to": "Pietro Paganetti",
+   "page": 240,
+   "kind": "ocr"
+  },
+  {
+   "id": 25895,
+   "from": "Giovanni Paolo Paravicino",
+   "to": "Ioannes Palatius",
+   "page": 241,
+   "kind": "attribution"
+  },
+  {
+   "id": 25909,
+   "from": "Georg Pareus",
+   "to": "Friedrich Georg Pape",
+   "page": 242,
+   "kind": "ocr"
+  },
+  {
+   "id": 25925,
+   "from": "Ioannes Baptista Pasovavius",
+   "to": "Giovanni Battista Pasquali",
+   "page": 243,
+   "kind": "ocr"
+  },
+  {
+   "id": 25926,
+   "from": "Giuseppe Pasovavi",
+   "to": "Giuseppe Pasquali",
+   "page": 243,
+   "kind": "ocr"
+  },
+  {
+   "id": 25935,
+   "from": "Pasrnaxa Axt. los",
+   "to": "Antonio José Pastrana",
+   "page": 244,
+   "kind": "ocr"
+  },
+  {
+   "id": 25938,
+   "from": "Franciscus Parnicius",
+   "to": "Franciscus Patricius",
+   "page": 244,
+   "kind": "ocr"
+  },
+  {
+   "id": 25940,
+   "from": "Pauur Grecor",
+   "to": "Gregorius Pauli",
+   "page": 244,
+   "kind": "ocr"
+  },
+  {
+   "id": 25936,
+   "from": "Ioannes Paraviensis",
+   "to": "Ioannes Pataviensis",
+   "page": 244,
+   "kind": "ocr"
+  },
+  {
+   "id": 25939,
+   "from": "Olivier Parru",
+   "to": "Olivier Patru",
+   "page": 244,
+   "kind": "ocr"
+  },
+  {
+   "id": 25937,
+   "from": "Paresuui Perr",
+   "to": "Petrus Pateshul",
+   "page": 244,
+   "kind": "ocr"
+  },
+  {
+   "id": 25951,
+   "from": "Angelo Perticari",
+   "to": "Angelo Pelliccia",
+   "page": 245,
+   "kind": "ocr"
+  },
+  {
+   "id": 27448,
+   "from": "Bernardinus Pignorius",
+   "to": "Bernardus Penotus",
+   "page": 245,
+   "kind": "ocr"
+  },
+  {
+   "id": 25946,
+   "from": "Nicolas Prévet",
+   "to": "Nicolaus Peguleti",
+   "page": 245,
+   "kind": "ocr"
+  },
+  {
+   "id": 25943,
+   "from": "Pera Payne",
+   "to": "Petrus Payne",
+   "page": 245,
+   "kind": "ocr"
+  },
+  {
+   "id": 25941,
+   "from": "Pauti Simon Suerinen",
+   "to": "Simon Pauli",
+   "page": 245,
+   "kind": "ocr"
+  },
+  {
+   "id": 25944,
+   "from": "Taom. Payserı",
+   "to": "Thomas Paynell",
+   "page": 245,
+   "kind": "ocr"
+  },
+  {
+   "id": 25968,
+   "from": "Perez Axt",
+   "to": "Antonio Pérez",
+   "page": 246,
+   "kind": "ocr"
+  },
+  {
+   "id": 25969,
+   "from": "Manuel Pérez de Guevara",
+   "to": "Martín Pérez de Guevara",
+   "page": 246,
+   "kind": "ocr"
+  },
+  {
+   "id": 25975,
+   "from": "Georgius Perutius",
+   "to": "Georgius Perlitius",
+   "page": 247,
+   "kind": "ocr"
+  },
+  {
+   "id": 25978,
+   "from": "Perrucius lusrix",
+   "to": "Iustinus Pertuchius",
+   "page": 247,
+   "kind": "ocr"
+  },
+  {
+   "id": 25985,
+   "from": "A. Piverar",
+   "to": "A. Peyerat",
+   "page": 248,
+   "kind": "ocr"
+  },
+  {
+   "id": 25987,
+   "from": "Abraham Pizzani",
+   "to": "André Pezzani",
+   "page": 248,
+   "kind": "ocr"
+  },
+  {
+   "id": 25988,
+   "from": "Antonio Pezzi Canto",
+   "to": "Carlo Antonio Pezzi",
+   "page": 248,
+   "kind": "ocr"
+  },
+  {
+   "id": 25981,
+   "from": "Hermann Petraeus",
+   "to": "Henricus Petraeus",
+   "page": 248,
+   "kind": "ocr"
+  },
+  {
+   "id": 26000,
+   "from": "Dirk Pruis",
+   "to": "Dirk Philips",
+   "page": 249,
+   "kind": "ocr"
+  },
+  {
+   "id": 25995,
+   "from": "PriacHenUS Ms",
+   "to": "Moses Pflacher",
+   "page": 249,
+   "kind": "ocr"
+  },
+  {
+   "id": 25999,
+   "from": "Paulus Philippi",
+   "to": "Paulus Philipponi",
+   "page": 249,
+   "kind": "ocr"
+  },
+  {
+   "id": 25991,
+   "from": "Iosephus Praw",
+   "to": "Yso Pfaw",
+   "page": 249,
+   "kind": "ocr"
+  },
+  {
+   "id": 26001,
+   "from": "Christian Philiremos",
+   "to": "Christianus Philirenus",
+   "page": 250,
+   "kind": "ocr"
+  },
+  {
+   "id": 26008,
+   "from": "Paul Constantin",
+   "to": "Paulus Constantinus Phrygio",
+   "page": 250,
+   "kind": "ocr"
+  },
+  {
+   "id": 26025,
+   "from": "Francisco de la Peña",
+   "to": "Francisco de la Piedad",
+   "page": 251,
+   "kind": "ocr"
+  },
+  {
+   "id": 26037,
+   "from": "Antonio Pirani",
+   "to": "Carlantonio Pilati",
+   "page": 252,
+   "kind": "ocr"
+  },
+  {
+   "id": 26030,
+   "from": "Pasquino Pignotti",
+   "to": "Pasquino Pignoni",
+   "page": 252,
+   "kind": "ocr"
+  },
+  {
+   "id": 26053,
+   "from": "Iohannes Perronius",
+   "to": "Giovanni Battista Pittoni",
+   "page": 253,
+   "kind": "ocr"
+  },
+  {
+   "id": 26041,
+   "from": "Giuseppe Prora",
+   "to": "Giuseppe Piola",
+   "page": 253,
+   "kind": "ocr"
+  },
+  {
+   "id": 26051,
+   "from": "Iohannes Prsrorius",
+   "to": "Iohannes Pistorius",
+   "page": 253,
+   "kind": "ocr"
+  },
+  {
+   "id": 26046,
+   "from": "Lucius Piseus",
+   "to": "Lucius Pisaeus",
+   "page": 253,
+   "kind": "ocr"
+  },
+  {
+   "id": 26045,
+   "from": "Rocchus Priamus",
+   "to": "Rocchus Pirrus",
+   "page": 253,
+   "kind": "ocr"
+  },
+  {
+   "id": 26071,
+   "from": "Fascio di Poccio",
+   "to": "Francesco di Poggio",
+   "page": 254,
+   "kind": "ocr"
+  },
+  {
+   "id": 26074,
+   "from": "Ioannes Poixetus",
+   "to": "Ioannes Poinetus",
+   "page": 254,
+   "kind": "ocr"
+  },
+  {
+   "id": 26063,
+   "from": "Iohannes Nottingham",
+   "to": "John Plough",
+   "page": 254,
+   "kind": "ocr"
+  },
+  {
+   "id": 26073,
+   "from": "Visconte Poiaxa",
+   "to": "Vincenzo Poiana",
+   "page": 254,
+   "kind": "ocr"
+  },
+  {
+   "id": 26080,
+   "from": "Antonio Porzio",
+   "to": "Antonius Polus",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26094,
+   "from": "Connan Porta",
+   "to": "Conradus Porta",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26083,
+   "from": "Franciscus Polyeranus",
+   "to": "Franciscus Polygranus",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26092,
+   "from": "Joannes Powrisella",
+   "to": "Joannes Pontisella",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26081,
+   "from": "Antonio Maria Porzio",
+   "to": "Matthaeus Polus",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26082,
+   "from": "Valentino Polidoro",
+   "to": "Valerius Polydorus",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26093,
+   "from": "Vittore de Poroy",
+   "to": "Vittore de Popoli",
+   "page": 255,
+   "kind": "ocr"
+  },
+  {
+   "id": 26097,
+   "from": "Aemilius Portes",
+   "to": "Aemilius Portus",
+   "page": 256,
+   "kind": "ocr"
+  },
+  {
+   "id": 26100,
+   "from": "Porron d'Avillet et Travers",
+   "to": "Pothouin d'Avillet",
+   "page": 256,
+   "kind": "ocr"
+  },
+  {
+   "id": 26105,
+   "from": "Hieronymus de Prato",
+   "to": "Hieronymus de Praga",
+   "page": 257,
+   "kind": "ocr"
+  },
+  {
+   "id": 26115,
+   "from": "Jean-Baptiste de Pémontval",
+   "to": "de Prémontval",
+   "page": 258,
+   "kind": "ocr"
+  },
+  {
+   "id": 26131,
+   "from": "Giovanni Battista Pronti",
+   "to": "Giovanni Battista Pritoni",
+   "page": 259,
+   "kind": "ocr"
+  },
+  {
+   "id": 26129,
+   "from": "Wenceslaus Piusbachius",
+   "to": "Wolfgang Prisbachius",
+   "page": 259,
+   "kind": "ocr"
+  },
+  {
+   "id": 26145,
+   "from": "I. H. R. Proxuxzıa",
+   "to": "J. H. R. Prompsault",
+   "page": 260,
+   "kind": "ocr"
+  },
+  {
+   "id": 26152,
+   "from": "Luigi Prora",
+   "to": "Luigi Prota",
+   "page": 260,
+   "kind": "ocr"
+  },
+  {
+   "id": 26155,
+   "from": "Proupnon P. J",
+   "to": "Pierre-Joseph Proudhon",
+   "page": 260,
+   "kind": "ocr"
+  },
+  {
+   "id": 26169,
+   "from": "Purci Lurer",
+   "to": "Luigi Pulci",
+   "page": 261,
+   "kind": "ocr"
+  },
+  {
+   "id": 26184,
+   "from": "Quisos Bauso",
+   "to": "Bruno Quinos",
+   "page": 262,
+   "kind": "ocr"
+  },
+  {
+   "id": 26171,
+   "from": "Nicolaus Quanus",
+   "to": "Nicolaus Quadus",
+   "page": 262,
+   "kind": "ocr"
+  },
+  {
+   "id": 26188,
+   "from": "Rasus Lun",
+   "to": "Ludovicus Rabus",
+   "page": 263,
+   "kind": "ocr"
+  },
+  {
+   "id": 26186,
+   "from": "Michael Rasarpeus",
+   "to": "Michael Rabardeus",
+   "page": 263,
+   "kind": "ocr"
+  },
+  {
+   "id": 26193,
+   "from": "Bapcur. RopuLeH",
+   "to": "Rodulphus Radclif",
+   "page": 263,
+   "kind": "ocr"
+  },
+  {
+   "id": 26200,
+   "from": "Antoine Racquet",
+   "to": "Antonius Ragucius",
+   "page": 264,
+   "kind": "ocr"
+  },
+  {
+   "id": 26205,
+   "from": "Antonius de Ragogolis",
+   "to": "Antonius de Rampelogis",
+   "page": 264,
+   "kind": "ocr"
+  },
+  {
+   "id": 26210,
+   "from": "Claudianus Rancoltus",
+   "to": "Claudius Rangolius",
+   "page": 264,
+   "kind": "ocr"
+  },
+  {
+   "id": 26204,
+   "from": "Emmanuel Ralpi",
+   "to": "Emmanuel Ralph",
+   "page": 264,
+   "kind": "ocr"
+  },
+  {
+   "id": 26207,
+   "from": "Ferdinando Razzaboni",
+   "to": "Ferdinando Ranalli",
+   "page": 264,
+   "kind": "ocr"
+  },
+  {
+   "id": 26206,
+   "from": "Giovanni Razzaboni",
+   "to": "Giovanni Battista Rampoldi",
+   "page": 264,
+   "kind": "ocr"
+  },
+  {
+   "id": 26219,
+   "from": "Georg Raud",
+   "to": "Georg Raudt",
+   "page": 265,
+   "kind": "ocr"
+  },
+  {
+   "id": 26220,
+   "from": "Jacobus Rauscher",
+   "to": "Iacobus Rauppius",
+   "page": 265,
+   "kind": "ocr"
+  },
+  {
+   "id": 26231,
+   "from": "Recexp Banrnor",
+   "to": "Bartholomaeus Recend",
+   "page": 266,
+   "kind": "ocr"
+  },
+  {
+   "id": 26223,
+   "from": "Neophytus Raxmundus",
+   "to": "Neophytus Raymundus",
+   "page": 266,
+   "kind": "ocr"
+  },
+  {
+   "id": 26263,
+   "from": "Alexandre Recius",
+   "to": "Alexander Regius",
+   "page": 268,
+   "kind": "ocr"
+  },
+  {
+   "id": 26258,
+   "from": "G. Recaldi",
+   "to": "G. Regaldi",
+   "page": 268,
+   "kind": "ocr"
+  },
+  {
+   "id": 26261,
+   "from": "M. de Schio",
+   "to": "M. Reghellini",
+   "page": 268,
+   "kind": "ocr"
+  },
+  {
+   "id": 26273,
+   "from": "Cassiopeus Remus",
+   "to": "Cassiodorus Reinius",
+   "page": 269,
+   "kind": "ocr"
+  },
+  {
+   "id": 26266,
+   "from": "Giovanni RecuLèas",
+   "to": "Giovanni Regulèas",
+   "page": 269,
+   "kind": "ocr"
+  },
+  {
+   "id": 26270,
+   "from": "Iacobus Reina",
+   "to": "Iacobus Reihing",
+   "page": 269,
+   "kind": "ocr"
+  },
+  {
+   "id": 26269,
+   "from": "Jeremias Reicheltus",
+   "to": "Iulius Reicheltus",
+   "page": 269,
+   "kind": "ocr"
+  },
+  {
+   "id": 26304,
+   "from": "Renarus eques Gallobelgicus",
+   "to": "Renatus eques Gallobelgicus",
+   "page": 271,
+   "kind": "ocr"
+  },
+  {
+   "id": 26309,
+   "from": "RexouLr mr",
+   "to": "M. Renoult",
+   "page": 272,
+   "kind": "ocr"
+  },
+  {
+   "id": 26306,
+   "from": "Michael Renwerus",
+   "to": "Michael Rennerus",
+   "page": 272,
+   "kind": "ocr"
+  },
+  {
+   "id": 26308,
+   "from": "Michael Rensiger",
+   "to": "Michael Rennigerus",
+   "page": 272,
+   "kind": "ocr"
+  },
+  {
+   "id": 26335,
+   "from": "Amen Revpevivs",
+   "to": "Ambrosius Reudenius",
+   "page": 274,
+   "kind": "ocr"
+  },
+  {
+   "id": 26334,
+   "from": "Axt RevcuLines",
+   "to": "Antonius Reuchlinus",
+   "page": 274,
+   "kind": "ocr"
+  },
+  {
+   "id": 26336,
+   "from": "Erasmus Reusner",
+   "to": "Elias Reusner",
+   "page": 274,
+   "kind": "ocr"
+  },
+  {
+   "id": 26339,
+   "from": "Qurrix Reurerus",
+   "to": "Quirinus Reuterus",
+   "page": 274,
+   "kind": "ocr"
+  },
+  {
+   "id": 26354,
+   "from": "Henricus Raurus",
+   "to": "Henricus Rhotus",
+   "page": 275,
+   "kind": "ocr"
+  },
+  {
+   "id": 26350,
+   "from": "Ioannes Rao",
+   "to": "Ioannes Rho",
+   "page": 275,
+   "kind": "ocr"
+  },
+  {
+   "id": 26355,
+   "from": "Ioannes Rimirrus",
+   "to": "Ioannes Ribittus",
+   "page": 275,
+   "kind": "ocr"
+  },
+  {
+   "id": 26353,
+   "from": "Lucius Paulus Roscius",
+   "to": "Lucius Paulus Rhosellus",
+   "page": 275,
+   "kind": "ocr"
+  },
+  {
+   "id": 26341,
+   "from": "Tristram Revert",
+   "to": "Tristram Revell",
+   "page": 275,
+   "kind": "ocr"
+  },
+  {
+   "id": 26361,
+   "from": "Antelmo Ricuenanp",
+   "to": "Antelmo Richerand",
+   "page": 276,
+   "kind": "ocr"
+  },
+  {
+   "id": 26366,
+   "from": "Cristoforo Riccati",
+   "to": "Christoph Philipp Richter",
+   "page": 276,
+   "kind": "ocr"
+  },
+  {
+   "id": 26359,
+   "from": "Ioannes Bartholomaeus Riccioli",
+   "to": "Giovanni Battista Riccioli",
+   "page": 276,
+   "kind": "ocr"
+  },
+  {
+   "id": 26367,
+   "from": "Gregorius Ricnrencs",
+   "to": "Gregorius Richter",
+   "page": 276,
+   "kind": "ocr"
+  },
+  {
+   "id": 26381,
+   "from": "Johannes Rimentus",
+   "to": "Johannes Rihelius",
+   "page": 277,
+   "kind": "ocr"
+  },
+  {
+   "id": 26383,
+   "from": "Rınch Melcmor",
+   "to": "Melchior Rinch",
+   "page": 277,
+   "kind": "ocr"
+  },
+  {
+   "id": 26382,
+   "from": "Rinaw Pera",
+   "to": "Petrus Rinaw",
+   "page": 277,
+   "kind": "ocr"
+  },
+  {
+   "id": 26384,
+   "from": "Fulgentius Russnocius",
+   "to": "Fulgentius Risbrochius",
+   "page": 278,
+   "kind": "ocr"
+  },
+  {
+   "id": 26401,
+   "from": "Johannes Rivinus",
+   "to": "Johannes Rivius",
+   "page": 279,
+   "kind": "ocr"
+  },
+  {
+   "id": 26407,
+   "from": "Roserrus Anglus",
+   "to": "Robertus Anglus",
+   "page": 279,
+   "kind": "ocr"
+  },
+  {
+   "id": 26393,
+   "from": "Ritterus Srepx",
+   "to": "Stephanus Ritterus",
+   "page": 279,
+   "kind": "ocr"
+  },
+  {
+   "id": 26414,
+   "from": "Roccus Axt",
+   "to": "Antonius Roccus",
+   "page": 280,
+   "kind": "ocr"
+  },
+  {
+   "id": 26413,
+   "from": "Paolo Rocco",
+   "to": "Giovanni Paolo Rocchi",
+   "page": 280,
+   "kind": "ocr"
+  },
+  {
+   "id": 26417,
+   "from": "Iohannes Rocquerfort",
+   "to": "Iohannes de Rochefort",
+   "page": 280,
+   "kind": "ocr"
+  },
+  {
+   "id": 26425,
+   "from": "Antonius Roras",
+   "to": "Antonio Roias",
+   "page": 281,
+   "kind": "ocr"
+  },
+  {
+   "id": 26422,
+   "from": "Ropvulpavs Gasp",
+   "to": "Gaspar Rodulphus",
+   "page": 281,
+   "kind": "ocr"
+  },
+  {
+   "id": 26420,
+   "from": "Ropincus Gut. Hassus",
+   "to": "Guilielmus Rodingus",
+   "page": 281,
+   "kind": "ocr"
+  },
+  {
+   "id": 26427,
+   "from": "Guilelmus Rorlicmius",
+   "to": "Guilielmus Rolichius",
+   "page": 281,
+   "kind": "ocr"
+  },
+  {
+   "id": 26426,
+   "from": "Ioannes Roregravius",
+   "to": "Ioannes Rolegravius",
+   "page": 281,
+   "kind": "ocr"
+  },
+  {
+   "id": 26433,
+   "from": "Perr. Romanus",
+   "to": "Petrus Romanus",
+   "page": 281,
+   "kind": "ocr"
+  },
+  {
+   "id": 26447,
+   "from": "Anna Roser",
+   "to": "Anna Roselli",
+   "page": 282,
+   "kind": "ocr"
+  },
+  {
+   "id": 26443,
+   "from": "Immanuel B. F. Y. Rosates",
+   "to": "Immanuel Rosales",
+   "page": 282,
+   "kind": "ocr"
+  },
+  {
+   "id": 26438,
+   "from": "Iohannes Herman",
+   "to": "Iohannes Hermann Romswinckel",
+   "page": 282,
+   "kind": "ocr"
+  },
+  {
+   "id": 26457,
+   "from": "Bernard de Bèze",
+   "to": "Bernardus Rothmannus",
+   "page": 283,
+   "kind": "attribution"
+  },
+  {
+   "id": 26467,
+   "from": "Arminius Ruckaber",
+   "to": "Aemilius Ruckgaber",
+   "page": 284,
+   "kind": "ocr"
+  },
+  {
+   "id": 26465,
+   "from": "Asa Regner",
+   "to": "Antonio Rubino",
+   "page": 284,
+   "kind": "attribution"
+  },
+  {
+   "id": 26471,
+   "from": "Ioannes Len",
+   "to": "Ioannes Ludwig Ruelius",
+   "page": 284,
+   "kind": "ocr"
+  },
+  {
+   "id": 26470,
+   "from": "Kilian Reuter",
+   "to": "Kilian Rudrauff",
+   "page": 284,
+   "kind": "ocr"
+  },
+  {
+   "id": 26460,
+   "from": "Michel Rousse",
+   "to": "Michel Roussel",
+   "page": 284,
+   "kind": "ocr"
+  },
+  {
+   "id": 26469,
+   "from": "Nicolaus Ruminensis",
+   "to": "Nicolaus Rudingerus",
+   "page": 284,
+   "kind": "ocr"
+  },
+  {
+   "id": 26473,
+   "from": "Rulandus Rulandus",
+   "to": "Rutger Rulandt",
+   "page": 284,
+   "kind": "ocr"
+  },
+  {
+   "id": 26480,
+   "from": "Canto Rusconi",
+   "to": "Carlo Rusconi",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26489,
+   "from": "Georgius Sapinus",
+   "to": "Georgius Sabinus",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26475,
+   "from": "Iacobus Runerus",
+   "to": "Iacobus Rungius",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26476,
+   "from": "Justus Rurtrus",
+   "to": "Iustus Rupeius",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26485,
+   "from": "Joannes Rycges",
+   "to": "Joannes Ryckes",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26484,
+   "from": "Rusticus Pur",
+   "to": "Philippus Rusticus",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26486,
+   "from": "Valerius Anselmus Ryp",
+   "to": "Valerius Anselmus Ryd",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26481,
+   "from": "Vorraane Russ",
+   "to": "Wolfgang Rüss",
+   "page": 285,
+   "kind": "ocr"
+  },
+  {
+   "id": 26506,
+   "from": "Thomas Samuy",
+   "to": "Thomas Sailly",
+   "page": 286,
+   "kind": "ocr"
+  },
+  {
+   "id": 26509,
+   "from": "Francisco de Sarazán",
+   "to": "Francisco de Salazar",
+   "page": 287,
+   "kind": "ocr"
+  },
+  {
+   "id": 26515,
+   "from": "Grus Saliceti",
+   "to": "Giuseppe Saliceti",
+   "page": 287,
+   "kind": "ocr"
+  },
+  {
+   "id": 26512,
+   "from": "Guilielmus Sarpenus",
+   "to": "Guilielmus Saldenus",
+   "page": 287,
+   "kind": "ocr"
+  },
+  {
+   "id": 26510,
+   "from": "Martin Salsaca",
+   "to": "Martin Salbach",
+   "page": 287,
+   "kind": "ocr"
+  },
+  {
+   "id": 26534,
+   "from": "Epino Sandi",
+   "to": "Edwin Sandys",
+   "page": 288,
+   "kind": "ocr"
+  },
+  {
+   "id": 27467,
+   "from": "Johannes Sanc(t)orius",
+   "to": "Johannes Donatus Sanctorus",
+   "page": 288,
+   "kind": "ocr"
+  },
+  {
+   "id": 26530,
+   "from": "Antonio Pérez Sánchez",
+   "to": "Pedro Sánchez Arroyo",
+   "page": 288,
+   "kind": "ocr"
+  },
+  {
+   "id": 26532,
+   "from": "Ros. Saxpenson",
+   "to": "Robert Sanderson",
+   "page": 288,
+   "kind": "ocr"
+  },
+  {
+   "id": 26531,
+   "from": "Wilhelm Saxpe",
+   "to": "Wilhelm Sandaeus",
+   "page": 288,
+   "kind": "ocr"
+  },
+  {
+   "id": 26545,
+   "from": "Iohannes Sapmus",
+   "to": "Iohannes Sapidus",
+   "page": 289,
+   "kind": "ocr"
+  },
+  {
+   "id": 26541,
+   "from": "L. de Sanris",
+   "to": "L. de Santis",
+   "page": 289,
+   "kind": "ocr"
+  },
+  {
+   "id": 26556,
+   "from": "Sanroni A",
+   "to": "A. Sartori",
+   "page": 290,
+   "kind": "ocr"
+  },
+  {
+   "id": 26558,
+   "from": "Bartholomaeus Santorius",
+   "to": "Balthasar Sartorius",
+   "page": 290,
+   "kind": "ocr"
+  },
+  {
+   "id": 26557,
+   "from": "Iohannes Uten",
+   "to": "Guilielmus Sartorius",
+   "page": 290,
+   "kind": "ocr"
+  },
+  {
+   "id": 26559,
+   "from": "Johann Salmuth",
+   "to": "Johann Saubert",
+   "page": 292,
+   "kind": "ocr"
+  },
+  {
+   "id": 26564,
+   "from": "Iacobus Scalar",
+   "to": "Iacobus Scala",
+   "page": 293,
+   "kind": "ocr"
+  },
+  {
+   "id": 26577,
+   "from": "Elias Schepits",
+   "to": "Elias Schedius",
+   "page": 294,
+   "kind": "ocr"
+  },
+  {
+   "id": 26581,
+   "from": "Iohannes Sc(h)enck",
+   "to": "Iohannes Adam Scherzer",
+   "page": 294,
+   "kind": "ocr"
+  },
+  {
+   "id": 26576,
+   "from": "Iohannes Schecustus",
+   "to": "Iohannes Schechsius",
+   "page": 294,
+   "kind": "ocr"
+  },
+  {
+   "id": 26583,
+   "from": "Nicolaus Schnev(e)sius",
+   "to": "Nicolaus Scheubelius",
+   "page": 294,
+   "kind": "ocr"
+  },
+  {
+   "id": 26600,
+   "from": "Johannes Schorlius",
+   "to": "Johannes Schollius",
+   "page": 295,
+   "kind": "ocr"
+  },
+  {
+   "id": 26621,
+   "from": "Mica Schultheis",
+   "to": "Michael Schultheis",
+   "page": 297,
+   "kind": "ocr"
+  },
+  {
+   "id": 26631,
+   "from": "Carlo Francesco Scavini",
+   "to": "Carl Franz Schwind",
+   "page": 298,
+   "kind": "ocr"
+  },
+  {
+   "id": 26634,
+   "from": "Gasp. Sciopprus",
+   "to": "Caspar Scioppius",
+   "page": 298,
+   "kind": "ocr"
+  },
+  {
+   "id": 26635,
+   "from": "Giovanni Scriorro-Pinror",
+   "to": "Giovanni Sciotto-Pintor",
+   "page": 298,
+   "kind": "ocr"
+  },
+  {
+   "id": 26642,
+   "from": "Antonius Albertus Scortellius",
+   "to": "Antonius Albertus Scottellius",
+   "page": 299,
+   "kind": "ocr"
+  },
+  {
+   "id": 4825,
+   "from": "Ioannes Scotus)",
+   "to": "Eriugena",
+   "page": 299,
+   "kind": "attribution"
+  },
+  {
+   "id": 26640,
+   "from": "Henricus Scoranus",
+   "to": "Henricus Scotanus",
+   "page": 299,
+   "kind": "ocr"
+  },
+  {
+   "id": 26643,
+   "from": "Henricus Scorus",
+   "to": "Henricus Scotus",
+   "page": 299,
+   "kind": "ocr"
+  },
+  {
+   "id": 26644,
+   "from": "Scorus Iur. Clem",
+   "to": "Iulius Clemens Scotus",
+   "page": 299,
+   "kind": "ocr"
+  },
+  {
+   "id": 26648,
+   "from": "Micael Scrinius",
+   "to": "Michael Scrinius",
+   "page": 299,
+   "kind": "ocr"
+  },
+  {
+   "id": 26653,
+   "from": "Gregorius de Sesena",
+   "to": "Gregorius de Sebenico",
+   "page": 300,
+   "kind": "ocr"
+  },
+  {
+   "id": 26668,
+   "from": "Johannes Heinrich Servus",
+   "to": "Johannes Heinrich Seipius",
+   "page": 300,
+   "kind": "ocr"
+  },
+  {
+   "id": 26655,
+   "from": "L. Q. Secranus",
+   "to": "L. Q. Sectanus",
+   "page": 300,
+   "kind": "ocr"
+  },
+  {
+   "id": 26654,
+   "from": "Petrus de Sevilla",
+   "to": "Petrus Sebivilla",
+   "page": 300,
+   "kind": "ocr"
+  },
+  {
+   "id": 26677,
+   "from": "Henn. Senensis",
+   "to": "Henricus Senensis",
+   "page": 301,
+   "kind": "ocr"
+  },
+  {
+   "id": 26696,
+   "from": "Theodor Sibert",
+   "to": "Adam Theodor Siber",
+   "page": 302,
+   "kind": "ocr"
+  },
+  {
+   "id": 26688,
+   "from": "Alexander Scotus",
+   "to": "Alexander Seton",
+   "page": 302,
+   "kind": "ocr"
+  },
+  {
+   "id": 26682,
+   "from": "Hieronymus Serna",
+   "to": "Hieronymus Serra",
+   "page": 302,
+   "kind": "ocr"
+  },
+  {
+   "id": 26697,
+   "from": "Lorenzo Sipione",
+   "to": "Luigi Sidereo",
+   "page": 302,
+   "kind": "ocr"
+  },
+  {
+   "id": 26698,
+   "from": "Simon Siperus",
+   "to": "Simon Siderus",
+   "page": 302,
+   "kind": "ocr"
+  },
+  {
+   "id": 26704,
+   "from": "Ave Maria Christ, et peuple",
+   "to": "Auguste Siguier",
+   "page": 303,
+   "kind": "ocr"
+  },
+  {
+   "id": 26706,
+   "from": "Benedictus Siresius",
+   "to": "Benedictus Erasmus Silesius",
+   "page": 303,
+   "kind": "ocr"
+  },
+  {
+   "id": 26717,
+   "from": "Lun. Simonzini",
+   "to": "Ludovicus Simonzin",
+   "page": 303,
+   "kind": "ocr"
+  },
+  {
+   "id": 26707,
+   "from": "Sig. Sirhon",
+   "to": "de Silhon",
+   "page": 303,
+   "kind": "ocr"
+  },
+  {
+   "id": 26723,
+   "from": "Michael Sirnicrus",
+   "to": "Michael Siricius",
+   "page": 304,
+   "kind": "ocr"
+  },
+  {
+   "id": 26728,
+   "from": "Sixtinus Recnarus",
+   "to": "Regnerus Sixtinus",
+   "page": 304,
+   "kind": "ocr"
+  },
+  {
+   "id": 26730,
+   "from": "Severinus Waltherus",
+   "to": "Severinus Waltherus Slüterus",
+   "page": 304,
+   "kind": "ocr"
+  },
+  {
+   "id": 26735,
+   "from": "Rudolph Que",
+   "to": "Rudolph Snellius",
+   "page": 305,
+   "kind": "ocr"
+  },
+  {
+   "id": 26742,
+   "from": "Iacopo Sori",
+   "to": "Sofilo Molossio",
+   "page": 305,
+   "kind": "attribution"
+  },
+  {
+   "id": 26751,
+   "from": "Acario de Somma",
+   "to": "Agazio di Somma",
+   "page": 306,
+   "kind": "ocr"
+  },
+  {
+   "id": 26750,
+   "from": "Thomas Cox",
+   "to": "Conradus Somius",
+   "page": 306,
+   "kind": "attribution"
+  },
+  {
+   "id": 26749,
+   "from": "Zephirin de Soweine",
+   "to": "Zephirin de Someire",
+   "page": 306,
+   "kind": "ocr"
+  },
+  {
+   "id": 26757,
+   "from": "Franciscus Soxnius",
+   "to": "Franciscus Sonnius",
+   "page": 307,
+   "kind": "ocr"
+  },
+  {
+   "id": 26756,
+   "from": "Johann Michael Soxwer",
+   "to": "Johann Michael Sonner",
+   "page": 307,
+   "kind": "ocr"
+  },
+  {
+   "id": 26760,
+   "from": "Joannes Sorer",
+   "to": "Joannes Soter",
+   "page": 308,
+   "kind": "ocr"
+  },
+  {
+   "id": 26797,
+   "from": "Franciscus Sraxcarus",
+   "to": "Franciscus Stancarus",
+   "page": 310,
+   "kind": "ocr"
+  },
+  {
+   "id": 26803,
+   "from": "Franciscus Stramus",
+   "to": "Franciscus Statius",
+   "page": 310,
+   "kind": "ocr"
+  },
+  {
+   "id": 26791,
+   "from": "Henri Spoon",
+   "to": "Henricus Spoor",
+   "page": 310,
+   "kind": "ocr"
+  },
+  {
+   "id": 26790,
+   "from": "Jacques Spox",
+   "to": "Jacques Spon",
+   "page": 310,
+   "kind": "ocr"
+  },
+  {
+   "id": 26804,
+   "from": "Martin Stratius",
+   "to": "Martin Statius",
+   "page": 310,
+   "kind": "ocr"
+  },
+  {
+   "id": 26805,
+   "from": "Perrus Straton",
+   "to": "Petrus Statorius",
+   "page": 310,
+   "kind": "ocr"
+  },
+  {
+   "id": 26808,
+   "from": "Ioachimus Sraupius",
+   "to": "Ioachimus Staubius",
+   "page": 311,
+   "kind": "ocr"
+  },
+  {
+   "id": 26809,
+   "from": "Ioannes Sraurrrius",
+   "to": "Ioannes Staupitius",
+   "page": 311,
+   "kind": "ocr"
+  },
+  {
+   "id": 26820,
+   "from": "Marx Stephan",
+   "to": "Matthias Stephani",
+   "page": 311,
+   "kind": "ocr"
+  },
+  {
+   "id": 26859,
+   "from": "Carolus Lun. Stromeyer",
+   "to": "Carolus Ludovicus Stromeyer",
+   "page": 313,
+   "kind": "ocr"
+  },
+  {
+   "id": 26858,
+   "from": "Tiro Strocchi",
+   "to": "Tito Strocchi",
+   "page": 313,
+   "kind": "ocr"
+  },
+  {
+   "id": 26863,
+   "from": "Bernardus Srusrockius",
+   "to": "Bernardus Stubrockius",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26871,
+   "from": "Christoph Spymmeli",
+   "to": "Christophorus Stymmelius",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26872,
+   "from": "Franciscus Srypmannus",
+   "to": "Franciscus Stypmannus",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26869,
+   "from": "Ioannes Perr",
+   "to": "Ioannes Peter Stupanus",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26866,
+   "from": "Ioannes Sruccius",
+   "to": "Ioannes Stuckius",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26865,
+   "from": "Ioannes Srvcgius Tigurinus",
+   "to": "Ioannes Stuckius Tigurinus",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26861,
+   "from": "Leonard Srrupin",
+   "to": "Leonard Strubin",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26867,
+   "from": "Ulric Gdes",
+   "to": "Ulricus Studerius",
+   "page": 314,
+   "kind": "ocr"
+  },
+  {
+   "id": 26894,
+   "from": "Iohannes Surel",
+   "to": "Iohannes Sutel",
+   "page": 316,
+   "kind": "ocr"
+  },
+  {
+   "id": 26912,
+   "from": "Johannes Tarrant",
+   "to": "Johannes Taffin",
+   "page": 317,
+   "kind": "ocr"
+  },
+  {
+   "id": 26927,
+   "from": "Pater Tessier",
+   "to": "Philippus Teissier",
+   "page": 318,
+   "kind": "ocr"
+  },
+  {
+   "id": 26940,
+   "from": "Bexen Thalmannus",
+   "to": "Benedictus Thalmannus",
+   "page": 320,
+   "kind": "ocr"
+  },
+  {
+   "id": 26947,
+   "from": "Emanuel da Fonseca",
+   "to": "Emanuel Themudo da Fonseca",
+   "page": 320,
+   "kind": "ocr"
+  },
+  {
+   "id": 26939,
+   "from": "L’abbé Tesrory",
+   "to": "L'abbé Testory",
+   "page": 320,
+   "kind": "ocr"
+  },
+  {
+   "id": 26942,
+   "from": "Thow Thanholtzen",
+   "to": "Thomas Thanholtzener",
+   "page": 320,
+   "kind": "ocr"
+  },
+  {
+   "id": 26948,
+   "from": "Virus Tusoroncs",
+   "to": "Vitus Theodorus",
+   "page": 320,
+   "kind": "ocr"
+  },
+  {
+   "id": 26958,
+   "from": "C. Tus",
+   "to": "C. Thions",
+   "page": 322,
+   "kind": "ocr"
+  },
+  {
+   "id": 26961,
+   "from": "David Tostatus",
+   "to": "David Thoner",
+   "page": 322,
+   "kind": "ocr"
+  },
+  {
+   "id": 26962,
+   "from": "I. C. Tuorey",
+   "to": "I. C. Thorey",
+   "page": 322,
+   "kind": "ocr"
+  },
+  {
+   "id": 26957,
+   "from": "Ioannes Triglandius",
+   "to": "Ioannes Thilo",
+   "page": 322,
+   "kind": "attribution"
+  },
+  {
+   "id": 26972,
+   "from": "Antiochus Tissertus",
+   "to": "Antiochus Tibertus",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26968,
+   "from": "Dr. Taürmer",
+   "to": "Dr. Thürmer",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26973,
+   "from": "Georg Tirenus",
+   "to": "Georgius Tilenus",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26969,
+   "from": "Henri Tayco",
+   "to": "Henricus Thylo",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26970,
+   "from": "M. Tuywolk",
+   "to": "M. Thymoleon",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26975,
+   "from": "Martin Tinctorius",
+   "to": "Matthias Tinctorius",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26980,
+   "from": "Ster. Torr",
+   "to": "Stefano Tofi",
+   "page": 323,
+   "kind": "ocr"
+  },
+  {
+   "id": 26994,
+   "from": "Giovanni Torri",
+   "to": "Giovanni Torti",
+   "page": 324,
+   "kind": "ocr"
+  },
+  {
+   "id": 26989,
+   "from": "Ioannes Toxiola",
+   "to": "Ioannes Toniola",
+   "page": 324,
+   "kind": "ocr"
+  },
+  {
+   "id": 26995,
+   "from": "Ioannes Sartorius",
+   "to": "Ioannes Tosarrius",
+   "page": 324,
+   "kind": "ocr"
+  },
+  {
+   "id": 26992,
+   "from": "Torxerrus Narat",
+   "to": "Natalis Tornettus",
+   "page": 324,
+   "kind": "ocr"
+  },
+  {
+   "id": 26991,
+   "from": "Sebastianus Tonellatius",
+   "to": "Sebastianus Torellatius",
+   "page": 324,
+   "kind": "ocr"
+  },
+  {
+   "id": 27019,
+   "from": "Hortensius Tancovillus",
+   "to": "Hortensius Tranquillus",
+   "page": 326,
+   "kind": "ocr"
+  },
+  {
+   "id": 27032,
+   "from": "Leopold Tresyca",
+   "to": "Leopold Trebych",
+   "page": 327,
+   "kind": "ocr"
+  },
+  {
+   "id": 27038,
+   "from": "Anam Trispec(h)ovius",
+   "to": "Adam Tribbechovius",
+   "page": 328,
+   "kind": "ocr"
+  },
+  {
+   "id": 27049,
+   "from": "Giovanni Tusa",
+   "to": "Giovanni Tuba",
+   "page": 328,
+   "kind": "ocr"
+  },
+  {
+   "id": 27051,
+   "from": "Laurentius Tupper",
+   "to": "Laurentius Tuppius",
+   "page": 328,
+   "kind": "ocr"
+  },
+  {
+   "id": 27050,
+   "from": "Lupus Tusero",
+   "to": "Ludovicus Tubero",
+   "page": 328,
+   "kind": "ocr"
+  },
+  {
+   "id": 27048,
+   "from": "Truserus Primus",
+   "to": "Primus Truberus",
+   "page": 328,
+   "kind": "ocr"
+  },
+  {
+   "id": 27046,
+   "from": "Troisi Tow",
+   "to": "Tommaso Troisi",
+   "page": 328,
+   "kind": "ocr"
+  },
+  {
+   "id": 27068,
+   "from": "Guilielmus Upalus",
+   "to": "Guilielmus Udalus",
+   "page": 329,
+   "kind": "ocr"
+  },
+  {
+   "id": 27072,
+   "from": "Iohannes Conradus Unmerts",
+   "to": "Iohannes Conradus Ulmerus",
+   "page": 330,
+   "kind": "ocr"
+  },
+  {
+   "id": 27074,
+   "from": "Iohannes ab Urmo",
+   "to": "Iohannes ab Ulmo",
+   "page": 330,
+   "kind": "ocr"
+  },
+  {
+   "id": 27084,
+   "from": "Antonius Unsava",
+   "to": "Antonius Ursava",
+   "page": 331,
+   "kind": "ocr"
+  },
+  {
+   "id": 27107,
+   "from": "Joannes Vaxius",
+   "to": "Joannes Vannius",
+   "page": 332,
+   "kind": "ocr"
+  },
+  {
+   "id": 27105,
+   "from": "Leonhard Vax-Ess",
+   "to": "Leander van Ess",
+   "page": 332,
+   "kind": "ocr"
+  },
+  {
+   "id": 27098,
+   "from": "Perrin Valesius",
+   "to": "Petrus Valesius",
+   "page": 332,
+   "kind": "ocr"
+  },
+  {
+   "id": 27102,
+   "from": "Perm. a Valle Clausa",
+   "to": "Petrus a Valle Clausa",
+   "page": 332,
+   "kind": "ocr"
+  },
+  {
+   "id": 27108,
+   "from": "Valentin Vaxius",
+   "to": "Valentinus Vannius",
+   "page": 332,
+   "kind": "ocr"
+  },
+  {
+   "id": 27116,
+   "from": "Abraham Vechners",
+   "to": "Abraham Vechnerus",
+   "page": 333,
+   "kind": "ocr"
+  },
+  {
+   "id": 27121,
+   "from": "Garofalo de Vei",
+   "to": "Carolus Maria de Veil",
+   "page": 333,
+   "kind": "ocr"
+  },
+  {
+   "id": 27124,
+   "from": "Ioannes Maria Vilmatius",
+   "to": "Ioannes Maria Velmatius",
+   "page": 333,
+   "kind": "ocr"
+  },
+  {
+   "id": 27118,
+   "from": "Marta da Veslia",
+   "to": "Matteo da Veglia",
+   "page": 333,
+   "kind": "ocr"
+  },
+  {
+   "id": 27135,
+   "from": "Franciscus Venne",
+   "to": "Francesco Verde",
+   "page": 334,
+   "kind": "ocr"
+  },
+  {
+   "id": 27126,
+   "from": "Iustus Versus Haganus",
+   "to": "Iustus Velsius",
+   "page": 334,
+   "kind": "ocr"
+  },
+  {
+   "id": 27133,
+   "from": "Luigi Verardi",
+   "to": "Lisimaco Verati",
+   "page": 334,
+   "kind": "ocr"
+  },
+  {
+   "id": 27134,
+   "from": "Reginald Verheyen",
+   "to": "Renatus Verdaeus",
+   "page": 334,
+   "kind": "ocr"
+  },
+  {
+   "id": 27165,
+   "from": "Marc Viper",
+   "to": "Marc Vidal",
+   "page": 336,
+   "kind": "ocr"
+  },
+  {
+   "id": 27163,
+   "from": "Vincentius Ferrerius",
+   "to": "Otthonellus Vida",
+   "page": 336,
+   "kind": "attribution"
+  },
+  {
+   "id": 27181,
+   "from": "Giovanni Barrera de Viera",
+   "to": "Giovanni Battista de Vilela",
+   "page": 337,
+   "kind": "ocr"
+  },
+  {
+   "id": 27178,
+   "from": "Simon Viconius",
+   "to": "Simon Vigorius",
+   "page": 337,
+   "kind": "ocr"
+  },
+  {
+   "id": 27188,
+   "from": "Giovanni Mania Vincenti",
+   "to": "Giovanni Maria Vincenti",
+   "page": 338,
+   "kind": "ocr"
+  },
+  {
+   "id": 27185,
+   "from": "Lun. Hassus",
+   "to": "Ludovicus Villebois",
+   "page": 338,
+   "kind": "ocr"
+  },
+  {
+   "id": 27194,
+   "from": "Vixerius Orno",
+   "to": "Otho Vinerius",
+   "page": 338,
+   "kind": "ocr"
+  },
+  {
+   "id": 27196,
+   "from": "Petrus Vinetus",
+   "to": "Petrus Viretus",
+   "page": 338,
+   "kind": "ocr"
+  },
+  {
+   "id": 27193,
+   "from": "Perrinus de Viners",
+   "to": "Petrus de Vineis",
+   "page": 338,
+   "kind": "ocr"
+  },
+  {
+   "id": 27189,
+   "from": "Vincentius Ligerius",
+   "to": "Vincentius Liberius",
+   "page": 338,
+   "kind": "ocr"
+  },
+  {
+   "id": 27202,
+   "from": "Vincenzo de Vita",
+   "to": "Vincenzo de Vit",
+   "page": 339,
+   "kind": "ocr"
+  },
+  {
+   "id": 27220,
+   "from": "Andreas Vorstius",
+   "to": "Andreas Volanus",
+   "page": 340,
+   "kind": "ocr"
+  },
+  {
+   "id": 27218,
+   "from": "David Vorstius",
+   "to": "David Voitus",
+   "page": 340,
+   "kind": "ocr"
+  },
+  {
+   "id": 27216,
+   "from": "Maria Vogl",
+   "to": "Matthaeus Vogel",
+   "page": 340,
+   "kind": "ocr"
+  },
+  {
+   "id": 27224,
+   "from": "Volrapus comes Mansfelden",
+   "to": "Volradus comes Mansfeldensis",
+   "page": 340,
+   "kind": "ocr"
+  },
+  {
+   "id": 27231,
+   "from": "Joachim von Bomhower",
+   "to": "Ioachimus Vomburg",
+   "page": 341,
+   "kind": "ocr"
+  },
+  {
+   "id": 27233,
+   "from": "Paru de Vos",
+   "to": "Philippus de Vos",
+   "page": 341,
+   "kind": "ocr"
+  },
+  {
+   "id": 27239,
+   "from": "Angelo da Montepiloso",
+   "to": "Angelus Vulpes",
+   "page": 342,
+   "kind": "ocr"
+  },
+  {
+   "id": 27251,
+   "from": "Johannes Warchius",
+   "to": "Johannes Georg Walch",
+   "page": 342,
+   "kind": "ocr"
+  },
+  {
+   "id": 27249,
+   "from": "Ros. Waxgereldus",
+   "to": "Robertus Wakefeldus",
+   "page": 342,
+   "kind": "ocr"
+  },
+  {
+   "id": 27248,
+   "from": "Ioseph Wacker",
+   "to": "Tobias Wagner",
+   "page": 342,
+   "kind": "ocr"
+  },
+  {
+   "id": 27253,
+   "from": "Georg Warlherus",
+   "to": "Georgius Waltherus",
+   "page": 343,
+   "kind": "ocr"
+  },
+  {
+   "id": 27264,
+   "from": "Henricus Werrius",
+   "to": "Henricus Welpius",
+   "page": 343,
+   "kind": "ocr"
+  },
+  {
+   "id": 27252,
+   "from": "Jean Warloux",
+   "to": "Jean Wallon",
+   "page": 343,
+   "kind": "ocr"
+  },
+  {
+   "id": 27257,
+   "from": "Leonardus Wanmundus",
+   "to": "Leonardus Warmundus",
+   "page": 343,
+   "kind": "ocr"
+  },
+  {
+   "id": 27254,
+   "from": "Michael Warlherus",
+   "to": "Michael Waltherus",
+   "page": 343,
+   "kind": "ocr"
+  },
+  {
+   "id": 27276,
+   "from": "David Werenfels",
+   "to": "David Wetterus",
+   "page": 344,
+   "kind": "ocr"
+  },
+  {
+   "id": 27272,
+   "from": "Ioannes de Ursalia",
+   "to": "Ioannes de Wesalia",
+   "page": 344,
+   "kind": "ocr"
+  },
+  {
+   "id": 27266,
+   "from": "Marcus Fridericus Wexlerinus",
+   "to": "Marcus Fridericus Wendelinus",
+   "page": 344,
+   "kind": "ocr"
+  },
+  {
+   "id": 27289,
+   "from": "Guilelmus Wiperaus",
+   "to": "Guilielmus Widephus",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27299,
+   "from": "Iacobus Winper",
+   "to": "Iacobus Windet",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27295,
+   "from": "Johannes Wicprius",
+   "to": "Johannes Ulrich Wildtius",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27291,
+   "from": "Johannes Wignars",
+   "to": "Johannes Wierts",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27293,
+   "from": "Johannes Wicanpus",
+   "to": "Johannes Wigandus",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27298,
+   "from": "Thomas Waizsoxus",
+   "to": "Thomas Wilsonus",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27301,
+   "from": "Valentinus Wiwschemius",
+   "to": "Valentinus Winschemius",
+   "page": 345,
+   "kind": "ocr"
+  },
+  {
+   "id": 27315,
+   "from": "Ambrosius Weller",
+   "to": "Ambrosius Wolfius",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27303,
+   "from": "Donatus Wisantus",
+   "to": "Donatus Wisartus",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27311,
+   "from": "Franciscus Woxenius",
+   "to": "Franciscus Wokenius",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27309,
+   "from": "Herman Wirsius",
+   "to": "Herman Witsius",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27307,
+   "from": "Herman Wirerixpus",
+   "to": "Hermannus Witekindus",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27308,
+   "from": "Ioannes Wirlisgits",
+   "to": "Ioannes Witlingius",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27310,
+   "from": "Joannes Barr. van der Worssen",
+   "to": "Joannes Baptista van der Woestyn",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27314,
+   "from": "Martin Weller",
+   "to": "Martin Wolfius",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27302,
+   "from": "Virus Winsemius",
+   "to": "Vitus Winsemius",
+   "page": 346,
+   "kind": "ocr"
+  },
+  {
+   "id": 27319,
+   "from": "Christophorus Wolff",
+   "to": "Christophorus Wollus",
+   "page": 347,
+   "kind": "ocr"
+  },
+  {
+   "id": 27320,
+   "from": "Johann Caspar Worpuius",
+   "to": "Johann Caspar Wolphius",
+   "page": 347,
+   "kind": "ocr"
+  },
+  {
+   "id": 27316,
+   "from": "Johann Christoph Wörner",
+   "to": "Johann Christoph Wolf",
+   "page": 347,
+   "kind": "ocr"
+  },
+  {
+   "id": 27321,
+   "from": "Johann Wurzer",
+   "to": "Johann Wurmser",
+   "page": 347,
+   "kind": "ocr"
+  },
+  {
+   "id": 27317,
+   "from": "Michael Wernedus",
+   "to": "Michael Wolfredus",
+   "page": 347,
+   "kind": "ocr"
+  },
+  {
+   "id": 27332,
+   "from": "Benedetto Zaroso",
+   "to": "Benedetto Zaioso",
+   "page": 349,
+   "kind": "ocr"
+  },
+  {
+   "id": 27335,
+   "from": "Martín de Zárate",
+   "to": "Martín de Zearrote",
+   "page": 349,
+   "kind": "ocr"
+  },
+  {
+   "id": 27339,
+   "from": "Matthias of Kaysersberg",
+   "to": "Matthias Zellius",
+   "page": 349,
+   "kind": "ocr"
+  },
+  {
+   "id": 27353,
+   "from": "Axt Zosı",
+   "to": "Antonio Zobi",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27352,
+   "from": "EpEnHanp Zirngiebel",
+   "to": "Eberhard Zirngiebel",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27356,
+   "from": "Iosephus Zora",
+   "to": "Giuseppe Zola",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27360,
+   "from": "Huloric. ZuiseLies, seu ZwisaLivs",
+   "to": "Huldrych Zwingli",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27348,
+   "from": "Martin Zier",
+   "to": "Matthaeus Zifer",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27355,
+   "from": "Perr. Zloixius seu Zorxits",
+   "to": "Petrus Zornius",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27358,
+   "from": "Theodorus Zuingero",
+   "to": "Theodorus Zwingerus",
+   "page": 350,
+   "kind": "ocr"
+  },
+  {
+   "id": 27361,
+   "from": "Guglielmo Aunisio",
+   "to": "Guglielmo Audisio",
+   "page": 351,
+   "kind": "ocr"
+  },
+  {
+   "id": 27365,
+   "from": "José del Perozo",
+   "to": "José del Perojo",
+   "page": 352,
+   "kind": "ocr"
+  }
+ ],
+ "reassign": [
+  {
+   "book": 28399,
+   "from": 22867,
+   "fromName": "Andrea Alciato",
+   "to": "Paulus Ioannes Alciatus",
+   "page": 6,
+   "why": "ALCIATUS Paul. Ioan.; the Epistola stays with Andrea Alciato"
+  },
+  {
+   "book": 29251,
+   "from": 23719,
+   "fromName": "Iohannes Jaan",
+   "to": "Petrus Codde",
+   "page": 66,
+   "why": "sub-entry under Codde"
+  },
+  {
+   "book": 31099,
+   "from": 23719,
+   "fromName": "Iohannes Jaan",
+   "to": "Justus Menius",
+   "page": 213,
+   "why": "MENIUS Iust."
+  },
+  {
+   "book": 29353,
+   "from": 23821,
+   "fromName": "Hermann Conring",
+   "to": "Alphonsus Conradus",
+   "page": 74,
+   "why": "CONRADUS Alphons.; De republica acroamata stays with Conring"
+  },
+  {
+   "book": 29470,
+   "from": 23938,
+   "fromName": "Félicité de Lamennais",
+   "to": "Felice Cuniberti",
+   "page": 82,
+   "why": "CUNIBERTI Felice"
+  },
+  {
+   "book": 29897,
+   "from": 23938,
+   "fromName": "Félicité de Lamennais",
+   "to": "Joseph de Felicité",
+   "page": 117,
+   "why": "FELICITÉ (de) Ios.; the other books are Lamennais"
+  },
+  {
+   "book": 28613,
+   "from": 23080,
+   "fromName": "Antonius Agustín",
+   "to": "Étienne Baluze",
+   "page": 21,
+   "why": "Vitae paparum is a sub-entry under BALUZIUS; the Dialogi stay with Agustín"
+  },
+  {
+   "book": 30144,
+   "from": 24612,
+   "fromName": "Johannes Goropius Becanus",
+   "to": "Johannes Gordonius",
+   "page": 135,
+   "why": "GORDONIUS"
+  },
+  {
+   "book": 30148,
+   "from": 24612,
+   "fromName": "Johannes Goropius Becanus",
+   "to": "Johannes Ludovicus Gotofredus",
+   "page": 135,
+   "why": "GOTOFREDUS Ioan. Lud."
+  },
+  {
+   "book": 31340,
+   "from": 25808,
+   "fromName": "Bernardo Segni",
+   "to": "Bernardino Ochino",
+   "page": 300,
+   "why": "OCHINUS; the Storie fiorentine stay with Segni"
+  },
+  {
+   "book": 31735,
+   "from": 26203,
+   "fromName": "Alexander Ross",
+   "to": "Andreas Rallius",
+   "page": 283,
+   "why": "RALLIUS Andr.; Les religions du monde is Alexander Ross"
+  },
+  {
+   "book": 31050,
+   "from": 25518,
+   "fromName": "Nicolas Mazure",
+   "to": "Richard Mead",
+   "page": 209,
+   "why": "MEAD Richard"
+  },
+  {
+   "book": 31051,
+   "from": 25519,
+   "fromName": "Archbishop of Mechelen",
+   "to": "Anonymous",
+   "page": 209,
+   "why": "entry under the title-headword MECHITARISTA (il) di s. Lazzaro"
+  },
+  {
+   "book": 32497,
+   "from": 26965,
+   "fromName": "Hieronymus Tares",
+   "to": "Anonymous",
+   "page": null,
+   "why": "\"Threni Hieremiae mysticati\" is a title"
+  }
+ ],
+ "merges": [
+  {
+   "from": 26534,
+   "into": 26537
+  },
+  {
+   "from": 23364,
+   "into": 23365
+  },
+  {
+   "from": 24342,
+   "into": 25929
+  },
+  {
+   "from": 26401,
+   "into": 26403
+  },
+  {
+   "from": 23286,
+   "into": 27602
+  },
+  {
+   "from": 23472,
+   "into": 4739
+  },
+  {
+   "from": 26155,
+   "into": 4620
+  },
+  {
+   "from": 4825,
+   "into": 4823
+  },
+  {
+   "from": 23402,
+   "into": 4653
+  },
+  {
+   "from": 24108,
+   "into": 24109
+  },
+  {
+   "from": 25052,
+   "into": 25051
+  },
+  {
+   "from": 24803,
+   "into": 24802
+  },
+  {
+   "from": 23422,
+   "into": 23421
+  }
+ ],
+ "clearProfile": [
+  23373,
+  25483
+ ],
+ "held": [
+  {
+   "id": 23459,
+   "name": "Caius Ioan",
+   "why": "name is right (CAIUS Ioan.); its book sits in a row-shifted block"
+  },
+  {
+   "id": 24546,
+   "name": "Jean Germain",
+   "why": "name is right (GERMAIN mr.); source line merged with the entry above"
+  },
+  {
+   "id": 659,
+   "name": "Baron d'Holbach",
+   "why": "genuine author (d'Holbach); crop came from another entry"
+  },
+  {
+   "id": 24874,
+   "name": "Juan Huarte de San Juan",
+   "why": "genuine author (Huarte); crop came from another entry"
+  },
+  {
+   "id": 25402,
+   "name": "Lucas Maius",
+   "why": "the Index itself misprints Lucas Maius as Mainus"
+  },
+  {
+   "id": 26876,
+   "name": "Johann Gaspar Suicer",
+   "why": "books are Suicer's (SUICERUS Ioan. Gasp.); source line merged with Suevius"
+  },
+  {
+   "id": 24395,
+   "name": "Cesell Filomastige",
+   "why": "dot-only difference"
+  },
+  {
+   "id": 24096,
+   "name": "De = ah ciusdem",
+   "why": "sub-entry \"— eiusdem opera omnia\" belongs to M. A. de Dominis; not moved"
+  },
+  {
+   "id": 25443,
+   "name": "Manuel de Mandiola",
+   "why": "Mandiola or Marca-Martillos: not settled"
+  },
+  {
+   "id": 25705,
+   "name": "Francisco Ângelo de Moura Secco",
+   "why": "Moura Secco: author/title split not settled"
+  },
+  {
+   "id": 25929,
+   "name": "Paulus Fagius",
+   "why": "Fagius: author/title split not settled"
+  },
+  {
+   "id": 23018,
+   "name": "F. di Firenze",
+   "why": "title read as author; its book #28550 duplicates #33103 (Guerrazzi), whose 1938-Index ban year 1887 looks like a misread 1837"
+  }
+ ],
+ "retitles": [
+  {
+   "book": 32497,
+   "title": "Threni Hieremiae mysticati",
+   "why": "the entry is a title, not an author's collected works"
+  }
+ ]
+}
