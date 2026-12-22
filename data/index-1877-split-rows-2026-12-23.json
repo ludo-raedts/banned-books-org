@@ -1,0 +1,1562 @@
+{
+ "years": [
+  {
+   "book_id": 28989,
+   "ban_id": 50452,
+   "from": {
+    "year": 1646,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1851,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28990,
+   "ban_id": 50453,
+   "from": {
+    "year": 1874,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1646,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28991,
+   "ban_id": 50454,
+   "from": {
+    "year": 1651,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28992,
+   "ban_id": 50455,
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1651,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28993,
+   "ban_id": 50456,
+   "from": {
+    "year": 1655,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28994,
+   "ban_id": 50457,
+   "from": {
+    "year": 1605,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1655,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28995,
+   "ban_id": 50458,
+   "from": {
+    "year": 1840,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1605,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28996,
+   "ban_id": 50459,
+   "from": {
+    "year": 1690,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1840,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28997,
+   "ban_id": 50460,
+   "from": {
+    "year": 1603,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1690,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28998,
+   "ban_id": 50461,
+   "from": {
+    "year": 1722,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1603,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 28999,
+   "ban_id": 50462,
+   "from": {
+    "year": 1651,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1722,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 47,
+   "group": "shift-p47"
+  },
+  {
+   "book_id": 30478,
+   "ban_id": 51945,
+   "from": {
+    "year": 1827,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1765,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 162,
+   "group": "shift-p162"
+  },
+  {
+   "book_id": 30479,
+   "ban_id": 51946,
+   "from": {
+    "year": 1765,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1836,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 162,
+   "group": "shift-p162"
+  },
+  {
+   "book_id": 30480,
+   "ban_id": 51947,
+   "from": {
+    "year": 1836,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1817,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 162,
+   "group": "shift-p162"
+  },
+  {
+   "book_id": 30481,
+   "ban_id": 51948,
+   "from": {
+    "year": 1817,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1761,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 162,
+   "group": "shift-p162"
+  },
+  {
+   "book_id": 30482,
+   "ban_id": 51949,
+   "from": {
+    "year": 1761,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1647,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 162,
+   "group": "shift-p162"
+  },
+  {
+   "book_id": 30483,
+   "ban_id": 51950,
+   "from": {
+    "year": 1647,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1714,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 162,
+   "group": "shift-p162"
+  },
+  {
+   "book_id": 28426,
+   "ban_id": 49889,
+   "from": {
+    "year": 1621,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1619,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 8,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28847,
+   "ban_id": 50310,
+   "from": {
+    "year": 1856,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1866,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 37,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28932,
+   "ban_id": 50395,
+   "from": {
+    "year": 1756,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1755,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 42,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 6553,
+   "ban_id": 50397,
+   "from": {
+    "year": 1608,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1603,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 42,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28368,
+   "ban_id": 49831,
+   "from": {
+    "year": 1725,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1644,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 4,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28365,
+   "ban_id": 49828,
+   "from": {
+    "year": 1870,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1871,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 4,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28744,
+   "ban_id": 50207,
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1603,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 30,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29040,
+   "ban_id": 50503,
+   "from": {
+    "year": 1680,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1623,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 50,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29057,
+   "ban_id": 50520,
+   "from": {
+    "year": 1739,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1678,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 294,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29450,
+   "ban_id": 50914,
+   "from": {
+    "year": 1742,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 80,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29460,
+   "ban_id": 50924,
+   "from": {
+    "year": 1684,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 81,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29455,
+   "ban_id": 50919,
+   "from": {
+    "year": 1742,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1742,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 81,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29477,
+   "ban_id": 50941,
+   "from": {
+    "year": 1603,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1605,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 82,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29555,
+   "ban_id": 51019,
+   "from": {
+    "year": 1624,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 89,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29615,
+   "ban_id": 51079,
+   "from": {
+    "year": 1824,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1654,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 94,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29897,
+   "ban_id": 51361,
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1876,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 117,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29901,
+   "ban_id": 51365,
+   "from": {
+    "year": 1655,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1699,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 117,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29953,
+   "ban_id": 51418,
+   "from": {
+    "year": 1866,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1875,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 120,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29987,
+   "ban_id": 51452,
+   "from": {
+    "year": 1714,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 123,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30050,
+   "ban_id": 51516,
+   "from": {
+    "year": 1693,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1850,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 129,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30198,
+   "ban_id": 51665,
+   "from": {
+    "year": 1790,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1791,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 139,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30343,
+   "ban_id": 51810,
+   "from": {
+    "year": 1668,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1734,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 150,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30639,
+   "ban_id": 52106,
+   "from": {
+    "year": 1833,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1836,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 174,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30791,
+   "ban_id": 52258,
+   "from": {
+    "year": 1686,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 187,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30804,
+   "ban_id": 52271,
+   "from": {
+    "year": 1788,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1783,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 189,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30852,
+   "ban_id": 52319,
+   "from": {
+    "year": 1739,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 194,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 30999,
+   "ban_id": 52466,
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1674,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 205,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31042,
+   "ban_id": 52509,
+   "from": {
+    "year": 1845,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1845,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 208,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31048,
+   "ban_id": 52515,
+   "from": {
+    "year": 1739,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1792,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 208,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31050,
+   "ban_id": 52517,
+   "from": {
+    "year": 1700,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1754,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 209,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31052,
+   "ban_id": 52519,
+   "from": {
+    "year": 1863,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 209,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31219,
+   "ban_id": 52687,
+   "from": {
+    "year": 1621,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1818,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 222,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31257,
+   "ban_id": 52725,
+   "from": {
+    "year": 1840,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 225,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31655,
+   "ban_id": 53123,
+   "from": {
+    "year": 1654,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 258,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31777,
+   "ban_id": 53245,
+   "from": {
+    "year": 1694,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1701,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 267,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 31903,
+   "ban_id": 53371,
+   "from": {
+    "year": 1739,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1850,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 276,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32449,
+   "ban_id": 53917,
+   "from": {
+    "year": 1792,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1796,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 318,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32450,
+   "ban_id": 53918,
+   "from": {
+    "year": 1789,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1796,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 318,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32708,
+   "ban_id": 54176,
+   "from": {
+    "year": 1852,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1853,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 337,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32727,
+   "ban_id": 54195,
+   "from": {
+    "year": 1712,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1725,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 338,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32728,
+   "ban_id": 54196,
+   "from": {
+    "year": 1833,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 338,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32744,
+   "ban_id": 54212,
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1603,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 340,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32770,
+   "ban_id": 54238,
+   "from": {
+    "year": 1704,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1707,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 341,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32779,
+   "ban_id": 54247,
+   "from": {
+    "year": 1686,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "banned",
+    "basis": "trid"
+   },
+   "page": 342,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32841,
+   "ban_id": 54309,
+   "from": {
+    "year": 1708,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1703,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 346,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 32888,
+   "ban_id": 54356,
+   "from": {
+    "year": 1785,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1797,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 350,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28589,
+   "ban_id": 50052,
+   "from": {
+    "year": 1752,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1746,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 20,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28767,
+   "ban_id": 50230,
+   "from": {
+    "year": 1757,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1742,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 32,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28796,
+   "ban_id": 50259,
+   "from": {
+    "year": 1751,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1757,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 34,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 29604,
+   "ban_id": 51068,
+   "from": {
+    "year": 1708,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1703,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 93,
+   "group": "neighbour-or-imprint-year"
+  },
+  {
+   "book_id": 28779,
+   "ban_id": 50242,
+   "from": {
+    "year": 1784,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1734,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 33,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 29298,
+   "ban_id": 50761,
+   "from": {
+    "year": 1678,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1673,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 70,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 29699,
+   "ban_id": 51163,
+   "from": {
+    "year": 1748,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1718,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 101,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 29701,
+   "ban_id": 51165,
+   "from": {
+    "year": 1697,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1627,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 101,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 29868,
+   "ban_id": 51332,
+   "from": {
+    "year": 1664,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1661,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 115,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 30987,
+   "ban_id": 52454,
+   "from": {
+    "year": 1798,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1793,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 204,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31014,
+   "ban_id": 52481,
+   "from": {
+    "year": 1624,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1621,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 206,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31130,
+   "ban_id": 52597,
+   "from": {
+    "year": 1708,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1703,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 215,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31167,
+   "ban_id": 52635,
+   "from": {
+    "year": 1788,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1783,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 219,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31232,
+   "ban_id": 52700,
+   "from": {
+    "year": 1758,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1753,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 223,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31266,
+   "ban_id": 52734,
+   "from": {
+    "year": 1713,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1718,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 225,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31602,
+   "ban_id": 53070,
+   "from": {
+    "year": 1849,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1845,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 254,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31883,
+   "ban_id": 53351,
+   "from": {
+    "year": 1698,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1693,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 275,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 31984,
+   "ban_id": 53452,
+   "from": {
+    "year": 1838,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1833,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 283,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 32057,
+   "ban_id": 53525,
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1864,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 288,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 32109,
+   "ban_id": 53577,
+   "from": {
+    "year": 1634,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1654,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 294,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 32375,
+   "ban_id": 53843,
+   "from": {
+    "year": 1787,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1737,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 313,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 32415,
+   "ban_id": 53883,
+   "from": {
+    "year": 1698,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1693,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 315,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 32627,
+   "ban_id": 54095,
+   "from": {
+    "year": 1787,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1737,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 331,
+   "group": "ocr-digit"
+  },
+  {
+   "book_id": 29516,
+   "ban_id": 50980,
+   "from": {
+    "year": 1722,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1728,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 86,
+   "group": "wrong-entry"
+  },
+  {
+   "book_id": 30219,
+   "ban_id": 51686,
+   "from": {
+    "year": 1787,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1757,
+    "action": "banned",
+    "basis": "decree"
+   },
+   "page": 141,
+   "group": "wrong-entry"
+  },
+  {
+   "book_id": 31943,
+   "ban_id": 53411,
+   "from": {
+    "year": 1700,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1700,
+    "action": "restricted",
+    "basis": "decree"
+   },
+   "page": 280,
+   "group": "wrong-entry"
+  }
+ ],
+ "clem_xi": [
+  {
+   "book_id": 28416,
+   "ban_id": 49879,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 7
+  },
+  {
+   "book_id": 29347,
+   "ban_id": 50810,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 74
+  },
+  {
+   "book_id": 29686,
+   "ban_id": 51150,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 100
+  },
+  {
+   "book_id": 29741,
+   "ban_id": 51205,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 105
+  },
+  {
+   "book_id": 30090,
+   "ban_id": 51556,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 131
+  },
+  {
+   "book_id": 30708,
+   "ban_id": 52175,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 179
+  },
+  {
+   "book_id": 31357,
+   "ban_id": 52825,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 234
+  },
+  {
+   "book_id": 32738,
+   "ban_id": 54206,
+   "from": {
+    "year": 1596,
+    "action": "banned"
+   },
+   "page": 339
+  }
+ ],
+ "delete_bans": [
+  {
+   "book_id": 30484,
+   "ban_id": 54414,
+   "year": 1714,
+   "page": 162
+  }
+ ],
+ "titles": [
+  {
+   "book_id": 29354,
+   "from": "De republica acroamata sex historico-politica",
+   "to": "De imperii germanici republica acroamata sex historico-politica",
+   "page": 74
+  },
+  {
+   "book_id": 29516,
+   "from": "Essai sur la validité des ordinations des Anglais, avec les différentes réponses qui y ont été faites",
+   "to": "Défense de la dissertation sur la validité des ordinations des Anglais, contre les différentes réponses qui y ont été faites",
+   "page": 86
+  },
+  {
+   "book_id": 30219,
+   "from": "Reconteglebiera",
+   "to": "Seconda lettera a frate Zaccaria gesuita",
+   "page": 141
+  },
+  {
+   "book_id": 30427,
+   "from": "La vera teologia della storia ecclesiastica sociata, sive quaestiones iuris et facti theologicae",
+   "to": "Vera idea della s. Sede",
+   "page": 157
+  },
+  {
+   "book_id": 30436,
+   "from": "Il primo di Tordinona. Poema eroicomico",
+   "to": "L'incendio di Tordinona. Poema eroicomico",
+   "page": 157
+  },
+  {
+   "book_id": 31903,
+   "from": "La ricomposizione delle due sovranità, orazione scritturale all'assemblea romana",
+   "to": "La ricuperazione delle due sovranità, orazione scritturale all'assemblea romana",
+   "page": 276
+  }
+ ],
+ "author_renames": [
+  {
+   "author_id": 23460,
+   "from": "Cara Canor",
+   "to": "Carolus Cala",
+   "page": 47
+  },
+  {
+   "author_id": 23462,
+   "from": "Manuel Carano",
+   "to": "Manuel Calado",
+   "page": 47
+  },
+  {
+   "author_id": 23465,
+   "from": "Carlo Calpori",
+   "to": "Carlo Caldori",
+   "page": 47
+  },
+  {
+   "author_id": 25063,
+   "from": "Conrad Klingius",
+   "to": "Melchior Kling",
+   "page": 170
+  },
+  {
+   "author_id": 24877,
+   "from": "Caspar Huberinus; Balthasar Hubmaier",
+   "to": "Caspar Huberinus",
+   "page": null
+  }
+ ],
+ "author_moves": [
+  {
+   "books": [
+    28976
+   ],
+   "from_id": 23443,
+   "from": "Nicola Burlamacchi",
+   "to": "Gilbert Burnet",
+   "page": 45
+  },
+  {
+   "books": [
+    30051
+   ],
+   "from_id": 24517,
+   "from": "Jos. Gehringer",
+   "to": "Martin Geierus",
+   "page": 129
+  },
+  {
+   "books": [
+    30415,
+    30416
+   ],
+   "from_id": 24883,
+   "from": "Aegidius Hunnius",
+   "to": "Helfric Ulrich Hunnius",
+   "page": 155
+  },
+  {
+   "books": [
+    32410
+   ],
+   "from_id": 26878,
+   "from": "Simon Sulzer",
+   "to": "Sulpice",
+   "page": 314
+  },
+  {
+   "books": [
+    32626
+   ],
+   "from_id": 27093,
+   "from": "Horatius Vaccherius",
+   "to": "Étienne Vacherot",
+   "page": 331
+  },
+  {
+   "books": [
+    32744
+   ],
+   "from_id": 27212,
+   "from": "Campegius Vitringa",
+   "to": "Martín Alfonso de Vivaldo",
+   "page": 340
+  }
+ ],
+ "all_works_retitles": [
+  {
+   "book_id": 30051,
+   "to": "Martin Geierus — All works"
+  },
+  {
+   "book_id": 30409,
+   "to": "Caspar Huberinus — All works"
+  },
+  {
+   "book_id": 30416,
+   "to": "Helfric Ulrich Hunnius — All works"
+  }
+ ]
+}
