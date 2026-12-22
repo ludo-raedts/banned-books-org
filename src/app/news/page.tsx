@@ -13,9 +13,8 @@ import Eyebrow from '@/components/section/Eyebrow'
 // ?page=N pagination means this page reads searchParams — a request-time API
 // that forces the whole route dynamic, so a `revalidate` export is a dead
 // letter here (it silently never cached anything; /stats had the same bug).
-// The per-request queries are light (one 30-row news page + a count); the
-// heavy part — the linkify reference corpus of every book title — is kept
-// in memory by loadLinkifyRefs below.
+// The queries are light (one 30-row news page, a count and the country list)
+// and cached per page by loadNewsPage below.
 export const dynamic = 'force-dynamic'
 
 // Items per page. Tuned so a typical page is ~3–6 daily groups under the
@@ -46,51 +45,7 @@ type NewsItem = {
   original_title: string | null
 }
 
-type BookRef = { slug: string; title: string }
 type CountryRef = { code: string; name_en: string }
-
-// Reference corpus for linkifying book titles + country names in summaries.
-// Paginated so the FULL catalogue is covered — the previous single
-// .range(0, 9999) fetch silently dropped everything past 10k rows, so half
-// the ~20k books were never linked.
-//
-// Held in the function instance's memory for 24h, not in unstable_cache: the
-// corpus is ~3 MB (over the 2 MB entry limit), and it is read from inside
-// loadNewsPage's cache, where Next skips inner cache reads anyway.
-async function fetchLinkifyRefs(): Promise<{ books: BookRef[]; countries: CountryRef[] }> {
-  const supabase = adminClient()
-  const books: BookRef[] = []
-  for (let offset = 0; ; offset += 1000) {
-    const { data, error } = await supabase
-      .from('books')
-      .select('slug, title')
-      // Stable total order or .range() pagination skips/dupes rows.
-      .order('id')
-      .range(offset, offset + 999)
-    if (error) throw error
-    books.push(...((data ?? []) as BookRef[]))
-    if (!data || data.length < 1000) break
-  }
-  const { data: countries, error } = await supabase
-    .from('countries')
-    .select('code, name_en')
-    .range(0, 299)
-  if (error) throw error
-  return { books, countries: (countries ?? []) as CountryRef[] }
-}
-
-const LINKIFY_TTL_MS = 86_400_000
-let linkifyRefs: { at: number; value: ReturnType<typeof fetchLinkifyRefs> } | null = null
-
-function loadLinkifyRefs() {
-  if (!linkifyRefs || Date.now() - linkifyRefs.at > LINKIFY_TTL_MS) {
-    const value = fetchLinkifyRefs()
-    linkifyRefs = { at: Date.now(), value }
-    // A failed read must not stick for a day.
-    value.catch(() => { if (linkifyRefs?.value === value) linkifyRefs = null })
-  }
-  return linkifyRefs.value
-}
 
 // "Friday, 8 May 2026" — anchored in UTC so the header is stable regardless
 // of the visitor's timezone (matches how published_at is stored).
@@ -107,47 +62,20 @@ function escapeRegex(s: string) {
 
 // Linkified summary = plain strings + serialisable link segments, so a whole
 // page of linkified news can live in unstable_cache (React nodes can't).
-type Seg = string | { href: string; text: string; kind: 'book' | 'country' }
+//
+// Only country names are linked. Book titles are not: too many are ordinary
+// words or names ("America", "Ordinary People") for text matching to be right.
+type Seg = string | { href: string; text: string }
 type Matcher = { regex: RegExp; make: (match: string) => Seg }
 
-// Compile the match regexes ONCE per render instead of once per book×item:
-// with ~20k books and 30 items per page the old inline construction meant
-// ~600k RegExp compiles per pageview.
-//
-// Generic-title guard: the catalogue holds real books titled "America",
-// "Court", "Will", "Freedom", "Novel", … which as case-insensitive matchers
-// linked ordinary words in summaries (even "America" inside "PEN America").
-// So book titles match case-SENSITIVELY; single-word titles only link when
-// the summary quotes them ("Maus" banned in …); multi-word titles need ≥2
-// capitalized tokens, so sentence-case fragments like "On the" never match.
-const QUOTE_CLASS = `["'“”‘’«»]`
-function buildMatchers(books: BookRef[], countries: CountryRef[]): Matcher[] {
-  const matchers: Matcher[] = []
-  for (const book of books) {
-    const title = book.title.trim()
-    if (title.length < 4) continue
-    const words = title.split(/\s+/)
-    let pattern: string
-    if (words.length === 1) {
-      pattern = `(?<=${QUOTE_CLASS})${escapeRegex(title)}(?=${QUOTE_CLASS})`
-    } else {
-      const capTokens = words.filter(w => /^[^a-z]/.test(w)).length
-      if (capTokens < 2) continue
-      pattern = `\\b${escapeRegex(title)}\\b`
-    }
-    matchers.push({
-      regex: new RegExp(pattern, 'g'),
-      make: match => ({ href: `/books/${book.slug}`, text: match, kind: 'book' }),
-    })
-  }
-  for (const country of countries) {
-    if (country.name_en.length < 4) continue
-    matchers.push({
+// Compile the match regexes once per render, not once per item.
+function buildMatchers(countries: CountryRef[]): Matcher[] {
+  return countries
+    .filter(country => country.name_en.length >= 4)
+    .map(country => ({
       regex: new RegExp(`\\b${escapeRegex(country.name_en)}\\b`, 'gi'),
-      make: match => ({ href: `/countries/${country.code.toLowerCase()}`, text: match, kind: 'country' }),
-    })
-  }
-  return matchers
+      make: match => ({ href: `/countries/${country.code.toLowerCase()}`, text: match }),
+    }))
 }
 
 function linkify(text: string, matchers: Matcher[]): Seg[] {
@@ -177,14 +105,12 @@ function linkify(text: string, matchers: Matcher[]): Seg[] {
   return result.length > 0 ? result : [text]
 }
 
-// One cached unit per ?page=N: the 30-row query AND the linkified summaries.
-// Linkifying runs ~20k regexes per item, which made every uncached request
-// ~1–2s of CPU; now it happens once per page per hour. The route stays
-// force-dynamic (searchParams), but its work is cached.
+// One cached unit per ?page=N: the 30-row query and the linkified summaries.
+// The route stays force-dynamic (searchParams), but its work is cached.
 const loadNewsPage = unstable_cache(
   async (page: number): Promise<{ items: NewsItem[]; totalCount: number; linked: Record<number, Seg[]> }> => {
     const offset = (page - 1) * ITEMS_PER_PAGE
-    const [{ data: rawItems, count }, { books, countries }] = await Promise.all([
+    const [{ data: rawItems, count }, { data: countries, error: countryError }] = await Promise.all([
       // rows: 30 per page | reason: paginated daily news feed; count drives the pager
       adminClient()
         .from('news_items')
@@ -192,16 +118,17 @@ const loadNewsPage = unstable_cache(
         .eq('status', 'published')
         .order('published_at', { ascending: false, nullsFirst: false })
         .range(offset, offset + ITEMS_PER_PAGE - 1),
-      // full book + country corpus for linkify — see loadLinkifyRefs
-      loadLinkifyRefs(),
+      // rows: ~200 | reason: country names to link in the summaries
+      adminClient().from('countries').select('code, name_en').range(0, 299),
     ])
     const items = (rawItems ?? []) as NewsItem[]
-    const matchers = buildMatchers(books, countries)
+    if (countryError) throw countryError
+    const matchers = buildMatchers((countries ?? []) as CountryRef[])
     const linked: Record<number, Seg[]> = {}
     for (const item of items) linked[item.id] = linkify(item.summary, matchers)
     return { items, totalCount: count ?? 0, linked }
   },
-  ['news-page-v1'],
+  ['news-page-v2'],
   { revalidate: 3600, tags: ['news-page'] },
 )
 
@@ -285,7 +212,7 @@ export default async function NewsPage({
                       <Link
                         key={i}
                         href={seg.href}
-                        className={`${seg.kind === 'book' ? 'text-gray-900' : 'text-gray-500'} underline underline-offset-2 hover:no-underline`}
+                        className="text-gray-500 underline underline-offset-2 hover:no-underline"
                       >
                         {seg.text}
                       </Link>
