@@ -1,0 +1,827 @@
+{
+ "note": "Hand-checked against title, author and catalogue entry on 2026-12-22. \"doubtful\" pairs are not applied.",
+ "accepted": [
+  {
+   "key": "c008:05",
+   "slug": "abrege-de-lhistoire-universelle-depuis-charlemagne-jusqua-charle-v"
+  },
+  {
+   "key": "c008:08",
+   "slug": "abrege-de-lhistoire-ecclesiastique-de-fleury"
+  },
+  {
+   "key": "c009:06",
+   "slug": "adeisidaemon-seu-titus-livius-a-superstitione-vindicatus-cui-annexae-sunt"
+  },
+  {
+   "key": "c011:08",
+   "slug": "interesse-praecipuarum-religionum-christianarum"
+  },
+  {
+   "key": "c013:04",
+   "slug": "murenulae-sacrae-vestis-sponsae-regis-aeterni-vermiculatae-opus-de-privilegiis"
+  },
+  {
+   "key": "c014:07",
+   "slug": "lamore-di-carlo-gonzaga-duca-di-mantova-e-della-contessa-margarita-della-rovere"
+  },
+  {
+   "key": "c017:03",
+   "slug": "lan-2440"
+  },
+  {
+   "key": "c017:07",
+   "slug": "analyse-raisonnee-de-bayle-ou-abrege-methodique-de-ses-ouvrages"
+  },
+  {
+   "key": "c021:07",
+   "slug": "lantiquite-devoilee-par-ses-usages"
+  },
+  {
+   "key": "c023:08",
+   "slug": "apologie-de-la-veritable-theologie-chretienne"
+  },
+  {
+   "key": "c025:12",
+   "slug": "armamentarium-ecclesiasticum-complectens-arma-spiritualia-fortissima-ad"
+  },
+  {
+   "key": "c025:17",
+   "slug": "theologia-tripartita-universa-tomus-i"
+  },
+  {
+   "key": "c028:10",
+   "slug": "avantages-du-mariage-et-combien-il-est-necessaire-et-salutaire-aux-pretres-et"
+  },
+  {
+   "key": "c029:01",
+   "slug": "les-avantures-de-la-madona-et-de-francois-de-assise"
+  },
+  {
+   "key": "c031:09",
+   "slug": "baccinata-ovvero-battarella-per-le-api-barberine"
+  },
+  {
+   "key": "c040:08",
+   "slug": "histoire-du-peuple-de-dieu-depuis-la-naissance-du-messie-jusqua-la-fin-de-la"
+  },
+  {
+   "key": "c040:09",
+   "slug": "histoire-du-peuple-de-dieu-depuis-son-origine-jusqua-la-naissance-du-messie"
+  },
+  {
+   "key": "c040:10",
+   "slug": "histoire-du-peuple-de-dieu-troisieme-partie-ou-paraphrase-litterale-des-epitres"
+  },
+  {
+   "key": "c048:06",
+   "slug": "de-magorum-daemonomania"
+  },
+  {
+   "key": "c048:07",
+   "slug": "de-republica-libri-vi"
+  },
+  {
+   "key": "c052:11",
+   "slug": "briefe-eines-baiern-an-seinen-freund-uber-die-macht-der-kirche-und-des-pabstes"
+  },
+  {
+   "key": "c057:04",
+   "slug": "le-cabinet-satyrique-ou-recueil-des-vers-piquans-et-gaillards-tires-des"
+  },
+  {
+   "key": "c057:05",
+   "slug": "le-cabinet-satyrique-ou-recueil-des-vers-piquans-et-gaillards-tires-des"
+  },
+  {
+   "key": "c059:16",
+   "slug": "corona-regia-idest-panegyrici-cuiusdam-quem-iacobo-i-britanniae-regi-delinearat"
+  },
+  {
+   "key": "c060:10",
+   "slug": "catalogus-testium-veritatis"
+  },
+  {
+   "key": "c060:13",
+   "slug": "catechisme-historique-et-dogmatique-sur-les-contestations-qui-divisent"
+  },
+  {
+   "key": "c061:04",
+   "slug": "causa-arnaldina-seu-antonius-arnaldus-a-censura-anno-1656-sub-nomine-facultatis"
+  },
+  {
+   "key": "c062:14",
+   "slug": "histoire-naturelle-de-lame"
+  },
+  {
+   "key": "c063:14",
+   "slug": "le-christianisme-devoile-ou-examen-des-principes-et-des-effets-de-la-religion"
+  },
+  {
+   "key": "c064:01",
+   "slug": "the-reasonableness-of-christianity-as-delivered-in-the-scriptures"
+  },
+  {
+   "key": "c066:11",
+   "slug": "ars-critica-volumen-i-ii-et-iii"
+  },
+  {
+   "key": "c067:14",
+   "slug": "de-la-nature-ou-veritable-esprit-de-ses-lois-de-tout-temps-neglige-ou-meconnu"
+  },
+  {
+   "key": "c069:12",
+   "slug": "commentariorum-de-regno-aut-quovis-principatu-recte-et-tranquille-administrando"
+  },
+  {
+   "key": "c070:01",
+   "slug": "commentatio-historico-theologica-qua-controversia-de-consecrationibus"
+  },
+  {
+   "key": "c071:01",
+   "slug": "compendium-antiquitatum-ecclesiasticarum-ex-scriptoribus-apologeticis"
+  },
+  {
+   "key": "c071:04",
+   "slug": "compendium-historiae-universalis-civilis-et-ecclesiasticae-tam-romanae-quam"
+  },
+  {
+   "key": "c074:05",
+   "slug": "la-contagion-sacree-ou-histoire-naturelle-de-la-superstition"
+  },
+  {
+   "key": "c075:06",
+   "slug": "le-conte-du-tonneau-contenant-tout-ce-que-les-arts-et-les-sciences-ont-de-plus"
+  },
+  {
+   "key": "c078:01",
+   "slug": "critique-generale-de-lhistoire-du-calvinisme"
+  },
+  {
+   "key": "c085:14",
+   "slug": "philosophical-dictionary-voltaire"
+  },
+  {
+   "key": "c087:08",
+   "slug": "discours-sur-la-liberte-de-penser-ecrit-a-loccasion-dune-nouvelle-secte"
+  },
+  {
+   "key": "c089:03",
+   "slug": "disputatio-periucunda-qua-anonymus-probare-nititur-mulieres-homines-non-esse"
+  },
+  {
+   "key": "c090:04",
+   "slug": "dissertatio-theorico-practica-de-nobilissima-et-frequentissima-hanreitarum"
+  },
+  {
+   "key": "c091:04",
+   "slug": "il-divorzio-celeste-cagionato-dalle-dissolutezze-della-sposa-romana"
+  },
+  {
+   "key": "c091:10",
+   "slug": "la-doppia-impiccata"
+  },
+  {
+   "key": "c097:02",
+   "slug": "eloge-de-lenfer-ouvrage-critique-historique-et-moral"
+  },
+  {
+   "key": "c097:08",
+   "slug": "emile-or-on-education"
+  },
+  {
+   "key": "c097:11",
+   "slug": "le-cinquieme-empire-ou-traite-dans-lequel-on-fait-voir-quil-y-aura-un-cinquieme"
+  },
+  {
+   "key": "c097:13",
+   "slug": "encyclopedie-diderot"
+  },
+  {
+   "key": "c102:13",
+   "slug": "lespion-de-thamas-kouli-khan-dans-les-cours-de-leurope-ou-lettres-et-memoires"
+  },
+  {
+   "key": "c103:02",
+   "slug": "lespion-chinois-ou-lenvoye-secret-de-la-cour-de-pekin-pour-examiner-letat"
+  },
+  {
+   "key": "c103:06",
+   "slug": "lesprit-de-m-arnaud-tire-de-sa-conduite-et-des-ecrits-de-lui-et-de-ses"
+  },
+  {
+   "key": "c103:08",
+   "slug": "lesprit-de-jesus-christ-et-de-leglise-sur-la-frequente-communion"
+  },
+  {
+   "key": "c103:09",
+   "slug": "lesprit-de-m-de-voltaire"
+  },
+  {
+   "key": "c104:06",
+   "slug": "essai-historique-et-critique-sur-les-dissentions-des-eglises-de-pologne"
+  },
+  {
+   "key": "c106:07",
+   "slug": "examen-critique-des-apologistes-de-la-religion-chretienne"
+  },
+  {
+   "key": "c106:08",
+   "slug": "examen-de-la-religion-dont-on-cherche-leclaircissement-de-bonne-foi"
+  },
+  {
+   "key": "c106:09",
+   "slug": "examen-des-critiques-du-livre-intitule-de-lesprit"
+  },
+  {
+   "key": "c107:06",
+   "slug": "explication-des-maximes-des-saints-sur-la-vie-interieure"
+  },
+  {
+   "key": "c108:04",
+   "slug": "la-fable-des-abeilles-ou-les-fripons-devenus-honnetes-gens-avec-le-commentaire"
+  },
+  {
+   "key": "c108:05",
+   "slug": "la-fable-des-abeilles-ou-les-fripons-devenus-honnetes-gens-avec-le-commentaire"
+  },
+  {
+   "key": "c108:08",
+   "slug": "apologeticus-doctrinae-moralis-societatis-iesu-pars-i-et-ii"
+  },
+  {
+   "key": "c108:09",
+   "slug": "facetiae-facetiarum-hoc-est-ioco-seriorum-fasciculus-novus-exhibens-variorum"
+  },
+  {
+   "key": "c113:10",
+   "slug": "decas-de-fato-annisque-fatalibus-tam-hominibus-quam-regnis"
+  },
+  {
+   "key": "c132:12",
+   "slug": "la-gondola-a-tre-remi"
+  },
+  {
+   "key": "c135:05",
+   "slug": "la-guerre-seraphique-ou-histoire-des-perils-qua-courus-la-barbe-des-capucins"
+  },
+  {
+   "key": "c136:01",
+   "slug": "opusculum-singularia-universae-fere-theologiae-moralis-complectens-adversus"
+  },
+  {
+   "key": "c146:15",
+   "slug": "histoire-memorable-des-guerres-entre-les-maisons-de-france-et-dautriche"
+  },
+  {
+   "key": "c147:06",
+   "slug": "histoire-du-christianisme-dethiopie-et-darmenie"
+  },
+  {
+   "key": "c147:07",
+   "slug": "histoire-du-christianisme-des-indes"
+  },
+  {
+   "key": "c147:09",
+   "slug": "histoire-du-concile-de-trente-ecrite-en-italien-par-fra-paolo-sarpi-et-traduite"
+  },
+  {
+   "key": "c147:10",
+   "slug": "the-political-history-of-the-devil"
+  },
+  {
+   "key": "c147:12",
+   "slug": "histoire-du-peuple-de-dieu-depuis-la-naissance-du-messie-jusqua-la-fin-de-la"
+  },
+  {
+   "key": "c149:04",
+   "slug": "histoire-dun-peuple-nouveau-ou-decouverte-dune-ile-a-43-degres-14-minutes-de"
+  },
+  {
+   "key": "c149:10",
+   "slug": "lhistoire-de-madame-la-marquise-de-pompadour"
+  },
+  {
+   "key": "c150:08",
+   "slug": "historia-reformationis-polonicae-in-qua-tum-reformatorum-tum-anti-trinitariorum"
+  },
+  {
+   "key": "c154:07",
+   "slug": "homo-politicus-hoc-est-consiliarius-novus-officiarius-et-aulicus"
+  },
+  {
+   "key": "c154:09",
+   "slug": "hoxsi-soit-qui-mal-y-pense-ou-histoires-des-filles-celebres-du-xviie-siecle"
+  },
+  {
+   "key": "c155:08",
+   "slug": "essais-philosophiques-sur-lentendement-humain"
+  },
+  {
+   "key": "c158:05",
+   "slug": "le-jesuite-secularise"
+  },
+  {
+   "key": "c158:10",
+   "slug": "jesus-christ-sous-lanatheme"
+  },
+  {
+   "key": "c161:10",
+   "slug": "locorum-atque-sermonum-tum-novorum-tum-selectorum-atque-memorabilium-centuriae"
+  },
+  {
+   "key": "c167:13",
+   "slug": "historia-concertationis-graecorum-latinorumque-de-transubstantiatione-in"
+  },
+  {
+   "key": "c177:09",
+   "slug": "vita-di-sisto-v-pontefice"
+  },
+  {
+   "key": "c179:10",
+   "slug": "julie-ou-la-nouvelle-heloise"
+  },
+  {
+   "key": "c180:03",
+   "slug": "lettres-anecdotes-et-memoires-historiques-du-nonce-visconti-au-concile-de-trente"
+  },
+  {
+   "key": "c180:04",
+   "slug": "lettres-cabalistiques-ou-correspondance-philosophique-historique-et-critique"
+  },
+  {
+   "key": "c181:08",
+   "slug": "lettres-historiques-et-galantes-de-deux-dames-de-condition"
+  },
+  {
+   "key": "c181:11",
+   "slug": "lettres-juives-ou-correspondance-philosophique-historique-et-critique-entre-un"
+  },
+  {
+   "key": "c181:12",
+   "slug": "lettres-persanes"
+  },
+  {
+   "key": "c182:03",
+   "slug": "les-lettres-damabed"
+  },
+  {
+   "key": "c183:04",
+   "slug": "lettres-ecrites-de-la-montagne"
+  },
+  {
+   "key": "c183:05",
+   "slug": "lettres-sur-la-religion-essentielle-a-lhomme-distinguee-de-ce-qui-nest-que"
+  },
+  {
+   "key": "c183:13",
+   "slug": "lettre-dun-philosophe-dans-laquelle-on-prouve-que-latheisme-et-le-dereglement"
+  },
+  {
+   "key": "c184:10",
+   "slug": "liberte-de-conscience-resserree-dans-des-bornes-legitimes"
+  },
+  {
+   "key": "c188:01",
+   "slug": "le-livre-a-la-mode-ou-le-philosophe-reveur"
+  },
+  {
+   "key": "c188:07",
+   "slug": "the-reasonableness-of-christianity-as-delivered-in-the-scriptures"
+  },
+  {
+   "key": "c189:16",
+   "slug": "la-lucerna-di-eureta-misoscolo"
+  },
+  {
+   "key": "c190:03",
+   "slug": "di-tito-lucrezio-caro-della-natura-delle-cose-libri-sei-tradotti"
+  },
+  {
+   "key": "c190:13",
+   "slug": "les-nouvelles-lumieres-politiques-pour-le-gouvernement-de-leglise-ou-levangile"
+  },
+  {
+   "key": "c193:05",
+   "slug": "the-prince-machiavelli"
+  },
+  {
+   "key": "c194:06",
+   "slug": "magia-astrologica-hoc-est-clavis-sympathiae"
+  },
+  {
+   "key": "c194:10",
+   "slug": "magica-seu-mirabilium-historiarum-de-spectris-et-apparitionibus-spirituum-item"
+  },
+  {
+   "key": "c196:06",
+   "slug": "manuale-principum-christianorum-in-quo-eorum-vera-felicitas-depingitur"
+  },
+  {
+   "key": "c198:10",
+   "slug": "il-matrimonio-di-fr-giovanni"
+  },
+  {
+   "key": "c201:12",
+   "slug": "melanges-de-litterature-dhistoire-et-de-philosophie"
+  },
+  {
+   "key": "c201:13",
+   "slug": "nouveaux-melanges-philosophiques-historiques-critiques"
+  },
+  {
+   "key": "c202:09",
+   "slug": "moll-flanders"
+  },
+  {
+   "key": "c204:01",
+   "slug": "fanny-hill"
+  },
+  {
+   "key": "c204:08",
+   "slug": "memoires-secrets-de-la-republique-des-lettres-ou-le-theatre-de-la-verite"
+  },
+  {
+   "key": "c206:13",
+   "slug": "statera-opinionum-benignarum-in-controversiis-moralibus"
+  },
+  {
+   "key": "c208:11",
+   "slug": "elegantiae-latini-sermonis"
+  },
+  {
+   "key": "c211:08",
+   "slug": "les-moeurs"
+  },
+  {
+   "key": "c212:04",
+   "slug": "moll-flanders"
+  },
+  {
+   "key": "c212:13",
+   "slug": "monita-privata-societatis-iesu"
+  },
+  {
+   "key": "c213:01",
+   "slug": "essays"
+  },
+  {
+   "key": "c213:05",
+   "slug": "de-statu-imperii-germanici-liber-unus"
+  },
+  {
+   "key": "c215:11",
+   "slug": "mysterium-patrum-iesuitarum"
+  },
+  {
+   "key": "c215:14",
+   "slug": "neniae-pontificis-de-iure-reges-appellandi-una-cum-opusculo-eidem-adiecto-quod"
+  },
+  {
+   "key": "c219:03",
+   "slug": "de-la-nature"
+  },
+  {
+   "key": "c219:04",
+   "slug": "de-la-nature"
+  },
+  {
+   "key": "c219:14",
+   "slug": "necessita-e-utilita-del-matrimonio-degli-ecclesiastici"
+  },
+  {
+   "key": "c220:11",
+   "slug": "frag-ob-der-probabilismus-oder-die-gelindere-sittenlehr-catholischer-schulen"
+  },
+  {
+   "key": "c226:05",
+   "slug": "pantagruel-and-gargantua"
+  },
+  {
+   "key": "c227:12",
+   "slug": "oeuvres-philosophiques-mettrie"
+  },
+  {
+   "key": "c228:08",
+   "slug": "le-philosophe-de-sans-souci"
+  },
+  {
+   "key": "c229:09",
+   "slug": "offrande-aux-autels-et-a-la-patrie"
+  },
+  {
+   "key": "c230:02",
+   "slug": "tractatus-de-foro-ecclesiae-materiam-utriusque-potestatis-spiritualis-scilicet"
+  },
+  {
+   "key": "c231:08",
+   "slug": "ordres-monastiques-histoires-extraites-de-tous-les-auteurs-qui-ont-conserve-a"
+  },
+  {
+   "key": "c232:09",
+   "slug": "ouvrages-philosophiques-pour-servir-de-preuves-a-la-religion-de-lauteur"
+  },
+  {
+   "key": "c233:06",
+   "slug": "epigrammata-owen"
+  },
+  {
+   "key": "c233:13",
+   "slug": "la-rete-di-vulcano"
+  },
+  {
+   "key": "c234:04",
+   "slug": "paparus-romanus-seu-de-origine-progressu-et-extinctione-eius"
+  },
+  {
+   "key": "c234:07",
+   "slug": "parallele-de-la-doctrine-des-payens-avec-celle-des-jesuites-et-de-la"
+  },
+  {
+   "key": "c236:13",
+   "slug": "pensees-libres-sur-la-religion-leglise-et-le-bonheur-de-la-nation-traduites-de"
+  },
+  {
+   "key": "c237:12",
+   "slug": "la-petite-encyclopedie-ou-dictionnaire-des-philosophes"
+  },
+  {
+   "key": "c239:06",
+   "slug": "la-philosophie-du-bon-sens-ou-reflexions-philosophiques-sur-lincertitude-des"
+  },
+  {
+   "key": "c239:08",
+   "slug": "la-philosophie-de-lhistoire"
+  },
+  {
+   "key": "c240:08",
+   "slug": "essais-philosophiques-sur-lentendement-humain"
+  },
+  {
+   "key": "c243:05",
+   "slug": "explication-des-maximes-des-saints-sur-la-vie-interieure"
+  },
+  {
+   "key": "c244:01",
+   "slug": "poemata-varia-doctorum-piorumque-virorum-de-corrupto-ecclesiae-statu-cum"
+  },
+  {
+   "key": "c246:04",
+   "slug": "politicus-sceleratus-impugnatus-idest-compendium-politices-novum-notis"
+  },
+  {
+   "key": "c246:05",
+   "slug": "la-politique-des-jesuites"
+  },
+  {
+   "key": "c246:10",
+   "slug": "polygamia-triumphatrix-sive-discursus-politicus-de-polygamia-cum-notis"
+  },
+  {
+   "key": "c250:02",
+   "slug": "the-social-contract"
+  },
+  {
+   "key": "c250:11",
+   "slug": "proces-contre-les-jesuites-pour-servir-de-suite-aux-causes-celebres"
+  },
+  {
+   "key": "c253:07",
+   "slug": "la-pucelle-dorleans-poeme-heroicomique"
+  },
+  {
+   "key": "c254:05",
+   "slug": "il-puritanismo-romano-ovvero-conclave-generale-delle-puttane-della-corte-una"
+  },
+  {
+   "key": "c256:10",
+   "slug": "la-raison-par-alphabet"
+  },
+  {
+   "key": "c256:12",
+   "slug": "la-raison-par-alphabet"
+  },
+  {
+   "key": "c258:03",
+   "slug": "recherches-sur-lorigine-du-despotisme-oriental-et-des-superstitions"
+  },
+  {
+   "key": "c259:13",
+   "slug": "recueil-de-diverses-pieces-concernant-le-quietisme-et-les-quietistes-ou-molinos"
+  },
+  {
+   "key": "c262:01",
+   "slug": "reflexionen-eines-schweizer-uber-die-frage-ob-es-der-catholischen"
+  },
+  {
+   "key": "c262:03",
+   "slug": "reflexions-sur-la-foi-adressees-a-mgr-larcheveque-de-paris"
+  },
+  {
+   "key": "c262:10",
+   "slug": "reflexions-sur-la-cruelle-persecution-que-souffre-leglise-reformee-de-france-et"
+  },
+  {
+   "key": "c263:01",
+   "slug": "reflexions-sur-les-grands-hommes-qui-sont-morts-en-plaisantant"
+  },
+  {
+   "key": "c266:10",
+   "slug": "relation-de-laccroissement-de-la-papaute-et-du-gouvernement-absolu-en"
+  },
+  {
+   "key": "c266:14",
+   "slug": "religio-medici"
+  },
+  {
+   "key": "c267:07",
+   "slug": "la-veritable-religion-unique-dans-son-espece-universelle-dans-ses-principes"
+  },
+  {
+   "key": "c267:12",
+   "slug": "religion-ou-theologie-des-turcs-par-echialle-mufti-avec-la-profession-de-foi-de"
+  },
+  {
+   "key": "c270:06",
+   "slug": "de-revolutione-animarum-humanarum-quanta-sit-istius-doctrinae-cum-veritate"
+  },
+  {
+   "key": "c270:10",
+   "slug": "theologia-tripartita-universa-tomus-i"
+  },
+  {
+   "key": "c271:02",
+   "slug": "riflessioni-dun-italiano-sopra-la-chiesa-in-generale-sopra-il-clero-si-regolare"
+  },
+  {
+   "key": "c271:03",
+   "slug": "riforma-duna-ditalia-o-sia-de-mezzi-di-riformare-i-piu-cattivi-costumi-e-le-piu"
+  },
+  {
+   "key": "c271:04",
+   "slug": "riforma-duna-ditalia-o-sia-de-mezzi-di-riformare-i-piu-cattivi-costumi-e-le-piu"
+  },
+  {
+   "key": "c276:13",
+   "slug": "the-social-contract"
+  },
+  {
+   "key": "c277:04",
+   "slug": "la-ruine-du-papat-et-la-simonie-de-rome"
+  },
+  {
+   "key": "c291:03",
+   "slug": "seder-olam-sive-ordo-saeculorum-historica-enarratio-doctrinae"
+  },
+  {
+   "key": "c294:03",
+   "slug": "sibylla-trig-andriana-seu-de-virginitate-virginum-statu-et-iure-tractatus"
+  },
+  {
+   "key": "c294:04",
+   "slug": "sibylla-trig-andriana-seu-de-virginitate-virginum-statu-et-iure-tractatus"
+  },
+  {
+   "key": "c300:01",
+   "slug": "lettres-juives-ou-correspondance-philosophique-historique-et-critique-entre-un"
+  },
+  {
+   "key": "c303:07",
+   "slug": "suite-de-laccomplissement-des-propheties-ou-amplification-des-preuves"
+  },
+  {
+   "key": "c305:03",
+   "slug": "le-systeme-des-anciens-et-des-modernes-sur-letat-des-ames-separees-des-corps-en"
+  },
+  {
+   "key": "c305:05",
+   "slug": "tableau-du-siecle"
+  },
+  {
+   "key": "c309:03",
+   "slug": "le-nouveau-testament-en-francais-avec-des-reflexions-morales-sur-chaque-verset"
+  },
+  {
+   "key": "c314:02",
+   "slug": "adversus-improbos-litterarum-bonarumque-artium-osores-menippea-i-accesserunt"
+  },
+  {
+   "key": "c315:05",
+   "slug": "de-regimine-seculari-et-ecclesiastico-cum-accessione-eorum-quae-durantibus"
+  },
+  {
+   "key": "c315:06",
+   "slug": "theologico-political-treatise"
+  },
+  {
+   "key": "c315:07",
+   "slug": "tractatus-novus-de-magnetica-vulnerum-curatione-citra-ullum-dolorem-et-remedii"
+  },
+  {
+   "key": "c317:06",
+   "slug": "traite-de-la-morale-des-peres-de-leglise"
+  },
+  {
+   "key": "c317:09",
+   "slug": "traite-sur-la-tolerance"
+  },
+  {
+   "key": "c319:04",
+   "slug": "de-tribus-historicis-concilii-tridentini"
+  },
+  {
+   "key": "c319:12",
+   "slug": "trinum-magicum-sive-secretorum-magicorum-opus"
+  },
+  {
+   "key": "c320:08",
+   "slug": "steganographia-trithemius"
+  },
+  {
+   "key": "c321:12",
+   "slug": "tuba-pacis-ad-universas-dissidentes-in-occidente-ecclesias-seu-discursus"
+  },
+  {
+   "key": "c324:03",
+   "slug": "il-vaticano-languente-dopo-la-morte-di-clemente-x-con-i-rimedii-preparati-da"
+  },
+  {
+   "key": "c324:14",
+   "slug": "venus-in-the-cloister-or-the-nun-in-her-smock"
+  },
+  {
+   "key": "c326:10",
+   "slug": "la-verite-rendue-sensible-a-tout-le-monde-contre-les-defenseurs-de-la"
+  },
+  {
+   "key": "c328:03",
+   "slug": "essais-philosophiques-sur-lentendement-humain"
+  },
+  {
+   "key": "c329:06",
+   "slug": "la-vie-de-m-paris-diacre"
+  },
+  {
+   "key": "c329:07",
+   "slug": "vie-voluptueuse-des-capucins-et-des-nonnes"
+  },
+  {
+   "key": "c329:11",
+   "slug": "la-vie-de-m-paris-diacre"
+  },
+  {
+   "key": "c330:03",
+   "slug": "vindiciae-contra-tyrannos-sive-de-principis-in-populum-populique-in-principem"
+  },
+  {
+   "key": "c330:10",
+   "slug": "vita-di-donna-olimpia-maldachini-panfili-principessa-di-san-martino"
+  },
+  {
+   "key": "c333:14",
+   "slug": "abrege-de-lhistoire-universelle-depuis-charlemagne-jusqua-charle-v"
+  },
+  {
+   "key": "c336:02",
+   "slug": "vues-philosophiques-ou-protestations-et-declarations-sur-les-principaux-objets"
+  },
+  {
+   "key": "c337:06",
+   "slug": "compendium-antiquitatum-ecclesiasticarum-ex-scriptoribus-apologeticis"
+  },
+  {
+   "key": "c352:12",
+   "slug": "contes-et-nouvelles"
+  },
+  {
+   "key": "c354:07",
+   "slug": "institutiones-theologicae-ordine-maxime-naturali-dispositae"
+  },
+  {
+   "key": "c358:13",
+   "slug": "systeme-social-ou-principes-de-la-morale-et-de-la-politique-avec-un-examen-de"
+  }
+ ],
+ "doubtful": [
+  {
+   "key": "c026:07",
+   "slug": "lart-de-connaitre-les-femmes",
+   "why": "our record is banned in 1826; may be a later book with the same title"
+  },
+  {
+   "key": "c071:03",
+   "slug": "compendium-historiae-ecclesiasticae",
+   "why": "generic title, no author"
+  },
+  {
+   "key": "c146:12",
+   "slug": "histoire-de-la-religion-des-eglises-reformees",
+   "why": "catalogue names Basnage, our record names Beausobre"
+  },
+  {
+   "key": "c092:03",
+   "slug": "ducento-novelle",
+   "why": "catalogue describes a German edition; identity of the work unclear"
+  }
+ ]
+}

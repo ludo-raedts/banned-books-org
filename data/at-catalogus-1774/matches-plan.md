@@ -1,0 +1,386 @@
+# Habsburg 1774 register → catalogue books (plan, 2026-12-22)
+
+Entries to link: 200 → 182 books. New AT bans: 182. AT bans before: 7 on 6 books.
+
+- #32759 "Abrégé de l’histoire universelle depuis Charlemagne jusqu’à Charle V" — Voltaire [VA1757]
+  - c008:05: Abrégé de l’Histoire universelle, par M. de Voltaire
+  - c333:14: Voltaire Abrégé de l’histoire universelle
+- #28347 "Abrégé de l'histoire ecclésiastique de Fleury" — Anonymous [VA1770]
+  - c008:08: Abrégé de l’Histoire Ecclesiastique de Fleury traduit de l’Anglois
+- #32513 "Adeisidaemon, seu Titus Livius a superstitione vindicatus, cui annexae sunt origines iudaicae" — John Toland [VA1625]
+  - c009:06: Adeisidemon, sive Titus Livius à Superstitione vindicatus, Auth. J. Tolando. Annexæ sunt ejusdem origines judaicæ, &c. Hagæ
+- #28392 "Interesse praecipuarum religionum christianarum" — Albertus Valent [VA1703]
+  - c011:08: Interesse præcipuarum Religionum christianarum, cum præfatione Joan. Georg. Pritii. Francof. & Lipsiæ
+- #28431 "Murenulae sacrae vestis sponsae regis aeterni vermiculatae, opus de privilegiis Ordinum regularium" — Virginio Alviset [VA1664]
+  - c013:04: Murenulæ aureæ sacræ vestis Sponsæ Regis æterni vermiculatæ, opus de privilegiis Ordinum Regularium quadruplici Sectione partitum. Campidonæ
+- #29035 "L'amore di Carlo Gonzaga duca di Mantova e della contessa Margarita della Rovere" — Giulio Capocoda [VA1668]
+  - c014:07: Amore di Carlo Gonzaga, duca di Mantova. Ragusa 12
+- #16418 "L'An 2440" — Louis-Sébastien Mercier [ES1778]
+  - c017:03: L’ An deux mille quatre cens quarante, rêve s’il en fut jamais
+- #28461 "Analyse raisonnée de Bayle, ou Abrégé méthodique de ses ouvrages, particulièrement de son Dictionnaire historique et critique" — Anonymous [VA1777]
+  - c017:07: Analyse raisonnée de Bayle. 4. Tomes
+- #28873 "L'Antiquité dévoilée par ses usages" — Nicolas-Antoine Boulanger [VA1823]
+  - c021:07: Antiquité devoilée par ses Usages, ou Examen critique des principales opinions, Ceremonies & Institutions religieuses, &c. des differens peuples de la terre; par feu M. Boulanger
+- #28629 "Apologie de la véritable théologie chrétienne" — Robert Barclay [VA1712]
+  - c023:08: Apologie de la veritable Theologie chrétienne prechée par le peuple appellé les trembleurs, écrite en Latin & en Anglois par Robert Barclay
+- #32366 "Armamentarium ecclesiasticum complectens arma spiritualia fortissima ad insultus diabolicos elidendos" — Usald Stoiber [VA1754]
+  - c025:12: Armamentarium Ecclesiasticum, complectens arma spiritualia ad insultus diabolicos elidendos collecta a P. F. Ubaldo Stoiber. Aug
+- #28533 "Theologia tripartita universa. Tomus I" — Richard Asperlin [VA1700]
+  - c025:17: SS. Theologia tripartita universa, &c. Col
+  - c270:10: Theologia tripartita universa, &c. Coloniæ Agrip
+- #28571 "Avantages du mariage, et combien il est nécessaire et salutaire aux prêtres et aux évêques de ce temps-ci d’épouser une fille chrétienne" — Anonymous [VA1765]
+  - c028:10: Avantage du mariage, & combien il est necessaire, & salutaire aux Prêtres, & aux Eveques de ce tems cy d’epouser une fille chrétienne; deux Tomes
+- #31841 "Les avantures de la Madona, et de François de Assise" — RexouLr mr [VA1701]
+  - c029:01: Les Avantures de la Madona, & de François d’Assise par Mr. Renoult
+- #28591 "Baccinata, ovvero Battarella per le api Barberine" — Anonymous [VA1669]
+  - c031:09: Baccinata, overo Batarella per le Api Barberine, di Ferrante Pallavicini
+- #28730 "Histoire du peuple de Dieu, depuis la naissance du Messie jusqu'à la fin de la synagogue" — Isaac-Joseph Berruyer [VA1755]
+  - c040:08: Histoire du peuple de Dieu depuis la naissance du Messie
+  - c147:12: Histoire du peuple de Dieu, depuis la naissance du Messie jusqu’à la fin de la Synagogue, tirée des seuls Livres Saints, où le Texte sacré des Livres du nouveau Testament. 8. Tomes
+- #28728 "Histoire du peuple de Dieu, depuis son origine jusqu'à la naissance du Messie" — Isaac-Joseph Berruyer [VA1734]
+  - c040:09: histoire du peuple de Dieu, depuis son origine jusqu'à la naissance du Messie
+- #28731 "Histoire du peuple de Dieu. Troisième partie. Ou paraphrase littérale des épîtres des apôtres d’après le commentaire du P. Hardouin" — Isaac-Joseph Berruyer [VA1758]
+  - c040:10: histoire du peuple de Dieu. 3. Partie ou Paraphrase litterale des Apôtres d'après le commentaire Latin du P. Harduin
+- #28808 "De magorum daemonomania" — Jean Bodin [VA1594]
+  - c048:06: Andegavensis, de Magorum Demonomania Libri IV
+- #28807 "De republica libri VI" — Jean Bodin [VA1592]
+  - c048:07: de Republica libri sex omnium editionum
+- #28907 "Briefe eines Baiern an seinen Freund über die Macht der Kirche und des Pabstes" — Anonymous [VA1770]
+  - c052:11: Briefe eines Bayern an seinen Freund über die Macht der Kirche, und des Papstes
+- #28984 "Le Cabinet satyrique, ou recueil des vers piquans, et gaillards, tirés des cabinets des sieurs de Sigognes, Regnier, Motin, Besthelot, Maynard, et autres poètes" — Anonymous [VA1761]
+  - c057:04: Cabinet satyrique, ou recueil de Vers picquans, & gaillards de ce tems, tirés des Cabinets de plusi.urs Poetes de ce siecle. II. Tomi. au Mont Parnasse
+  - c057:05: Le Cabinet satyrique, ou recueil des Vers picquans, & gaillards de ce tems, Tome premier
+- #29073 "Corona regia, idest panegyrici cuiusdam quem Iacobo I Britanniae regi delinearat, fragmenta ab Euphormione in lucem edita" — Isaac Casaubon [VA1646]
+  - c059:16: Casauboni corona regia, id est, Panegyricus cujusdam vere arvciei, &c
+- #29940 "Catalogus testium veritatis" — Matthias Flacius Illyricus [VA1564]
+  - c060:10: Catalogus testium veritatis, qui ante nostram ætatem Pontifici Romano, ejusque erroribus reclamarunt, cum præfatione Mathiæ Flaccii Illyrici. Argentinæ
+- #29103 "Catéchisme historique et dogmatique sur les contestations qui divisent maintenant l’église; où l'on montre quelle a été l'origine, et le progrès des disputes présentes" — Anonymous [VA1732]
+  - c060:13: Catechisme historique, & dogmatique sur les Contestations, qui divisent maintenant l’Eglise; trois Tomes
+- #29129 "Causa Arnaldina, seu Antonius Arnaldus a censura anno 1656 sub nomine facultatis theologicae parisiensis vulgata vindicatus" — Anonymous [VA1699]
+  - c061:04: Causa Arnaldina, seu Antonius Arnaldus vindicatus. Leodici Ebur
+- #29162 "Histoire naturelle de l'âme" — Julien Offray de La Mettrie [VA1748]
+  - c062:14: Charp, Histoire naturelle de l’ame, traduite de l’Anglois par feu M. H
+- #29184 "Le christianisme dévoilé, ou Examen des principes et des effets de la religion chrétienne" — Baron d'Holbach [VA1823]
+  - c063:14: Christianisme dévoilé, ou examen des Principes, & effets de la Religion chrétienne
+- #6521 "The Reasonableness of Christianity, as Delivered in the Scriptures" — John Locke [VA1734]
+  - c064:01: Christianisme raisonnable, &c. traduit de l’Anglois de Mr. Locke
+  - c188:07: gründlicher Beweis, daß die christliche Religion, so wie sie uns in der heil. Schrift vorgestellet wird, höchst billig, vernünftig, und raisonnable sey, von D. Joh. Christ. Meininger übersetzt
+- #29232 "Ars critica. Volumen I, II et III" — Jean Le Clerc [VA1703]
+  - c066:11: ars critica. 3. Volum
+- #29252 "De la nature, ou véritable esprit de ses lois, de tout temps négligé ou méconnu partout, chez le vrai sage" — Anonymous [VA1761]
+  - c067:14: Code de la Nature, ou le veritable Esprit de ses loix, de tout tems negligé ou méconnu. Partout chez le Vrai Sage
+- #29301 "Commentariorum de regno, aut quovis principatu recte, et tranquille administrando libri tres, adversus Nic. Macchiavellum florentinum" — Anonymous [VA1605]
+  - c069:12: Commentariorum de Regno, aut quovis principatu recte & tranquille administrando Libri 3. adversus Nicolaum Machiavellum
+- #30582 "Commentatio historico-theologica, qua controversia de consecrationibus episcoporum Anglorum recensetur et diiudicatur" — Olaus Kiorninsius [VA1850]
+  - c070:01: Commentario historico-theologica, qua nobilissima Controversia de consecrationibus Episcoporum Anglorum recensetur ab Olao Kiörningio Sueco
+- #29323 "Compendium antiquitatum ecclesiasticarum ex scriptoribus apologeticis, eorumdemque commentatoribus compositum" — Anonymous [VA1745]
+  - c071:01: Compendium antiquitatum Ecclesiasticarum. Studio Walsichii Lipsiæ
+  - c337:06: Walchii Compendium Antiquitatum Ecclesiasticarum, Lipsiæ
+- #30630 "Compendium historiae universalis, civilis, et ecclesiasticae, tam romanae, quam protestantium" — Ioannes Laetus [VA1727]
+  - c071:04: Compendium Historiæ universalis Civilis, & Ecclesiasticæ tam Romanæ, quam Protestantium selectissimis rebus constipatum, opera Joannis Læti. Francofurti & Lipsiæ
+- #29372 "La contagion sacrée, ou histoire naturelle de la superstition" — Anonymous [VA1821]
+  - c074:05: La Contagion sacrée ou Histoire naturelle de la Superstition. Ouvrage traduit de l’Anglois. Londres 1770. 2. parties
+- #32427 "Le conte du Tonneau, contenant tout ce que les arts, et les sciences ont de plus sublime, et de plus mysterieux, traduit de l'anglois" — Jonathan Swift [VA1734]
+  - c075:06: Le Conte du Tonneau, contenant tout ce que les sciences ont de plus sublime, par Jonathan Swift. à l’Haye
+- #30928 "Critique générale de l’histoire du calvinisme" — Louis Maimbourg [VA1684]
+  - c078:01: Critique générale de l’histoire du Calvinisme de Mr. Maimbourg
+- #921 "Philosophical Dictionary" — Voltaire [CH1764,FR1765,VA1765]
+  - c085:14: Dictionaire philosophique portatif
+- #29595 "Discours sur la liberté de penser, écrit à l'occasion d'une nouvelle secte d'esprits forts, ou de gens qui pensent librement" — Anonymous [VA1718]
+  - c087:08: Discours sur la liberté de penser, écrit à l’occasion d’une nouvelle secte d’esprits forts, ou de Gens, qui pensent librement, traduit de l’Anglois
+- #29600 "Disputatio periucunda, qua anonymus probare nititur, mulieres homines non esse" — Anonymous [VA1714]
+  - c089:03: Disputatio perjucunda, qua Anonymus probare nititur, mulieres homines non esse
+- #28402 "Dissertatio theorico-practica de nobilissima et frequentissima Hanreitarum materia" — Bartholomaeus Alechthrocbora [VA1624]
+  - c090:04: Dissertatio Theorico - practica, de nobilissima Hanreitatum familia, auspice Venere, præsidente Josepho Cornigero Cornuto
+- #29616 "Il divorzio celeste cagionato dalle dissolutezze della sposa romana" — Anonymous [VA1646]
+  - c091:04: Divorzio celeste, cagionato dalle dissolutezze della Sposa Romana, di Ferrante Pallavicini. Villa Franca
+- #29632 "La doppia impiccata" — Anonymous [VA1668]
+  - c091:10: La Doppia impiccata, overo Espositione della necessità all’augustissimo Tribunale della Sapienza contra le ragioni della doppia
+- #29702 "Éloge de l'enfer. Ouvrage critique, historique, et moral" — Anonymous [VA1764]
+  - c097:02: Eloge de l’Enfer, ouvrage critique, historique & moral, deux Tomes
+- #658 "Emile, or On Education" — Jean-Jacques Rousseau [CH1762,FR1762,VA1762]
+  - c097:08: Emile, ou l’Education par J. J. Rousseau, citoyen de Genéve. 4. Tomes
+- #29204 "Le cinquième empire, ou traité dans lequel on fait voir qu'il y aura un cinquième empire sur la terre, qui sera plus grand que celui des Assyriens, des Perses, des Grecs et des Romains" — Anonymous [VA1693]
+  - c097:11: Le cinquieme Empire ou traité, dans le quel on fait voir par l’Ecriture sainte, qu’il y aura un cinquieme Empire
+- #920 "Encyclopédie" — Denis Diderot [FR1759,VA1759]
+  - c097:13: Encyclopedie, ou Dictionaire raisonné des sciences, des arts & des metiers par une Societé de gens de Lettres. 7. Tomes. à Paris
+- #29778 "L'Espion de Thamas Kouli-Khan dans les cours de l'Europe, ou lettres et mémoires de Pagi-Nassir-Bek" — Anonymous [VA1750]
+  - c102:13: Espion de Thomas Koulikan dans les Cours de l’Europe
+- #29779 "L'Espion chinois, ou l'envoyé secret de la cour de Pékin, pour examiner l'état présent de l'Europe" — Anonymous [VA1770]
+  - c103:02: Espion Chinois, ou l’Envoyé secret de la Cour de Pekin, pour examiner l’etat present de l’Europe. 6. Tomes
+- #29782 "L'esprit de M. Arnaud, tiré de sa conduite, et des écrits de lui et de ses disciples, particulièrement de l'apologie pour les catholiques" — Antoine Arnauld [VA1690]
+  - c103:06: Esprit de Mr. Arnaud, tiré de sa conduite, & de ses ecrits de Luy, & de ses disciples
+- #31553 "L'esprit de Jésus-Christ et de l'Église sur la fréquente communion" — Jean Pichon [VA1748]
+  - c103:08: Esprit de Jesus-Christ & de l’Eglise sur la frequente Communion par le P. Jean Pichon, de la Compagnie de Jesus
+- #29785 "L'esprit de M. de Voltaire" — Voltaire [VA1760]
+  - c103:09: Esprit de Mons. de Voltaire
+- #28874 "Essai historique et critique sur les dissentions des églises de Pologne" — Joseph Bouvier de la Motte [VA1768]
+  - c104:06: Essai historique, & critique sur les dissensions des Eglises de Pologne, par Joseph Bourdillon
+- #30000 "Examen critique des apologistes de la religion chrétienne" — Nicolas Fréret [VA1770]
+  - c106:07: Examen critique des Apologistes de la Religion chrétienne par Mr
+- #29827 "Examen de la religion, dont on cherche l'éclaircissement de bonne foi" — Anonymous [VA1763]
+  - c106:08: Examen de la Religion, dont on cherche l’éclaircissement de bonne foi, attribuée à Mr. de St. Evremond. Trevoux, aux depens de la Societé de Jesus
+- #29825 "Examen des critiques du livre intitulé: De l'esprit" — Anonymous [VA1761]
+  - c106:09: Examen des critiques du livre intitulé: de l’esprit
+- #29901 "Explication des maximes des saints sur la vie intérieure" — François de Salignac de La Mothe-Fénelon [VA1655]
+  - c107:06: Explication des Maximes des Saints sur la Vie interieure par Messire François de Salignac Fenelon
+  - c243:05: Placita Sanctorum explicata ab illustrissimo, & Reverendissimo Franc. de Salignac Fenelon
+- #29851 "La fable des abeilles, ou les fripons devenus honnêtes gens, avec le commentaire où l'on prouve que les vices des particuliers tendent à l'avantage du public" — Anonymous [VA1745]
+  - c108:04: Fable des Abeilles ou les fripons devenus honnetes gens avec le commentaire. 4. Tom
+  - c108:05: Fable of the bees, or private vices, publick benefits
+- #29853 "Apologeticus doctrinae moralis Societatis Iesu. Pars I et II" — Hoxonat Fagri [VA1672]
+  - c108:08: S. J. Apologeticus Doctrinæ moralis ejusdem Societatis
+- #29868 "Facetiae facetiarum, hoc est ioco-seriorum fasciculus novus exhibens variorum auctorum scripta lectu iucunda, et iocosa" — Anonymous [VA1664]
+  - c108:09: Facetiæ facetiarum, hoc est: joco-seriorum fasciculus novus
+- #29948 "Decas de fato, annisque fatalibus tam hominibus quam regnis" — Maurizio Frisco [VA1673]
+  - c113:10: Decas de fato, annisque fatalibus tam hominibus, quam Regnis mundi
+- #28938 "La gondola a tre remi" — Girolamo Brusoni [VA1663]
+  - c132:12: Gondola à trè Remi, di Girolamo Brusoni
+- #30208 "La guerre séraphique, ou histoire des périls qu'a courus la barbe des capucins" — Anonymous [VA1752]
+  - c135:05: Guerre seraphique, ou Histoire des Perils, qu’a courue la Barbe des Capucins par les violentes attaques des Cordeliers
+- #30220 "Opusculum singularia universae fere theologiae moralis complectens adversus quorumdam expostulationes contra nonnulla iesuitarum opiniones morales" — Amadeus Guimenius [VA1680]
+  - c136:01: Opusculum Singularia universæ fere Theologiæ moralis complectens, adversus quorundam Expostulationes contra nonnullorum Jesuitarum opiniones morales. Valentiæ
+- #32991 "Histoire mémorable des guerres entre les maisons de France, et d'Autriche" — Jean Rousset de Missy [VA1752]
+  - c146:15: Histoire memorable des Guerres entre les Maisons de France & d’Autriche par Mr. Rousset 1. 2. 3. 4. Tomes
+- #29459 "Histoire du christianisme d'Éthiopie et d'Arménie" — Maturin Veyssière de La Croze [VA1742]
+  - c147:06: Histoire du Christianisme d’Ethiopie & d’Armenie par Maturin Veyssiere
+- #32921 "Histoire du christianisme des Indes" — Maturin Veyssière de La Croze [VA1742]
+  - c147:07: Histoire du Christianisme des Indes par Mr. de la Croze
+- #29433 "Histoire du concile de Trente, écrite en italien par fra Paolo Sarpi, et traduite de nouveau en françois, avec des notes critiques, historiques, et théologiques" — Pierre François Le Courayer [VA1740]
+  - c147:09: Histoire du Concile de Trente par Frà Paolo Sarpi avec des Notes par Pierre François le Courrayer. 3. Tomes
+- #6539 "The Political History of the Devil" — Daniel Defoe [VA1743]
+  - c147:10: Histoire du Diable, traduite de l’Anglois contenant un detail des circonstances où il s’est trouvé depuis son bannissement du Ciel. Deux Tomes
+- #30349 "Histoire d'un peuple nouveau, ou découverte d'une île à 43 degrés 14 minutes de latitude méridionale" — David Thompson [VA1762]
+  - c149:04: Histoire d’un peuple nouveau, ou Découverte d’une Isle à 43. degrés de latitude par David Tompson Deux parties
+- #16414 "L'histoire de Madame la Marquise de Pompadour" — Marianne Agnès de Fauques [FR1759]
+  - c149:10: Histoire de Madame la Marquise de Pompadour. deux parties
+- #30878 "Historia reformationis polonicae, in qua tum reformatorum, tum anti-trinitariorum origo et progressus in Polonia narrantur" — Stanisław Lubieniecki [VA1687]
+  - c150:08: Historia Reformationis Polonicæ, in qua & Antitrinitariorum progressus narrantur, Authore Stanislao Lubinjecio Equite Polono
+- #30668 "Homo politicus, hoc est consiliarius novus, officiarius, et aulicus" — Pacifique de Lapierre [VA1667]
+  - c154:07: Homo politicus, hoc est: Consiliarius novus, Officiarius aulicus, secundum hodiernam praxim per Pacificum a Lapide
+- #30385 "Hoxsi soit qui mal y pense. Ou histoires des filles célèbres du XVIIe siècle" — Anonymous [VA1762]
+  - c154:09: Honny Soit qui mal y pense ou histoires des filles celebres du XVIII. siecle. 2. parties
+- #30413 "Essais philosophiques sur l’entendement humain" — David Hume [VA1761]
+  - c155:08: Essais philosophiques sur l’Entendement humain avec les quatre philosophes du même auteur traduit de l’Anglois. 2. Tomes
+  - c240:08: Philosophische Versuche von David Hume
+  - c328:03: Philosophische Versuche über die menschliche Erkenntniß von David Hume, Ritter, als dessen vermischter Schriften zweyter Theil
+- #30512 "Le jésuite sécularisé" — Anonymous [VA1687]
+  - c158:05: Jesuite le secularisé
+- #30514 "Jésus-Christ sous l’anathème" — Anonymous [VA1734]
+  - c158:10: Jesus-Christ sous l’Anatheme & l’Excommunication à Amsterdam
+- #31067 "Locorum, atque sermonum tum novorum, tum selectorum, atque memorabilium centuriae aliquot" — Otto Melander [VA1605]
+  - c161:10: Jocorum, atque seriorum tum novorum, tum selectorum, atque memorabilium Centuriæ, ab Othone Melandro J. U. D
+- #30579 "Historia concertationis graecorum latinorumque de transubstantiatione in Eucharistiae sacramento" — Iohannes Rudolph Kiesling [VA1757]
+  - c167:13: Historia concertationis Græcorum, Latinorumque de Transsubstantiatione in sacræ Eucharistiæ Sacramento. Lipsiæ
+- #31955 "Vita di Sisto V. pontefice" — Gregorio Leti [VA1672]
+  - c177:09: Vita di Sisto V. Pontefice Romano in Amsterdam
+- #6608 "Julie, ou la nouvelle Héloïse" — Jean-Jacques Rousseau [VA1806]
+  - c179:10: Lettre de deux amans habitans d’une petite Ville au pied des alpes, recueillies & publiées par J. J. Rousseau. 6. parties
+- #28589 "Lettres, anecdotes, et mémoires historiques du nonce Visconti au concile de Trente" — Jean Aymon [VA1752]
+  - c180:03: Lettres anecdotes & memoires historiques du Nonce Visconti Ministre Secret de Pie IV. au Concile de Trente par Mr. Aymon
+- #30780 "Lettres cabalistiques, ou correspondance philosophique, historique et critique entre deux cabalistes" — Jean-Baptiste de Boyer, marquis d'Argens [VA1742]
+  - c180:04: Lettres cabbalistiques, ou correspondance philosophique & critique
+- #29662 "Lettres historiques et galantes de deux dames de condition" — Madame Duxoxer [VA1725]
+  - c181:08: Lettres historiques & galantes de deux Dames dont l’une étoit à Paris & l’autre en Province. 4. Tomes
+- #30782 "Lettres juives, ou correspondance philosophique, historique et critique entre un Juif voyageur à Paris et ses correspondants en divers endroits" — Jean-Baptiste de Boyer, marquis d'Argens [VA1742]
+  - c181:11: Lettres Juives, ou correspondance philosophique, historique, & critique entre un juif voyageur à Paris, & ses correspondans en divers endroits
+  - c300:01: The jewish Spy being a philosophical, historical and critical Correspondence by Letters, by the Marquis d’Argens
+- #6544 "Lettres Persanes" — Montesquieu [VA1761]
+  - c181:12: Lettres Persannes
+- #30788 "Les lettres d'Amabed" — Voltaire [VA1779]
+  - c182:03: Lettres d’Amabed, traduites par l’Abbé Tamponet
+- #32990 "Lettres écrites de la montagne" — Jean-Jacques Rousseau [VA1767]
+  - c183:04: Lettres écrites de la Montagne par J. J. Rousseau. 2. parties
+- #30781 "Lettres sur la religion essentielle à l'homme distinguée de ce qui n'est que l'accessoire" — Jean-Baptiste de Boyer, marquis d'Argens [VA1742]
+  - c183:05: Lettres sur la Religion essentielle à l’homme distinguée de ce que n’en est que l’accessoire. 2. parties
+- #30771 "Lettre d'un philosophe, dans laquelle on prouve que l'athéisme et le dérèglement des mœurs ne sauraient s'établir dans le système de la nécessité" — Anonymous [VA1761]
+  - c183:13: Lettre d’un philosophe dans laquelle on prouve que l’Atheisme & le dereglement des Mœurs ne sauroient s’établir dans Systême de la Necessité
+- #30811 "Liberté de conscience resserrée: dans des bornes légitimes" — Anonymous [VA1761]
+  - c184:10: Liberté de Conscience resserrée dans ses bornes legitimes trois parties
+- #29793 "Le livre à la mode, ou le philosophe rêveur" — Des Essarts [VA1779]
+  - c188:01: Le Livre à la mode, ou le Philosophe Reveur, &c. par le Chev. des Essarts
+- #31618 "La lucerna di Eureta Misoscolo" — Francesco Pona [VA1627]
+  - c189:16: La Lucerna di Eureta Misoscolo. à Paris
+- #30981 "Di Tito Lucrezio Caro, della natura delle cose, libri sei tradotti" — Alessandro Marchetti [VA1718]
+  - c190:03: Di Tito Caro Lucrezio della natura delle cose, Libri VI. tradotti da Alessandro Marchetti
+- #30894 "Les nouvelles lumières politiques pour le gouvernement de l'Église, ou l'Évangile nouveau du cardinal Palavicin" — Anonymous [VA1677]
+  - c190:13: Les nouvelles Lumieres politiques, pour le gouvernement de l’Eglise, ou l’Evangile nouveau du Cardinal Pallavicin
+- #839 "The Prince" — Niccolò Machiavelli [VA1559]
+  - c193:05: Machiavelli Princeps. Francofurti & Lipsiæ
+- #28396 "Magia astrologica, hoc est clavis sympathiae" — Petrus Constantinus Albitius [VA1674]
+  - c194:06: Magia Astrologica, hoc est: Petri Constantii Albini clavis Sympathiæ septem metallorum lapidum ad Planetas
+- #30918 "Magica, seu mirabilium historiarum de spectris, et apparitionibus spirituum. Item de magicis, et diabolicis incantationibus libri duo" — Anonymous [VA1656]
+  - c194:10: Magica seu mirabilium historiarum de spectris, & apparitionibus spirituum Libri duo
+- #32963 "Manuale principum christianorum, in quo eorum vera felicitas depingitur" — Philipp Andreas Oldenburger [VA1677]
+  - c196:06: Manuale Principum Christianorum, in quo eorum vera felicitas depingitur, Auctore Philippo Andr. Oldenburger J. C. Genevæ
+- #31030 "Il matrimonio di fr. Giovanni" — Anonymous [VA1789]
+  - c198:10: Il Matrimonio di Fra Giovanni. Comedia
+- #28404 "Mélanges de littérature, d'histoire et de philosophie" — Jean le Rond d'Alembert [VA1767]
+  - c201:12: Melanges de Litterature, d’histoire, & de Philosophie, seconde Suite
+- #31320 "Nouveaux mélanges philosophiques, historiques, critiques" — Anonymous [VA1773]
+  - c201:13: Nouveaux Melanges philosophiques, historiques & critiques, &c. 4. partie
+- #578 "Moll Flanders" — Daniel Defoe [US1833,US2023]
+  - c202:09: Memoires & avantures de Mlle. Moll Flandres ecrits par Elle même, traduits d’Anglois
+  - c212:04: Moll-Fländers, das ist: einer also genannten Engländerinn erstaunliche Glücks- und Unglücksfälle, aus dem Englischen übersetzt durch Matheson
+- #577 "Fanny Hill" — John Cleland [DK1963,FR1956,GB1749,GB1964,NZ1965,PT1971,SG1966,US1821]
+  - c204:01: Memoires of a Woman of pleasure, 2. Vol
+- #31088 "Mémoires secrets de la république des lettres, ou le théâtre de la vérité" — Anonymous [VA1757]
+  - c204:08: Memoires secrets de la Republique des Lettres ou le Theatre de la Verité par l’Auteur des Lettres juives
+- #31096 "Statera opinionum benignarum in controversiis moralibus" — Andrés Mendo [VA1678]
+  - c206:13: Statera opinionum benignarum &c
+- #31122 "Elegantiae latini sermonis" — Johannes Meursius [VA1718]
+  - c208:11: Elegantiæ latini sermonis
+- #7382 "Les Mœurs" — François-Vincent Toussaint [FR1748,VA1757]
+  - c211:08: Les Mœurs
+- #31180 "Monita privata Societatis Iesu" — Anonymous [VA1621]
+  - c212:13: Monita privata Societatis Jesu, opera & studio Pacifici a Lapide
+- #6647 "Essays" — Michel de Montaigne [FR1595,VA1676]
+  - c213:01: Essais, oder Versuche
+- #31699 "De statu imperii germanici liber unus" — Samuel von Pufendorf [VA1754]
+  - c213:05: Monzambano de Statu Imperii Germanici, &c
+- #31259 "Mysterium patrum iesuitarum" — Anonymous [VA1634]
+  - c215:11: Mysterium Patrum Jesuitarum ex eorum Scriptis cum Fide eruta
+- #28382 "Neniae pontificis de iure reges appellandi. Una cum opusculo eidem adiecto, quod inscribitur: Perillustris cuiusdam viri eidem diplomati Clementino oppositus libellus" — Giovanni Francesco Albani [VA1721]
+  - c215:14: Næniæ Pontificis de jure appellandi Reges, Auctore Jo. Franc. Albinii. Romæ novæ
+- #31265 "De la nature" — Anonymous [VA1762]
+  - c219:03: De la Nature par J. P. Robinet. Tome 3. & 4
+  - c219:04: De la Nature par Robinet
+- #31269 "Necessità e utilità del matrimonio degli ecclesiastici" — Anonymous [VA1771]
+  - c219:14: Della Necessita ed utilità del Matrimonio degli Ecclesiastici, parte prima e seconda
+- #31278 "Frag: ob der Probabilismus oder die gelindere Sittenlehr catholischer Schulen abscheulich, und zu vermaledeyen seye?" — Franz Neumayr [VA1760]
+  - c220:11: Frag: Ob der Probabilismus, oder die gelindere Sittenlehre katholischer Schulen abscheulich, und zu vermaledeyen seye? München und Ingolstadt
+- #16411 "Pantagruel and Gargantua" — François Rabelais [FR1533,ZA1938]
+  - c226:05: Oeuvres de François Rabelais Docteur en Medecine. contenant cinq livres de la Vie faits & dits Heroiques de Gargantua, & de son fils Pantagruel. 2. Tomes. à Anvers 1605. &
+- #31119 "Œuvres philosophiques" — Julien Offray de La Mettrie [VA1770]
+  - c227:12: Oeuvres philosophiques de Mr. de la Metrie deux Tomes
+- #31344 "Le philosophe de Sans-Souci" — Anonymous [VA1760]
+  - c228:08: Oeuvres du Philosophe de sans-Soucy Tome I. à Potzdam 1760. Tome II
+- #31993 "Offrande aux autels, et à la patrie" — Antoine-Jacques Roustan [VA1779]
+  - c229:09: Offrande aux autels, & à la Patrie contenant defense du Christianisme, ou refutation du chapitre VIII. du Contract social, &c. par Mr. Antoin Jacques Roustan
+- #31351 "Tractatus de foro ecclesiae, materiam utriusque potestatis, spiritualis scilicet, et temporalis, respiciens" — Feliciano de Souza de Oliveira [VA1682]
+  - c230:02: e Suza, Tractatus de foro Ecclesiæ. Col
+- #31379 "Ordres monastiques: Histoires extraites de tous les auteurs, qui ont conservé à la postérité ce qu'il y a de plus curieux dans chaque ordre" — Anonymous [VA1755]
+  - c231:08: Ordres monastiques, Histoire extraite de tous les autheurs, &c. 5. Tomes
+- #31410 "Ouvrages philosophiques pour servir de preuves à la religion de l'auteur; L'Évangile de la raison" — Anonymous [VA1763]
+  - c232:09: Ouvrages philosophiques pour servir de preuves à la Religion de l’auteur, contenant Saul & David, Testament de Jean Meslier, catechisme de l’honnête homme, sermons de cinquante, Examen de la Religion, dont on cherche l’Eclaircissement de bonne foi
+- #31412 "Epigrammata" — John Owen [VA1654]
+  - c233:06: Epigrammata, nisi castigatæ fuerint Editiones
+- #32968 "La rete di Vulcano" — Ferrante Pallavicino [VA1642]
+  - c233:13: la Rete di Vulcano, Lib. IV
+- #31440 "Paparus romanus, seu de origine, progressu, et extinctione eius" — Anonymous [VA1617]
+  - c234:04: Papatus Romanus, Liber de origine, progressu, atque extinctione ipsius
+- #31449 "Parallèle de la doctrine des payens avec celle des jésuites, et de la constitution du pape Clément XI" — Anonymous [VA1732]
+  - c234:07: Parallele de la doctrine des Payens avec celle des Jesuites, & de la Constitution du Pape Clement XI
+- #31489 "Pensées libres sur la religion, l’église, et le bonheur de la nation, traduites de l'anglois du docteur B. M." — Anonymous [VA1732]
+  - c236:13: Pensées libres sur la Religion, l’Eglise, & le bonheur de la Nation, traduites de l’Anglois du Docteur B. M
+- #30808 "La petite encyclopédie, ou dictionnaire des philosophes" — Anonymous [VA1762]
+  - c237:12: La Petite Encyclopedie ou Dictionaire des Philosophes, &c. Ouvrage posthume
+- #28880 "La Philosophie du bon-sens, ou réflexions philosophiques sur l'incertitude des connaissances humaines" — Jean-Baptiste de Boyer, marquis d'Argens [VA1753]
+  - c239:06: La Philosophie du bon sens ou Reflexions philosophiques sur l’incertitude des Connoissances humaines, par le Marquis d’Argens
+- #31537 "La philosophie de l'histoire" — Anonymous [VA1768]
+  - c239:08: La Philosophie de l’histoire par feu Mr. l’Abbé Bazin Amst
+- #31600 "Poemata varia doctorum, piorumque virorum de corrupto ecclesiae statu, cum praefatione Mathiae Flacii Illyrici" — Anonymous [VA1564]
+  - c244:01: Poëmata doctorum, priorumque virorum varia de corrupto Ecclesiæ statu ante nostram ætatem conscripta, cum præfatione Mathiæ Flacii illyrici olim edita
+- #31479 "Politicus sceleratus, impugnatus, idest compendium politices novum, notis illustratum" — Carisropa Pellerus [VA1685]
+  - c246:04: Politicus sceleratus impugnatus, id est: Compendium novum studio Christophori Pelleri. Norimbergæ
+- #31609 "La politique des jésuites" — Anonymous [VA1700]
+  - c246:05: Politique des Jesuites
+- #28407 "Polygamia triumphatrix, sive discursus politicus de polygamia, cum notis Athanasii Vincentii" — Theophilus Aletheus [VA1687]
+  - c246:10: Polygamia triumphatrix, id est: Discursus politicus de Polygamia, Auctore Aletheo. Londini Scanorum
+- #604 "The Social Contract" — Jean-Jacques Rousseau [FR1762,GB1793,IR,VA1762]
+  - c250:02: Principes du droit politique par J. J. Rousseau, citoyen de Genève. Fœderis æquas dicamus leges
+  - c276:13: Contract social. Amsterd. 1762. im Deutschen
+- #31668 "Procès contre les jésuites, pour servir de suite aux causes célèbres" — Anonymous [VA1754]
+  - c250:11: Proces contre les Jesuites, pour servir de suite aux causes celebres
+- #31695 "La Pucelle d'Orléans. Poème héroïcomique" — Anonymous [VA1757]
+  - c253:07: Pucelle d’Orleans Poeme divisé en quinze Livres par Mr. de V
+- #31702 "Il puritanismo romano, ovvero conclave generale delle puttane della corte. Una cum opusculo inscripto: Dialogo tra Pasquino e Marforio sopra l'istesso soggetto" — Joan Purvey [VA1669]
+  - c254:05: Il Putanismo Romano ovvero Conclave generale delle Putane per l’Elettione del nuovo Pontefice
+- #28340 "La raison par alphabet" — Anonymous [VA1776]
+  - c256:10: La Raison par Alphabet. I. partie. A
+  - c256:12: La Raison par Alphabet. Sixieme partie
+- #31766 "Recherches sur l'origine du despotisme oriental, et des superstitions" — Anonymous [VA1764]
+  - c258:03: Recherches sur l’origine du despotisme Oriental, & des superstitions. Ouvrage posthume de M. B. J. D. P. E. C. Monstrum horrendum
+- #31772 "Recueil de diverses pièces concernant le quiétisme, et les quiétistes, ou Molinos, ses sentiments, et ses disciples" — Anonymous [VA1691]
+  - c259:13: Recueil de diverses pieces, concernant le Quietisme, & les Quietistes, ou Molinos, ses sentimens
+- #31775 "Reflexionen eines Schweizer über die Frage: Ob es der Catholischen Eidgenossenschaft nicht zuträglich wäre, die Regulären Orden gänzlich aufzuheben, oder wenigstens einzuschränken?" — Anonymous [VA1769]
+  - c262:01: Reflexionen eines Schweizers über die Frage: Ob es der katholischen Eidgenossenschaft nicht zuträglich wäre, die regularen Orden gänzlich aufzuheben, oder wenigstens einzuschränken
+- #28732 "Réflexions sur la foi, adressées à Mgr l’archevêque de Paris" — Isaac-Joseph Berruyer [VA1764]
+  - c262:03: Reflexions sur la Foi, addressées à M. l’Archevêque de Paris, par le R. P. Isaac Joseph Berruyer, de la Comp. de Jesus
+- #31776 "Réflexions sur la cruelle persécution que souffre l'église réformée de France, et sur la conduite, et les actes de la dernière assemblée du clergé de ce royaume" — Anonymous [VA1690]
+  - c262:10: Reflexions sur la cruelle persecution, que souffre l’Eglise reformée de France
+- #31782 "Réflexions sur les grands hommes qui sont morts en plaisantant" — Anonymous [VA1758]
+  - c263:01: Reflexions sur les grands hommes, qui sont morts en plaisantant, avec des Poesies diverses, par Mr. de Rochefort
+- #31817 "Relation de l'accroissement de la papauté et du gouvernement absolu en Angleterre, particulièrement depuis la longue prorogation de novembre 1675, laquelle a fini le 15 février 1676 jusqu'à présent" — Anonymous [VA1732]
+  - c266:10: Relation de l’accroissement de la Papauté, & du gouvernement absolu en Angleterre
+- #31822 "Religio medici" — Anonymous [VA1646]
+  - c266:14: Religio medici, juxta Exemplar Lugdunense
+- #32672 "La véritable religion, unique dans son espèce, universelle dans ses principes, corrompue par les disputes des théologiens, divisée en plusieurs sectes, réunie en Christ" — Anonymous [VA1760]
+  - c267:07: La veritable Religion unique dans son Espece universelle dans ses Principes corrompue par les Theologiens
+- #31823 "Religion, ou théologie des Turcs par Echialle Mufti, avec la profession de foi de Mahomet fils de Pir Ali" — Anonymous [VA1709]
+  - c267:12: Religion ou Theologie des Turcs par Echicelle Mufti, avec la Profession de Foi de Makamet fils de Pir Aly, deux parties
+- #31876 "De revolutione animarum humanarum: quanta sit istius doctrinae cum veritate christianae religionis conformitas. Problematum centuriae duae" — Anonymous [VA1707]
+  - c270:06: De Revolutione animarum humanarum
+- #31907 "Riflessioni d'un italiano sopra la Chiesa in generale, sopra il clero sì regolare, che secolare, sopra i vescovi, ed i romani pontefici, e sui diritti ecclesiastici dei principi" — Anonymous [VA1770]
+  - c271:02: Riflessioni di un Italiano sopra la chiesa in generale sopra il Clero si regolare & secolare, &c
+- #31912 "Riforma (d'una) d'Italia, o sia de' mezzi di riformare i più cattivi costumi, e le più perniciose leggi d'Italia" — Anonymous [VA1767]
+  - c271:03: Di una Riforma d’Italia, ossia dei mezzi di informare i più cattivi costumi, le più principali leggi d’Italia
+  - c271:04: Di una Riforma d’Italia ossia dei Mezzi di Riformare, &c. Ediz
+- #32004 "La ruine du papat, et la simonie de Rome" — Anonymous [VA1679]
+  - c277:04: La Ruine du papat & de la Simonie de Rome avec une Lettre circulaire addressée aux Peres dont les filles desertent leurs maisons & la Religion pour se rendre Nonnains
+- #32188 "Seder Olam, sive ordo saeculorum, historica enarratio doctrinae" — Anonymous [VA1700]
+  - c291:03: Seder olam, sive Ordo sæculorum; historica enarratio doctrinæ
+- #30610 "Sibylla Trig-Andriana, seu de virginitate, virginum statu, et iure, tractatus" — Heinrich Kornmann [VA1621]
+  - c294:03: Sibilla Trig-andriana, seu de virginitate virginum statu & jure, per Henric. Kornmannum. Coloniæ
+  - c294:04: Sibilla Trygandreiana, seu de virginitate virginum statu & jure Tractatus novus & secundus opera Henrici Kornmanni
+- #28354 "Suite de l'accomplissement des prophéties, ou amplification des preuves historiques, qui font voir que le papisme est l'antichristianisme" — Anonymous [VA1732]
+  - c303:07: Suite de l’accomplissement des propheties, ou accomplissement des preuves historiques, qui font voir que le Papisme est l’antichristianisme, par le Sr. P. J. P. E. P. E. Th. A. R
+- #32435 "Le système des anciens et des modernes sur l'état des âmes séparées des corps, en quatorze lettres" — Anonymous [VA1739]
+  - c305:03: Système des Anciens & des modernes sur l’Etat des ames Séparées des Corps á Amsterdam
+- #32441 "Tableau du siècle" — Anonymous [VA1760]
+  - c305:05: Tableau du siecle, par un auteur connu à Genève
+- #32467 "Le nouveau Testament en français, avec des réflexions morales sur chaque verset" — Anonymous [VA1708]
+  - c309:03: Testament nouveau en François, avec des Reflexions morales sur chaque verset 4. Tomes
+- #32502 "Adversus improbos litterarum, bonarumque artium osores Menippea I. Accesserunt sex Philomidis enarrationes" — M. Tuywolk [VA1739]
+  - c314:02: adversus improbos litterarum Osores Satyra Menippea
+- #31806 "De regimine seculari et ecclesiastico, cum accessione eorum, quae durantibus bellis circa statum imperii Romani et subsecutam in eo pacis compositionem innovata" — Theodor Reinkingk [VA1661]
+  - c315:05: Tractatus de regimine seculari & Ecclesiastico, Authore Theodoro Reinkingk
+- #840 "Theologico-Political Treatise" — Baruch Spinoza [NL1674,VA1679]
+  - c315:06: Tractatus theologico - politicus continens Dissertationes aliquot &c
+- #30131 "Tractatus novus de magnetica vulnerum curatione citra ullum dolorem, et remedii applicationem, et superstitionem" — Rudolph Goclenius the Elder [VA1621]
+  - c315:07: Tractatus de Magnetica curatione vulneris citra ullam & superstitionem & dolorem. Auctore Goclenio Marburgi
+- #28623 "Traité de la morale des pères de l'église" — Jean Barbeyrac [VA1767]
+  - c317:06: Traité de la Morale des Peres de l’Eglise par Jean Barbeyrac
+- #6552 "Traité sur la tolérance" — Voltaire [VA1766]
+  - c317:09: Traité sur la Tolerance
+- #28510 "De tribus historicis concilii Tridentini" — Caesare Aovillinus [VA1668]
+  - c319:04: tribus (de) historicis Concilii Tridentini auct. Cæs. Aquilinio
+- #30855 "Trinum magicum, sive secretorum magicorum opus" — Cars. Loxcinus [VA1700]
+  - c319:12: Trinum magicum, sive secretorum magicorum opus
+- #32576 "Steganographia" — Johannes Trithemius [VA1609]
+  - c320:08: Steganographia, ubi explicantur conjurationes spirituum, deinde solvuntur artificia nova, Auctore Wolfgango Ernesto Heidel. Norimbergæ
+- #31636 "Tuba pacis ad universas dissidentes in occidente ecclesias, seu discursus theologicus de unione ecclesiarum romanae et protestantium" — Matthias Praetorius [VA1687]
+  - c321:12: Tuba pacis ad universas dissidentes in Occidente Ecclesias, seu discursus theologicus de unione Ecclesiarum Romanæ & Protestantium, per Matthæum Prætorium. Coloniæ
+- #32646 "Il Vaticano languente dopo la morte di Clemente X, con i rimedii preparati da Pasquino e Marforio per guarirlo" — Anonymous [VA1677]
+  - c324:03: Vaticano languente dopo la morte di Clemente X. parti tre
+- #14302 "Venus in the Cloister or The Nun in her Smock" — Edmund Curll [GB1727]
+  - c324:14: Venus dans le cloitre, ou la Religieuse en chemise, Entretiens curieux
+- #32673 "La vérité rendue sensible à tout le monde contre les défenseurs de la constitution Unigenitus, par demandes et par réponses" — Anonymous [VA1735]
+  - c326:10: La Verité rendue sensible à tout le monde contre les Defenseurs de la Constitution Unigenitus
+- #32701 "La vie de M. Paris, diacre" — Anonymous [VA1731]
+  - c329:06: La Vie de Mr. de Paris Diacre du Diocese de Paris
+  - c329:11: Vie de Msr. de Paris Diacre du Diocese de Paris en France
+- #32704 "Vie voluptueuse des capucins et des nonnes" — Anonymous [VA1784]
+  - c329:07: Vie voluptueuse entre les Capucins, & les Nonnes par la Confession d’un Frere de l’Ordre
+- #28941 "Vindiciae contra tyrannos: sive de principis in populum, populique in principem legitima potestate" — Stephanus Junius Brutus [VA1609]
+  - c330:03: Vindiciæ contra Tyrannos, sive de Principis in populum legitima potestate, Stephano Junio Authore
+- #32742 "Vita di donna Olimpia Maldachini Panfili principessa di san Martino" — Gregorio Leti [VA1668,VA1791]
+  - c330:10: Vita di Donna Olympia Maldachini che governò la Chiesa
+- #31647 "Vues philosophiques, ou protestations et déclarations sur les principaux objets des connaissances humaines" — Jean-Baptiste de Pémontval [VA1761]
+  - c336:02: Vues philosophiques, ou protestations & declarations sur les principaux objets de Connoissances humaines par Mr. de Prémontval Tome 12
+- #6689 "Contes et Nouvelles" — Jean de La Fontaine [VA1703]
+  - c352:12: Contes & Nouvelles en vers par Mr. de la Fontaine Amst
+- #30226 "Institutiones theologicae ordine maxime naturali dispositae" — Nicolaus Gürtler [VA1737]
+  - c354:07: Institutiones theologicæ. Halæ
+- #32437 "Système social, ou principes de la morale et de la politique, avec un examen de l'influence du gouvernement sur les mœurs" — Anonymous [VA1775]
+  - c358:13: Systeme social ou principes naturels de la Morale, & de la Politique avec un examen sur les moeurs. 3. Tomes
