@@ -13,7 +13,6 @@
  * --include-flagged to take them anyway. Idempotent: upsert on (list_id, source_key).
  * Dry-run runs in BEGIN READ ONLY.
  */
-import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { newPgClient } from '../src/lib/wikipedia/importer'
 import { flagValue, isApply } from './lib/cli'
@@ -59,16 +58,20 @@ type Stage = {
 }
 
 export function toRows(stage: Stage[], includeFlagged: boolean) {
-  const eligible = stage.filter((e) => e.kind !== 'xref' && !e.skip_reason && (includeFlagged || e.review_reasons.length === 0))
-  const seen = new Map<string, number>()
-  return eligible.map((e) => {
-    const base = `${e.canvas}:${createHash('sha1').update(e.raw).digest('hex').slice(0, 12)}`
-    const n = (seen.get(base) ?? 0) + 1
-    seen.set(base, n)
+  // key = scan page + position on that page, counted over ALL stage rows (cross-references and held rows
+  // too): correcting a row's text or releasing a held row updates in place instead of adding a copy
+  const onPage = new Map<number, number>()
+  const keyed = stage.map((e) => {
+    const pos = (onPage.get(e.canvas) ?? 0) + 1
+    onPage.set(e.canvas, pos)
+    return { e, key: `c${String(e.canvas).padStart(3, '0')}:${String(pos).padStart(2, '0')}` }
+  })
+  const eligible = keyed.filter(({ e }) => e.kind !== 'xref' && !e.skip_reason && (includeFlagged || e.review_reasons.length === 0))
+  return eligible.map(({ e, key }) => {
     const imprint = [e.imprint, e.format ? `in ${e.format}` : null].filter(Boolean).join('. ') || null
     const note = [e.note, e.see ? `See: ${e.see}` : null].filter(Boolean).join('. ') || null
     return {
-      source_key: n === 1 ? base : `${base}#${n}`,
+      source_key: key,
       edition: e.edition,
       kind: e.kind as 'book' | 'periodical' | 'blanket',
       letter: letterOf(e.headword, e.title_natural),
@@ -118,6 +121,12 @@ async function main() {
       [AT_LIST.slug, rows.map((r) => r.source_key)],
     )
     console.log(`info: ${present.rows[0].n} of ${rows.length} entries already present (idempotent upsert)`)
+    // a changed entry split shifts positions; such rows would linger, so report them
+    const stale = await pg.query<{ n: number }>(
+      `select count(*)::int n from register_entries where list_id = (select id from register_lists where slug = $1) and not (source_key = any($2::text[]))`,
+      [AT_LIST.slug, rows.map((r) => r.source_key)],
+    )
+    console.log(`info: ${stale.rows[0].n} entries in the database are not in this input`)
 
     if (!APPLY) {
       await pg.query('ROLLBACK')

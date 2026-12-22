@@ -184,4 +184,6 @@ research"); ~47k US prison lists (we hold 14 prison-scope bans); ~2k small tail.
 - Full transcription and import dry-run (2026-12-22): 355 pages, 4,718 rows (3,940 books, 83
   periodicals, 2 whole-category bans, 691 cross-references). The dry-run would add 3,563 register
   entries and holds 464 rows flagged for review. Random page checks: every entry present, about
-  two word errors per page, mostly Fraktur proper names or silently modernised spelling. Not imported.
+  two word errors per page, mostly Fraktur proper names or silently modernised spelling.
+- Imported 2026-12-22 as register list `at-1774` (3,563 entries; register total 39,760 → 43,323).
+  Open: the 464 held rows, and linking entries to books we already hold (about 190, estimate).
