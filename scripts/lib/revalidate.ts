@@ -24,9 +24,9 @@ const DEFAULT_BASE = 'https://www.banned-books.org'
 const CHUNK = 500
 
 // Above this many changed rows a targeted bust stops being worth it: the run
-// has effectively rewritten the catalogue, so one route-wide invalidation is
-// both simpler and cheaper than thousands of individual ones.
-const ROUTE_WIDE_THRESHOLD = 5000
+// has effectively rewritten the catalogue (~51k detail pages), so one
+// route-wide invalidation is simpler. Below it, targeted is much cheaper.
+const ROUTE_WIDE_THRESHOLD = 20000
 
 async function post(base: string, token: string, body: unknown): Promise<Response | null> {
   try {

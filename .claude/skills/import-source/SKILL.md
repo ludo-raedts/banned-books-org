@@ -85,11 +85,9 @@ verdict; never blanket-resolve.
   headline counts for its 24 h revalidate (Index 1877: /countries/va showed
   119 books while the year chips showed 1,236). Then `bustPaths` the
   affected `/countries/<cc>`, `/countries`, `/stats`, `/`.
-- Big import (hundreds+ of new bans)? Also bust the relation caches once —
-  `POST /api/admin/revalidate { "tag": "book-relations" }` and
-  `{ "tag": "author-relations" }` — otherwise the "related books/authors"
-  blocks on untouched pages stay up to 7 days old (scripts/README.md §1 step 6;
-  route-wide, so never on a cron).
+- Don't bust the relation tags (`book-relations` / `author-relations`), not even
+  after a big import: that rewrites every detail page. "Related books" blocks on
+  untouched pages catch up within 7 days (scripts/README.md §1 step 6).
 - Document the new script (if any) in `scripts/README.md` §1 and register the
   source in `src/lib/imports/source-registry.ts` when it will recur.
 - Commit + push with exact counts in the message; then `/ship` conventions

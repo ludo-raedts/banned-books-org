@@ -453,7 +453,7 @@ async function main() {
   // run touched. A route-wide bust would invalidate all ~33k detail pages and
   // have every one of them rewritten to the ISR cache by the next crawl —
   // ~120k billed write units for a run that usually changes a few hundred rows.
-  // bustChangedPages() still falls back to route-wide above 5k changed rows.
+  // bustChangedPages() still falls back to route-wide above 20k changed rows.
   // See scripts/lib/revalidate.ts + scripts/lib/changed-rows.ts.
   if (APPLY) {
     banner('Cache bust (detail pages)')

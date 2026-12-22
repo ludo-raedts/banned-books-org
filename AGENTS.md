@@ -44,11 +44,12 @@ Always verify data changes with a read-only DB query before AND after applying t
 
 After completing a task, commit with a descriptive message summarizing what and why (for data work: counts and scope).
 
-**Push is batched, because every push with app-code changes triggers a paid Vercel build** (Standard builds are billed per minute from 2026-12 onwards; `scripts/vercel-ignore.sh` already skips commits that only touch data/docs/scripts/migrations/*.md). So:
-- Commit locally after each task, but do NOT push automatically. Push only when the user says so ("push", "ship it", "klaar") or when a series of related steps is finished.
-- When a commit touches app code (`src/`, `public/`, config, deps), say in the wrap-up that it is committed but not yet pushed, so the user can bundle further ideas first.
-- Data/docs/scripts-only commits never trigger a build, so those may be pushed right away.
-- Before pushing, list the unpushed commits (`git log origin/main..HEAD --oneline`) and push them in one go.
+**A push only deploys when it is a release.** `scripts/vercel-ignore.sh` skips every production build unless the subject line of the pushed head commit contains `[deploy]`. Each deploy starts with an empty page cache that crawlers refill at our expense, so releases are batched: **at most two a week**, urgent fixes excepted.
+- Commit locally after each task. Do NOT push automatically; push only when the user says so ("push", "ship it", "klaar") or when a series of related steps is finished.
+- To release (the user asks to ship app changes): list the unpushed commits (`git log origin/main..HEAD --oneline`), add `git commit --allow-empty -m "release: <summary> [deploy]"` and push in one go. Never put the marker in an ordinary commit subject.
+- When a commit touches app code (`src/`, `public/`, config, deps), say in the wrap-up that it is committed but not yet released, so the user can bundle further ideas first.
+- Data/docs/scripts-only commits can be pushed right away without the marker.
+- Don't bust the whole page cache (route patterns or the `book-relations` / `author-relations` tags): it costs the same as a deploy. Bust only changed pages (`scripts/bust-changed-since.ts`).
 
 ## Enrichment Pipeline
 
