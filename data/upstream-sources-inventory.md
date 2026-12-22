@@ -172,3 +172,12 @@ research"); ~47k US prison lists (we hold 14 prison-scope bans); ~2k small tail.
 | Info-Türk banned books | 69 titles, static HTML, no ban dates or authority | leads only |
 | Pınar, Zensurgeschichte der Türkei | Vienna dissertation (2013), free PDF but all rights reserved | cite single titles only |
 | Eva Tas Foundation (NL 1943) | domain no longer resolves; no digitised occupation-era list found (NIOD 249-0115 is archival) | archive visit only |
+
+### Habsburg Catalogus 1774 — pilot (2026-12-22)
+
+- Use the Wienbibliothek copy of the same 1774 edition (urn:nbn:at:AT-WBR-45513, Public Domain
+  Mark 1.0, IIIF). The HLB Fulda copy also carries the mark, but fuldig.hs-fulda.de/robots.txt
+  disallows all automated agents and the site shows a bot check: do not harvest it.
+- Europeana also lists Wienbibliothek copies of the 1762 and 1768 editions under the Public Domain
+  Mark (record level only, not opened) — candidates for dating a title's first appearance.
+- Sample stage-0: `data/at-catalogus-1774/`. No database writes.

@@ -258,3 +258,6 @@ data/source-research/hungary-mek/*.pdf
 /data/cross-language-dupes-review-2026-1[0-2]-*.md
 /data/restatement-flag-backup-*.csv
 /data/shared-desc-null-backup-*.json
+
+# Habsburg Catalogus 1774 pilot: page scans, OCR/transcription text, tesseract models (local-only)
+/data/source-research/habsburg-catalogus-1774/
