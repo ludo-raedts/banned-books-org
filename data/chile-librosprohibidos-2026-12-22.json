@@ -1,0 +1,3787 @@
+{
+ "generated": "2026-12-22",
+ "note": "Chile 1973–1989. Source: librosprohibidos.cl catalogue (215 book pages, fetched 2026-12-22). Facts only — title, author, edition and the act the page reports; every description is our own wording, no catalogue prose is reproduced. Year = year of the act, not of the edition. first_published_year only where the catalogued edition is the first edition.",
+ "rows": [
+  {
+   "key": "cl-allende-democrata-intransigente",
+   "country_code": "CL",
+   "year": 1986,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Allende, demócrata intransigente",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Moy de Tohá"
+    },
+    {
+     "display_name": "Isabel Letelier"
+    }
+   ],
+   "first_published_year": 1986,
+   "description_ban": "'Allende, demócrata intransigente' was seized and withdrawn from circulation during the state of siege declared in September 1986, on the grounds that it held views contrary to the constitutional order, according to the magazine Análisis (20 January 1987) as cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/allende-democrata-intransigente/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Allende, demócrata intransigente",
+    "author": "Tohá, Moy de Letelier, Isabel Margarita",
+    "edition": "Amerindia Ediciones, Santiago de Chile, 1986."
+   }
+  },
+  {
+   "key": "cl-anti-duhring",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Anti-Dühring",
+   "title_english_meaningful": "Anti-Dühring",
+   "authors": [
+    {
+     "display_name": "Friedrich Engels"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Anti-Dühring' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/anti-duhring/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 22561,
+   "catalogue": {
+    "title": "Anti -Dühring",
+    "author": "Engels, Friederich",
+    "edition": "Editorial Grijalbo, México, 1964."
+   }
+  },
+  {
+   "key": "cl-antologia-popular-1972",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Antología popular 1972",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": 1972,
+   "description_ban": "'Antología popular 1972', a free edition of Neruda's poems issued by the Allende government with a dedication by Salvador Allende, was seized and destroyed after the 1973 coup, including the burning of a school library in Coronel, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/antologia-popular-72/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Antología Popular 72",
+    "author": "Neruda, Pablo",
+    "edition": "Ministerio de Educación Pública, Santiago de Chile, Noviembre 1972"
+   }
+  },
+  {
+   "key": "cl-brasil-hoy",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Brasil hoy",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Furtado, Celso"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Brasil hoy' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/brasil-hoy/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Brasil Hoy",
+    "author": "Furtado, Celso",
+    "edition": "Siglo XXI, México, 1968"
+   }
+  },
+  {
+   "key": "cl-buenas-noches-los-pastores",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Buenas noches los pastores",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Manns, Patricio"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/buenas-noches-los-pastores/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16866,
+   "catalogue": {
+    "title": "Buenas noches los pastores",
+    "author": "Manns, Patricio",
+    "edition": "Ediciones Universitarias de Valparaíso, Valparaíso, 1972."
+   }
+  },
+  {
+   "key": "cl-cancion-de-gesta",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Canción de gesta",
+   "title_english_meaningful": "Song of Protest",
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": 1960,
+   "description_ban": "A reprint of 'Canción de gesta' of 30,000 copies was at the state publisher Quimantú when the military raided it on 12 September 1973; the copies were destroyed or pulped at the CMPC paper mill in Puente Alto, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/cancion-de-gesta/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Canción de Gesta",
+    "author": "Neruda, Pablo",
+    "edition": "Quimantú, Santiago de Chile, septiembre 1973."
+   }
+  },
+  {
+   "key": "cl-carlos-marx-y-los-primeros-tiempos-de-la-internacional",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Carlos Marx y los primeros tiempos de la Internacional",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Franz Mehring"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Carlos Marx y los primeros tiempos de la Internacional' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/carlos-marx-y-los-primeros-tiempos-de-la-internacional/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Carlos Marx y los primeros tiempos de la internacional",
+    "author": "Mehring, Franz",
+    "edition": "Grijalbo, Colección 70, México, 1968."
+   }
+  },
+  {
+   "key": "cl-chez-pavez",
+   "country_code": "CL",
+   "year": 1979,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Chez Pavez",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Fernando Josseau"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Chez Pavez' is named as a censored title in the article 'La censura en Chile' in the magazine Pluma y Pincel (no. 4, April 1983), according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/chez-pavez/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Chez pavez",
+    "author": "Josseau, Fernando",
+    "edition": "Cergnar, Santiago de Chile, 1979."
+   }
+  },
+  {
+   "key": "cl-chile-invadido",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Chile invadido",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Eduardo Labarca"
+    }
+   ],
+   "first_published_year": 1969,
+   "description_ban": "Copies of 'Chile invadido' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/chile-invadido/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Chile invadido",
+    "author": "Labarca Goddard, Eduardo",
+    "edition": "Editorial Austral, Santiago de Chile, enero 1969"
+   }
+  },
+  {
+   "key": "cl-citas-del-presidente-mao-tse-tung-sobre-la-guerra-popular",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Citas del presidente Mao Tse-Tung sobre la guerra popular",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mao Tse-Tung"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/citas-del-presidente-mao-tse-tung-sobre-la-guerra-popular/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16870,
+   "catalogue": {
+    "title": "Citas del presidente Mao Tse-Tung sobre la guerra popular",
+    "author": "Mao Tse-Tung",
+    "edition": "Ediciones en Lenguas Extranjeras, Peking 1967."
+   }
+  },
+  {
+   "key": "cl-citas-del-presidente-mao-tse-tung",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Citas del presidente Mao Tse-Tung",
+   "title_english_meaningful": "Quotations from Chairman Mao Tse-tung",
+   "authors": [
+    {
+     "display_name": "Mao Zedong"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Citas del presidente Mao Tse-Tung' was seized and destroyed in the raids that followed the September 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/citas-del-presidente-mao-tse-tung/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Citas del presidente Mao Tse-Tung",
+    "author": "Mao Tse-Tung",
+    "edition": "Ediciones en Lenguas Extranjeras, Peking 1966."
+   }
+  },
+  {
+   "key": "cl-como-controlar-a-los-militares",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Cómo controlar a los militares",
+   "title_english_meaningful": "How to Control the Military",
+   "authors": [
+    {
+     "display_name": "John Kenneth Galbraith"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Copies of 'Cómo controlar a los militares', a book on Keynesian economics, were burned in the raids on the San Borja towers in Santiago; the newspaper La Tribuna of 24 September 1973 presented it as evidence of a subversive plan against the armed forces, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/como-controlar-a-los-militares/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Cómo controlar a los militares",
+    "author": "Galbraith, John K.",
+    "edition": "Granica Editor, Buenos Aires, 1970."
+   }
+  },
+  {
+   "key": "cl-confieso-que-he-vivido",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Confieso que he vivido",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/confieso-que-he-vivido/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 881,
+   "catalogue": {
+    "title": "Confieso que he vivido",
+    "author": "",
+    "edition": "Seix Barral, Barcelona, Marzo 1974."
+   }
+  },
+  {
+   "key": "cl-contribucion-a-la-critica-de-la-economia-politica",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Contribución a la crítica de la economía política",
+   "title_english_meaningful": "A Contribution to the Critique of Political Economy",
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Contribución a la crítica de la economía política' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/contribucion-a-la-critica-de-la-economia-politica/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 22708,
+   "catalogue": {
+    "title": "Contribución a la crítica de la economía política",
+    "author": "Marx, Carlos",
+    "edition": "Editorial Oveja Negra, Bogotá, 1968"
+   }
+  },
+  {
+   "key": "cl-conversaciones-con-viaux",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Conversaciones con Viaux",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Florencia Varas"
+    }
+   ],
+   "first_published_year": 1972,
+   "description_ban": "Copies of 'Conversaciones con Viaux' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/conversaciones-con-viaux/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Conversaciones con Viaux",
+    "author": "Varas, Florencia",
+    "edition": "Impresiones Eire, Santiago de Chile, Julio 1972."
+   }
+  },
+  {
+   "key": "cl-defensa-y-desarme",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Defensa y desarme",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Roger E. Bolton"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Defensa y desarme' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/defensa-y-desarme/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Defensa y desarme",
+    "author": "Bolton, Roger E.",
+    "edition": "Grijalbo, Colección 70, México, 1968."
+   }
+  },
+  {
+   "key": "cl-desarrollo-y-subdesarrollo",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Desarrollo y subdesarrollo",
+   "title_english_meaningful": "Development and Underdevelopment",
+   "authors": [
+    {
+     "display_name": "Furtado, Celso"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Desarrollo y subdesarrollo' was named among the books destroyed in the burning at the University of Chile's Valparaíso campus in a report published in Washington in August 1975 by the journalists Joseph Spear and Jack Anderson, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/desarrollo-y-subdesarrollo/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Desarrollo y subdesarrollo",
+    "author": "Furtado, Celso",
+    "edition": "Editorial Universitaria de Buenos Aires, Colección Cuadernos, Bueno Aires, 1964."
+   }
+  },
+  {
+   "key": "cl-detenidos-desaparecidos-una-herida-abierta",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Detenidos desaparecidos, una herida abierta",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Orrego Vicuña, Claudio Verdugo, Patricia"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/detenidos-desaparecidos-una-herida-abierta/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16862,
+   "catalogue": {
+    "title": "Detenidos desaparecidos, una herida abierta",
+    "author": "Orrego Vicuña, Claudio Verdugo, Patricia",
+    "edition": "Editorial Aconcagua, Santiago de Chile, 20 marzo 1980 (2ª edición noviembre 1983)."
+   }
+  },
+  {
+   "key": "cl-diario-del-che-en-bolivia",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Diario del Che en Bolivia",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ernesto Che Guevara"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Diario del Che en Bolivia' was seized and destroyed in the raids that followed the September 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/diario-del-che-en-bolivia/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 37436,
+   "catalogue": {
+    "title": "Diario del che en Bolivia,",
+    "author": "Guevara, Ernesto (Che)",
+    "edition": "Instituto del Libro, La Habana 1968 (Prensa Latinoamericana, Santiago de Chile, Septiembre 1972)."
+   }
+  },
+  {
+   "key": "cl-economia-politica-del-subdesarrollo-en-america-latina",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Economía política del subdesarrollo en América Latina",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Gunder Frank, André"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Copies of 'Economía política del subdesarrollo en América Latina' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/economia-politica-del-subdesarrollo-en-america-latina/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Economía política del subdesarrollo en América Latina.",
+    "author": "Gunder Frank, Andre",
+    "edition": "Ediciones Signos, Biblioteca el pensamiento crítico, Buenos Aires, 1970."
+   }
+  },
+  {
+   "key": "cl-economia-politica",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Economía política",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Oskar Lange"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Economía política' was burned during the raid on the University of Chile's Faculty of Musical Sciences and Arts after the 1973 coup, according to a testimony in Rojas Lizama and Fernández Pérez, El golpe al libro y a las bibliotecas de la Universidad de Chile, cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/economia-politica/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Economía Política",
+    "author": "Lange, Oskar",
+    "edition": "Fondo de Cultura Económica, México, 1966."
+   }
+  },
+  {
+   "key": "cl-el-camino-del-poder",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El camino del poder",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karl Kautsky"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El camino del poder' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-camino-del-poder/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "force_create": true,
+   "catalogue": {
+    "title": "El camino del poder",
+    "author": "Kautsky, Karl",
+    "edition": "Grijalbo, Colección 70, México, 1968."
+   }
+  },
+  {
+   "key": "cl-el-capital-conceptos-fundamentales",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "El capital, conceptos fundamentales",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Harnecker, Marta"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-capital-conceptos-fundamentales/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16868,
+   "catalogue": {
+    "title": "El capital, conceptos fundamentales",
+    "author": "Harnecker, Marta",
+    "edition": "Editorial Universitaria, Colección Cormorán, Santiago, Octubre 1971."
+   }
+  },
+  {
+   "key": "cl-el-capital",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El capital",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Copies of 'El capital' were destroyed and burned after the 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-capital/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 560,
+   "catalogue": {
+    "title": "El Capital",
+    "author": "Marx, Carlos",
+    "edition": "Aguilar, Madrid. 1931."
+   }
+  },
+  {
+   "key": "cl-el-crepusculo-de-la-civilizacion",
+   "country_code": "CL",
+   "year": 1977,
+   "year_ended": null,
+   "scope_slug": "school",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El crepúsculo de la civilización",
+   "title_english_meaningful": "The Twilight of Civilization",
+   "authors": [
+    {
+     "display_name": "Jacques Maritain"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El crepúsculo de la civilización' was banned at the Pontifical Catholic University of Chile because its prologue was by former president Eduardo Frei Montalva, as Claudio Orrego reported in the magazine Ercilla on 18 May 1977, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-crepusculo-de-la-civilizacion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El crepúsculo de la civilización",
+    "author": "Maritain, Jacques",
+    "edition": "Editorial del Pacifico, Santiago de Chile, 1976."
+   }
+  },
+  {
+   "key": "cl-el-derecho-de-las-naciones-a-la-autodeterminacion",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El derecho de las naciones a la autodeterminación",
+   "title_english_meaningful": "The Right of Nations to Self-Determination",
+   "authors": [
+    {
+     "display_name": "Vladimir Lenin"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El derecho de las naciones a la autodeterminación' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-derecho-de-las-naciones-a-la-autodeterminacion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El derecho de las naciones a la autodeterminacion",
+    "author": "Lenin, Vladimir",
+    "edition": "Grijalbo, Colección 70, México, 1969"
+   }
+  },
+  {
+   "key": "cl-el-dilema-de-america-latina",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El dilema de América Latina",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ribeiro, Darcy"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Testimonies place 'El dilema de América Latina' in several seizures and in the book burning at the San Borja towers in Santiago in September 1973, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-dilema-de-america-latina/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El Dilema de América Latina",
+    "author": "Ribeiro, Darcy",
+    "edition": "Siglo XXI Ediciones, México, 1973."
+   }
+  },
+  {
+   "key": "cl-el-estado-del-futuro",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El Estado del futuro",
+   "title_english_meaningful": "Beyond the Welfare State",
+   "authors": [
+    {
+     "display_name": "Gunnar Myrdal"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El Estado del futuro' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-estado-del-futuro/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El estado del futuro",
+    "author": "Myrdal, Gunnard",
+    "edition": "Fondo de Cultura Económica, México, 1961."
+   }
+  },
+  {
+   "key": "cl-el-gran-taimado",
+   "country_code": "CL",
+   "year": 1984,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El gran taimado",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Enrique Lafourcade"
+    }
+   ],
+   "first_published_year": 1984,
+   "description_ban": "'El gran taimado' was launched on 23 November 1984 and vanished from circulation four days later, when the secret police (CNI) raided the author's bookshop; it then circulated in photocopies, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-gran-taimado/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El gran taimado",
+    "author": "Lafourcade, Enrique",
+    "edition": "Bruguera, Santiago de Chile, 1984."
+   }
+  },
+  {
+   "key": "cl-el-hombre-que-trasladaba-las-ciudades",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El hombre que trasladaba las ciudades",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Carlos Droguett"
+    }
+   ],
+   "first_published_year": 1973,
+   "description_ban": "The Barcelona edition of 'El hombre que trasladaba las ciudades' (1973) was banned and never reached Chile, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-hombre-que-trasladaba-las-ciudades/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El hombre que trasladaba las ciudades",
+    "author": "Droguett, Carlos",
+    "edition": "Editorial Noguer, Barcelona, 1973."
+   }
+  },
+  {
+   "key": "cl-el-ideal-en-la-historia",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El ideal en la historia",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Claudio Orrego Vicuña"
+    }
+   ],
+   "first_published_year": 1975,
+   "description_ban": "The whole edition of 'El ideal en la historia', 2,000 copies still at the binder, was guillotined on 28 March 1975 under Order No. 989 signed by Manuel Contreras, head of the secret police; the government press office said the book threatened the country's harmony and security, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-ideal-en-la-historia/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El ideal en la historia",
+    "author": "Orrego Vicuña, Claudio",
+    "edition": "Editorial del Pacífico, Santiago de Chile, 1975."
+   }
+  },
+  {
+   "key": "cl-el-incendio-del-reichstag",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El incendio del Reichstag",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "G. Dimitrov"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El incendio del Reichstag' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-incendio-del-reichstag/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El incendio del reichstag",
+    "author": "Dimitrov, Jorge",
+    "edition": "Grijalbo, Colección 70, México, 1968"
+   }
+  },
+  {
+   "key": "cl-el-libro-negro-de-la-intervencion-norteamericana-en-chile",
+   "country_code": "CL",
+   "year": 1974,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El libro negro de la intervención norteamericana en Chile",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Armando Uribe"
+    }
+   ],
+   "first_published_year": 1974,
+   "description_ban": "'El libro negro de la intervención norteamericana en Chile', published in Mexico in 1974, was banned and has never circulated in Chile, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-libro-negro-de-la-intervencion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El libro negro de la intervención",
+    "author": "Uribe, Armando",
+    "edition": "Siglo XXI Editores, México, 1974."
+   }
+  },
+  {
+   "key": "cl-el-marxismo-y-los-caminos-del-porvenir",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El marxismo y los caminos del porvenir",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Waldeck Rochet"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El marxismo y los caminos del porvenir' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-marxismo-y-los-caminos-del-porvenir/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El marxismo y los caminos del porvenir",
+    "author": "Rochet, Waldeck",
+    "edition": "Grijalbo, Colecccion 70, México, 1969"
+   }
+  },
+  {
+   "key": "cl-el-modo-de-produccion-asiatico",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El modo de producción asiático",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jean Chesneaux"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El modo de producción asiático' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-modo-de-produccion-asiatico/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El modo de producción asiático",
+    "author": "Chesnaux, Jean",
+    "edition": "Grijalbo, Colección 70, México, 1973."
+   }
+  },
+  {
+   "key": "cl-el-nuevo-estado-industrial",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El nuevo Estado industrial",
+   "title_english_meaningful": "The New Industrial State",
+   "authors": [
+    {
+     "display_name": "John Kenneth Galbraith"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El nuevo Estado industrial' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-nuevo-estado-industrial/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El nuevo estado industrial",
+    "author": "Galbraith, John K.",
+    "edition": "Ariel, Barcelona, 1967."
+   }
+  },
+  {
+   "key": "cl-el-pan-nuestro-de-cada-dia",
+   "country_code": "CL",
+   "year": 1986,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El pan nuestro de cada día",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Óscar Navarro"
+    },
+    {
+     "display_name": "Claudio Pérez"
+    },
+    {
+     "display_name": "Paulo Slachevsky"
+    },
+    {
+     "display_name": "Carlos Tobar"
+    }
+   ],
+   "first_published_year": 1986,
+   "description_ban": "On 29 December 1986 the secret police (CNI) raided the Terranova print shop and destroyed 1,000 copies of the photobook 'El pan nuestro de cada día', on the order of a military prosecutor in the case of the attack on Pinochet, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-pan-nuestro-de-cada-dia/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El pan nuestro de cada día",
+    "author": "Navarro, Oscar Pérez, Claudio Slachevsky, Pablo Tobar, Carlos",
+    "edition": "Cono Sur, Santiago de Chile, 1986."
+   }
+  },
+  {
+   "key": "cl-el-papel-del-individuo-en-la-historia",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El papel del individuo en la historia",
+   "title_english_meaningful": "On the Role of the Individual in History",
+   "authors": [
+    {
+     "display_name": "Georgi Plekhanov"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El papel del individuo en la historia' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-papel-del-individuo-en-la-historia/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El papel del individuo en la historia",
+    "author": "Plejanov, Jorge",
+    "edition": "Grijalbo, colección 70, México, 1969"
+   }
+  },
+  {
+   "key": "cl-el-paseo-ahumada",
+   "country_code": "CL",
+   "year": 1983,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El Paseo Ahumada",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Enrique Lihn"
+    }
+   ],
+   "first_published_year": 1983,
+   "description_ban": "The edition of 'El Paseo Ahumada' was seized and the poet detained while he presented it on the Paseo Ahumada in Santiago in 1983, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-paseo-ahumada/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El paseo ahumada",
+    "author": "Lihn, Enrique",
+    "edition": "Ediciones Minga, Santiago de Chile, 1983."
+   }
+  },
+  {
+   "key": "cl-el-proceso-a-la-izquierda",
+   "country_code": "CL",
+   "year": 1986,
+   "year_ended": null,
+   "scope_slug": "customs",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El proceso a la izquierda",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Teodoro Petkoff"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Copies of 'El proceso a la izquierda' were burned at the Valparaíso customs house on 28 November 1986; they arrived in the same shipment as García Márquez's book on Miguel Littín, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-proceso-a-la-izquierda/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El proceso a la izquierda",
+    "author": "Petkoff, Teodoro",
+    "edition": "Editorial Oveja Negra, Bogotá, 1983"
+   }
+  },
+  {
+   "key": "cl-el-proletariado-y-su-organizacion",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El proletariado y su organización",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "José Carlos Mariátegui"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El proletariado y su organización' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-proletariado-y-su-organizacion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El proletariado y su organización",
+    "author": "Mariategui, José Carlos",
+    "edition": "Grijalbo, Colección 70, México, 1970"
+   }
+  },
+  {
+   "key": "cl-el-socialismo-anterior-a-marx",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "El socialismo anterior a Marx",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Gracchus Babeuf"
+    },
+    {
+     "display_name": "Henri de Saint-Simon"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'El socialismo anterior a Marx' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/el-socialismo-anterior-a-marx/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "El socialismo anterior a Marx",
+    "author": "Babeuf, Graco, Saint-Simon y otros",
+    "edition": "Grijalbo, Colección 70, México, 1970"
+   }
+  },
+  {
+   "key": "cl-ensayo-critico-del-desarrollo-economico-social-de-chile",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Ensayo crítico del desarrollo económico-social de Chile",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Julio César Jobet"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Ensayo crítico del desarrollo económico-social de Chile' was burned during the raid on the University of Chile's Faculty of Musical Sciences and Arts after the 1973 coup, according to a testimony in Rojas Lizama and Fernández Pérez, El golpe al libro y a las bibliotecas de la Universidad de Chile, cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/ensayo-critico-del-desarrollo-economico-y-social-de-chile/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Ensayo crítico del desarrollo económico y social de chile.",
+    "author": "Jobet, Julio Cesar",
+    "edition": "Editorial Universitaria, Santiago de Chile, 1955."
+   }
+  },
+  {
+   "key": "cl-estados-unidos-en-brasil",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Estados Unidos en Brasil",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Robinson Rojas"
+    }
+   ],
+   "first_published_year": 1965,
+   "description_ban": "'Estados Unidos en Brasil' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/estados-unidos-en-brasil/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Estados Unidos en Brasil",
+    "author": "Rojas, Robinson",
+    "edition": "Prensa Latinoamericana, Santiago de Chile, 1965."
+   }
+  },
+  {
+   "key": "cl-fulgor-y-muerte-de-joaquin-murieta",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Fulgor y muerte de Joaquín Murieta",
+   "title_english_meaningful": "Splendor and Death of Joaquín Murieta",
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": 1966,
+   "description_ban": "Copies of 'Fulgor y muerte de Joaquín Murieta' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/fulgor-y-muerte-de-joaquin-murieta/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Fulgor y muerte de Joaquín Murieta",
+    "author": "Neruda, Pablo",
+    "edition": "Editorial Zig-Zag, Santiago de Chile, 1966 (1ª edición)."
+   }
+  },
+  {
+   "key": "cl-gracias-a-la-vida-violeta-parra",
+   "country_code": "CL",
+   "year": 1976,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Gracias a la vida: Violeta Parra",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bernardo Subercaseaux"
+    },
+    {
+     "display_name": "Jaime Londoño"
+    },
+    {
+     "display_name": "Patricia Stambuk"
+    }
+   ],
+   "first_published_year": 1976,
+   "description_ban": "'Gracias a la vida: Violeta Parra' is named as a censored title in the article 'La censura en Chile' in the magazine Pluma y Pincel (no. 4, April 1983), according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/gracias-a-la-vida-violeta-parra/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Gracias a la vida. Violeta Parra",
+    "author": "Subercaseaux, Bernardo Londoño, Jaime Stambuk, Patricia",
+    "edition": "Editorial Galerna, Buenos Aires 1976. (Editora Granizo- CENECA, Santiago de Chile, 1982)."
+   }
+  },
+  {
+   "key": "cl-historia-del-imperialismo-en-chile",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Historia del imperialismo en Chile",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hernán Ramírez Necochea"
+    }
+   ],
+   "first_published_year": 1960,
+   "description_ban": "All of Hernán Ramírez Necochea's work was banned under the dictatorship; 'Historia del imperialismo en Chile' was among the books burned at the San Borja towers and at the University of Chile's Faculty of Medicine after the 1973 coup, according to testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/historia-del-imperialismo-en-chile/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Historia del imperialismo en Chile.",
+    "author": "Ramírez Necoechea, Hernán",
+    "edition": "Editora Austral, Colección Realidad Americana Nº 2, Santiago de Chile, 1960."
+   }
+  },
+  {
+   "key": "cl-humanismo-cristiano-y-cambios-sociales",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Humanismo cristiano y cambios sociales",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "William Thayer"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Humanismo cristiano y cambios sociales' is named as a censored title in the article 'La censura en Chile' in the magazine Pluma y Pincel (no. 4, April 1983), according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/humanismo-cristiano-y-cambios-sociales/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Humanismo cristiano y cambios sociales",
+    "author": "Thayer, William",
+    "edition": "Pineda Libros, Santiago de Chile, 1973."
+   }
+  },
+  {
+   "key": "cl-incitacion-al-nixonicidio-y-alabanza-de-la-revolucion-chilen",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Incitación al nixonicidio y alabanza de la revolución chilena",
+   "title_english_meaningful": "A Call for the Destruction of Nixon and Praise for the Chilean Revolution",
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": 1973,
+   "description_ban": "The Quimantú edition of 'Incitación al nixonicidio y alabanza de la revolución chilena' (60,000 copies, February 1973) was seized and destroyed after the coup, according to numerous testimonies; the 1974 Barcelona edition was barred from entering Chile, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/incitacion-al-nixonicidio-y-alabanza-de-la-revolucion-chilena/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Incitación al Nixonicidio y Alabanza de la Revolución chilena",
+    "author": "Neruda, Pablo",
+    "edition": "Quimantú, Santiago de Chile, Febrero 1973."
+   }
+  },
+  {
+   "key": "cl-interpretacion-marxista-de-la-historia-de-chile",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Interpretación Marxista de la Historia de Chile",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vitale, Luis"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/interpretacion-marxista-de-la-historia-de-chile/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16867,
+   "catalogue": {
+    "title": "Interpretación Marxista de la Historia de Chile",
+    "author": "Vitale, Luis",
+    "edition": "Prensa Latinoamericana, Santiago de Chile, 1971 (2ª edición 1973)."
+   }
+  },
+  {
+   "key": "cl-isla-10",
+   "country_code": "CL",
+   "year": 1987,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Isla 10",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Sergio Bitar"
+    }
+   ],
+   "first_published_year": 1987,
+   "description_ban": "The censorship office DINACOS classed 'Isla 10' as a 'conflictive book', according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/isla-10/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Isla 10",
+    "author": "Bitar, Sergio",
+    "edition": "Pehuén Editores, Santiago de Chile, 1987."
+   }
+  },
+  {
+   "key": "cl-juventud-chilena-rebeldia-y-conformismo",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Juventud chilena: rebeldía y conformismo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Armand Mattelart"
+    }
+   ],
+   "first_published_year": 1970,
+   "description_ban": "Copies of 'Juventud chilena: rebeldía y conformismo' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/juventud-chilena-rebeldia-y-conformismo/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Juventud chilena rebeldía y conformismo",
+    "author": "Mattelard, Armand",
+    "edition": "Editorial Universitaria, Colección Cormorán, 1970."
+   }
+  },
+  {
+   "key": "cl-la-acumulacion-originaria-del-capital",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La acumulación originaria del capital",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'La acumulación originaria del capital' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-acumulacion-originaria-del-capital/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La acumulacion originaria del capital",
+    "author": "Marx, Carlos",
+    "edition": "Grijalbo, Colección 70, México, 1969."
+   }
+  },
+  {
+   "key": "cl-la-aventura-de-miguel-littin-clandestino-en-chile",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "La aventura de Miguel Littín clandestino en chile",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "García Márquez, Gabriel"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-aventura-de-miguel-littin-clandestino-en-chile/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16630,
+   "catalogue": {
+    "title": "La aventura de Miguel Littín clandestino en chile",
+    "author": "García Márquez, Gabriel",
+    "edition": "Editorial La Oveja Negra, Bogotá, 1986 (Sudamericana, Buenos Aires, 1986)."
+   }
+  },
+  {
+   "key": "cl-la-carrera-economica-usa-urss",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La carrera económica USA-URSS",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Victor Perlo"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'La carrera económica USA-URSS' was burned during the raid on the University of Chile's Faculty of Musical Sciences and Arts after the 1973 coup, according to a testimony in Rojas Lizama and Fernández Pérez, El golpe al libro y a las bibliotecas de la Universidad de Chile, cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-carrera-economica-usa-urss/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La carrera económica USA-URSS",
+    "author": "Perlo, Víctor",
+    "edition": "Grijalbo, Colección 70, México, 1969."
+   }
+  },
+  {
+   "key": "cl-la-casa-de-los-espiritus",
+   "country_code": "CL",
+   "year": 1982,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La casa de los espíritus",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Isabel Allende"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "The censorship office DINACOS classed 'La casa de los espíritus' as a 'conflictive book'; it first circulated clandestinely in photocopies, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-casa-de-los-espiritus/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 96,
+   "catalogue": {
+    "title": "La casa de los espíritus",
+    "author": "Allende, Isabel",
+    "edition": "Editorial Sudamericana, Buenos Aires, 1982 (Plaza & Janés, Barcelona, Octubre 1982)."
+   }
+  },
+  {
+   "key": "cl-la-guerra-de-los-mundos",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La guerra de los mundos",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "H. G. Wells"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Copies of 'La guerra de los mundos' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-guerra-de-los-mundos/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "force_create": true,
+   "catalogue": {
+    "title": "La Guerra de los mundos",
+    "author": "Wells, Herbert George",
+    "edition": "Editorial Acme, Buenos Aires, 1954."
+   }
+  },
+  {
+   "key": "cl-la-guerra-interna",
+   "country_code": "CL",
+   "year": 1979,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La guerra interna",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Volodia Teitelboim"
+    }
+   ],
+   "first_published_year": 1979,
+   "description_ban": "'La guerra interna', published in Mexico in 1979, was banned and never reached Chile, where it was known only through small clandestine printings, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-guerra-interna/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La Guerra interna",
+    "author": "Teitelboim, Volodia",
+    "edition": "Editorial Joaquín Mortiz, México, Octubre 1979."
+   }
+  },
+  {
+   "key": "cl-la-historia-me-absolvera",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La historia me absolverá",
+   "title_english_meaningful": "History Will Absolve Me",
+   "authors": [
+    {
+     "display_name": "Fidel Castro"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'La historia me absolverá' was destroyed, burned and seized in all its editions, according to testimonies; a two-volume Quimantú edition with a prologue by Salvador Allende was almost ready for distribution when the publisher was raided on 12 September 1973, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-historia-me-absolvera/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 22925,
+   "catalogue": {
+    "title": "La Historia Me Absolverá",
+    "author": "Castro, Fidel",
+    "edition": "Editorial Queztal, Buenos Aires, Mayo 1973."
+   }
+  },
+  {
+   "key": "cl-la-larga-noche",
+   "country_code": "CL",
+   "year": 1981,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La larga noche",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Mariana Callejas"
+    }
+   ],
+   "first_published_year": 1981,
+   "description_ban": "The censorship office DINACOS refused to authorise the circulation of 'La larga noche', calling it 'conflictive', according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-larga-noche/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La larga noche",
+    "author": "Callejas, Mariana",
+    "edition": "Editorial Lo Curro, Santiago de Chile, 1981 (autoedición)."
+   }
+  },
+  {
+   "key": "cl-la-luz-entre-las-sombras",
+   "country_code": "CL",
+   "year": 1980,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La luz entre las sombras",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jorge Montes"
+    }
+   ],
+   "first_published_year": 1980,
+   "description_ban": "'La luz entre las sombras', accounts by prisoners of the dictatorship published in Madrid in 1980, was banned in Chile, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-luz-entre-las-sombras/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La luz entre las sombras",
+    "author": "Montes, Jorge",
+    "edition": "Ediciones Michay (revista Araucaria), Madrid, 1980."
+   }
+  },
+  {
+   "key": "cl-la-planificacion-socialista-y-su-significado",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La planificación socialista y su significado",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Ernesto Che Guevara"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'La planificación socialista y su significado' was seized and destroyed in the raids that followed the September 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-planificacion-socialista-y-su-significado/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La planificación socialista y su significado",
+    "author": "Guevara, Ernesto (Che)",
+    "edition": "Quimantú, Colección clásicos del pensamiento social, Santiago de Chile, Agosto 1972."
+   }
+  },
+  {
+   "key": "cl-la-resistencia-de-los-materiales",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La resistencia de los materiales",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "André Delachet"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'La resistencia de los materiales', an engineering textbook on the strength of materials, was seized in raids after the 1973 coup because of its title, according to accounts collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-resistencia-de-los-materiales/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La resistencia de los materiales",
+    "author": "Delachet, André",
+    "edition": "Oikos-Tau, Barcelona, 1970."
+   }
+  },
+  {
+   "key": "cl-la-revolucion-cibernetica",
+   "country_code": "CL",
+   "year": 1974,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La revolución cibernética",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "John Rose"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'La revolución cibernética' was seized by soldiers in raids because of its title, according to testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-revolucion-cibernetica/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La revolución cibernética",
+    "author": "Rose, John",
+    "edition": "Fondo de Cultura Económica, México, 1974."
+   }
+  },
+  {
+   "key": "cl-la-tia-julia-y-el-escribidor",
+   "country_code": "CL",
+   "year": 1977,
+   "year_ended": null,
+   "scope_slug": "customs",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "La tía Julia y el escribidor",
+   "title_english_meaningful": "Aunt Julia and the Scriptwriter",
+   "authors": [
+    {
+     "display_name": "Mario Vargas Llosa"
+    }
+   ],
+   "first_published_year": 1977,
+   "description_ban": "In 1977 the Interior Ministry banned the import of all of Mario Vargas Llosa's books; the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989) lists 'La tía Julia y el escribidor' (1977) under that ban.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/la-tia-julia-y-el-escribidor/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "La tía Julia y el Escribidor",
+    "author": "Vargas Llosa, Mario",
+    "edition": "Seix Barral, Barcelona, 1977."
+   }
+  },
+  {
+   "key": "cl-las-contradicciones",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Las contradicciones",
+   "title_english_meaningful": "On Contradiction",
+   "authors": [
+    {
+     "display_name": "Mao Zedong"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Las contradicciones' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/las-contradicciones/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Las Contradicciones",
+    "author": "Mao Tse-Tung",
+    "edition": "Grijalbo, Colección 70, México, 1967"
+   }
+  },
+  {
+   "key": "cl-las-uvas-y-el-viento",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Las uvas y el viento",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": 1954,
+   "description_ban": "Copies of 'Las uvas y el viento' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/las-uvas-y-el-viento/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Las Uvas y el viento",
+    "author": "Neruda, Pablo",
+    "edition": "Editorial Nascimiento, Santiago de Chile, 1954."
+   }
+  },
+  {
+   "key": "cl-las-venas-abiertas-de-america-latina",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Las venas abiertas de América latina",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Galeano, Eduardo"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/las-venas-abiertas-de-america-latina/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 880,
+   "catalogue": {
+    "title": "Las venas abiertas de América latina",
+    "author": "Galeano, Eduardo",
+    "edition": "Siglo XXI, México, 1971."
+   }
+  },
+  {
+   "key": "cl-lastarria-ideologia-y-literatura",
+   "country_code": "CL",
+   "year": 1981,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Lastarria, ideología y literatura",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bernardo Subercaseaux"
+    }
+   ],
+   "first_published_year": 1981,
+   "description_ban": "'Lastarria, ideología y literatura' is named as a censored title in the article 'La censura en Chile' in the magazine Pluma y Pincel (no. 4, April 1983), according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/lastarria-ideologia-y-literatura-cultura-y-sociedad-liberal-en-el-siglo-xix/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Lastarria ideología y literatura. Cultura y sociedad liberal en el siglo XIX",
+    "author": "Subercaseaux, Bernardo",
+    "edition": "Editorial Aconcagua Colección Bello, Santiago de Chile, 1981."
+   }
+  },
+  {
+   "key": "cl-lenin-y-la-filosofia",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Lenin y la filosofía",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Aleksandr Spirkin"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Lenin y la filosofía' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/lenin-y-la-filosofia/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Lenin y la filosofia",
+    "author": "Spirkin, Aleksandr Georgievich",
+    "edition": "Grijalbo, Colección 70, México, 1968."
+   }
+  },
+  {
+   "key": "cl-literatura-filosofia-y-marxismo",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Literatura, filosofía y marxismo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Maxim Gorky"
+    },
+    {
+     "display_name": "Andrei Zhdanov"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Literatura, filosofía y marxismo' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/literatura-filosofia-y-marxismo/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Literatura filosofia y marxismo",
+    "author": "Gorki, Máximo, Zhdanov, Andrei",
+    "edition": "Grijalbo, Colección 70, México, 1968"
+   }
+  },
+  {
+   "key": "cl-lonquen",
+   "country_code": "CL",
+   "year": 1980,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Lonquén",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Máximo Pacheco Gómez"
+    }
+   ],
+   "first_published_year": 1980,
+   "description_ban": "The censorship office DINACOS banned 'Lonquén', on the discovery of the bodies of disappeared detainees, on 20 July 1980 (Resolution 907/80-B), arguing that it gave weight only to the negative in order to blame the authorities; the head of the Santiago emergency zone had rejected its publication on 2 July, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/lonquen/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Lonquén",
+    "author": "Pacheco, Máximo",
+    "edition": "Editorial Aconcagua, Santiago de Chile, Marzo 1980 (2ª ed. Agosto 1983)."
+   }
+  },
+  {
+   "key": "cl-los-asesinos-del-suicida",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Los asesinos del suicida",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Gustavo Olate"
+    }
+   ],
+   "first_published_year": 1973,
+   "description_ban": "All copies of the crime novel 'Los asesinos del suicida', published in March 1973, were burned after the coup, and its author was held for three months at the Cuatro Álamos detention centre, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/los-asesinos-del-suicida/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Los asesinos del suicida",
+    "author": "Olate, Gustavo",
+    "edition": "Sin antecedentes editoriales, publicada en Marzo 1973."
+   }
+  },
+  {
+   "key": "cl-los-conceptos-elementales-del-materialismo-historico",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Los conceptos elementales del materialismo histórico",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Marta Harnecker"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "All of Marta Harnecker's books were banned in Chile under the dictatorship, and 'Los conceptos elementales del materialismo histórico' appears in multiple testimonies of seizures, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/los-conceptos-elementales-del-materialismo-historico/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Los conceptos elementales del materialismo histórico",
+    "author": "Harnecker, Marta",
+    "edition": "Siglo XXI Editores, México, 1968."
+   }
+  },
+  {
+   "key": "cl-los-grupos-y-el-poder-politico-en-los-estados-unidos",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Los grupos y el poder político en los Estados Unidos",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Léon Dion"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Los grupos y el poder político en los Estados Unidos', treated as a Marxist book like the rest of Grijalbo's Colección 70, was seized and destroyed on several occasions after the 1973 coup, according to accounts collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/los-grupos-y-el-poder-politico-de-eeuu/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Los grupos y el poder político de EEUU",
+    "author": "Dion, León",
+    "edition": "Editorial Grijalbo, colección 70, México 1967."
+   }
+  },
+  {
+   "key": "cl-mal-de-amor",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Mal de amor",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hahn, Oscar"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/mal-de-amor/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16861,
+   "catalogue": {
+    "title": "Mal de amor",
+    "author": "Hahn, Oscar",
+    "edition": "Editorial Ganymedes, Santiago de Chile, 1981."
+   }
+  },
+  {
+   "key": "cl-manifiesto-del-partido-comunista",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Manifiesto del Partido Comunista",
+   "title_english_meaningful": "The Communist Manifesto",
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    },
+    {
+     "display_name": "Friedrich Engels"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Editions of 'Manifiesto del Partido Comunista' were seized, destroyed and burned in private and public libraries after the 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/manifiesto-del-partido-comunista/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Manifiesto del partido Comunista",
+    "author": "Marx, Carlos Engels, Federico",
+    "edition": "Editorial Austral-Impresora Horizonte, Santiago de Chile, Junio 1972."
+   }
+  },
+  {
+   "key": "cl-manual-del-poder-joven",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Manual del poder joven",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Bruno von Ehrenberg"
+    }
+   ],
+   "first_published_year": 1971,
+   "description_ban": "Copies of 'Manual del poder joven' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/manual-del-poder-joven/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Manual del poder joven",
+    "author": "Von Ehrenberg, Bruno",
+    "edition": "Sociedad Impresora Camilo Henríquez, Santiago de Chile, 1971."
+   }
+  },
+  {
+   "key": "cl-manuscritos-economico-filosoficos-de-1844",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Manuscritos económico-filosóficos de 1844",
+   "title_english_meaningful": "Economic and Philosophic Manuscripts of 1844",
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Manuscritos económico-filosóficos de 1844' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/manuscritos-economico-filosoficos-de-1844/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 23015,
+   "catalogue": {
+    "title": "Manuscritos económico filosóficos de 1844",
+    "author": "Marx, Carlos",
+    "edition": "Grijalbo, Colección 70, México, 1968"
+   }
+  },
+  {
+   "key": "cl-marx-y-los-sindicatos",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Marx y los sindicatos",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Solomon Lozovsky"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Marx y los sindicatos' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/marx-y-los-sindicatos/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Marx y los sindicatos",
+    "author": "Losovski, Alexandr",
+    "edition": "Grijalbo, Colección 70, México, 1969"
+   }
+  },
+  {
+   "key": "cl-marxismo-y-estructuralismo",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Marxismo y estructuralismo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Lucien Sebag"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Marxismo y estructuralismo' was burned during the raid on the University of Chile's Faculty of Musical Sciences and Arts after the 1973 coup, according to a testimony in Rojas Lizama and Fernández Pérez, El golpe al libro y a las bibliotecas de la Universidad de Chile, cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/marxismo-y-estructuralismo/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Marxismo y estructuralismo",
+    "author": "Sebag, Lucien",
+    "edition": "Siglo XXI Editores, Madrid, 1969."
+   }
+  },
+  {
+   "key": "cl-materialismo-militante",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Materialismo militante",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Georgi Plekhanov"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Materialismo militante' was destroyed, seized or hidden by its owners after the 1973 coup because of its Marxist content, like the whole of Grijalbo's Colección 70, according to accounts collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/materialismo-militante/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Materialismo militante",
+    "author": "Plejanov, Jorge",
+    "edition": "Grijalbo, Colección 70, México, 1967."
+   }
+  },
+  {
+   "key": "cl-mister-jara",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Mister Jara",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Gonzalo Drago"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Of the 50,000 copies of 'Mister Jara' printed by the state publisher Quimantú, 15,000 were destroyed in its warehouses during the military raid of 12 September 1973, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/mister-jara/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Mister Jara",
+    "author": "Drago, Gonzalo",
+    "edition": "Quimantú, Colección Minilibros Nº 45, Santiago de Chile, Junio 1973."
+   }
+  },
+  {
+   "key": "cl-muertos-utiles",
+   "country_code": "CL",
+   "year": 1977,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Muertos útiles",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Erich Rosenrauch"
+    }
+   ],
+   "first_published_year": 1977,
+   "description_ban": "The science-fiction novel 'Muertos útiles' was banned by Bando 107 of the Biobío emergency zone on 26 August 1977; the edition and the manuscripts were seized and destroyed and the author was detained, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/muertos-utiles/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Muertos útiles",
+    "author": "Rosenbauch, Erich",
+    "edition": "Editorial del Pacífico, Santiago de Chile, 1977."
+   }
+  },
+  {
+   "key": "cl-narrativa-de-la-joven-cuba",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "school",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Narrativa de la joven Cuba",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nicolás Pérez Delgado"
+    }
+   ],
+   "first_published_year": 1971,
+   "description_ban": "In August 1975 the government revoked the 1972 decree that had made the anthology 'Narrativa de la joven Cuba' a complementary school text for the final year of secondary school, calling such texts an infiltration of doctrines such as Marxism, according to El Mercurio de Valparaíso (23 August 1975) as cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/narrativa-de-la-joven-cuba/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Narrativa de la joven Cuba",
+    "author": "Pérez Delgado, Nicolás",
+    "edition": "Editorial Nascimiento, Santiago de Chile, 1971."
+   }
+  },
+  {
+   "key": "cl-neruda-profeta-de-america",
+   "country_code": "CL",
+   "year": 1979,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Neruda, profeta de América",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Gastón Soublette"
+    }
+   ],
+   "first_published_year": 1979,
+   "description_ban": "The censorship office DINACOS classed 'Neruda, profeta de América' as a 'conflictive book', according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/neruda-profeta-de-america/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Neruda profeta de América",
+    "author": "Soublette, Gastón",
+    "edition": "Ediciones Nueva Universidad, Pontificia Universidad Católica de Chile, Santiago de Chile, 1979."
+   }
+  },
+  {
+   "key": "cl-neruda-1904-1936",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Neruda (1904-1936)",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jaime Concha"
+    }
+   ],
+   "first_published_year": 1972,
+   "description_ban": "'Neruda (1904-1936)' was considered a conflictive book and the edition was guillotined into strips, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is that of the 1973 coup.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/neruda/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Neruda",
+    "author": "Concha, Jaime",
+    "edition": "Editorial Universitaria, Colección Cormorán, Santiago de Chile 1972."
+   }
+  },
+  {
+   "key": "cl-obras-completas-vladimir-lenin",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Obras completas (Vladimir Lenin)",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vladimir Lenin"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Editions of Lenin's 'Obras completas' were burned at the San Borja towers in Santiago in September 1973, and there are multiple accounts of burnings, raids and seizures in private homes and public libraries, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/obras-completas/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Obras completas",
+    "author": "Lenin, Vladimir",
+    "edition": "Editorial Cártago, Buenos Aires, 1960."
+   }
+  },
+  {
+   "key": "cl-obras-escogidas-rosa-luxemburg",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Obras escogidas (Rosa Luxemburg)",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Rosa Luxemburg"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Editions of Rosa Luxemburg's 'Obras escogidas' were burned and seized throughout the dictatorship, and the book appears among those burned at the San Borja towers in September 1973, according to testimonies cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/obras-escogidas/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Obras escogidas",
+    "author": "Luxemburgo, Rosa",
+    "edition": "Ediciones Era, México, 1978."
+   }
+  },
+  {
+   "key": "cl-ojos-de-perro-azul",
+   "country_code": "CL",
+   "year": 1977,
+   "year_ended": null,
+   "scope_slug": "customs",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Ojos de perro azul",
+   "title_english_meaningful": "Eyes of a Blue Dog",
+   "authors": [
+    {
+     "display_name": "Gabriel García Márquez"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "On 4 April 1977 the Interior Ministry banned the import of Gabriel García Márquez's novels; the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989) lists 'Ojos de perro azul' under that ban.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/ojos-de-perro-azul/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Ojos de perro azul",
+    "author": "García Márquez, Gabriel",
+    "edition": "Plaza y Janés editores, Barcelona, 1979."
+   }
+  },
+  {
+   "key": "cl-origen-y-formacion-del-partido-comunista-de-chile",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Origen y formación del Partido Comunista de Chile",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Hernán Ramírez Necochea"
+    }
+   ],
+   "first_published_year": 1965,
+   "description_ban": "'Origen y formación del Partido Comunista de Chile' was seized and destroyed in the raids that followed the September 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/origen-y-formacion-del-partido-comunista-de-chile/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Origen y Formación del Partido Comunista de Chile",
+    "author": "Ramírez Necoechea, Hernán",
+    "edition": "Editorial Austral, Santiago de Chile, 1965."
+   }
+  },
+  {
+   "key": "cl-para-leer-al-pato-donald",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Para leer al Pato Donald",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Dorfman, Ariel; Mattelart, Armand"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/para-leer-al-pato-donald/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 157,
+   "catalogue": {
+    "title": "Para leer al Pato Donald",
+    "author": "Dorfman, Ariel; Mattelart, Armand",
+    "edition": "Ediciones universitarias de Valparaíso, Valparaíso, 1971"
+   }
+  },
+  {
+   "key": "cl-persona-non-grata",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Persona non grata",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Jorge Edwards"
+    }
+   ],
+   "first_published_year": 1973,
+   "description_ban": "'Persona non grata' was banned in both Cuba and Chile, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/persona-non-grata/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Persona non grata",
+    "author": "Edwards Valdés, Jorge",
+    "edition": "Ediciones Grijalbo, Barcelona, 1976. (1ª edición Seix Barral, Barcelona, 1973)."
+   }
+  },
+  {
+   "key": "cl-poesia-politica",
+   "country_code": "CL",
+   "year": 1983,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Poesía política",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Nicanor Parra"
+    }
+   ],
+   "first_published_year": 1983,
+   "description_ban": "The censorship office DINACOS classed 'Poesía política' as a 'conflictive book', according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989). The catalogue records no date for the measure; the year shown is the year of publication.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/poesia-politica/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Poesía política",
+    "author": "Parra, Nicanor",
+    "edition": "Editorial Bruguera, Santiago de Chile, Noviembre 1983."
+   }
+  },
+  {
+   "key": "cl-prolegomenos-a-una-estetica-marxista",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Prolegómenos a una estética marxista",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Georg Lukács"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Prolegómenos a una estética marxista' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/prolegomenos-de-una-estetica-marxista/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Prolegomenos de una estética marxista",
+    "author": "Georg Lukács",
+    "edition": "Grijalbo, Barcelona, 1969."
+   }
+  },
+  {
+   "key": "cl-recuerdos-sobre-lenin",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Recuerdos sobre Lenin",
+   "title_english_meaningful": "Reminiscences of Lenin",
+   "authors": [
+    {
+     "display_name": "Clara Zetkin"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Recuerdos sobre Lenin' was burned during the raid on the University of Chile's Faculty of Musical Sciences and Arts after the 1973 coup, according to a testimony in Rojas Lizama and Fernández Pérez, El golpe al libro y a las bibliotecas de la Universidad de Chile, cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/recuerdos-sobre-lenin/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Recuerdos sobre Lenin",
+    "author": "Zetkin, Clara",
+    "edition": "Grijalbo, Colección 70, México, 1968."
+   }
+  },
+  {
+   "key": "cl-reforma-o-revolucion",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Reforma o revolución",
+   "title_english_meaningful": "Reform or Revolution",
+   "authors": [
+    {
+     "display_name": "Rosa Luxemburg"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Reforma o revolución' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/reforma-o-revolucion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Reforma o Revolución",
+    "author": "Luxemburgo, Rosa",
+    "edition": "Grijalbo, Colección 70, México, 1967."
+   }
+  },
+  {
+   "key": "cl-revolucion-y-contrarrevolucion",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Revolución y contrarrevolución",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Revolución y contrarrevolución' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/revolucion-y-contra-revolucion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 23247,
+   "catalogue": {
+    "title": "Revolución y contra revolución",
+    "author": "Marx, Carlos",
+    "edition": "Grijalbo, colección 70, México, 1967"
+   }
+  },
+  {
+   "key": "cl-revolucionarismo-pequenoburgues",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Revolucionarismo pequeñoburgués",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Boris Leibzon"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Revolucionarismo pequeñoburgués' is named in testimonies of raids and seizures after the 1973 coup, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/revolucionarismo-pequeno-burgues/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Revolucionarismo pequeño burgués",
+    "author": "Leibzon, Boris",
+    "edition": "Editora Austral, Santiago de Chile, Marzo 1973."
+   }
+  },
+  {
+   "key": "cl-sindicalismo-y-marxismo",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Sindicalismo y marxismo",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Georgi Plekhanov"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Sindicalismo y marxismo' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/sindicalismo-y-marxismo/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Sindicalismo y Marxismo",
+    "author": "Plejanov, Jorge",
+    "edition": "Grijalbo, colección 70, México, 1968"
+   }
+  },
+  {
+   "key": "cl-sobre-arte-y-literatura",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Sobre arte y literatura",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Karl Marx"
+    },
+    {
+     "display_name": "Friedrich Engels"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Sobre arte y literatura' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/sobre-arte-y-literatura/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Sobre arte y literatura",
+    "author": "Marx, Carlos Engels, Federico",
+    "edition": "Editorial Ciencia Nueva, Madrid, 1968."
+   }
+  },
+  {
+   "key": "cl-sobre-la-teoria-economica-del-socialismo",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Sobre la teoría económica del socialismo",
+   "title_english_meaningful": "On the Economic Theory of Socialism",
+   "authors": [
+    {
+     "display_name": "Oskar Lange"
+    },
+    {
+     "display_name": "Fred M. Taylor"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Sobre la teoría económica del socialismo' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/sobre-la-economia-politica-en-el-socialismo/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Sobre la economía política en el socialismo",
+    "author": "Lange, Oskar Fred M. Taylor",
+    "edition": "Ariel, Barcelona, 1971."
+   }
+  },
+  {
+   "key": "cl-teoria-economica-y-regiones-subdesarrolladas",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Teoría económica y regiones subdesarrolladas",
+   "title_english_meaningful": "Economic Theory and Under-Developed Regions",
+   "authors": [
+    {
+     "display_name": "Gunnar Myrdal"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Teoría económica y regiones subdesarrolladas' was burned during the raid on the University of Chile's Faculty of Musical Sciences and Arts after the 1973 coup, according to a testimony in Rojas Lizama and Fernández Pérez, El golpe al libro y a las bibliotecas de la Universidad de Chile, cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/teoria-economica-y-regiones-subdesarrolladas/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Teoría Económica Y Regiones Subdesarrolladas",
+    "author": "Myrdal, Gunnard",
+    "edition": "Fondo de Cultura Económica, México, 1959."
+   }
+  },
+  {
+   "key": "cl-teoria-marxista-del-partido-politico",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Teoría marxista del partido político",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Vladimir Lenin"
+    },
+    {
+     "display_name": "Rosa Luxemburg"
+    },
+    {
+     "display_name": "Georg Lukács"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Teoría marxista del partido político' was on a list of 60 books from the Faculty of Art and Technology at the University of Chile's Valparaíso campus that were burned on 5 March 1975 by order of the campus's administrative coordinator, according to university memos cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/teoria-marxista-del-partido-politico/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Teoría marxista del partido político",
+    "author": "Lenin, Vladimir Rosa Luxemburgo Georg Lukács",
+    "edition": "Cuadernos de Pasado y Presente, Córdoba, Argentina, N°7, 1971"
+   }
+  },
+  {
+   "key": "cl-texto-oficial-de-ciencias-sociales-ensenanza-basica",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "reason_slug": "political",
+   "title": "Texto Oficial de Ciencias Sociales Enseñanza Básica.",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Frias Valenzuela, Francisco; Hearberle, Sonia"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/texto-oficial-de-ciencias-sociales-ensenanza-basica/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "book_id": 16871,
+   "catalogue": {
+    "title": "Texto Oficial de Ciencias Sociales Enseñanza Básica.",
+    "author": "Frias Valenzuela, Francisco; Hearberle, Sonia",
+    "edition": "Editorial Nascimiento, Santiago de Chile 1971"
+   }
+  },
+  {
+   "key": "cl-todos-los-fuegos-el-fuego",
+   "country_code": "CL",
+   "year": 1977,
+   "year_ended": null,
+   "scope_slug": "customs",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Todos los fuegos el fuego",
+   "title_english_meaningful": "All Fires the Fire",
+   "authors": [
+    {
+     "display_name": "Julio Cortázar"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "On 4 April 1977 the Interior Ministry banned the import of all of Julio Cortázar's books; the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989) lists 'Todos los fuegos el fuego' under that ban.",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/todos-los-fuegos-el-fuego/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Todos los Fuegos el Fuego",
+    "author": "Cortázar, Julio",
+    "edition": "Editorial Sudamericana, Buenos Aires, 1969."
+   }
+  },
+  {
+   "key": "cl-triangulo-para-una-sola-cuerda",
+   "country_code": "CL",
+   "year": 1981,
+   "year_ended": 1985,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Triángulo para una sola cuerda",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Antonio Montero Abt"
+    }
+   ],
+   "first_published_year": 1985,
+   "description_ban": "Authorisation to publish 'Triángulo para una sola cuerda' was requested from the Interior Ministry in January 1981 and was not granted until 1985, as the newspaper Las Últimas Noticias reported on 12 September 1985, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/triangulo-para-una-sola-cuerda/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Triángulo para una sola cuerda",
+    "author": "Montero, Antonio",
+    "edition": "Editorial Aconcagua, Santiago de Chile, 1985."
+   }
+  },
+  {
+   "key": "cl-un-dia-con-su-excelencia",
+   "country_code": "CL",
+   "year": 1987,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Un día con su excelencia",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Fernando Jerez"
+    }
+   ],
+   "first_published_year": 1986,
+   "description_ban": "The publisher Galinost was barred from the 1987 La Serena book fair because 'Un día con su excelencia' was in its catalogue, as the magazine Hoy reported in February 1987, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/un-dia-con-su-excelencia/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Un día con su excelencia",
+    "author": "Jeréz, Fernando",
+    "edition": "Galinost (ex Editorial Bruguera), Santiago de Chile, 1986."
+   }
+  },
+  {
+   "key": "cl-un-ensayo-sobre-la-liberacion",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Un ensayo sobre la liberación",
+   "title_english_meaningful": "An Essay on Liberation",
+   "authors": [
+    {
+     "display_name": "Marcuse, Herbert"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "'Un ensayo sobre la liberación' was named among the books destroyed in the burning at the University of Chile's Valparaíso campus in a report published in Washington in August 1975 by the journalists Joseph Spear and Jack Anderson, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/un-ensayo-sobre-la-liberacion/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Un ensayo sobre la liberación",
+    "author": "Marcuse, Herbert",
+    "edition": "Editorial Joaquín Mortiz, México, 1969."
+   }
+  },
+  {
+   "key": "cl-veinte-poemas-de-amor-y-una-cancion-desesperada",
+   "country_code": "CL",
+   "year": 1973,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Veinte poemas de amor y una canción desesperada",
+   "title_english_meaningful": "Twenty Love Poems and a Song of Despair",
+   "authors": [
+    {
+     "display_name": "Pablo Neruda"
+    }
+   ],
+   "first_published_year": 1924,
+   "description_ban": "Copies of 'Veinte poemas de amor y una canción desesperada' were burned during the military raids on the San Borja towers in Santiago in September 1973, according to testimonies and film footage cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/veinte-poemas-de-amor-y-una-cancion-desesperada/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Veinte poemas de amor y una canción desesperada",
+    "author": "Neruda, Pablo",
+    "edition": "Editorial Nascimiento, Santiago de Chile, 1924."
+   }
+  },
+  {
+   "key": "cl-ventana-al-sur",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "restricted",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "language",
+   "title": "Ventana al sur",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Enrique Valdés"
+    }
+   ],
+   "first_published_year": 1975,
+   "description_ban": "The censors returned the manuscript of 'Ventana al sur' marked up in red for its coarse language before it could be published in 1975; an official told the publisher the government was set on cleaning up the language, according to the author's account cited by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/ventana-al-sur/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Ventana al sur",
+    "author": "Valdés, Enrique",
+    "edition": "Editorial Zig-Zag, Santiago de Chile, 1975."
+   }
+  },
+  {
+   "key": "cl-viajando-con-las-palabras",
+   "country_code": "CL",
+   "year": 1975,
+   "year_ended": null,
+   "scope_slug": "school",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Viajando con las palabras",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Luis Wigdorsky"
+    },
+    {
+     "display_name": "José Rodríguez"
+    }
+   ],
+   "first_published_year": null,
+   "description_ban": "Bando No. 59 of 8 May 1975, signed by the vice-admiral commanding the Valparaíso state-of-siege zone, ordered all editions of the school textbook 'Viajando con las palabras' burned and its use in schools prohibited, as El Mercurio de Valparaíso reported the next day, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/viajando-con-las-palabras-texto-escolar/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Viajando con las palabras (texto escolar)",
+    "author": "Wigdorsky, Luis Rodríguez, José",
+    "edition": "Editorial Eros - El Escudo, Santiago de Chile"
+   }
+  },
+  {
+   "key": "cl-y-va-a-caer",
+   "country_code": "CL",
+   "year": 1985,
+   "year_ended": null,
+   "scope_slug": "government",
+   "action_type": "banned",
+   "ban_status": "historical",
+   "original_language": null,
+   "reason_slug": "political",
+   "title": "Y va a caer",
+   "title_english_meaningful": null,
+   "authors": [
+    {
+     "display_name": "Matilde Ladrón de Guevara"
+    }
+   ],
+   "first_published_year": 1985,
+   "description_ban": "In November 1985 the secret police (CNI) raided the workshop of Editorial Pucará, where 'Y va a caer' was being produced, and took 2,000 copies; the Vicaría de la Solidaridad reported two editions taken in succession, according to the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "sources": [
+    {
+     "url": "https://www.librosprohibidos.cl/catalogo/y-va-a-caer/",
+     "name": "Libros destruidos y prohibidos en dictadura 1973–1989 (José Miguel Moral Bravo, Miguel Ramos Rojas) — librosprohibidos.cl",
+     "type": "academic",
+     "quote": ""
+    }
+   ],
+   "catalogue": {
+    "title": "Y va a caer",
+    "author": "Ladrón de Guevara, Matilde",
+    "edition": "Sin pie de imprenta Santiago de Chile 1985."
+   }
+  }
+ ]
+}

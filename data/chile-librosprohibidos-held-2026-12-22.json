@@ -1,0 +1,924 @@
+{
+ "generated": "2026-12-22",
+ "note": "Chile 1973–1989. Source: librosprohibidos.cl catalogue (215 book pages, fetched 2026-12-22). Facts only — title, author, edition and the act the page reports; every description is our own wording, no catalogue prose is reproduced. Year = year of the act, not of the edition. first_published_year only where the catalogued edition is the first edition.",
+ "rows": [
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "10 cuentos de bandidos",
+   "author": "Lihn, Enrique",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Nº 12, Marzo 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/10-cuentos-de-bandidos/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "30 días tenía septiembre (selección cientos ciencia ficción).",
+   "author": "Young, Robert F. Bradbury, Ray Assimov, Isaac Abernathy, Robert Budrys, Algis",
+   "year": "1973",
+   "edition": "Quimantú, Colección Minilibros, Nº 28, Santiago de Chile, Febrero 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/30-dias-tenia-septiembre-seleccion-cientos-ciencia-ficcion/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Apuntes de un lugareño",
+   "author": "Romero, José Rubén",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Nº28, Noviembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/apuntes-de-un-lugareno/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Aventuras de Arturo Gordon Pym",
+   "author": "Poe, Edgar Allan",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 13, Abril 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/aventuras-de-arturo-gordon-pym/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Aventuras de un Fanfarrón",
+   "author": "Thackeray, William",
+   "year": "1973",
+   "edition": "Quimantú, Colección Minilibros, Nº 50, Santiago de Chile, Julio 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/aventuras-de-un-fanfarron/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Bomba en una calle de Palermo",
+   "author": "Harrington, Edwin González, Mónica",
+   "year": "1987",
+   "edition": "Editorial Emisión, Santiago de Chile, 1987.",
+   "url": "https://www.librosprohibidos.cl/catalogo/bomba-en-una-calle-de-palermo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Caminante no hay camino",
+   "author": "Machado, Antonio",
+   "year": "1973",
+   "edition": "Quimantú, Colección Minilibros, Marzo 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/caminante-no-hay-camino/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Capítulos de la Historia de Chile",
+   "author": "Ranquil",
+   "year": "1973",
+   "edition": "Quimantú, Colección Camino Abierto Nº 2, Santiago de Chile, Marzo 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/capitulos-de-la-historia-de-chile/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Cartas de prisionero",
+   "author": "Pérez, Floridor",
+   "year": "1984",
+   "edition": "Ediciones Casa de Chile en México, México, 1984.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cartas-de-prisionero/"
+  },
+  {
+   "status": "needs_review:dinacos-label",
+   "note": "weak: \"considered conflictive\", no body named — drop",
+   "title": "Casa de campo",
+   "author": "Donoso, José",
+   "year": "1978",
+   "edition": "Seix barral, Barcelona, 1978.",
+   "url": "https://www.librosprohibidos.cl/catalogo/casa-de-campo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Chile, el estadio: los crímenes de la Junta Militar (El estadio: Once de septiembre en el país del Edén).",
+   "author": "Villegas, Sergio",
+   "year": "1974",
+   "edition": "Editorial Cartago, Buenos Aires, Marzo 1974.",
+   "url": "https://www.librosprohibidos.cl/catalogo/chile-el-estadio-los-crimenes-de-la-junta-militar-el-estadio-once-de-septiembre-en-el-pais-del-eden/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Contando el Cuento",
+   "author": "Díaz Eterovic, Ramón, Diego Muñoz",
+   "year": "1986",
+   "edition": "Editorial Sin Fronteras, Santiago de Chile, 1986.",
+   "url": "https://www.librosprohibidos.cl/catalogo/contando-el-cuento/"
+  },
+  {
+   "status": "excluded",
+   "note": "distributed after the coup",
+   "title": "Criollos en París",
+   "author": "Edwards Bello, Joaquín",
+   "year": "1973",
+   "edition": "Quimantú, Colección Cordillera, Santiago de Chile, Marzo 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/criollos-en-paris/"
+  },
+  {
+   "status": "excluded",
+   "note": "series of 12 booklets (pamphlet scope)",
+   "title": "Cuadernos de Educación Popular (12 volúmenes)",
+   "author": "Harnecker, Marta Uribe, Gabriela",
+   "year": "1971-1973",
+   "edition": "Quimantú, Santiago de Chile, 1971-1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cuadernos-de-educacion-popular-12-volumenes/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Cuento 72 Quimantú. Concurso Baldomero Lillo",
+   "author": "Bahamonde, Mario (otros autores)",
+   "year": "1972",
+   "edition": "Quimantú, Santiago de Chile, Octubre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cuento-72-quimantu-concurso-baldomero-lillo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Cuentos de la revolución cubana",
+   "author": "Fornet, Ambrosio",
+   "year": "1971",
+   "edition": "Editorial Universitaria, Colección Cormorán, Santiago de Chile, 1971.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cuentos-de-la-revolucion-cubana/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Cuentos de la selva",
+   "author": "Quiroga, Horacio",
+   "year": "1972",
+   "edition": "Quimantú, Colección Minilibros Nº 5, Santiago de Chile, Septiembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cuentos-de-la-selva/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Cuentos de Rebeldes y Vagabundos",
+   "author": "Gorki, Máximo",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Nº 8, Febrero 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cuentos-de-rebeldes-y-vagabundos/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "explicit \"prohibited\"; generic title \"Cuentos\" — drop",
+   "title": "Cuentos",
+   "author": "Andersen, Hans Christian",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Nº 31, Santiago de Chile, Diciembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/cuentos/"
+  },
+  {
+   "status": "excluded",
+   "note": "one copy burned in the ransacking of Neruda's house — not a title-level act",
+   "title": "Del sentimiento trágico de la vida",
+   "author": "Unamuno, Miguel de",
+   "year": "1966",
+   "edition": "Editorial Plenitud, Madrid., 1966.",
+   "url": "https://www.librosprohibidos.cl/catalogo/del-sentimiento-tragico-de-la-vida/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Dialéctica entre Democracia y Dictadura",
+   "author": "Castillo Velasco, Jaime",
+   "year": "1984",
+   "edition": "Editorial Aconcagua-Editorial Andante, Santiago de Chile, 1984.",
+   "url": "https://www.librosprohibidos.cl/catalogo/dialectica-entre-democracia-y-dictadura/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Diario de un loco",
+   "author": "Gogol, Nicolás",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos, Abril 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/diario-de-un-loco/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Documentos secretos de la ITT y la República de Chile.",
+   "author": "Secretaría General de Gobierno, República de Chile.",
+   "year": "1972",
+   "edition": "Quimantú, Santiago de Chile, Abril 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/documentos-secretos-de-la-itt-y-la-republica-de-chile/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Don Segundo sombra.",
+   "author": "Güiraldes, Ricardo",
+   "year": "1972",
+   "edition": "Quimantú, Colección Cordillera, Santiago de Chile, Julio 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/don-segundo-sombra/"
+  },
+  {
+   "status": "needs_review:author-initials",
+   "note": "Valparaíso 1975 list; authors only as initials",
+   "title": "El capital de marx y el capitalismo",
+   "author": "Bagaturia, G., Ardaief, G.",
+   "year": "1968",
+   "edition": "Grijalbo, Colección 70, México, 1968",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-capital-de-marx-y-el-capitalismo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "El Carretero de la Muerte",
+   "author": "Lagerlôf, Selma",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº29, Noviembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-carretero-de-la-muerte/"
+  },
+  {
+   "status": "excluded",
+   "note": "authorised despite objections",
+   "title": "El Caso Letelier",
+   "author": "Orrego Vicuña, Claudio Varas, Florencia",
+   "year": "1979",
+   "edition": "Editorial Aconcagua, Colección Lautaro, Santiago de Chile, 1979.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-caso-letelier/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "El chiflón del diablo",
+   "author": "Lillo, Baldomero",
+   "year": "1972",
+   "edition": "Quimantú, Colección Minilibros, Nº 1, Agosto 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-chiflon-del-diablo/"
+  },
+  {
+   "status": "excluded",
+   "note": "page states no act (existing CL ban rests on another source)",
+   "title": "El chilote Otey",
+   "author": "Coloane, Francisco",
+   "year": "1971",
+   "edition": "Quimantú, Colección Quimantu para todos Nº 3, Santiago de Chile, Noviembre 1971.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-chilote-otey/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "El ciclista del San Cristóbal",
+   "author": "Skármeta, Antonio",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 40, Santiago de Chile. Mayo 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-ciclista-del-san-cristobal/"
+  },
+  {
+   "status": "needs_review:author-initials",
+   "note": "same",
+   "title": "El comunismo",
+   "author": "Kniazeba, L.",
+   "year": "1968",
+   "edition": "Grijalbo, Colección 70, México, 1968.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-comunismo/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "only \"flagged\" as altered edition — drop",
+   "title": "El Decamerón",
+   "author": "Bocaccio",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 43, Santiago de Chile, Julio 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-decameron/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "drop",
+   "title": "El llamado de la Selva",
+   "author": "London, Jack",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Santiago de Chile, Junio 1972",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-llamado-de-la-selva/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "El Mexicano",
+   "author": "London, Jack",
+   "year": "1972",
+   "edition": "Quimantú, Colección Minilbros Nº 7, Santiago de Chile, Septiembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-mexicano/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "El miedo es un negocio",
+   "author": "Jeréz, Fernando",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 46, Santiago de Chile, Agosto 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-miedo-es-un-negocio/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "drop",
+   "title": "El Robo del elefante Blanco",
+   "author": "Twain, Mark",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 10, Febrero 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-robo-del-elefante-blanco/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "El Vado de la Noche",
+   "author": "Yankas, Lautaro",
+   "year": "1972",
+   "edition": "Quimantú, Colección Cordillera, Santiago de Chile, Diciembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/el-vado-de-la-noche/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "En Cuba",
+   "author": "Cardenal, Ernesto",
+   "year": "1972",
+   "edition": "Ediciones Carlos Lohlé, Buenos Aires, 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/en-cuba/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "En los más espesos bosques",
+   "author": "Hagel Echenique, Jaime",
+   "year": "198?",
+   "edition": "Editorial Aconcagua, Colección Mistral 198?.",
+   "url": "https://www.librosprohibidos.cl/catalogo/en-los-mas-espesos-bosques/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Ensayos Quemados en Chile (inocencia y neocolonialismo)",
+   "author": "Dorfman, Ariel",
+   "year": "1974",
+   "edition": "Ediciones La Flor, Buenos Aires, 1974.",
+   "url": "https://www.librosprohibidos.cl/catalogo/ensayos-quemados-en-chile-inocencia-y-neocolonialismo/"
+  },
+  {
+   "status": "needs_review:author-initials",
+   "note": "Valparaíso 1975 list; no author given",
+   "title": "Es el comunismo una nueva etapa?",
+   "author": "",
+   "year": "1967",
+   "edition": "Grijalbo, Colección 70, México, 1967",
+   "url": "https://www.librosprohibidos.cl/catalogo/es-el-comunismo-una-nueva-etapa/"
+  },
+  {
+   "status": "excluded",
+   "note": "catalogue dates the edition 1964, impossible for this title — source error",
+   "title": "Estos mataron a Allende",
+   "author": "Rojas, Robinson",
+   "year": "1964",
+   "edition": "Ediciones Arco, Santiago de Chile, 1964.",
+   "url": "https://www.librosprohibidos.cl/catalogo/estos-mataron-a-allende/"
+  },
+  {
+   "status": "excluded",
+   "note": "not a book (journal article)",
+   "title": "Fabula del Conejo",
+   "author": "Anónimo",
+   "year": "1984",
+   "edition": "Revista del Colegio Médico de Chile A.G., Diciembre 1984.",
+   "url": "https://www.librosprohibidos.cl/catalogo/fabula-del-conejo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Festín para inválidos",
+   "author": "Garib, Walter",
+   "year": "1972",
+   "edition": "Quimantú, Colección Cordillera, Santiago de Chile, Marzo 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/festin-para-invalidos/"
+  },
+  {
+   "status": "excluded",
+   "note": "self-censored by its publisher, no state act",
+   "title": "Frente a un hombre armado (Cacerías de 1848)",
+   "author": "Wacquez, Mauricio",
+   "year": "1981",
+   "edition": "Bruguera, Barcelona, 1981.",
+   "url": "https://www.librosprohibidos.cl/catalogo/frente-a-un-hombre-armado-cacerias-de-1848/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Fuegos artificiales",
+   "author": "Marín, Germán",
+   "year": "1973",
+   "edition": "Quimantú, Colección Cordillera, Junio 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/fuegos-artificiales/"
+  },
+  {
+   "status": "excluded",
+   "note": "not a book (two poems)",
+   "title": "”Había una vez” , “Oración rojo-azul-blanco”",
+   "author": "Campos Aragón, Rubén",
+   "year": "",
+   "edition": "Sin antecedentes.",
+   "url": "https://www.librosprohibidos.cl/catalogo/habia-una-vez-oracion-rojo-azul-blanco/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "drop",
+   "title": "Hijo de ladrón",
+   "author": "Rojas, Manuel",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todosNº 09, Santiago de Chile, Febrero 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/hijo-de-ladron/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Historia de la revolución rusa (2 volumenes)",
+   "author": "Trotsky, León",
+   "year": "1972",
+   "edition": "Quimantu, Colección Clásicos del Pensamiento Social, Santiago de Chile, Mayo 1972 (2ª edición junio 1972).",
+   "url": "https://www.librosprohibidos.cl/catalogo/historia-de-la-revolucion-rusa-2-volumenes/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Historias de risas y lágrimas",
+   "author": "Alcalde, Alfonso Valdés, Enrique Varas, José Miguel Ferraro, Nicolás Quevedo, Franklin",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos Nº37, Santiago de Chile, Marzo 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/historias-de-risas-y-lagrimas/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Incitación al Nixonicidio y Alabanza de la Revolución chilena",
+   "author": "Neruda, Pablo",
+   "year": "1974",
+   "edition": "Ediciones Grijalbo, Barcelona, 1974.",
+   "url": "https://www.librosprohibidos.cl/catalogo/incitacion-al-nixonicidio-y-alabanza-de-la-revolucion-chilena-2/"
+  },
+  {
+   "status": "excluded",
+   "note": "delayed, then authorised (Oct 1981)",
+   "title": "La cabaña frente al mar",
+   "author": "Cienfuegos Lyon, Raúl",
+   "year": "1981",
+   "edition": "Sin antecedentes editoriales, 1981.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-cabana-frente-al-mar/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "drop",
+   "title": "La dama del Perrito",
+   "author": "Chejov, Antón",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Santiago de Chile, Mayo 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-dama-del-perrito/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La estrategia del neocolonialismo",
+   "author": "Volkov, Mai",
+   "year": "1976",
+   "edition": "Ediciones Estudio, Buenos Aires, 1976",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-estrategia-del-neocolonialismo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La flor del cobre",
+   "author": "Brunet, Marta",
+   "year": "1972",
+   "edition": "Quimantú, Colección infantil Cuncuna, Santiago de Chile, 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-flor-del-cobre/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La Metamorfosis",
+   "author": "Kafka, Franz",
+   "year": "1973",
+   "edition": "Quimantú, Colección Cordillera, Santiago de Chile, Abril 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-metamorfosis/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La montaña es algo más que una inmensa estepa verde",
+   "author": "Cabezas, Omar",
+   "year": "1982",
+   "edition": "Sin pie de imprenta, Santiago de Chile, 1982.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-montana-es-algo-mas-que-una-inmensa-estepa-verde/"
+  },
+  {
+   "status": "needs_review:author-initials",
+   "note": "same",
+   "title": "La primera Fase del imperialismo",
+   "author": "Avdakov, Y. F. , Poliansky, F. Y.",
+   "year": "1969",
+   "edition": "Grijalbo, Colección 70, México, 1969.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-primera-fase-del-imperialismo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La promesa en blanco",
+   "author": "Arenas, Braulio",
+   "year": "1972",
+   "edition": "Quimantú, Colección Cordillera, Santiago de Chile, Julio 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-promesa-en-blanco/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La Rebelión de los colgados",
+   "author": "Traven, Bruno",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Santiago de Chile, junio 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-rebelion-de-los-colgados/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La responsabilidad de ser joven en esta hora",
+   "author": "Allende, Salvador",
+   "year": "1972",
+   "edition": "Talleres de impresos offset, Santiago de Chile, 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-responsabilidad-de-ser-joven-en-esta-hora/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La Responsabilidad del Estado en la Denegación de Justicia",
+   "author": "Neuberg, Ernest",
+   "year": "Sin fecha de edición",
+   "edition": "Editorial Internacional Buchhanddlung, Frankfurt Am Maine, sin fecha de edición.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-responsabilidad-del-estado-en-la-denegacion-de-justicia/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La sangre y la esperanza (2 tomos)",
+   "author": "Guzmán, Nicomedes",
+   "year": "1971",
+   "edition": "Quimantú, Colección Quimantú para todos, Nº 1, Santiago de Chile, Octubre 1971.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-sangre-y-la-esperanza-2-tomos/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "La viuda del Conventillo",
+   "author": "Romero, Alberto",
+   "year": "1971",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 4, Santiago de Chile, Noviembre 1971.",
+   "url": "https://www.librosprohibidos.cl/catalogo/la-viuda-del-conventillo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Las aventuras de el Salustio y el Trubico",
+   "author": "Alcalde, Alfonso",
+   "year": "Junio 1973",
+   "edition": "Quimantú, Colección Minilibros, Santiago de Chile, Junio 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/las-aventuras-de-el-salustio-y-el-trubico/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Los Cardos del Baragán",
+   "author": "Istrati, Panait",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 34, Santiago de Chile, Febrero 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/los-cardos-del-baragan/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Los cristianos por el socialismo en chile",
+   "author": "Donoso Loero, Teresa",
+   "year": "1976",
+   "edition": "Editorial Vaitea, Santiago de Chile, 1976.",
+   "url": "https://www.librosprohibidos.cl/catalogo/los-cristianos-por-el-socialismo-en-chile/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Los Gallinazos sin plumas (Cuentos del Perú)",
+   "author": "Valdelomar, Abraham Arguedas, José María Zavaleta, Carlos E. Vargas Llosa, Mario Ribeyro, Julio",
+   "year": "1973",
+   "edition": "Quimantú, Colección Minilibros, Nº 16, Santiago de Chile, Abril 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/los-gallinazos-sin-plumas-cuentos-del-peru/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Los guerrilleros en el poder",
+   "author": "Karol, K.S. (Karol Kewres)",
+   "year": "1972",
+   "edition": "Seix Barral, Barcelona, 1972",
+   "url": "https://www.librosprohibidos.cl/catalogo/los-guerrilleros-en-el-poder/"
+  },
+  {
+   "status": "excluded",
+   "note": "one copy in a private library seizure — not a title-level act",
+   "title": "Los pasos perdidos",
+   "author": "Carpentier, Alejo",
+   "year": "1953",
+   "edition": "Edición y Distribución iberoamericana de publicaciones, México, 1953.",
+   "url": "https://www.librosprohibidos.cl/catalogo/los-pasos-perdidos/"
+  },
+  {
+   "status": "needs_review:podada",
+   "note": "drop",
+   "title": "Martín Rivas",
+   "author": "Blest Gana, Alberto",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para Todos, Nº 35, Santiago de Chile, Febrero 1973, Número especial.",
+   "url": "https://www.librosprohibidos.cl/catalogo/martin-rivas/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Memorias. Testimonio de un soldado",
+   "author": "Prats, Carlos",
+   "year": "1985",
+   "edition": "Pehuén Editores, Santiago de Chile, Marzo 1985.",
+   "url": "https://www.librosprohibidos.cl/catalogo/memorias-testimonio-de-un-soldado/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Miedo en Chile",
+   "author": "Politzer, Patricia",
+   "year": "1985",
+   "edition": "CESOC-Ediciones Chile y América, Santiago de Chile, Abril 1985",
+   "url": "https://www.librosprohibidos.cl/catalogo/miedo-en-chile/"
+  },
+  {
+   "status": "needs_review:corporate-author",
+   "note": "explicit ban on distribution 1982; author is CIEPLAN (organisation) — import after registering the organisation",
+   "title": "Modelo económico chileno: trayectoria de una critica",
+   "author": "Cieplan (varios autores)",
+   "year": "1982",
+   "edition": "Editorial Aconcagua, Santiago de Chile, 1982.",
+   "url": "https://www.librosprohibidos.cl/catalogo/modelo-economico-chileno-trayectoria-de-una-critica/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Noches blancas",
+   "author": "Dostoievski, Fedor",
+   "year": "1972",
+   "edition": "Quimantú, Colección Minilibros Nº 19,Santiago de Chile, Diciembre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/noches-blancas/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Pelo de Zanahoria",
+   "author": "Renard, Jules",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos, Santiago de Chile, Octubre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/pelo-de-zanahoria/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Pequeña historia de una pequeña dama",
+   "author": "Cassigoli, Armando",
+   "year": "1973",
+   "edition": "Quimantu, Colección Minilibros, Santiago de Chile, Enero 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/pequena-historia-de-una-pequena-dama/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Piano bar de solitarios",
+   "author": "Delano, Luis Enrique (Poli)",
+   "year": "1983",
+   "edition": "Bruguera, Santiago de Chile, 1983.",
+   "url": "https://www.librosprohibidos.cl/catalogo/piano-bar-de-solitarios/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Pisagua, la semilla en la arena",
+   "author": "Teitelboim, Volodia",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº32, Santiago de Chile, 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/pisagua-la-semilla-en-la-arena/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Poesía combatiente",
+   "author": "Quiñones Ornella, Guillermo (Selección)",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 33, Marzo 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/poesia-combatiente/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Poesía para el camino",
+   "author": "Unión de Escritores Jovenes (Antología)",
+   "year": "1977",
+   "edition": "Ediciones Nueva Universidad, Universidad Católica de Chile, Santiago de Chile, 1977",
+   "url": "https://www.librosprohibidos.cl/catalogo/poesia-para-el-camino/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Poesía Popular Chilena",
+   "author": "Muñoz, Diego",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 11, Santiago de Chile, Marzo 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/poesia-popular-chilena/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Por culpa de nadie",
+   "author": "Cerda, Carlos",
+   "year": "1986",
+   "edition": "Galinost, Santiago de Chile, 1986.",
+   "url": "https://www.librosprohibidos.cl/catalogo/por-culpa-de-nadie/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Prisión en Chile",
+   "author": "Witker, Alejandro",
+   "year": "1975",
+   "edition": "Fondo de Cultura Económica, México, 1975.",
+   "url": "https://www.librosprohibidos.cl/catalogo/prision-en-chile/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Puerto Engaño",
+   "author": "Espinoza Riveros, Leonardo",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 21, Santiago de Chile, Julio 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/puerto-engano/"
+  },
+  {
+   "status": "excluded",
+   "note": "authorised 17 Jun 1981; ministry denied a ban",
+   "title": "Que te pasó pablo?",
+   "author": "Huneeus, Pablo",
+   "year": "1981",
+   "edition": "Editora Nueva Generación, Santiago de Chile, 1981.",
+   "url": "https://www.librosprohibidos.cl/catalogo/que-te-paso-pablo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Quien es Chile",
+   "author": "Alcalde, Alfonso",
+   "year": "1971",
+   "edition": "Quimantú, Colección Nosotros los Chilenos, Santiago, 1971",
+   "url": "https://www.librosprohibidos.cl/catalogo/quien-es-chile/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Reportaje al pie del patíbulo",
+   "author": "Fucik, Julius",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 16, Santiago de Chile, Octubre 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/reportaje-al-pie-del-patibulo/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Reunión",
+   "author": "Cortázar, Julio",
+   "year": "1973",
+   "edition": "Quimantú, Colección Minilibros, Santiago de Chile, julio 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/reunion/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Rodrigo y Carmen Gloria quemados vivos",
+   "author": "Verdugo, Patricia",
+   "year": "1986",
+   "edition": "Editorial Aconcagua, Santiago de Chile, 1986 (2ª edición abril 1987).",
+   "url": "https://www.librosprohibidos.cl/catalogo/rodrigo-y-carmen-gloria-quemados-vivos/"
+  },
+  {
+   "status": "excluded",
+   "note": "kept in distribution after the coup",
+   "title": "Romancero Gitano",
+   "author": "García Lorca, Federico",
+   "year": "1973",
+   "edition": "Quimantú, colección Quimantú para todos Nº 19, Santiago de Chile, Junio 1973 (Segunda edición Marzo, 1973).",
+   "url": "https://www.librosprohibidos.cl/catalogo/romancero-gitano/"
+  },
+  {
+   "status": "needs_review:undated",
+   "note": "weak: \"is said to have been thrown into the sea\" — drop or 1973",
+   "title": "Sabor a mi",
+   "author": "Vicuña, Cecilia",
+   "year": "1973",
+   "edition": "Beau Geste Press, Devon, U.K., 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/sabor-a-mi/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Ser y morir en pablo Neruda",
+   "author": "Loyola, Hernán",
+   "year": "1967",
+   "edition": "Editora Santiago, Santiago de Chile, 1967.",
+   "url": "https://www.librosprohibidos.cl/catalogo/ser-y-morir-en-pablo-neruda/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Sombras contra el muro",
+   "author": "Rojas, Manuel",
+   "year": "1973",
+   "edition": "Quimantú, Colección Quimantú para todos, Santiago de Chile, Junio 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/sombras-contra-el-muro/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Tejas Verdes: diario de un campo de concentración en Chile.",
+   "author": "Valdés, Hernán",
+   "year": "1974",
+   "edition": "Ariel, Barcelona, 1974.",
+   "url": "https://www.librosprohibidos.cl/catalogo/tejas-verdes-diario-de-un-campo-de-concentracion-en-chile/"
+  },
+  {
+   "status": "needs_review:author-initials",
+   "note": "same",
+   "title": "Teorías económicas burguesas del S. XX",
+   "author": "Firsoba, S.M., Tsaga, V.F.",
+   "year": "1967",
+   "edition": "Grijalbo, Colección 70, México, 1967",
+   "url": "https://www.librosprohibidos.cl/catalogo/teorias-economicas-burguesas-del-s-xx/"
+  },
+  {
+   "status": "excluded",
+   "note": "page only says its cover disguised Neruda's memoirs",
+   "title": "Teresa Batista cansada de guerra",
+   "author": "Amado, Jorge",
+   "year": "1973",
+   "edition": "Editorial Losada, Buenos Aires, 1973.",
+   "url": "https://www.librosprohibidos.cl/catalogo/teresa-batista-cansada-de-guerra/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Tres países del mundo socialista",
+   "author": "Baltra, Alberto",
+   "year": "1962",
+   "edition": "Editorial del Pacífico, Santiago de Chile, 1962.",
+   "url": "https://www.librosprohibidos.cl/catalogo/tres-paises-del-mundo-socialista/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Trópico de cáncer",
+   "author": "Miller, Henry",
+   "year": "1967",
+   "edition": "Editorial Santiago Rueda, Buenos Aires, 1967.",
+   "url": "https://www.librosprohibidos.cl/catalogo/tropico-de-cancer/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Trópico de capricornio",
+   "author": "Miller, Henry",
+   "year": "1967",
+   "edition": "Editorial Santiago Rueda, Buenos Aires, 1967.",
+   "url": "https://www.librosprohibidos.cl/catalogo/tropico-de-capricornio/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Tupamaros estrategia y Acción",
+   "author": "Mercader, Antonio Vera, Jorge",
+   "year": "1969",
+   "edition": "Editorial Prensa Latinoamericana, Santiago de Chile, 1969.",
+   "url": "https://www.librosprohibidos.cl/catalogo/tupamaros-estrategia-y-accion/"
+  },
+  {
+   "status": "held",
+   "note": "page states no title-specific act (edition/print-run note, author-level remark or \"never circulated\")",
+   "title": "Y corría el billete",
+   "author": "Atías, Guillermo",
+   "year": "1972",
+   "edition": "Quimantú, Colección Quimantú para todos Nº 14, Santiago de Chile Marzo 1972.",
+   "url": "https://www.librosprohibidos.cl/catalogo/y-corria-el-billete/"
+  }
+ ]
+}

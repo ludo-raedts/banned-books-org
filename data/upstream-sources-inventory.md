@@ -164,7 +164,7 @@ research"); ~47k US prison lists (we hold 14 prison-scope bans); ~2k small tail.
 | Texas TDCJ | no list online; public-records request only | ⌛ FOIA route |
 | Bachleitner, Zensur in Österreich | search UI only, no export, no licence; ~52,000 titles per FWF report; also covers 1848–1918 | ⛔ permission needed |
 | Habsburg *Catalogus librorum prohibitorum* (printed) | 1762 (Wienbibliothek) and 1774 (HLB Fulda) scans carry Public Domain Mark; 1776 (BSB) is NoC-NC | ✓ own transcription possible (register layer) |
-| librosprohibidos.cl (Chile) | 215 book pages + 106-p. final report with table; no licence statement; state-funded (Fondo del Libro 2019) | ⌛ ask permission |
+| librosprohibidos.cl (Chile) | 215 book pages + 106-p. final report with table; no licence statement; state-funded (Fondo del Libro 2019) | ✓ imported 2026-12-22 (owner decision): facts only, own wording, per-title link and credit; +89 books / +102 bans, 102 rows held (`data/chile-librosprohibidos-held-2026-12-22.json`). Asking the authors for permission is still open |
 | Libros que muerden (La Grieta, AR) | no online catalogue; physical collection ~200 titles; print book (Pesclevi, Biblioteca Nacional) | ⛔ nothing to import |
 | Brazil DCDP | no open full list; Reimão 2014 article (CC BY-NC) has 18 titles; a 205-title 1976 Justice Ministry list sits in the ASI/UnB archive | lead only |
 | AustLit "Banned in Australia" | subscription database | ⛔ |

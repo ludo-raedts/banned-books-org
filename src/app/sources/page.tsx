@@ -882,10 +882,10 @@ const CATEGORIES: readonly Category[] = [
         match: ['scielo.br'],
       },
       {
-        name: 'Libros Prohibidos (Chile)',
+        name: 'Libros destruidos y prohibidos en dictadura (Chile)',
         url: 'https://www.librosprohibidos.cl',
         description:
-          'Chilean documentation project cataloguing books prohibited, seized or destroyed under the Pinochet dictatorship (1973–90), with per-title records.',
+          'Research catalogue by José Miguel Moral Bravo and Miguel Ramos Rojas of books prohibited, seized or destroyed in Chile under the military dictatorship (1973–1989), with a page per title. Each Chilean record drawn from it links to that page; we take the facts (title, author, what happened) and write our own descriptions.',
         match: ['librosprohibidos.cl'],
       },
       {
