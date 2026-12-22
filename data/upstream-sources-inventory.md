@@ -25,7 +25,7 @@ independently of Kasseler.
 | Österreichische Listen verbotener Bücher 1750–1848 (Bachleitner/Vienna) | 30,712 | not used | ⛔ Restricted — the reason Kasseler can't redistribute |
 | DDR Volksbildung lijsten (Eastern bloc, two related projects) | ~29,500 | ✓ in the register layer since 2026-11-10 (`sbz-1946`: Liste der auszusondernden Literatur 1946 + Nachträge 1947, 1948, 1953; 31,507 entries via polunbi.de) — this is the same list, not a further source | ✓ Official lists (amtliche Werke); transcription by Olaf Simons |
 | TDCJ Texas prisons spreadsheet (FOIA) | 10,223 | not used | ✓ Likely accessible — US Public Information Act |
-| Texas Civil Rights Project archive | 11,811 | ✓ covered (2026-12-14) | No TCRP archive found; the Texas Freedom to Read Project data (>12,000 TX bans) is already in the DB |
+| Texas Civil Rights Project archive | 11,811 | not used (corrected 2026-12-22) | These are Texas **prison** bans 1980–2010 (TCRP 2011 report, Wayback only), not school bans. The 2026-12-14 "covered by Texas Freedom to Read Project" note was wrong: that data is school-district bans. The DB holds 14 prison-scope bans in total |
 | bookstoprisoners.net Kansas | 7,431 | not used | ✓ Likely accessible — publicly hosted spreadsheet |
 | bookstoprisoners.net Virginia | 4,821 | not used | ✓ Likely accessible |
 | Wolfgang Both — Verbannte Bücher Berlin (Nazi-era) | 4,733 | ✓ in use | Already imported (Berlin 1938, +62 DE-1938 bans); checked 2026-12-14 |
@@ -139,3 +139,36 @@ if archived data were recoverable. **Do not re-investigate.**
 ## Status update 2026-12-14
 
 Beyond Kasseler's upstreams, imported since 2026-12-11: PEN Belarus extremist #127–154; Japan 1923–45 (NDL, Ōtsuka catalogue); Finland 1944–46 (Ekholm, Jyväskylä). IJF Alberta data is not importable without permission. DIDOC still awaits a reply (mail of 2026-05-25). Before building a stage-0 for any ❓ row, query `ban_sources` for the source name first (several rows here were stale).
+
+## Status update 2026-12-22 — upstream terms verified at the source
+
+Each upstream below was checked on its own site (not via Kasseler). kasselerliste.com
+itself states no licence or reuse terms for its data; the 2026-05-20 e-mail remains
+the governing condition. Its public page `/the-list/` names its sources, so this
+inventory does not depend on any Kasseler export.
+
+**Share of Kasseler by status (158,266 rows, 297 distinct source strings):**
+~44k already in our DB or register layer from the upstream itself (SBZ/DDR lists,
+Both/Berlin, Index, NZ, Norway, Portugal, Córdoba, PEN); ~65k closed (Opus Dei,
+Bachleitner, AustLit, Karaca, Pınar, Bordini/Brazil, Kasseler's own "individual
+research"); ~47k US prison lists (we hold 14 prison-scope bans); ~2k small tail.
+
+| Upstream | Verified 2026-12-22 | Verdict |
+|---|---|---|
+| California CDCR Centralized List of Disapproved Publications | 5,060 entries, HTML + PDF, revised 12/2026; conditions of use: site information is public domain unless marked. Title, author, publisher, reason; no ban dates | ✓ importable — best prison pilot |
+| Michigan DOC restricted publications | PDF, dated 1-12-2026; title, author, format, ISBN, date added, rejection code | ✓ facts usable; bare site copyright notice |
+| Washington DOC (400-RE003) | ~1,040 rows, ~65% books, rolling window 2024–26; long free-text reasons (paraphrase, do not copy) | ✓ facts usable |
+| Pennsylvania DOC denial listing | ~1,250 rows xlsx, no author column, mixes permitted/denied; footer "all rights reserved" | ⚠ weak data |
+| Marshall Project prison banned-books CSV | 55,278 rows, 18 states, last modified 2023-02; no licence on the data, house policy elsewhere is CC BY-NC-ND; 58% of rows lack an author | ⛔ until permission (or rebuild from state originals) |
+| Books to Prisoners per-state lists | 28 states, raw FOIA PDFs, mostly 2019–2023, no terms; "latest" files are often partial slices | discovery index only |
+| Texas TDCJ | no list online; public-records request only | ⌛ FOIA route |
+| Bachleitner, Zensur in Österreich | search UI only, no export, no licence; ~52,000 titles per FWF report; also covers 1848–1918 | ⛔ permission needed |
+| Habsburg *Catalogus librorum prohibitorum* (printed) | 1762 (Wienbibliothek) and 1774 (HLB Fulda) scans carry Public Domain Mark; 1776 (BSB) is NoC-NC | ✓ own transcription possible (register layer) |
+| librosprohibidos.cl (Chile) | 215 book pages + 106-p. final report with table; no licence statement; state-funded (Fondo del Libro 2019) | ⌛ ask permission |
+| Libros que muerden (La Grieta, AR) | no online catalogue; physical collection ~200 titles; print book (Pesclevi, Biblioteca Nacional) | ⛔ nothing to import |
+| Brazil DCDP | no open full list; Reimão 2014 article (CC BY-NC) has 18 titles; a 205-title 1976 Justice Ministry list sits in the ASI/UnB archive | lead only |
+| AustLit "Banned in Australia" | subscription database | ⛔ |
+| ASKI (Greece) | one 5-page partial list online, CC BY-NC 4.0, Greek authors only. The full 12 May 1967 annex (~400 titles) is not online; the "760 titles" index is from 1969, not 1967 | hand-curate at most |
+| Info-Türk banned books | 69 titles, static HTML, no ban dates or authority | leads only |
+| Pınar, Zensurgeschichte der Türkei | Vienna dissertation (2013), free PDF but all rights reserved | cite single titles only |
+| Eva Tas Foundation (NL 1943) | domain no longer resolves; no digitised occupation-era list found (NIOD 249-0115 is archival) | archive visit only |
