@@ -26,7 +26,7 @@ import { isOrganizationAuthor } from '@/lib/organization-authors'
 import { adminClient } from '@/lib/supabase'
 import { withDbRetry } from '@/lib/db-retry'
 import {
-  loadSimilarReasonLinks, loadCountryBans, loadReasonBans, findNewsForTitles,
+  loadSimilarReasonLinks, loadCountryBans, loadReasonBans,
 } from '@/lib/book-relations'
 import PageviewTracker from '@/components/pageview-tracker'
 import Breadcrumb from '@/components/breadcrumb'
@@ -1248,28 +1248,15 @@ export default async function BookPage({
     .map(([id, v]) => ({ id, slug: v.slug }))[0] ?? null
 
   const bookReasonIds = [...reasonFreqInBook.keys()]
-  // News-search title variants. For non-English books the English meaning often
-  // matches news headlines better than the canonical (transliterated) title, so
-  // every eligible variant ≥ 4 chars is a candidate needle. No SQL quoting
-  // needed any more — the matching happens in memory over the cached published
-  // set instead of as an OR-of-ILIKEs (see src/lib/book-relations.ts).
-  const newsTitleVariants = [
-    book.title,
-    book.title_english_meaningful,
-    book.title_native,
-    book.title_transliterated,
-  ].filter((t): t is string => !!t && t.trim().length >= 4)
-
   // ── Run all relation lookups in parallel ─────────────────────────────────────
   //
-  // All four are Data-Cache-backed (src/lib/book-relations.ts): none of them is
+  // All three are Data-Cache-backed (src/lib/book-relations.ts): none of them is
   // keyed by this book, only by its country / reason / reason-set, of which
   // there are at most a few hundred distinct values across the catalogue. On a
   // warm cache this whole block costs zero PostgREST round-trips, which is what
   // keeps a catalogue-wide crawl off the database.
-  const [similarMatches, newsItems, countryBans, reasonLinks] = await Promise.all([
+  const [similarMatches, countryBans, reasonLinks] = await Promise.all([
     loadSimilarReasonLinks(bookReasonIds),
-    findNewsForTitles(newsTitleVariants),
     loadCountryBans(primaryCountry?.code ?? null),
     loadReasonBans(primaryReason?.id ?? null),
   ])
@@ -1370,8 +1357,6 @@ export default async function BookPage({
       return { ...detail, year: meta.year, countryCode: meta.countryCode, countryName: meta.countryName }
     })
     .filter((b): b is RelatedBookDetail & { year: number | null; countryCode: string; countryName: string } => !!b)
-
-  const recentNews = newsItems
 
   // ── Deduplicated metadata for Related section ────────────────────────────────
   const uniqueCountries = [...new Map(
@@ -2710,42 +2695,6 @@ export default async function BookPage({
                 )}
               </div>
             )}
-          </div>
-        </section>
-      )}
-
-      {/* Recent news */}
-      {recentNews.length > 0 && (
-        <section className="mb-10">
-          <div className="flex items-center justify-between mb-3">
-            <h2 className="text-lg font-semibold">Recent news</h2>
-            <Link href="/news" className="text-xs text-gray-400 hover:text-gray-700 transition-colors">
-              All news →
-            </Link>
-          </div>
-          <div className="flex flex-col gap-3">
-            {recentNews.map((item) => (
-              <a
-                key={item.id}
-                href={item.source_url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group border border-gray-200 rounded-xl px-4 py-3 hover:border-gray-400 transition-colors"
-              >
-                <p className="text-sm font-medium text-gray-900 group-hover:underline leading-snug mb-1">
-                  {item.title}
-                </p>
-                <p className="text-xs text-gray-500 line-clamp-2 leading-relaxed mb-1.5">
-                  {item.summary}
-                </p>
-                <p className="text-xs text-gray-400">
-                  {item.source_name}
-                  {item.published_at && (
-                    <> · {new Date(item.published_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</>
-                  )}
-                </p>
-              </a>
-            ))}
           </div>
         </section>
       )}
