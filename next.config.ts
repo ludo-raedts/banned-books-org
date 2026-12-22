@@ -27,8 +27,11 @@ const nextConfig: NextConfig = {
   },
   images: {
     remotePatterns: ALLOWED_IMAGE_HOSTS.map(hostname => ({ protocol: 'https' as const, hostname })),
-    deviceSizes: [320, 640, 960],
-    imageSizes: [160, 240, 360],
+    // Four widths, not more: every extra width is another billed transformation
+    // and cache write per cover. Removing one makes URLs with that `w` return
+    // 400, so purge Cloudflare after deploying such a change.
+    deviceSizes: [640, 960],
+    imageSizes: [160, 360],
     formats: ['image/webp'],
     minimumCacheTTL: 31536000,
   },
