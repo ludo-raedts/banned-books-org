@@ -181,3 +181,7 @@ research"); ~47k US prison lists (we hold 14 prison-scope bans); ~2k small tail.
 - Europeana also lists Wienbibliothek copies of the 1762 and 1768 editions under the Public Domain
   Mark (record level only, not opened) — candidates for dating a title's first appearance.
 - Sample stage-0: `data/at-catalogus-1774/`. No database writes.
+- Full transcription and import dry-run (2026-12-22): 355 pages, 4,718 rows (3,940 books, 83
+  periodicals, 2 whole-category bans, 691 cross-references). The dry-run would add 3,563 register
+  entries and holds 464 rows flagged for review. Random page checks: every entry present, about
+  two word errors per page, mostly Fraktur proper names or silently modernised spelling. Not imported.

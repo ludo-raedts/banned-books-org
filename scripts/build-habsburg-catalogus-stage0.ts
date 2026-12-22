@@ -1,6 +1,6 @@
 /**
  * Habsburg "Catalogus librorum a Commissione Caes. Reg. Aulica prohibitorum" (Editio nova, Vienna:
- * Kaliwoda, 1774) — Stap 0 builder (READ-ONLY, no DB). PILOT 2026-12-22: 23 sample pages.
+ * Kaliwoda, 1774) — Stap 0 builder (READ-ONLY, no DB).
  *
  * The cumulative printed catalogue of the Vienna Bücher-Zensur-Hofkommission: every title prohibited
  * in the Habsburg hereditary lands and still on the list in 1774. One alphabet A–Z (title keyword
@@ -13,11 +13,13 @@
  *
  * Framing: state censorship (register framing 'repression') → REGISTER layer, never books/bans.
  *
+ *   python3 scripts/fetch-habsburg-catalogus-pages.py                 # IIIF → pages/c005…c359.jpg
  *   TESSDATA_PREFIX=… python3 scripts/ocr-habsburg-catalogus.py      # pages/c*.jpg → ocr-a.txt, ocr-b.txt
  *   npx tsx --env-file=.env.local scripts/transcribe-habsburg-catalogus-llm.ts   # pages → llm-<model>.txt
  *   npx tsx scripts/build-habsburg-catalogus-stage0.ts
  *
- * Output: data/at-catalogus-1774/stage0-sample-<date>.json + summary-sample-<date>.md
+ * Output: data/at-catalogus-1774/stage0-<date>.json + summary-<date>.md (stage0-sample-… when fewer
+ * than 300 pages are on disk). Rows with review_reasons should be checked against the scan.
  *
  * Printed entry forms (see summary): title-headed with inverted article/adjective in parentheses
  * ("Himmelsweg (der wahre) ein bewährtes Recept …"), author-headed in the genitive/with forenames in
@@ -29,14 +31,14 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { flagValue } from './lib/cli'
 
 const DIR = 'data/source-research/habsburg-catalogus-1774'
-const OUT = 'data/at-catalogus-1774'
+const OUT = flagValue('out') ?? 'data/at-catalogus-1774' // --out=<dir> for trial runs on a partial download
 const today = new Date().toISOString().slice(0, 10)
 const EDITION_YEAR = 1774
 // Primary text: the vision-model transcription (scripts/transcribe-habsburg-catalogus-llm.ts). Pass
 // --input=ocr-a.txt to parse the tesseract layout instead. ocr-b.txt (tesseract) always cross-checks years.
 const INPUT = flagValue('input') ?? 'llm-gpt-6-sol.txt'
 
-type Kind = 'book' | 'periodical' | 'xref'
+type Kind = 'book' | 'periodical' | 'blanket' | 'xref'
 type Lang = 'de' | 'fr' | 'la' | 'it' | 'en' | 'other'
 interface Row {
   edition: string
@@ -66,6 +68,7 @@ interface Row {
   year_confirmed: boolean | null // pass-A year also read by pass B (null = no year)
   sample_edge: boolean // entry may be cut by a page that is not in the sample
   skip_reason: string | null
+  review_reasons: string[]
 }
 
 const trim = (s: string) => s.replace(/\s+/g, ' ').trim()
@@ -204,6 +207,9 @@ const NACHTRAG_FROM = 351 // manifest structure "Nachtrag" = canvases 351–359
 const pagesA = readFileSync(`${DIR}/${INPUT}`, 'utf8').split('\f')
 const pagesB = new Map(readFileSync(`${DIR}/ocr-b.txt`, 'utf8').split('\f').map((p) => { const [h, ...r] = p.split('\n'); return [h.trim(), r.join('\n')] as const }))
 
+// wording checked by eye against the scan (these rows carry a whole-category ban, so they must be exact)
+const CHECKED_AGAINST_SCAN: Record<number, [string, string]> = { 117: ['wie sie Namen haben, verboten', 'wie sie Namen haben, verbothen'] }
+
 const rows: Row[] = []
 let leadInFragments = 0
 let prevCanvas = -99
@@ -213,8 +219,10 @@ const yearsA = new Map<number, { row: Row; year: number }[]>()
 
 function flush(edge = false) {
   if (!cur) return
-  const raw = norm(cur.text)
+  let raw = norm(cur.text)
   const canvas = cur.canvas
+  const fix = CHECKED_AGAINST_SCAN[canvas]
+  if (fix) raw = raw.replace(fix[0], fix[1])
   const body = cur.ditto ? trim(raw.replace(DITTO, '')) : raw
   const p = parseBody(body)
   let author: string | null = null
@@ -237,13 +245,21 @@ function flush(edge = false) {
     head = { headword: h.headword, headWord1: p.title.split(/[\s(,.]/)[0], author: h.author, printed: h.printed }
   }
   const pureXref = !!p.see && !p.format && !p.year && fold(natural).split(' ').length <= 4
-  const hint = AUTHOR_HINT.exec(natural)?.[1] ?? null
+  // whole categories forbidden in one line ("Alle Gespräche …, wie sie immer Namen haben mögen, sind … verbothen")
+  const blanket = /\balle\b/i.test(raw) && /\bverbot(?:h)?en\b/i.test(raw)
+  if (blanket) {
+    author = null
+    printed = null
+    natural = raw.replace(/^NB\.?\s*/, '')
+    headword = fold(natural.replace(/^alle\s+/i, '')).split(' ')[0]
+  }
+  const hint = blanket ? null : AUTHOR_HINT.exec(natural)?.[1] ?? null
   const c = canvases[canvas - 1]
   const pageId = c.images[0].resource.service['@id'].split('/').pop()
   const row: Row = {
     edition: String(EDITION_YEAR),
     section: canvas >= NACHTRAG_FROM ? 'nachtrag' : 'main',
-    kind: pureXref ? 'xref' : PERIODICAL.test(raw) ? 'periodical' : 'book',
+    kind: blanket ? 'blanket' : pureXref ? 'xref' : PERIODICAL.test(raw) ? 'periodical' : 'book',
     language: detectLang(natural),
     headword,
     printed_author: printed,
@@ -268,12 +284,32 @@ function flush(edge = false) {
     year_confirmed: null,
     sample_edge: cur.edge || edge,
     skip_reason: pureXref ? 'cross-reference' : orphanDitto ? 'ditto-head-outside-sample' : null,
+    review_reasons: [],
   }
-  if (fold(row.title_natural).length >= 3) {
+  // "Loccatelli (Petri) sieh Exorcismi" has nothing left once head and reference are split off
+  if (row.kind === 'xref' && !row.title_natural) row.title_natural = row.printed_author ?? row.title
+  if (fold(row.title_natural).length >= 3 || row.kind === 'xref') {
     rows.push(row)
     if (row.pub_year !== null) { const l = yearsA.get(canvas) ?? []; l.push({ row, year: row.pub_year }); yearsA.set(canvas, l) }
   }
   cur = null
+}
+
+const IS_TESSERACT = INPUT.startsWith('ocr')
+// tesseract layout: tells per page whether it opens mid-entry and how many entries it starts
+const layout = new Map(readFileSync(`${DIR}/ocr-a.txt`, 'utf8').split('\f').map((p) => {
+  const [h, ...l] = p.split('\n')
+  const body = l.filter((x) => x.trim() && !/^\s*[A-Z]\.?\s*$/.test(x))
+  return [h.trim(), { opensMidEntry: /^ {8}/.test(body[0] ?? ''), firstLine: (body[0] ?? '').replace(/^[^\p{L}\d]+/u, '') }] as const
+}))
+const LETTER_HEADING = /^(?:(?:[A-Z]|u|und)\s?[.,]?\s*[-—–]?\s*){1,4}$|^Nachtrag\.?$/
+const entryStarts = new Map<number, number>()
+let tailDisagreements = 0
+
+const append = (text: string) => {
+  // rejoin line-end hyphenation (antiqua "-", Fraktur "=" read as - = « z)
+  if (/[a-zäöüſ][-=«»]$/.test(cur!.text) && /^[a-zäöüſ]/.test(text)) cur!.text = cur!.text.slice(0, -1) + text
+  else cur!.text += ' ' + text
 }
 
 for (const pg of pagesA) {
@@ -281,28 +317,52 @@ for (const pg of pagesA) {
   const canvas = parseInt(hdr.replace(/\D/g, ''), 10)
   const contiguous = canvas === prevCanvas + 1
   if (!contiguous) { flush(true); head = null }
-  // catchword / signature mark on the last line
-  while (lines.length && /^\s*(?:[A-Z]{1,2}\s?\d?\s+)?\S{1,8}[-=«»]?\s*$/.test(lines[lines.length - 1]) && lines[lines.length - 1].trim().length < 12 && !FORMAT.test(lines[lines.length - 1]) && !/\d{4}/.test(lines[lines.length - 1])) lines.pop()
-  if (lines.length) lines[lines.length - 1] = lines[lines.length - 1].replace(/\s+(?:[A-Z]{1,2}\s?\d\s+)?[A-ZÄÖÜ][a-zäöü]{0,6}[-=«»]\s*$/, '')
+  else if (canvas === NACHTRAG_FROM) { flush(); head = null } // the supplement restarts the alphabet
+  if (IS_TESSERACT) {
+    // catchword / signature mark on the last line
+    while (lines.length && /^\s*(?:[A-Z]{1,2}\s?\d?\s+)?\S{1,8}[-=«»]?\s*$/.test(lines[lines.length - 1]) && lines[lines.length - 1].trim().length < 12 && !FORMAT.test(lines[lines.length - 1]) && !/\d{4}/.test(lines[lines.length - 1])) lines.pop()
+    if (lines.length) lines[lines.length - 1] = lines[lines.length - 1].replace(/\s+(?:[A-Z]{1,2}\s?\d\s+)?[A-ZÄÖÜ][a-zäöü]{0,6}[-=«»]\s*$/, '')
+  }
   let sawEntry = contiguous && !!cur
+  let first = true
   for (const line0 of lines) {
     const line = line0.replace(/\s+$/, '')
-    const bare = line.trim()
-    if (!bare) continue
-    if (/^[A-Z]\.?$/.test(bare)) continue // letter divider
+    let bare = line.trim()
+    if (!bare || LETTER_HEADING.test(bare)) continue
     const indent = line.length - line.trimStart().length
-    const isDitto = DITTO.test(bare) && indent <= 2
-    if (isDitto || indent === 0) {
+    let tail = false
+    if (!IS_TESSERACT && first) {
+      // the model marks a page-opening tail with "…"; the tesseract layout catches unmarked ones
+      const marked = /^(?:…|\.\.\.)/.test(bare)
+      const layoutSays = layout.get(hdr.trim())?.opensMidEntry ?? false
+      // neither signal is reliable on a capitalised line (both were seen on complete entries at the top of
+      // a page): a tail needs a lowercase/digit start, or both the mark and the measured indentation
+      const startsLower = /^(?:…|\.\.\.)?\s*[a-zäöü0-9]/.test(bare)
+      // the model sometimes lowercases the first word of a complete entry ("… livre (le) à la mode");
+      // tesseract's capital on the same letter wins
+      const plain = bare.replace(/^(?:…|\.\.\.)\s*/, '')
+      const inPrint = layout.get(hdr.trim())?.firstLine.charAt(0) ?? ''
+      const lowercased = /^[a-zäöü]/.test(plain) && inPrint === plain.charAt(0).toUpperCase()
+      if (lowercased) bare = plain.charAt(0).toUpperCase() + plain.slice(1)
+      tail = !DITTO.test(bare) && !lowercased && (startsLower || (marked && layoutSays))
+      if (marked !== layoutSays) tailDisagreements++
+    }
+    first = false
+    bare = bare.replace(/^(?:…|\.\.\.)\s*/, '')
+    if (!bare) continue
+    const isDitto = !tail && DITTO.test(bare) && indent <= 2
+    if (tail) {
+      if (cur && sawEntry) append(bare)
+      else leadInFragments++
+    } else if (isDitto || indent === 0) {
       flush()
       cur = { text: bare, canvas, ditto: isDitto, edge: false }
+      entryStarts.set(canvas, (entryStarts.get(canvas) ?? 0) + 1)
       sawEntry = true
     } else if (cur && sawEntry) {
-      // rejoin line-end hyphenation (antiqua "-", Fraktur "=" read as - = « z)
-      if (/[a-zäöüſ][-=«»]$/.test(cur.text) && /^[a-zäöüſ]/.test(bare)) cur.text = cur.text.slice(0, -1) + bare
-      else cur.text += ' ' + bare
-    } else if (!sawEntry) {
+      append(bare)
+    } else {
       leadInFragments++ // tail of an entry that starts on a page outside the sample
-      sawEntry = false
     }
   }
   prevCanvas = canvas
@@ -322,19 +382,54 @@ function lcsMatch(a: number[], b: number[]): boolean[] {
   }
   return ok
 }
+// a year counts as confirmed when either tesseract pass (different model, scale) read the same one
+const pagesT = new Map(readFileSync(`${DIR}/ocr-a.txt`, 'utf8').split('\f').map((p) => { const [h, ...r] = p.split('\n'); return [h.trim(), r.join('\n')] as const }))
 for (const [canvas, list] of yearsA) {
-  const b = pagesB.get(`@@ c${String(canvas).padStart(3, '0')}`) ?? ''
-  const yb = [...b.matchAll(/\b(1[4-7]\d\d)\b/g)].map((m) => +m[1])
-  const ok = lcsMatch(list.map((x) => x.year), yb)
-  list.forEach((x, i) => { x.row.year_confirmed = ok[i] })
+  const hdr = `@@ c${String(canvas).padStart(3, '0')}`
+  const seen = [pagesB, pagesT].map((src) => lcsMatch(list.map((x) => x.year), [...(src.get(hdr) ?? '').matchAll(/\b(1[4-7]\d\d)\b/g)].map((m) => +m[1])))
+  list.forEach((x, i) => { x.row.year_confirmed = seen.some((ok) => ok[i]) })
 }
 for (const r of rows) {
   r.noise_reasons = noise(r.raw, r.pub_year, r.year_confirmed)
   r.ocr_noisy = r.noise_reasons.some((x) => x !== 'no-format' && x !== 'year-unconfirmed') // those two are review hints, not damage
 }
 
+// hallucination guard: the words of an entry must show up in at least one independent tesseract
+// reading of its page (or the next, for entries that run over)
+const words = (t: string) => fold(t.replace(/ſ/g, 's').replace(/[-=«»]\n\s*/g, '')).split(' ').filter((w) => w.length >= 5 && !/^\d+$/.test(w))
+const ocrWords = new Map<number, Set<string>>()
+for (const src of [pagesB, pagesT]) for (const [hdr, text] of src) {
+  const canvas = parseInt(hdr.replace(/\D/g, ''), 10)
+  const set = ocrWords.get(canvas) ?? new Set<string>()
+  for (const w of words(text)) set.add(w)
+  ocrWords.set(canvas, set)
+}
+const unsupported = new Set<Row>()
+for (const r of rows) {
+  const w = words(r.raw)
+  if (w.length < 3) continue
+  const found = w.filter((x) => ocrWords.get(r.canvas)?.has(x) || ocrWords.get(r.canvas + 1)?.has(x)).length
+  if (found / w.length < 0.4) unsupported.add(r)
+}
+
+// alphabet check: a head entry whose initial differs from both neighbouring head entries is misread or mis-split
+const GROUP: Record<string, string> = { j: 'i', u: 'v', q: 'p', y: 'x', z: 'x' }
+const initial = (r: Row) => { const c = (r.headword ?? '').charAt(0); return GROUP[c] ?? c }
+const heads = rows.filter((r) => !DITTO.test(r.raw) && r.headword)
+const outOfOrder = new Set<Row>()
+for (let i = 1; i < heads.length - 1; i++) {
+  const [a, b, c] = [initial(heads[i - 1]), initial(heads[i]), initial(heads[i + 1])]
+  if (heads[i - 1].section === heads[i + 1].section && a === c && a !== b) outOfOrder.add(heads[i])
+}
+for (const r of rows) {
+  r.review_reasons = [...(r.ocr_noisy ? r.noise_reasons.filter((x) => x !== 'no-format') : []), ...(r.year_confirmed === false ? ['year-unconfirmed'] : []), ...(outOfOrder.has(r) ? ['out-of-alphabet'] : []), ...(unsupported.has(r) ? ['not-seen-by-tesseract'] : [])]
+  r.review_reasons = r.kind === 'blanket' && CHECKED_AGAINST_SCAN[r.canvas] ? [] : [...new Set(r.review_reasons)]
+}
+
+const FULL = pagesA.length >= 300
+const suffix = `${FULL ? '' : 'sample-'}${today}`
 mkdirSync(OUT, { recursive: true })
-const file = `${OUT}/stage0-sample-${today}.json`
+const file = `${OUT}/stage0-${suffix}.json`
 writeFileSync(file, JSON.stringify(rows.map((r, i) => ({ seq: i + 1, ...r })), null, 1))
 
 const n = rows.length
@@ -343,20 +438,22 @@ const pct = (x: number, d = n) => `${x} (${((100 * x) / d).toFixed(0)}%)`
 const pagesN = pagesA.length
 const entries = rows.filter((r) => r.kind !== 'xref')
 const tally = (xs: string[]) => Object.entries(xs.reduce<Record<string, number>>((a, k) => { a[k] = (a[k] ?? 0) + 1; return a }, {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(' · ')
+const line = (r: Row, i: number) => `${i + 1}. c${r.canvas} [${r.kind}/${r.language}${r.review_reasons.length ? `/${r.review_reasons.join(',')}` : ''}] ${r.author_display ? `{${r.author_display}} ` : ''}${r.title_natural} | ${r.imprint ?? '—'} | ${r.format ?? '—'}${r.note ? ` | note: ${r.note}` : ''}${r.see ? ` | see: ${r.see}` : ''}`
 const md = [
-  `# Habsburg Catalogus 1774 — stage-0 SAMPLE — ${today}`,
-  `input ${INPUT} · pages ${pagesN} · parsed rows ${n} (${(n / pagesN).toFixed(1)}/page) · lead-in fragments dropped ${leadInFragments}`,
+  `# Habsburg Catalogus 1774 — stage-0 ${FULL ? 'FULL' : 'SAMPLE'} — ${today}`,
+  `input ${INPUT} · pages ${pagesN} · parsed rows ${n} (${(n / pagesN).toFixed(1)}/page) · lead-in fragments dropped ${leadInFragments} · page-tail disagreements ${tailDisagreements}`,
   `kind: ${tally(rows.map((r) => r.kind))}`,
+  `section: ${tally(rows.map((r) => r.section))}`,
   `language (non-xref): ${tally(entries.map((r) => r.language))}`,
   `ditto entries: ${cnt((r) => DITTO.test(r.raw))} · author-headed: ${cnt((r) => !!r.author_display)} · author hint in title: ${cnt((r) => !!r.author_hint)}`,
   `with year: ${pct(cnt((r) => r.pub_year !== null && r.kind !== 'xref'), entries.length)} · with place: ${pct(cnt((r) => !!r.pub_place), entries.length)} · with format: ${pct(cnt((r) => !!r.format), entries.length)}`,
-  `year confirmed by 2nd OCR pass: ${pct(cnt((r) => r.year_confirmed === true), cnt((r) => r.pub_year !== null))}`,
+  `year confirmed by a tesseract pass: ${pct(cnt((r) => r.year_confirmed === true), cnt((r) => r.pub_year !== null))}`,
   `ocr_noisy (heuristic): ${pct(cnt((r) => r.ocr_noisy))} · reasons: ${tally(rows.flatMap((r) => r.noise_reasons))}`,
+  `rows to review: ${pct(cnt((r) => r.review_reasons.length > 0))} · ${tally(rows.flatMap((r) => r.review_reasons))}`,
   `sample-edge rows: ${cnt((r) => r.sample_edge)}`,
   '',
-  '## rows',
-  ...rows.map((r, i) => `${i + 1}. c${r.canvas} [${r.kind}/${r.language}${r.ocr_noisy ? '/NOISY' : ''}${r.year_confirmed === false ? '/yr?' : ''}] ${r.author_display ? `{${r.author_display}} ` : ''}${r.title_natural} | ${r.imprint ?? '—'} | ${r.format ?? '—'}${r.note ? ` | note: ${r.note}` : ''}${r.see ? ` | see: ${r.see}` : ''}`),
+  ...(FULL ? ['## rows flagged for review (first 150)', ...rows.map((r, i) => ({ r, i })).filter((x) => x.r.review_reasons.length).slice(0, 150).map((x) => line(x.r, x.i))] : ['## rows', ...rows.map(line)]),
 ].join('\n')
-writeFileSync(`${OUT}/summary-sample-${today}.md`, md)
-console.log(md.split('\n').slice(0, 11).join('\n'))
+writeFileSync(`${OUT}/summary-${suffix}.md`, md)
+console.log(md.split('\n').slice(0, 13).join('\n'))
 console.log('\nwrote', file)

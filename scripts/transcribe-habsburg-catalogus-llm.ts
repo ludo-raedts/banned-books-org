@@ -3,18 +3,20 @@
  * Alternative to scripts/ocr-habsburg-catalogus.py (tesseract), writing the same layout format, so
  * build-habsburg-catalogus-stage0.ts can parse either. Images are the public-domain Wienbibliothek scans.
  *
- *   npx tsx --env-file=.env.local scripts/transcribe-habsburg-catalogus-llm.ts --model=gemini-3.8-flash --pages=18,60,143,311
+ *   npx tsx --env-file=.env.local scripts/transcribe-habsburg-catalogus-llm.ts --pages=18,60,143,311
  *
- * Output: data/source-research/habsburg-catalogus-1774/llm-<model>.txt (gitignored)
+ * Resumable: each page is checkpointed in llm-<model>/c<canvas>.json; reruns only do missing pages.
+ * Output: data/source-research/habsburg-catalogus-1774/llm-<model>.txt (gitignored). A line starting
+ * "…" is the tail of the previous page's last entry; build-habsburg-catalogus-stage0.ts rejoins it.
  */
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs'
 import OpenAI from 'openai'
 import { GoogleGenAI } from '@google/genai'
 import { flagValue } from './lib/cli'
-import { GEMINI_STRONG } from '../src/lib/llm-models'
+import { OPENAI_STRONG } from '../src/lib/llm-models'
 
 const DIR = 'data/source-research/habsburg-catalogus-1774'
-const MODEL = flagValue('model') ?? GEMINI_STRONG
+const MODEL = flagValue('model') ?? OPENAI_STRONG
 const only = flagValue('pages')?.split(',').map((n) => `c${n.trim().padStart(3, '0')}`)
 
 const PROMPT = `This is one page of an 18th-century printed catalogue of prohibited books (Vienna, 1774), set in a mix of Fraktur and roman type, in German, Latin, French, Italian and English.
@@ -49,21 +51,54 @@ async function transcribe(jpg: Buffer): Promise<{ text: string; input: number; o
 
 async function main() {
   const pages = readdirSync(`${DIR}/pages`).filter((f) => f.endsWith('.jpg')).map((f) => f.slice(0, -4)).filter((p) => !only || only.includes(p)).sort()
+  const cache = `${DIR}/llm-${MODEL}`
+  mkdirSync(cache, { recursive: true })
+  const todo = pages.filter((p) => !existsSync(`${cache}/${p}.json`))
+  console.log(`${pages.length} pages, ${todo.length} to transcribe`)
+  let next = 0
+  let done = 0
+  const failed: string[] = []
+  async function worker() {
+    while (next < todo.length && failed.length < 8) {
+      const p = todo[next++]
+      for (let attempt = 1; ; attempt++) {
+        try {
+          const r = await transcribe(readFileSync(`${DIR}/pages/${p}.jpg`))
+          if (!r.text.trim()) throw new Error('empty answer')
+          writeFileSync(`${cache}/${p}.json`, JSON.stringify(r))
+          if (++done % 25 === 0) console.log(`… ${done}/${todo.length}`)
+          break
+        } catch (e) {
+          const status = (e as { status?: number }).status
+          if (attempt < 4 && (!status || status === 429 || status >= 500)) {
+            await new Promise((res) => setTimeout(res, 5000 * attempt * attempt))
+            continue
+          }
+          failed.push(p)
+          console.log(`${p} failed: ${status ?? ''} ${(e as Error).message.slice(0, 200)}`)
+          break
+        }
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 6 }, worker))
+
   const out: string[] = []
   let input = 0
   let output = 0
-  const t0 = Date.now()
+  let missing = 0
   for (const p of pages) {
-    const r = await transcribe(readFileSync(`${DIR}/pages/${p}.jpg`))
+    if (!existsSync(`${cache}/${p}.json`)) { missing++; continue }
+    const r = JSON.parse(readFileSync(`${cache}/${p}.json`, 'utf8')) as { text: string; input: number; output: number }
     input += r.input
     output += r.output
-    const lines = r.text.replace(/^```\w*\n?|```$/gm, '').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('…'))
+    const lines = r.text.replace(/^```\w*\n?|```$/gm, '').split('\n').map((l) => l.trim()).filter(Boolean)
     out.push(`@@ ${p}\n${lines.map((l) => (/^[—–-]\s?[—–-]/.test(l) ? `  ${l}` : l)).join('\n')}`)
-    console.log(p, lines.length, 'entries')
   }
   const file = `${DIR}/llm-${MODEL}.txt`
   writeFileSync(file, out.join('\f'))
-  console.log(`${pages.length} pages · ${input} input + ${output} output tokens · ${((Date.now() - t0) / 1000 / pages.length).toFixed(0)}s/page → ${file}`)
+  console.log(`${out.length}/${pages.length} pages · ${input} input + ${output} output tokens → ${file}`)
+  if (missing) process.exitCode = 1
 }
 
 void main()

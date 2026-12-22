@@ -19,6 +19,7 @@ tesseract's configs/ dir so `tsv` is found).
   TESSDATA_PREFIX=data/source-research/habsburg-catalogus-1774/tessdata \
     python3 scripts/ocr-habsburg-catalogus.py
 
+Resumable: per-page results are kept in ocr/ (delete that folder after changing run_a/run_b).
 Input : data/source-research/habsburg-catalogus-1774/pages/c<canvas>.jpg   (gitignored)
 Output: data/source-research/habsburg-catalogus-1774/ocr-a.txt, ocr-b.txt  (pages separated by form
         feed, each page starts with a line "@@ c<canvas>")
@@ -90,12 +91,26 @@ def run_b(jpg: Path, tmp: str) -> str:
     return Path(base + '.txt').read_text(encoding='utf8')
 
 
+def cached(run, jpg: Path, kind: str, tmp: str) -> str:
+    out = DIR / 'ocr' / f'{jpg.stem}.{kind}.txt'
+    if not out.exists():
+        text = run(jpg, tmp)
+        part = out.with_suffix('.part')
+        part.write_text(text, encoding='utf8')
+        part.rename(out)
+    return out.read_text(encoding='utf8')
+
+
 def main() -> None:
-    jpgs = sorted((DIR / 'pages').glob('c*.jpg'))
+    # optional argument: last canvas to process (useful while the download is still running)
+    upto = int(sys.argv[1]) if len(sys.argv) > 1 else 10_000
+    jpgs = [p for p in sorted((DIR / 'pages').glob('c*.jpg')) if int(p.stem[1:]) <= upto]
+    (DIR / 'ocr').mkdir(exist_ok=True)
+    os.environ['OMP_THREAD_LIMIT'] = '1'  # one core per tesseract process; we parallelise per page
     with tempfile.TemporaryDirectory() as tmp:
-        with ThreadPoolExecutor(max_workers=4) as ex:
-            a = list(ex.map(lambda p: run_a(p, tmp), jpgs))
-            b = list(ex.map(lambda p: run_b(p, tmp), jpgs))
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            a = list(ex.map(lambda p: cached(run_a, p, 'a', tmp), jpgs))
+            b = list(ex.map(lambda p: cached(run_b, p, 'b', tmp), jpgs))
     (DIR / 'ocr-a.txt').write_text('\f'.join(f'@@ {p.stem}\n{t}' for p, t in zip(jpgs, a)), encoding='utf8')
     (DIR / 'ocr-b.txt').write_text('\f'.join(f'@@ {p.stem}\n{t}' for p, t in zip(jpgs, b)), encoding='utf8')
     print(len(jpgs), 'pages ->', DIR / 'ocr-a.txt', DIR / 'ocr-b.txt')

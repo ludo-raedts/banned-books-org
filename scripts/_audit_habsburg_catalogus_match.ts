@@ -4,7 +4,7 @@
  * Also lists slug hits without an author to check, and entries whose named author is in our catalogue
  * (the ceiling for a manual tier (b)). Nothing is written to the database.
  *
- *   npx tsx --env-file=.env.local scripts/_audit_habsburg_catalogus_match.ts [--date=2026-12-22]
+ *   npx tsx --env-file=.env.local scripts/_audit_habsburg_catalogus_match.ts [--date=2026-12-22] [--input=<stage0 json>]
  */
 import { readFileSync } from 'node:fs'
 import { newPgClient } from '../src/lib/wikipedia/importer'
@@ -13,7 +13,7 @@ import { flagValue } from './lib/cli'
 
 const DATE = flagValue('date') ?? '2026-12-22'
 const rows: { seq: number; kind: string; title: string; title_natural: string; author_display: string | null; author_hint: string | null; raw: string }[] =
-  JSON.parse(readFileSync(`data/at-catalogus-1774/stage0-sample-${DATE}.json`, 'utf8'))
+  JSON.parse(readFileSync(flagValue('input') ?? `data/at-catalogus-1774/stage0-${DATE}.json`, 'utf8'))
 
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim()
 
@@ -111,7 +111,7 @@ async function main() {
     await pg.query('ROLLBACK')
 
     console.log(`fuzzy title candidates: ${fuzzy.length}\n  ${fuzzy.join('\n  ')}`)
-    console.log(`book entries in sample: ${entries.length}`)
+    console.log(`book entries: ${entries.length}`)
     console.log(`tier (a) title slug + author agrees: ${tierA.size}\n  ${[...tierA.values()].join('\n  ')}`)
     console.log(`title slug hit, author does not confirm: ${titleOnly.size}\n  ${[...titleOnly.values()].join('\n  ')}`)
     console.log(`catalogued author named in the entry (tier b candidates, hand-check): ${authorKnown.length}\n  ${authorKnown.join('\n  ')}`)
