@@ -187,7 +187,8 @@ research"); ~47k US prison lists (we hold 14 prison-scope bans); ~2k small tail.
   two word errors per page, mostly Fraktur proper names or silently modernised spelling.
 - Imported 2026-12-22 as register list `at-1774` (3,563 entries; register total 39,760 → 43,323).
   Open: the 464 held rows, and linking entries to books we already hold.
-- Matches hand-checked and dry-run (2026-12-22): 200 register entries are 182 books we already
-  hold (`data/at-catalogus-1774/matches-2026-12-22.json`, plan in `matches-plan.md`). Applying
-  `scripts/import-habsburg-catalogus-register-matches.ts --apply` would add 182 undated AT bans
-  (7 today). NOT applied. 4 doubtful pairs are listed in the same file and left out.
+- Matches hand-checked (2026-12-22): 200 register entries are 182 books we already
+  hold (`data/at-catalogus-1774/matches-2026-12-22.json`, plan in `matches-plan.md`).
+- Applied 2026-12-22: 182 undated AT bans (AT 7 → 189 bans, 6 → 188 books; all bans 57,553 →
+  57,735), 200 register entries linked, `at-1774` further titles 3,490 → 3,290. Integrity audit
+  exit 0. 4 doubtful pairs are listed in the matches file and left out.
