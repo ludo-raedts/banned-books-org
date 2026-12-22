@@ -5,12 +5,13 @@
 // Renames authors, moves single books that sat under the wrong head entry, merges records that
 // are one person, and retitles their "— All works" records. Old slugs stay as alias rows.
 // JSON backup before writing, one transaction, every step must touch exactly the planned rows.
-//   npx tsx --env-file=.env.local scripts/_fix_index_1877_ocr_2026_12.ts           # dry-run (read only)
+// APPLIED 2026-12-22 (backup data/index-1877-ocr-backup-2026-12-22.json). Do not run again.
+//   npx tsx --env-file=.env.local scripts/archive/_fix_index_1877_ocr_2026_12.ts   # dry-run (read only)
 //   … --apply                                                                      # persist
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
-import { newPgClient } from '../src/lib/wikipedia/importer'
-import { slugify } from '../src/lib/imports/slugify'
-import { isApply } from './lib/cli'
+import { newPgClient } from '../../src/lib/wikipedia/importer'
+import { slugify } from '../../src/lib/imports/slugify'
+import { isApply } from '../lib/cli'
 
 const APPLY = isApply()
 const ANONYMOUS = 33

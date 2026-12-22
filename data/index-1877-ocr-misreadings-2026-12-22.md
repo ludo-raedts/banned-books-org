@@ -1,6 +1,6 @@
 # Index 1877: misread author names (2026-12-22)
 
-Author records created by the import of the 1877 Index Librorum Prohibitorum (ban source 13482) whose name differs from what the page prints. **Nothing has been written to the database.**
+Author records created by the import of the 1877 Index Librorum Prohibitorum (ban source 13482) whose name differs from what the page prints. **Applied to the database on 2026-12-22**; the pre-change rows are in `data/index-1877-ocr-backup-2026-12-22.json`. The "now" columns below show the names as they were before.
 
 ## Coverage
 
@@ -20,7 +20,7 @@ Author records created by the import of the 1877 Index Librorum Prohibitorum (ba
 | wrong biography/photo removed | 2 |
 | held, not changed | 12 |
 
-Exact database row counts: run `npx tsx --env-file=.env.local scripts/_fix_index_1877_ocr_2026_12.ts` (read-only without `--apply`).
+Database rows changed (`scripts/archive/_fix_index_1877_ocr_2026_12.ts`): 911 authors renamed, 11 created, 18 deleted (13 merged, 5 without books); 27 book-author links moved and 1 removed; 345 "All works" books retitled, 4 merged away, 1 more book retitled; 3 duplicate bans removed and 1 moved; 924 author and 350 book slug aliases added; 2 author profiles cleared.
 
 ## Renames where the name was a different one, not only misspelled
 
