@@ -25,10 +25,10 @@ type StatusBuckets = {
 // Mode) — i.e. genuinely suspicious traffic. Without this, the bare threats
 // number reads as "under attack" when it's mostly our own bot policy at work.
 export type ThreatBreakdown = {
-  ownRules: number   // source = firewallCustom (our rules)
+  ownRules: number   // source = firewallCustom + ratelimit (our rules)
   managed: number    // source = firewallManaged (CF managed ruleset — exploits)
   botFight: number   // source = botFight (legacy Bot Fight Mode)
-  other: number      // anything else (rate limit, etc.)
+  other: number      // any other source
   truncated: boolean // hit the pagination safety cap → counts are a floor
 }
 
@@ -183,7 +183,7 @@ async function fetchThreatBreakdown(token: string, zone: string, since: string):
       // were actually blocked or challenged are threats; counting the rest made
       // "your bot rules" exceed Cloudflare's own threat total.
       if (!isBlockOrChallenge(e.action)) continue
-      if (e.source === 'firewallCustom') out.ownRules++
+      if (e.source === 'firewallCustom' || e.source === 'ratelimit') out.ownRules++
       else if (e.source === 'firewallManaged') out.managed++
       else if (e.source === 'botFight') out.botFight++
       else out.other++

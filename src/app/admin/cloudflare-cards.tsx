@@ -194,7 +194,7 @@ export default async function CloudflareCards() {
           />
           <Metric
             label="Threats"
-            tooltip="Cloudflare's own threat metric. The line below counts a different thing — every request your custom rules blocked or challenged — so the two numbers need not match. Split below into your own bot rules (scrapers / AI-training crawlers / empty UA — deliberate policy) vs. genuinely suspicious (CF's managed ruleset & Bot Fight Mode catching exploits)."
+            tooltip="Cloudflare's own threat metric. The line below counts a different thing — every request your custom rules blocked or challenged — so the two numbers need not match. Split below into your own bot rules (scrapers / AI-training crawlers / empty UA / image rate limit — deliberate policy) vs. genuinely suspicious (CF's managed ruleset & Bot Fight Mode catching exploits)."
             value={compactNumber(totals.threats)}
             valueClassName={suspicious > 0 ? 'text-amber-600' : 'text-gray-900'}
             current={totals.threats}
@@ -205,7 +205,7 @@ export default async function CloudflareCards() {
         {totals.threats > 0 && (
           <p className="text-[11px] text-gray-500 leading-snug -mt-1">
             your rules blocked/challenged{' '}
-            <span className="font-medium text-gray-700" title="firewallCustom — scrapers, AI-training crawlers, empty UA. Deliberate policy, not an attack.">
+            <span className="font-medium text-gray-700" title="firewallCustom + rate limit — scrapers, AI-training crawlers, empty UA, image bursts. Deliberate policy, not an attack.">
               {compactNumber(threatBreakdown.ownRules)}{threatBreakdown.truncated ? '+' : ''} requests
             </span>{' '}·{' '}
             <span
