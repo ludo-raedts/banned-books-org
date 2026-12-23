@@ -1,0 +1,1507 @@
+{
+ "source": 13482,
+ "changes": [
+  {
+   "book_id": 28379,
+   "ban_id": 49842,
+   "author": "William Alabaster",
+   "title": "Apparatus in revelationem Iesu Christi",
+   "page": 5,
+   "print": "Nisi fuerit ex correctis ab auctore, et impressis Romae",
+   "kind": "restriction",
+   "from": {
+    "year": 1610,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1610,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28391,
+   "ban_id": 49854,
+   "author": "Albertus of Strasbourg",
+   "title": "Chronicon",
+   "page": 5,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 28698,
+   "ban_id": 50161,
+   "author": "Benedictus de Benedictis",
+   "title": "Antithesis de antichristo contra Guillielmum Witackerum",
+   "page": 27,
+   "print": "Nisi fuerit ex correctis, et impressis Romae",
+   "kind": "restriction",
+   "from": {
+    "year": 1610,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1610,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28870,
+   "ban_id": 50333,
+   "author": "Giovanni Bottero",
+   "title": "Relationi universali",
+   "page": 38,
+   "print": "Non permittuntur, nisi correctae juxta editionem Taurinensem",
+   "kind": "restriction",
+   "from": {
+    "year": 1622,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1622,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28871,
+   "ban_id": 50334,
+   "author": "Zacharias Boverius",
+   "title": "Annali dell'ordine de’ frati minori cappuccini",
+   "page": 38,
+   "print": "Nisi fuerint correcti (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1652,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1652,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28886,
+   "ban_id": 50349,
+   "author": "Guilelmus Brauczek",
+   "title": "Brevis relatio de origine, et divisione religionis s. Francisci",
+   "page": 39,
+   "print": "Non permittitur, nisi deletis litaniis",
+   "kind": "restriction",
+   "from": {
+    "year": 1666,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1666,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28957,
+   "ban_id": 50420,
+   "author": "Anonymous",
+   "title": "Bullarii magni romani Tomus IV",
+   "page": 43,
+   "print": "Donec auferantur Constitutio XXV (and six pages)",
+   "kind": "restriction",
+   "from": {
+    "year": 1656,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1656,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28958,
+   "ban_id": 50421,
+   "author": "Anonymous",
+   "title": "Bullarii romani ab Urbano VIII. usque ad Clementem X. tomus V",
+   "page": 43,
+   "print": "Donec in eo ponatur Bulla Alexandri VII",
+   "kind": "restriction",
+   "from": {
+    "year": 1684,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1684,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 28980,
+   "ban_id": 50443,
+   "author": "Charles Dumoulin",
+   "title": "Tractatus de eo quod interest, ad theoricam praximque utilissimus",
+   "page": 46,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 28986,
+   "ban_id": 50449,
+   "author": "Damiano Caccini",
+   "title": "Attestazioni, e fedi fatte in difesa del p. D. Damiano Caccini",
+   "page": 46,
+   "print": "Decr. 4 Iul. 1661 (Caccini margin brace); the 1662 donec corrig. belongs to Cadana",
+   "kind": "wrong year and action",
+   "from": {
+    "year": 1662,
+    "action": "restricted"
+   },
+   "to": {
+    "year": 1661,
+    "action": "banned",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29028,
+   "ban_id": 50491,
+   "author": "Laelius Capilupus",
+   "title": "Cento ex Virgilio de vita monachorum, quos vulgo fratres appellant",
+   "page": 49,
+   "print": "Nisi fuerit expurgatus",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29090,
+   "ban_id": 50553,
+   "author": "Baldassare Castiglione",
+   "title": "Il Cortegiano",
+   "page": 54,
+   "print": "Nisi fuerit ex correctis iuxta editionem Venetam anni 1584",
+   "kind": "restriction",
+   "from": {
+    "year": 1623,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1623,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29094,
+   "ban_id": 50557,
+   "author": "Ioannes Casus",
+   "title": "Sphaera civitatis, hoc est reipublicae recte ac pie secundum leges administrandae ratio",
+   "page": 54,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29195,
+   "ban_id": 50658,
+   "author": "Fil. Ciammaricone",
+   "title": "Historia sagra di s. Veneranda Parasceve cittadina di Sezza; Nisi corrigatur epistola ad academicos Setinos",
+   "page": 62,
+   "print": "Nisi corrigatur epistola ad academicos Setinos",
+   "kind": "restriction",
+   "from": {
+    "year": 1709,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1709,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29244,
+   "ban_id": 50707,
+   "author": "Merlinus Coccaius",
+   "title": "Macaronicorum opus",
+   "page": 65,
+   "print": "Nisi repurgatum fuerit",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29275,
+   "ban_id": 50738,
+   "author": "Anonymous",
+   "title": "Correctio figurarum omnium sacrae Scripturae",
+   "page": 68,
+   "print": "Nisi expurgetur",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29315,
+   "ban_id": 50778,
+   "author": "Anonymous",
+   "title": "Compendio critico della storia veneta, e moderna",
+   "page": 71,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1784,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1784,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29443,
+   "ban_id": 50907,
+   "author": "Battista da Crema",
+   "title": "Battista da Crema — All works",
+   "page": 80,
+   "print": "Nisi emendentur",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29478,
+   "ban_id": 50942,
+   "author": "Joannes Cuspinianus",
+   "title": "De caesaribus",
+   "page": 82,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29500,
+   "ban_id": 50964,
+   "author": "Henricus Decimator",
+   "title": "Sylva vocabulorum, et phrasium cum solutae, tum ligatae orationis",
+   "page": 84,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29577,
+   "ban_id": 51041,
+   "author": "Richardus Dinothus",
+   "title": "Adversaria historica",
+   "page": 91,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29767,
+   "ban_id": 51231,
+   "author": "Ferdinand de Escalante",
+   "title": "Clypeus concionatorum verbi Dei",
+   "page": 107,
+   "print": "Non permittitur nisi correctis iis, quae habentur capite ultimo",
+   "kind": "restriction",
+   "from": {
+    "year": 1623,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1623,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29776,
+   "ban_id": 51240,
+   "author": "Claude d'Espence",
+   "title": "In epistolam d. Pauli apostoli ad Titum commentarius",
+   "page": 108,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29805,
+   "ban_id": 51269,
+   "author": "Augustinus Eugubinus",
+   "title": "Cosmopoeia",
+   "page": 110,
+   "print": "Nisi fuerit ex emendatis, et impressis Venetiis",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29907,
+   "ban_id": 51371,
+   "author": "Ioannes Petrus de Ferraris",
+   "title": "Pratica papiensis",
+   "page": 118,
+   "print": "Nisi corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29912,
+   "ban_id": 51376,
+   "author": "Iohannes Ferus",
+   "title": "Iohannes Ferus — All works",
+   "page": 118,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29951,
+   "ban_id": 51416,
+   "author": "Hieronymus Florentinus",
+   "title": "Disputatio de ministrando baptismo humanis foetibus abortivorum",
+   "page": 120,
+   "print": "Nisi fuerit ex correctis iuxta editionem Lucensem",
+   "kind": "restriction",
+   "from": {
+    "year": 1666,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1666,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 29956,
+   "ban_id": 51421,
+   "author": "Anonymous",
+   "title": "Flos sanctorum",
+   "page": 120,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 29968,
+   "ban_id": 51433,
+   "author": "Valentin Forster",
+   "title": "De successionibus, quae ab intestato deferuntur, libri V",
+   "page": 122,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30060,
+   "ban_id": 51526,
+   "author": "Antonio Genovesi",
+   "title": "Lezioni di commercio, o sia d'economia civile. Parte seconda",
+   "page": 129,
+   "print": "Donec utraque pars corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1817,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1817,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30091,
+   "ban_id": 51557,
+   "author": "Paola Maria di Gesù",
+   "title": "Vari esercizii spirituali, composti in varii tempi",
+   "page": 131,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1693,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1693,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30106,
+   "ban_id": 51572,
+   "author": "Pietro Giordani",
+   "title": "Epistolario di Pietro Giordani edito per Antonio Gussalli",
+   "page": 132,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1856,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1856,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30162,
+   "ban_id": 51628,
+   "author": "Guillaume Gratarol",
+   "title": "Guillaume Gratarol — All works",
+   "page": 137,
+   "print": "Donec emendata prodierint",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30165,
+   "ban_id": 51631,
+   "author": "Stefano Gratiani",
+   "title": "Disceptationum forensium iudiciorum",
+   "page": 137,
+   "print": "deleatur historia de Leone romano pontifice, et d. Ilario",
+   "kind": "restriction",
+   "from": {
+    "year": 1659,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1659,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30247,
+   "ban_id": 51714,
+   "author": "Henricus Harpius",
+   "title": "Theologia mystica",
+   "page": 144,
+   "print": "Nisi repurgata fuerit",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30296,
+   "ban_id": 51763,
+   "author": "Antonio Heraudo",
+   "title": "Riflessioni, quae additae sunt libro, qui inscribitur: Casi, et avvenimenti della confessione, scritti dal p. Christoforo Vega; nisi fuerint ex correctis iuxta editionem romanam anni 1668",
+   "page": 147,
+   "print": "nisi fuerint ex correctis iuxta editionem romanam anni 1668",
+   "kind": "restriction",
+   "from": {
+    "year": 1668,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1668,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30373,
+   "ban_id": 51840,
+   "author": "Johann Jacob Hofmann",
+   "title": "Lexicon universale historico-geographico-chronologico-poetico-philologicum",
+   "page": 153,
+   "print": "Donec expurg. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1688,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1688,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   },
+   "keep_description": "Prohibited until expurgated (donec expurgetur) by a decree of 10 Sep 1688 (the Lexicon and its Continuatio), as recorded in the Index Librorum Prohibitorum (Rome, 1877 edition)."
+  },
+  {
+   "book_id": 30453,
+   "ban_id": 51920,
+   "author": "Anonymous",
+   "title": "Institutiones grammaticae, et aliarum artium",
+   "page": 159,
+   "print": "Nisi expurg.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30562,
+   "ban_id": 52029,
+   "author": "Josephus Jouvency",
+   "title": "Historia societatis Iesu. Pars V., Tomus posterior",
+   "page": 168,
+   "print": "quibus deletis permittitur liber",
+   "kind": "restriction",
+   "from": {
+    "year": 1722,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1722,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30636,
+   "ban_id": 52103,
+   "author": "Ioannes Lalamantius",
+   "title": "Exterarum fere omnium, et praecipuarum gentium anni ratio; et cum romano collatio",
+   "page": 174,
+   "print": "Nisi corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30665,
+   "ban_id": 52132,
+   "author": "Andreas Lao",
+   "title": "De Pontifice Romano tractatus brevis",
+   "page": 176,
+   "print": "Nisi fuerit ex correctis, et Romae editis anno 1663",
+   "kind": "restriction",
+   "from": {
+    "year": 1663,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1663,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30721,
+   "ban_id": 52188,
+   "author": "Thomas Leonardi",
+   "title": "Angelici doctoris d. Thomae Aquinatis sententia de prima hominis institutione, eius per peccatum corruptione, illiusque per Christum reparatione",
+   "page": 180,
+   "print": "Nisi deleantur omnia, quae a pag. 126 usque ad 134",
+   "kind": "restriction",
+   "from": {
+    "year": 1600,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1600,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30728,
+   "ban_id": 52195,
+   "author": "Giacomo Leopardi",
+   "title": "Operette morali",
+   "page": 181,
+   "print": "Donec emendent.",
+   "kind": "restriction",
+   "from": {
+    "year": 1850,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1850,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30731,
+   "ban_id": 52198,
+   "author": "Diego de Lequile",
+   "title": "La vite mariana",
+   "page": 181,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1654,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1654,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30817,
+   "ban_id": 52284,
+   "author": "Anonymous",
+   "title": "Chronicon Urspergense",
+   "page": 191,
+   "print": "non permittitur nisi ablatis duabus Epistolis (Strasbourg 1609 edition)",
+   "kind": "restriction",
+   "from": {
+    "year": 1621,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1621,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32957,
+   "ban_id": 54427,
+   "author": "Philipp Lonicer",
+   "title": "Chronica turcica",
+   "page": 195,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30922,
+   "ban_id": 52389,
+   "author": "Pierre-Adolphe Mahon",
+   "title": "Medicina legale, e polizia medica con alcune annotazioni del cittadino Frautrel",
+   "page": 200,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1820,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1820,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30923,
+   "ban_id": 52390,
+   "author": "Johannes Mahusius",
+   "title": "Epitome annotationum Erasmi in Novum Testamentum",
+   "page": 200,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30935,
+   "ban_id": 52402,
+   "author": "Simon Maiolus",
+   "title": "Colloquiorum, sive dierum canicularium continuatio",
+   "page": 200,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1621,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1621,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 30954,
+   "ban_id": 52421,
+   "author": "Iannotius Nanettus",
+   "title": "De dignitate et excellentia hominis, libri duo",
+   "page": 202,
+   "print": "Donec emend.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 30982,
+   "ban_id": 52449,
+   "author": "Philibert Marchinus",
+   "title": "Bellum divinum effuse, ac diligenter explicatum; hoc est de obligatione episcoporum, ac parochorum, de sacramentorum administratione, de secularis magistratus potestate, de valore testamentorum",
+   "page": 203,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1646,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1646,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 31012,
+   "ban_id": 52479,
+   "author": "Martín Martínez",
+   "title": "Hypotyposes theologicae ad intelligendos sacrae Scripturae sensus",
+   "page": 206,
+   "print": "Nisi fuerint ex impressis ab anno 1582",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31034,
+   "ban_id": 52501,
+   "author": "Matthew of Westminster",
+   "title": "Flores historiarum",
+   "page": 207,
+   "print": "Donec emend.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31107,
+   "ban_id": 52574,
+   "author": "Antonio Merenda",
+   "title": "Disputationis de consilio minime dando extra casus regulae ex duobus malis, iuxta opinionem specificantem probabiliter actum pro licito, in concursu opinionis specificantis ipsum probabiliter pro illicito. Pars prima",
+   "page": 214,
+   "print": "Nisi fuerit ex correctis iuxta Decr. 20 Nov. 1663",
+   "kind": "restriction",
+   "from": {
+    "year": 1663,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1663,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31372,
+   "ban_id": 52840,
+   "author": "Anonymous",
+   "title": "Le quindici orazioni di s. Brigida",
+   "page": 235,
+   "print": "Nisi deleatur prologus",
+   "kind": "restriction",
+   "from": {
+    "year": 1671,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1671,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31378,
+   "ban_id": 52846,
+   "author": "Anonymous",
+   "title": "Ordo baptizandi iuxta ritum s. romanae ecclesiae",
+   "page": 237,
+   "print": "Nisi corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31442,
+   "ban_id": 52910,
+   "author": "Daniel Papebroch",
+   "title": "Conatus chronico-historicus ad catalogum romanorum pontificum. Pars I. et II.",
+   "page": 242,
+   "print": "Non permittitur nisi expunctis historiis conclavium",
+   "kind": "restriction",
+   "from": {
+    "year": 1700,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1700,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31459,
+   "ban_id": 52927,
+   "author": "Zacharias Pasqualigus",
+   "title": "Sacra moralis doctrina de statu supernaturali humanae naturae",
+   "page": 244,
+   "print": "Nisi fuerit ex correctis iuxta Decr. 26 Mart. 1656",
+   "kind": "restriction",
+   "from": {
+    "year": 1656,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1656,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31485,
+   "ban_id": 52953,
+   "author": "Franciscus Pellizzarius",
+   "title": "Tractatio de monialibus",
+   "page": 245,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1693,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1693,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 31494,
+   "ban_id": 52962,
+   "author": "Francesco Pepe",
+   "title": "Esercizii di divozione in onore della santissima Trinità",
+   "page": 246,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1728,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1728,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 31562,
+   "ban_id": 53030,
+   "author": "Pasquino Pignoni",
+   "title": "Compendio della vita, e miracoli del b. Andrea Avellino",
+   "page": 252,
+   "print": "Donec corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1642,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1642,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 31600,
+   "ban_id": 53068,
+   "author": "Anonymous",
+   "title": "Poemata varia doctorum, piorumque virorum de corrupto ecclesiae statu, cum praefatione Mathiae Flacii Illyrici",
+   "page": 254,
+   "print": "Nisi corrig.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31616,
+   "ban_id": 53084,
+   "author": "David de Pomis",
+   "title": "De medico hebraeo enarratio apologetica",
+   "page": 255,
+   "print": "Donec emend.",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31644,
+   "ban_id": 53112,
+   "author": "Anonymous",
+   "title": "Preces Gertrudianae, seu vera et sincera medulla devotissimarum precum",
+   "page": 257,
+   "print": "Nisi expurgantur litaniae, et officia",
+   "kind": "restriction",
+   "from": {
+    "year": 1709,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1709,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31708,
+   "ban_id": 53176,
+   "author": "Leodegarus a Quercu",
+   "title": "Flores epigrammatum ex optimis quibusque auctoribus excerpti",
+   "page": 262,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 31732,
+   "ban_id": 53200,
+   "author": "Antonius Ragucius",
+   "title": "Lucerna parochorum, seu catechesis ad parochos",
+   "page": 264,
+   "print": "Nisi … deleantur ea verba",
+   "kind": "restriction",
+   "from": {
+    "year": 1624,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1624,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 31935,
+   "ban_id": 53403,
+   "author": "Johannes Rivius",
+   "title": "Vitae d. Aurelii Augustini, libri IV",
+   "page": 279,
+   "print": "Nisi deleantur illa verba",
+   "kind": "restriction",
+   "from": {
+    "year": 1666,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1666,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32020,
+   "ban_id": 53488,
+   "author": "Emmanuel Sa",
+   "title": "Aphorismi confessariorum",
+   "page": 285,
+   "print": "Nisi fuerint ex correctis iuxta editionem romanam",
+   "kind": "restriction",
+   "from": {
+    "year": 1603,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1603,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32092,
+   "ban_id": 53560,
+   "author": "Girolamo Savonarola",
+   "title": "Delle prediche sopra l'Esodo",
+   "page": 292,
+   "print": "Donec emendatae prodeant (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32093,
+   "ban_id": 53561,
+   "author": "Anonymous",
+   "title": "Delle prediche per quadragesima sopra Amos e Zaccaria, predica XII. Audite verbum hoc vaccae pingues",
+   "page": 292,
+   "print": "Donec emendatae prodeant (margin brace); 1797 is the decree of the group above",
+   "kind": "wrong year and action",
+   "from": {
+    "year": 1797,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32094,
+   "ban_id": 53562,
+   "author": "Girolamo Savonarola",
+   "title": "Delle prediche sopra Ezechiel profeta, predica XXI. Et illis dixit Dominus: audite me transire. Predica XXII. Et factus est sermo Domini ad me: fili hominis, vaticinare ad prophetas Israel. Predica XXXII. Et post omnes abominationes tuas, prodeant et fornicationes",
+   "page": 293,
+   "print": "Donec emendatae prodeant (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32280,
+   "ban_id": 53748,
+   "author": "Juan de Solórzano Pereira",
+   "title": "Reliqui autem libri tam I. quam II. tomi",
+   "page": 306,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1642,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1642,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 32345,
+   "ban_id": 53813,
+   "author": "Didacus Stella",
+   "title": "Enarrationes in evangelium s. Lucae",
+   "page": 311,
+   "print": "Nisi fuerint ex impressis ab anno 1581",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32405,
+   "ban_id": 53873,
+   "author": "Francisco Suárez",
+   "title": "Commentariorum, ac disputationum in III. partem d. Thomae tomus V. de censuris",
+   "page": 314,
+   "print": "non permittitur, nisi subrogatis foliis (Venice 1606 edition)",
+   "kind": "restriction",
+   "from": {
+    "year": 1609,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1609,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32460,
+   "ban_id": 53928,
+   "author": "Bernardino Telesio",
+   "title": "Quod animal universum ab unica animae substantia gubernetur",
+   "page": 319,
+   "print": "Donec expurg. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32632,
+   "ban_id": 54100,
+   "author": "Lorenzo Valla",
+   "title": "Caput 34 libri VI Elegantiarum, de Eccii persona contra Boethium",
+   "page": 332,
+   "print": "Donec corrig. (margin brace)",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": true
+   }
+  },
+  {
+   "book_id": 32636,
+   "ban_id": 54104,
+   "author": "Franciscus Valesius",
+   "title": "De sacra philosophia, seu de iis, quae physicae scripta sunt in sacris litteris",
+   "page": 332,
+   "print": "Donec emend.",
+   "kind": "restriction",
+   "from": {
+    "year": 1603,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1603,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32845,
+   "ban_id": 54313,
+   "author": "Hieronymus Wolf",
+   "title": "Suidae historica",
+   "page": 346,
+   "print": "Nisi annotationes marginales, et indices emendentur",
+   "kind": "restriction",
+   "from": {
+    "year": 1564,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1564,
+    "action": "restricted",
+    "basis": "trid",
+    "donec_corrigatur": false
+   }
+  },
+  {
+   "book_id": 32864,
+   "ban_id": 54332,
+   "author": "Benedetto Zaioso",
+   "title": "Rosario della grande imperatrice dei cieli Maria, in tre parti distinto, con la santa messa",
+   "page": 349,
+   "print": "Nisi deleantur litaniae",
+   "kind": "restriction",
+   "from": {
+    "year": 1624,
+    "action": "banned"
+   },
+   "to": {
+    "year": 1624,
+    "action": "restricted",
+    "basis": "decree",
+    "donec_corrigatur": false
+   }
+  }
+ ]
+}
