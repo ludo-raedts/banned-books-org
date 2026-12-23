@@ -21,8 +21,6 @@ import {
   type TopListBookRow,
   authorNameOf,
   banContext,
-  isNonEnglish,
-  langName,
   toBookCard,
 } from '@/lib/top-list-data'
 import type { TopListBook, TopListAuthor } from '@/components/top-list-card'
@@ -30,7 +28,6 @@ import {
   dayOfYear,
   hashReasonSlug,
   selectRotatingBooks,
-  selectWithLanguageDiversity,
 } from '@/lib/homepage-rotation'
 
 import ChristmasCallout from '@/components/home/ChristmasCallout'
@@ -53,7 +50,6 @@ import WhyBooksGetBannedSection, {
   withReasonDescriptions,
 } from '@/components/home/WhyBooksGetBannedSection'
 import { getSiteTotals } from '@/lib/site-totals'
-import NonEnglishSection from '@/components/home/NonEnglishSection'
 import FaqSection from '@/components/home/FaqSection'
 import FinalCtaSection from '@/components/home/FinalCtaSection'
 import type { RisingBook } from '@/components/home/RisingCard'
@@ -207,9 +203,8 @@ export default async function HomePage() {
     // Materialised view: its inner ORDER BY does not survive a concurrent refresh,
     // so sort here — unsorted, the row showed 12-book authors ahead of 41-book ones.
     supabase.from('v_top_banned_authors').select('entity_id, total_bans, banned_books, granular_events, aggregate_events').order('banned_books', { ascending: false }).order('total_bans', { ascending: false }).limit(30),
-    // 300 instead of 100 so the Non-English rotation pool has enough
-    // language-diverse candidates after the cover-valid + dedup filters.
-    supabase.from('v_top_banned_books').select('entity_id, total_bans').limit(300),
+    // Only the #1 book is needed, for the FAQ answer.
+    supabase.from('v_top_banned_books').select('entity_id, total_bans').limit(1),
     // Materialised view: no guaranteed row order. The view only admits books with
     // 2+ visits, which is noise at our volumes ("up from 1 to 3"). The homepage
     // takes a wider pool here and applies RISING_MIN_VISITS / RISING_MIN_GAIN
@@ -276,10 +271,7 @@ export default async function HomePage() {
 
   const { data: allBooksRaw } = allBookIds.size > 0
     ? await timer.wrap('all-books', () =>
-        // Opt in to description_book on top of the (lean) shared select: the
-        // book-of-the-day picker below needs to know which top-banned titles
-        // actually have a synopsis. No other rail reads it.
-        supabase.from('books').select(TOP_LIST_BOOK_SELECT + ', description_book').eq('is_gated', false).in('id', [...allBookIds]),
+        supabase.from('books').select(TOP_LIST_BOOK_SELECT).eq('is_gated', false).in('id', [...allBookIds]),
         { ids: allBookIds.size })
     : { data: null }
   const allBooks = (allBooksRaw as unknown as TopListBookRow[]) ?? []
@@ -297,10 +289,10 @@ export default async function HomePage() {
 
   // ── Shape the lists ──────────────────────────────────────────────────────
   // Cross-section dedup: a single page render never repeats the same book in
-  // Trending / Rising / Why-books / Non-English. Book-of-the-day is exempt
+  // Trending / Rising / Why-books. Book-of-the-day is exempt
   // (it's an independent editorial pick). Order matters — Trending feeds
-  // come first so popular books anchor that slot; Why-books and Non-English
-  // do rotation downstream and accept fewer items if the pool is exhausted.
+  // come first so popular books anchor that slot; Why-books
+  // does rotation downstream and accept fewer items if the pool is exhausted.
   const seed = dayOfYear()
 
   // ── Hero callout ─────────────────────────────────────────────────────────
@@ -411,36 +403,6 @@ export default async function HomePage() {
     }
   })
   const reasonBlocksWithDesc = withReasonDescriptions(reasonBlocks)
-
-  // Non-English banned books — rotate from a pool of 30, then apply soft
-  // language-diversity (greedy distinct `original_language` first, fill the
-  // rest with what's left). Rotation gives day-to-day variation; diversity
-  // stops the row from being three French or three Russian titles. Filter is
-  // "any non-English" (incl. fr/de/es/…), not just non-Latin script — within
-  // the top-100 banned, non-Latin alone yields just ~6 candidates which
-  // collapses to a 6-day cycle of the same trio.
-  const nonEnglishPool: TopListBookRow[] = topBannedRows
-    .map(r => bookById.get(Number(r.entity_id)))
-    .filter((b): b is TopListBookRow => !!b)
-    .filter(b => isNonEnglish(b.original_language))
-    .filter(b => b.cover_status === 'valid')
-    .slice(0, 30)
-  const nonEnglishRotated = selectRotatingBooks({
-    pool: nonEnglishPool,
-    count: 14,
-    seed,
-    reasonOffset: hashReasonSlug('non-english'),
-    excludeIds,
-  })
-  const nonEnglishPicked = selectWithLanguageDiversity(nonEnglishRotated, 6)
-  nonEnglishPicked.forEach(b => excludeIds.add(b.id))
-  // "Originally in French · 8 countries": the language is the work's original
-  // one, not the edition on the cover.
-  const nonEnglishBooks: TopListBook[] = nonEnglishPicked.map(b => {
-    const lang = langName(b.original_language)
-    const ban = banContext(b)
-    return toBookCard(b, lang ? (ban ? `Originally in ${lang} · ${ban}` : `Originally in ${lang}`) : ban)
-  })
 
   const countryCount = siteTotals.countries
   const countryNameMap = new Map(
@@ -587,11 +549,12 @@ export default async function HomePage() {
         </div>
       </section>
       <TrendingSection books={trendingBooks} />
-      {/* Order follows the external review (2026-11-11): the reasons and the
-          non-English selection no longer wait behind three long book lists. */}
+      {/* Order follows the external review (2026-11-11): the reasons no
+          longer wait behind three long book lists. */}
       <WhyBooksGetBannedSection blocks={reasonBlocksWithDesc} featuredSlug={featuredReason} />
-      <NonEnglishSection books={nonEnglishBooks} />
-      <MostBannedAuthorsSection authors={bannedAuthors} />
+      {/* Cream keeps the white/cream alternation. Rising is cream too and only
+          shows with enough movement; the authors turn white when it does. */}
+      <MostBannedAuthorsSection authors={bannedAuthors} tone={risingBooks.length >= 3 ? 'white' : 'cream'} />
       <RisingSection books={risingBooks} />
       <FaqSection items={faqItems} />
       <FinalCtaSection totalBooks={total} />

@@ -39,40 +39,6 @@ export function selectRotatingBooks<T extends { id: number }>({
 }
 
 /**
- * Greedy distinct-language pass, then fill remaining slots with any
- * remaining books regardless of language. Use after `selectRotatingBooks`
- * gives you a rotated pool; this picks the final N from those candidates.
- */
-export function selectWithLanguageDiversity<
-  T extends { id: number; original_language: string | null },
->(rotated: T[], count = 3): T[] {
-  const result: T[] = []
-  const used = new Set<string>()
-
-  for (const book of rotated) {
-    if (result.length >= count) break
-    const lang = book.original_language ?? ''
-    if (!used.has(lang)) {
-      result.push(book)
-      used.add(lang)
-    }
-  }
-
-  if (result.length < count) {
-    const taken = new Set(result.map(b => b.id))
-    for (const book of rotated) {
-      if (result.length >= count) break
-      if (!taken.has(book.id)) {
-        result.push(book)
-        taken.add(book.id)
-      }
-    }
-  }
-
-  return result
-}
-
-/**
  * 1..366 day-of-year, UTC-anchored so different server regions agree.
  * Date.UTC(year, 0, 0) gives Dec 31 of the previous year, so subtracting
  * yields a 1-based ordinal for Jan 1 onwards.

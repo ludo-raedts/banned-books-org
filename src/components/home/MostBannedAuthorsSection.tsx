@@ -4,10 +4,16 @@ import SectionShell from '@/components/section/SectionShell'
 import SectionHeader from '@/components/section/SectionHeader'
 import type { TopListAuthor } from '@/components/top-list-card'
 
-export default function MostBannedAuthorsSection({ authors }: { authors: TopListAuthor[] }) {
+export default function MostBannedAuthorsSection({
+  authors,
+  tone,
+}: {
+  authors: TopListAuthor[]
+  tone: 'white' | 'cream'
+}) {
   if (authors.length === 0) return null
   return (
-    <SectionShell tone="white" eyebrow="Catalogue-wide">
+    <SectionShell tone={tone} eyebrow="Catalogue-wide">
       <SectionHeader
         title="Most banned authors in our archive"
         subtitle="Ranked by distinct books banned or challenged, school removals and other recorded measures included."

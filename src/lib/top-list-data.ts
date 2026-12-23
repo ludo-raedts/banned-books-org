@@ -58,13 +58,6 @@ export type TopListBookRow = {
   cover_status: string | null
   original_language: string | null
   first_published_year: number | null
-  /**
-   * Optional: NOT in TOP_LIST_BOOK_SELECT (which is intentionally lean and
-   * never renders prose). Present only when a caller opts in by appending
-   * `description_book` to the select — currently just the homepage's
-   * book-of-the-day presence filter. Undefined everywhere else.
-   */
-  description_book?: string | null
   book_authors: { authors: { display_name: string } | null }[]
   bans: { country_code: string }[]
 }
