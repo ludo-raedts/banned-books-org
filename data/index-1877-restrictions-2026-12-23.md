@@ -1,21 +1,21 @@
 # Index 1877: restrictions recorded as plain bans (2026-12-23)
 
-**Not applied.** Data: `index-1877-restrictions-2026-12-23.json`. Script: `scripts/archive/_fix_index_1877_restrictions_2026_12.ts` (dry-run by default).
+**Applied 2026-12-23** (79/79 verified; audit-integrity exit 0; backup `index-1877-restrictions-backup-2026-12-23.json`). Data: `index-1877-restrictions-2026-12-23.json`. Script: `scripts/archive/_fix_index_1877_restrictions_2026_12.ts` (dry-run by default).
 
 The importer only recognised "Donec corr…" and "Donec expurg…" inside an entry's own OCR text. It missed "Nisi …", "Non permittitur, nisi …", "Donec emend…" and decrees printed in the margin beside a brace.
 
-## Dry-run
+## Changes
 
 - 79 bans updated on 79 books; 0 rows inserted, 0 deleted.
 - 78 banned → restricted, 1 restricted → banned, 2 year changes.
-- 1877 bans now: banned 4459, restricted 223. After: banned 4382, restricted 300.
+- 1877 bans before: banned 4459, restricted 223. After: banned 4382, restricted 300.
 - Description: "until corrected", plus "(donec corrigatur)" only where the print says "Donec corrig.". Book #30373 already has a hand-written "until expurgated" text, so only its action changes.
 
 ## Restrictions (77)
 
 "Margin brace" means one decree printed beside a group of entries.
 
-| Page | Book | Author — title | Now | Becomes | Print |
+| Page | Book | Author — title | Was | Became | Print |
 |---|---|---|---|---|---|
 | [5](https://archive.org/details/index-librorum-prohibitorum-catholic/page/5/mode/1up) | #28379 | William Alabaster — Apparatus in revelationem Iesu Christi | 1610 banned | 1610 restricted | Nisi fuerit ex correctis ab auctore, et impressis Romae |
 | [5](https://archive.org/details/index-librorum-prohibitorum-catholic/page/5/mode/1up) | #28391 | Albertus of Strasbourg — Chronicon | 1564 banned | 1564 restricted | Donec corrig. |
@@ -97,12 +97,12 @@ The importer only recognised "Donec corr…" and "Donec expurg…" inside an ent
 
 ## Wrong year and action from a neighbouring group (2)
 
-| Page | Book | Author — title | Now | Becomes | Print |
+| Page | Book | Author — title | Was | Became | Print |
 |---|---|---|---|---|---|
 | [46](https://archive.org/details/index-librorum-prohibitorum-catholic/page/46/mode/1up) | #28986 | Damiano Caccini — Attestazioni, e fedi fatte in difesa del p. D. Damiano Cacci… | 1662 restricted | 1661 banned | Decr. 4 Iul. 1661 (Caccini margin brace); the 1662 donec corrig. belongs to Cadana |
 | [292](https://archive.org/details/index-librorum-prohibitorum-catholic/page/292/mode/1up) | #32093 | Anonymous — Delle prediche per quadragesima sopra Amos e Zaccaria, predi… | 1797 banned | 1564 restricted | Donec emendatae prodeant (margin brace); 1797 is the decree of the group above |
 
-## Found, not in the script (your call)
+## Found, not changed (your call)
 
 - #30290 *Assertio septem sacramentorum* ([146](https://archive.org/details/index-librorum-prohibitorum-catholic/page/146/mode/1up)): the print **permits** it, as an exception to the first-class entry for Henry VIII ("Permittitur tamen …"). We record it as banned since 1564.
 - #29913 Ferus, *Commentaria* and *Examen ordinandorum* ([118](https://archive.org/details/index-librorum-prohibitorum-catholic/page/118/mode/1up)): named as exceptions to "Opera omnia. Donec corrig." (editions of Rome, printed after 1587). We record it as banned.

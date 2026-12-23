@@ -4,7 +4,7 @@
 // year and action come from a neighbouring group. Every value was read on the scan; the list is
 // data/index-1877-restrictions-2026-12-23.json (review version: the .md next to it).
 // JSON backup before writing, one transaction, every ban must still look as reviewed.
-// NOT APPLIED.
+// APPLIED 2026-12-23 (backup data/index-1877-restrictions-backup-2026-12-23.json). Do not run again.
 //   npx tsx --env-file=.env.local scripts/archive/_fix_index_1877_restrictions_2026_12.ts   # dry-run (read only)
 //   … --apply                                                                               # persist
 // After --apply: refresh_all_materialized_views(), scripts/audit-integrity.ts, bust the changed pages.
