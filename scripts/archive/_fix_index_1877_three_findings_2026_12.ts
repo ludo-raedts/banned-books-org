@@ -53,8 +53,10 @@ async function main() {
     check(slugOf(ASSERTIO.book) === ASSERTIO.slug, '#30290 slug changed or book gone')
     check(bansOf(ASSERTIO.book).length === 1 && Number(bansOf(ASSERTIO.book)[0].id) === ASSERTIO.ban, '#30290 has other bans')
     const ferus = bansOf(FERUS.book)
+    // _fix_index_1877_clement_2026_12.ts may have moved this ban to 1596 first.
+    const froms = [FERUS.from, FERUS.from.replace('Tridentine Index (1564)', 'Index of Clement VIII (1596)')]
     check(ferus.length === 1 && Number(ferus[0].id) === FERUS.ban && ferus[0].action_type === 'banned'
-      && ferus[0].description === FERUS.from, '#29913 ban is not as reviewed')
+      && froms.includes(ferus[0].description), '#29913 ban is not as reviewed')
     check(slugOf(CADANA.book) === CADANA.oldSlug, '#28987 slug changed')
     check(authorsOf(CADANA.book).join() === String(CADANA.oldAuthor), '#28987 authors changed')
     check((await rows(`select 1 from authors where slug = $1 union all select 1 from author_slug_aliases where slug = $1`, [CADANA.authorSlug])).length === 0, `author slug ${CADANA.authorSlug} is taken`)

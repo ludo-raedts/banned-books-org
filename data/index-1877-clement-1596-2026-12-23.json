@@ -1,0 +1,5525 @@
+{
+ "source": 13482,
+ "changes": [
+  {
+   "book_id": 28338,
+   "ban_id": 49801,
+   "title": "A. B. C. idest libellus tractans rudimenta religionis, et duo tantummodo sacramenta commemorans",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28358,
+   "ban_id": 49821,
+   "title": "Jacobus Acontius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28364,
+   "ban_id": 49827,
+   "title": "Actiones et monumenta martyrum eorum, qui a Wiclefo et Huss ad nostram hanc aetatem in Germania, Gallia, Britannia, et ipsa demum Hispania veritatem evangelicam sanguine suo constanter obsignaverunt",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28371,
+   "ban_id": 49834,
+   "title": "Gaspar Adler — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28375,
+   "ban_id": 49838,
+   "title": "Martin Agricola — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28391,
+   "ban_id": 49854,
+   "title": "Chronicon",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28395,
+   "ban_id": 49858,
+   "title": "Erasmus Alberus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28399,
+   "ban_id": 49862,
+   "title": "Paulus Ioannes Alciatus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28405,
+   "ban_id": 49868,
+   "title": "Edmond Alen — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28447,
+   "ban_id": 49910,
+   "title": "Wolfgang Amling — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28450,
+   "ban_id": 49913,
+   "title": "Wolfgang Ammonius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28462,
+   "ban_id": 49925,
+   "title": "Analysis, resolutio dialectica quatuor librorum constitutionum imperialium, una cum quarumdam utilium quaestionum iuris explicatione, cum praefatione Ludovici Gremp",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28479,
+   "ban_id": 49942,
+   "title": "Annatae, et index taxationum ecclesiarum, et monasteriorum per universum orbem",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28490,
+   "ban_id": 49953,
+   "title": "Laonicus a Sturmeneck — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28495,
+   "ban_id": 49958,
+   "title": "Apologia catholica adversus libellos, declarationes, monita, et consultationes factas, scriptas, et editas a foederatis perturbatoribus pacis in regno Franciae, per App. E. D. L. I.",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28517,
+   "ban_id": 49980,
+   "title": "Benedictus Aretius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28543,
+   "ban_id": 50006,
+   "title": "Henricus Artopoeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28548,
+   "ban_id": 50011,
+   "title": "Anna Askeve — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28555,
+   "ban_id": 50018,
+   "title": "Ioannes Atrocianus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28556,
+   "ban_id": 50019,
+   "title": "De auctoritate, officio, et potestate pastorum ecclesiasticorum; ei quatenus sint audiendi, e sacris litteris declaratio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28557,
+   "ban_id": 50020,
+   "title": "Wolfgang Audingus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28570,
+   "ban_id": 50033,
+   "title": "Georg Autumnus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28572,
+   "ban_id": 50035,
+   "title": "Johann Avenarius (Habermann) — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28577,
+   "ban_id": 50040,
+   "title": "Liber, in quo declarantur causae miseriarum, quibus christiana respublica premitur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28579,
+   "ban_id": 50042,
+   "title": "Joannes Avicinius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28593,
+   "ban_id": 50056,
+   "title": "Lucas Backmeister — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28595,
+   "ban_id": 50058,
+   "title": "Conrad Badius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28596,
+   "ban_id": 50059,
+   "title": "Liber de ratione vitae studiosae ac litteratae in matrimonio collocandae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28609,
+   "ban_id": 50072,
+   "title": "Durandus de Waldach — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28610,
+   "ban_id": 50073,
+   "title": "Constantinus Magnus, sive de Constantini imperatoris legibus ecclesiasticis atque civilibus commentariorum libri duo",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28611,
+   "ban_id": 50074,
+   "title": "John Bale — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28632,
+   "ban_id": 50095,
+   "title": "Giulio Barlow — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28656,
+   "ban_id": 50119,
+   "title": "Basileensium ministrorum responsio contra missam",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28667,
+   "ban_id": 50130,
+   "title": "Hieremias Bastingius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28689,
+   "ban_id": 50152,
+   "title": "Thomas Becon — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28691,
+   "ban_id": 50154,
+   "title": "Bekanntmachung und Beleuchtung der Badener Conferenz — Artikel von dem Kleinen Rathe des Kantons Luzern an die Bürger",
+   "action": "banned",
+   "to_year": 1835,
+   "basis": "decree"
+  },
+  {
+   "book_id": 28695,
+   "ban_id": 50158,
+   "title": "Ioannes Beltzius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28703,
+   "ban_id": 50166,
+   "title": "Itinerarium",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28735,
+   "ban_id": 50198,
+   "title": "Oswald Berus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28745,
+   "ban_id": 50208,
+   "title": "Fridericus Beurhusius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28746,
+   "ban_id": 50209,
+   "title": "Lectura in titulum Digesti veteris de iureiurando",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28748,
+   "ban_id": 50211,
+   "title": "Theodore Beza — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28759,
+   "ban_id": 50222,
+   "title": "Sermo divinae maiestatis voce pronunciatus in monte Sinai",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28762,
+   "ban_id": 50225,
+   "title": "Bibliotheca studii theologici ex plerisque doctorum prisci saeculi monumentis collecta",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28775,
+   "ban_id": 50238,
+   "title": "Franciscus Bigot — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28778,
+   "ban_id": 50241,
+   "title": "Georgius Binderus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28781,
+   "ban_id": 50244,
+   "title": "Melchior Bischoff — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28787,
+   "ban_id": 50250,
+   "title": "Giorgio Blandrata — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28789,
+   "ban_id": 50252,
+   "title": "Johannes Blasius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28790,
+   "ban_id": 50253,
+   "title": "The First Blast of the Trumpet Against the Monstrous Regiment and Empire of Women",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28792,
+   "ban_id": 50255,
+   "title": "Nicolaus Bloccius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28801,
+   "ban_id": 50264,
+   "title": "Commentarii sopra Cornelio Tacito, e sue opere con gli avvertimenti di 11. e III",
+   "action": "banned",
+   "to_year": 1679,
+   "basis": "decree"
+  },
+  {
+   "book_id": 28804,
+   "ban_id": 50267,
+   "title": "Daniel Bodenbergius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28809,
+   "ban_id": 50272,
+   "title": "Methodus ad facilem historiarum cognitionem",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28827,
+   "ban_id": 50290,
+   "title": "Symposion trimeron, sive de pudicitia coniugali, et virginitate dialogi tres",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28841,
+   "ban_id": 50304,
+   "title": "Ioachim Bonus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28843,
+   "ban_id": 50306,
+   "title": "Petrus Boquinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28844,
+   "ban_id": 50307,
+   "title": "Princeps condaeus. Literae ad Carolum IX. Galliae regem",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28885,
+   "ban_id": 50348,
+   "title": "Gaspar Brandmuller — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28897,
+   "ban_id": 50360,
+   "title": "Johannes Brentius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28910,
+   "ban_id": 50373,
+   "title": "Henry Brinkelow — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28915,
+   "ban_id": 50378,
+   "title": "Iacobus Brocardus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28937,
+   "ban_id": 50400,
+   "title": "Monasteriorum Germaniae praecipuorum, ac maxime illustrium centuria prima, in qua origines, annales, ac celebriora monumenta recensentur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28940,
+   "ban_id": 50403,
+   "title": "Fulmen papae Sixti V adversus Henricum regem Navarrae, et Henricum Borbonium principem Condaeum, una cum protestatione multiplicis nullitatis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28945,
+   "ban_id": 50408,
+   "title": "Nicolaus Buceres — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28961,
+   "ban_id": 50424,
+   "title": "John Bullingham — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28964,
+   "ban_id": 50427,
+   "title": "Edmund Bunney — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28974,
+   "ban_id": 50437,
+   "title": "Apologia, qua apud imperatoriam Maiestatem inustas sibi criminationes diluit, fideique suae confessionem edit",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28979,
+   "ban_id": 50442,
+   "title": "Defensio adversus ea, quae Aegidius Extrix in diatriba theologica opponit instructioni ad tironem theologum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28980,
+   "ban_id": 50443,
+   "title": "Tractatus de eo quod interest, ad theoricam praximque utilissimus",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 28991,
+   "ban_id": 50454,
+   "title": "Caius Ioan — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29017,
+   "ban_id": 50480,
+   "title": "Nicolaus Cancerinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29019,
+   "ban_id": 50482,
+   "title": "Plausus luctificae mortis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29020,
+   "ban_id": 50483,
+   "title": "Johannes Candidus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29041,
+   "ban_id": 50504,
+   "title": "Geniturarum XII exempla",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29066,
+   "ban_id": 50529,
+   "title": "Thomas Cartwright — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29067,
+   "ban_id": 50530,
+   "title": "Dulcoratio amarulentiarum Erasmicae responsionis ad apologiam eiusdem Ludovici",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29079,
+   "ban_id": 50542,
+   "title": "Collatio de libero arbitrio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29081,
+   "ban_id": 50544,
+   "title": "Petrus Cassiodorus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29084,
+   "ban_id": 50547,
+   "title": "Dialoghi sacri",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29089,
+   "ban_id": 50552,
+   "title": "Lodovico Castelvetro — All works",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29094,
+   "ban_id": 50557,
+   "title": "Sphaera civitatis, hoc est reipublicae recte ac pie secundum leges administrandae ratio",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29099,
+   "ban_id": 50562,
+   "title": "Catechesis religionis christianae, quae traditur in ecclesiis, et scholis palatinatus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29116,
+   "ban_id": 50579,
+   "title": "Catechismus, hoc est brevis instructio de praecipuis capitibus christianae doctrinae, pro ecclesia Antuerpiensi, quae confessionem augustanam profitetur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29130,
+   "ban_id": 50593,
+   "title": "Bartu. Causse, seu Caussagus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29136,
+   "ban_id": 50599,
+   "title": "Andreas Celichius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29151,
+   "ban_id": 50614,
+   "title": "Antonio Rodolfo Cavalieri — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29161,
+   "ban_id": 50624,
+   "title": "William Clarke — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29179,
+   "ban_id": 50642,
+   "title": "Ioannes Choreander — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29191,
+   "ban_id": 50654,
+   "title": "Conradus Churrerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29192,
+   "ban_id": 50655,
+   "title": "David Chytraeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29194,
+   "ban_id": 50657,
+   "title": "Nathan Chytraeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29203,
+   "ban_id": 50666,
+   "title": "Enarrationes in psalmos",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29206,
+   "ban_id": 50669,
+   "title": "Cincurus charitatis divinae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29209,
+   "ban_id": 50672,
+   "title": "Joannes Clajus Hertzbergen — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29213,
+   "ban_id": 50676,
+   "title": "Peter Clarke — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29224,
+   "ban_id": 50687,
+   "title": "Eusebius Cleberus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29228,
+   "ban_id": 50691,
+   "title": "Guilelmus Clementius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29237,
+   "ban_id": 50700,
+   "title": "Conrad Clingius — All works",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29244,
+   "ban_id": 50707,
+   "title": "Macaronicorum opus",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29245,
+   "ban_id": 50708,
+   "title": "Patrick Cockburn — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29248,
+   "ban_id": 50711,
+   "title": "Anastasis chiromantiae, ac physiognomiae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29256,
+   "ban_id": 50719,
+   "title": "Michael Caelius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29258,
+   "ban_id": 50721,
+   "title": "Ioannes Cogelerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29268,
+   "ban_id": 50731,
+   "title": "Nicolaus Collado — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29275,
+   "ban_id": 50738,
+   "title": "Correctio figurarum omnium sacrae Scripturae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29281,
+   "ban_id": 50744,
+   "title": "Colloquium Altenburgense de articulo iustificationis inter electoris Saxoniae theologos",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29300,
+   "ban_id": 50763,
+   "title": "Commentarii in evangelium secundum Matthaeum, Marcum, Lucam ex ecclesiasticis scriptoribus collecti: novae glossae ordinariae speciem",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29303,
+   "ban_id": 50766,
+   "title": "Commentarium biblicum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29306,
+   "ban_id": 50769,
+   "title": "Commentarius captae urbis ductore Carolo Borbonio ad exquisitum modum confectus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29308,
+   "ban_id": 50771,
+   "title": "Comoediae, ac tragoediae aliquot ex novo, et veteri testamento desumptae: adiunctae praeterea duae lepidissimae comoediae mores corruptissimi saeculi elegantissime depingentes",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29320,
+   "ban_id": 50783,
+   "title": "Compendium orationum cum multis orationibus, et psalmis contra inimicos",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29321,
+   "ban_id": 50784,
+   "title": "Compendium, sive breviarium textus, et glossematon in omnes veteris testamenti libros",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29335,
+   "ban_id": 50798,
+   "title": "Concordia pia et unanimi consensu repetita confessio fidei et doctrinae electorum, principum et ordinum imperii",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29353,
+   "ban_id": 50816,
+   "title": "Alphonsus Conradus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29368,
+   "ban_id": 50832,
+   "title": "Georgius Constantinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29374,
+   "ban_id": 50838,
+   "title": "Continuatio nova temporum germani cuiusdam ab anno salutis 1513 usque ad annum 1349",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29376,
+   "ban_id": 50840,
+   "title": "Conventus genevensis, sive consilium ministrorum genevensium in diversorio quodam iuxta Genevam habitum anno Domini 1565",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29380,
+   "ban_id": 50844,
+   "title": "Convivia, seu colloquia tyronum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29383,
+   "ban_id": 50847,
+   "title": "Thomas Cooper — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29387,
+   "ban_id": 50851,
+   "title": "Balthasar Copius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29393,
+   "ban_id": 50857,
+   "title": "In universam sacerdotiorum materiam erudita, ac luculenta paraphrasis",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29396,
+   "ban_id": 50860,
+   "title": "Thomas Corbeau — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29403,
+   "ban_id": 50867,
+   "title": "Cantica selecta veteris et novi testamenti cum hymnis, et collectis, seu orationibus purioribus, quae in ecclesia cantari solent, addita familiari expositione",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29404,
+   "ban_id": 50868,
+   "title": "Iacobus Cornerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29409,
+   "ban_id": 50873,
+   "title": "Antonius de Corro — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29418,
+   "ban_id": 50882,
+   "title": "Andreas Corvinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29440,
+   "ban_id": 50904,
+   "title": "Paul Crell — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29450,
+   "ban_id": 50914,
+   "title": "Ioannes Crispinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29453,
+   "ban_id": 50917,
+   "title": "Johannes Cronerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29457,
+   "ban_id": 50921,
+   "title": "Robert Crowley — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29462,
+   "ban_id": 50926,
+   "title": "Martin Crusius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29463,
+   "ban_id": 50927,
+   "title": "Turco-Graeciae, libri VIII",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29471,
+   "ban_id": 50935,
+   "title": "Ioannes Cuno — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29474,
+   "ban_id": 50938,
+   "title": "Joachim Curaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29475,
+   "ban_id": 50939,
+   "title": "Gentis Silesiae annales",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29488,
+   "ban_id": 50952,
+   "title": "Imperii, ac sacerdotii ornatus; diversarum item gentium peculiaris vestitus, cum commentariolo caesarum, pontificum, ac sacerdotum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29489,
+   "ban_id": 50953,
+   "title": "Lambert Daneau — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29490,
+   "ban_id": 50954,
+   "title": "Ethices christianae libri tres, in quibus de veris humanarum actionum principiis agitur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29494,
+   "ban_id": 50958,
+   "title": "Ioannes Darrius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29498,
+   "ban_id": 50962,
+   "title": "Franciscus Datidis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29500,
+   "ban_id": 50964,
+   "title": "Sylva vocabulorum, et phrasium cum solutae, tum ligatae orationis",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29508,
+   "ban_id": 50972,
+   "title": "Fridericus Dedekindus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29567,
+   "ban_id": 51031,
+   "title": "Georg Dieterich — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29572,
+   "ban_id": 51036,
+   "title": "Michael Diller — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29574,
+   "ban_id": 51038,
+   "title": "Michael Dinellus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29577,
+   "ban_id": 51041,
+   "title": "Adversaria historica",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29585,
+   "ban_id": 51049,
+   "title": "De disciplina puerorum, recteque formandis eorum et studiis, et moribus; ac simul tam praeceptorum, quam parentum in eosdem officio, doctorum virorum libelli aliquot vere aurei",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29620,
+   "ban_id": 51084,
+   "title": "Doctrinae jesuitarum praecipua capita a doctis quibusdam theologis retexta, solidis rationibus, testimoniisque sacrarum scripturarum, et doctorum veteris ecclesiae confutata",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29625,
+   "ban_id": 51089,
+   "title": "Petrus Dogninus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29630,
+   "ban_id": 51094,
+   "title": "Brevis tractatus de casibus sedi apostolicae reservatis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29640,
+   "ban_id": 51104,
+   "title": "Janus Dousa — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29643,
+   "ban_id": 51107,
+   "title": "Postilla per totum annum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29645,
+   "ban_id": 51109,
+   "title": "Thomas Dranta — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29646,
+   "ban_id": 51110,
+   "title": "Conrad Dreher — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29671,
+   "ban_id": 51135,
+   "title": "Matthias Eberhart — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29673,
+   "ban_id": 51137,
+   "title": "Georgius Ebouff — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29678,
+   "ban_id": 51142,
+   "title": "Georg Eckard — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29682,
+   "ban_id": 51146,
+   "title": "Georg Edelmann — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29684,
+   "ban_id": 51148,
+   "title": "Henricus ab Effer(en) — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29689,
+   "ban_id": 51153,
+   "title": "Jacobus Eisenberg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29690,
+   "ban_id": 51154,
+   "title": "De certitudine gratiae. Tractatus apologeticus pro vero ac germano intellectu canonis XII, sess. VI concilii Tridentini",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29692,
+   "ban_id": 51156,
+   "title": "Paulus Elchanon — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29700,
+   "ban_id": 51164,
+   "title": "Andreas Ellinger — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29706,
+   "ban_id": 51170,
+   "title": "Gaspar Elogius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29707,
+   "ban_id": 51171,
+   "title": "Piorum clypeus adversus veterum, recentiorumque haereticorum pravitatem fabrefactus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29714,
+   "ban_id": 51178,
+   "title": "Enchiridion christianae institutionis in concilio provinciali Coloniensi editum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29734,
+   "ban_id": 51198,
+   "title": "Epistola consolatoria ad reverendos et gravissimos theologos Iacobum Andreae et Lucam Osiandrum de Palatinatus electoralis administratione et instituta in ecclesiis et scholis emendatione",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29746,
+   "ban_id": 51210,
+   "title": "Epistolae aliquot consolatoriae, piae et utiles, maxime iis qui propter confessionem veritatis persecutiones patiuntur, cum praefatione Cyriaci Spangenbergii",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29748,
+   "ban_id": 51212,
+   "title": "Epithemata historiae de bello religionis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29754,
+   "ban_id": 51218,
+   "title": "Thomas Erastus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29756,
+   "ban_id": 51220,
+   "title": "Nicolaus Erbenius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29762,
+   "ban_id": 51226,
+   "title": "Henricus Ertzberg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29764,
+   "ban_id": 51228,
+   "title": "Valentinus Erythraeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29776,
+   "ban_id": 51240,
+   "title": "In epistolam d. Pauli apostoli ad Titum commentarius",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29805,
+   "ban_id": 51269,
+   "title": "Cosmopoeia",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29806,
+   "ban_id": 51270,
+   "title": "Gabriel Eurimachus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29810,
+   "ban_id": 51274,
+   "title": "Evangelium laetum regni nuncium",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29814,
+   "ban_id": 51278,
+   "title": "Ludovicus Evans — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29818,
+   "ban_id": 51282,
+   "title": "Praeparatio mortis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29830,
+   "ban_id": 51294,
+   "title": "Excerpta quaedam capita ex scripturis, omnibus fidelibus necessaria",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29833,
+   "ban_id": 51297,
+   "title": "Explicatio primi, tertii, quarti, quinti capitis Actuum Apostolorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29846,
+   "ban_id": 51310,
+   "title": "Michael Eychlerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29850,
+   "ban_id": 51314,
+   "title": "Gaspar Faber — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29861,
+   "ban_id": 51325,
+   "title": "Epistolarum miscellanearum ad Fridericum Nauseam, qui est Roberti a Moshaim, liber VIII",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29875,
+   "ban_id": 51339,
+   "title": "Targum, hoc est paraphrasis Onkeli caldaica in sacra biblia, additis in singula fere capita succinctis annotationibus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29879,
+   "ban_id": 51343,
+   "title": "De falsa, et vera unius Dei patris, Filii, et Spiritus sancti cognitione libri duo, auctoribus ministris ecclesiarum consentientium in Sarmatia, et Transilvania",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29883,
+   "ban_id": 51347,
+   "title": "Fasciculus myrrhae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29888,
+   "ban_id": 51352,
+   "title": "Antonius Fayus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29893,
+   "ban_id": 51357,
+   "title": "Isaac L. Feguernekinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29894,
+   "ban_id": 51358,
+   "title": "Ioannes Felde — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29900,
+   "ban_id": 51364,
+   "title": "Philippus Felsinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29902,
+   "ban_id": 51366,
+   "title": "Iohannes Ferinarius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29903,
+   "ban_id": 51367,
+   "title": "Flosculus sanctorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29906,
+   "ban_id": 51370,
+   "title": "De Christo Iesu abscondito pro solemnitate Corporis eiusdem, libri VI",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29907,
+   "ban_id": 51371,
+   "title": "Pratica papiensis",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29912,
+   "ban_id": 51376,
+   "title": "Iohannes Ferus — All works",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29913,
+   "ban_id": 51377,
+   "title": "Commentaria in s. Matthaeum; Commentaria in evangelium Iohannis; et in Iohannis epistolam primam; Examen ordinandorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29915,
+   "ban_id": 51379,
+   "title": "Theophilus Feurelius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29920,
+   "ban_id": 51384,
+   "title": "Valerius Fidlerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29924,
+   "ban_id": 51388,
+   "title": "Hermann Figulus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29929,
+   "ban_id": 51393,
+   "title": "Ioannes Filpotus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29930,
+   "ban_id": 51394,
+   "title": "Wolfgang Finckelthaus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29934,
+   "ban_id": 51398,
+   "title": "Christoph Fischer — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29935,
+   "ban_id": 51399,
+   "title": "Opusculum de fiducia, et misericordia Dei",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29941,
+   "ban_id": 51405,
+   "title": "Spiritus sancti figurae sive typi originale peccatum depingentes et refutatio pelagianorum spectrorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29942,
+   "ban_id": 51406,
+   "title": "Georg Flader — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29949,
+   "ban_id": 51414,
+   "title": "Fronte de virtudes",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29950,
+   "ban_id": 51415,
+   "title": "Paulus Florenius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29955,
+   "ban_id": 51420,
+   "title": "Nicolaus Florus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29956,
+   "ban_id": 51421,
+   "title": "Flos sanctorum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29959,
+   "ban_id": 51424,
+   "title": "In canonicas apostolorum epistolas, Iacobi unam, Petri duas, ac D. Ioannis primam commentarii",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29961,
+   "ban_id": 51426,
+   "title": "Fons vitae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29964,
+   "ban_id": 51429,
+   "title": "Constantino de la Fuente — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29965,
+   "ban_id": 51430,
+   "title": "Formula missae et communionis pro ecclesia Wittembergensi",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29967,
+   "ban_id": 51432,
+   "title": "Dictionarium hebraicum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29986,
+   "ban_id": 51451,
+   "title": "Andreas Franckenberger — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29990,
+   "ban_id": 51455,
+   "title": "Jonas Francus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29996,
+   "ban_id": 51461,
+   "title": "Johann Thomas Freigius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 29998,
+   "ban_id": 51463,
+   "title": "Bartholomaeus Frenzelius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30013,
+   "ban_id": 51478,
+   "title": "Ioannes Fuchs — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30017,
+   "ban_id": 51483,
+   "title": "Fulco (Fulk) — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30034,
+   "ban_id": 51500,
+   "title": "Ioannes Ganca(e)us — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30036,
+   "ban_id": 51502,
+   "title": "Ioannes Garne(r)ius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30042,
+   "ban_id": 51508,
+   "title": "Liber parabolarum, sive similitudinum, et dissimilitudinum ex ss. patrum scriptis excerptus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30047,
+   "ban_id": 51513,
+   "title": "Simon Gediccus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30048,
+   "ban_id": 51514,
+   "title": "Petrus Gedultig, seu Patiens — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30056,
+   "ban_id": 51522,
+   "title": "Genesis cum catholica expositione ecclesiastica, idest ex universis probatis theologis, quos Dominus suis ecclesiis dedit, excerpta a quodam verbi Dei ministro",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30069,
+   "ban_id": 51535,
+   "title": "De harmonia mundi totius, cantica tria",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30070,
+   "ban_id": 51536,
+   "title": "Georgius princeps Anhaltinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30083,
+   "ban_id": 51549,
+   "title": "Edmund Gest — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30085,
+   "ban_id": 51551,
+   "title": "Johannes Geiler von Kaysersberg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30092,
+   "ban_id": 51558,
+   "title": "Joachim Gifftheil — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30096,
+   "ban_id": 51562,
+   "title": "Anthony Gilby — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30120,
+   "ban_id": 51586,
+   "title": "Petrus Glaser — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30124,
+   "ban_id": 51590,
+   "title": "Glossa ordinaria genevensis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30133,
+   "ban_id": 51599,
+   "title": "Johannes Georgius Godelmannus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30137,
+   "ban_id": 51603,
+   "title": "Sanctae inquisitionis hispanicae artes detectae, ac palam traductae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30141,
+   "ban_id": 51607,
+   "title": "Christoph Goodman — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30147,
+   "ban_id": 51613,
+   "title": "Alphonsus Conrad — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30149,
+   "ban_id": 51615,
+   "title": "Donatus Gotvisus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30150,
+   "ban_id": 51616,
+   "title": "Josephus Grabius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30158,
+   "ban_id": 51624,
+   "title": "Christoph Granmundt — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30161,
+   "ban_id": 51627,
+   "title": "Jonas Grasser — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30162,
+   "ban_id": 51628,
+   "title": "Guillaume Gratarol — All works",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30164,
+   "ban_id": 51630,
+   "title": "Gratianus anti-iesuita, idest canonum ex scriptis veterum theologorum a Gratiano collectorum, et doctrinae iesuiticae ex variis istius nupere sectae mataeologorum scriptis excerptae, collatio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30177,
+   "ban_id": 51643,
+   "title": "Valentinus Greserus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30178,
+   "ban_id": 51644,
+   "title": "Ioannes Griffin — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30192,
+   "ban_id": 51659,
+   "title": "Vincent Gruncher — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30194,
+   "ban_id": 51661,
+   "title": "Johannes Grynaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30212,
+   "ban_id": 51679,
+   "title": "Historiarum sui temporis, libri XX",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30223,
+   "ban_id": 51690,
+   "title": "Gulielmus Aurifex — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30225,
+   "ban_id": 51692,
+   "title": "Owen Gunther — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30230,
+   "ban_id": 51697,
+   "title": "Thomas Gybsonus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30238,
+   "ban_id": 51705,
+   "title": "Hermann Hamelmann — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30240,
+   "ban_id": 51707,
+   "title": "Georg Hanfeld — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30243,
+   "ban_id": 51710,
+   "title": "Iodocus Harchius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30247,
+   "ban_id": 51714,
+   "title": "Theologia mystica",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30251,
+   "ban_id": 51718,
+   "title": "Jacobus Harrison — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30253,
+   "ban_id": 51720,
+   "title": "Ioannes Hartungus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30256,
+   "ban_id": 51723,
+   "title": "Hieronymus Hauboldus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30259,
+   "ban_id": 51726,
+   "title": "Samuel Hebelus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30260,
+   "ban_id": 51727,
+   "title": "Hebraea, chaldaea, graeca, et latina nomina virorum, mulierum, populorum, idolorum, quae in bibliis leguntur, restituta cum latina interpretatione",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30264,
+   "ban_id": 51731,
+   "title": "Ioannes Hedlerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30266,
+   "ban_id": 51733,
+   "title": "Dialectica legalis, sive disserendi, demonstrandive ars",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30270,
+   "ban_id": 51737,
+   "title": "Theologia de coena Domini",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30273,
+   "ban_id": 51740,
+   "title": "Valentin Heiland; Philipp Heilbrunner — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30280,
+   "ban_id": 51747,
+   "title": "Helvetiae gratulatio ad Galliam de Henrico huius nominis quarto Galliarum, et Navarrae rege",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30283,
+   "ban_id": 51750,
+   "title": "Nicolaus Hemmingius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30285,
+   "ban_id": 51752,
+   "title": "Georg Henninges — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30288,
+   "ban_id": 51755,
+   "title": "Sebastian Henricpetri — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30290,
+   "ban_id": 51757,
+   "title": "Assertio septem sacramentorum adversus Lutherum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30291,
+   "ban_id": 51758,
+   "title": "Henricus Tolosanus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30292,
+   "ban_id": 51759,
+   "title": "Defensio pro Erasmo contra Eduardum Leum, et contra Universitatem Parisiensem",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30302,
+   "ban_id": 51769,
+   "title": "Conrad Heresbach — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30304,
+   "ban_id": 51771,
+   "title": "Antonius Herfortus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30307,
+   "ban_id": 51774,
+   "title": "Michael Hermannus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30311,
+   "ban_id": 51778,
+   "title": "Praefatio in poetarum comicorum veterum quinquaginta, quorum opera non extant, sententias",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30313,
+   "ban_id": 51780,
+   "title": "Christian Hessiander — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30326,
+   "ban_id": 51793,
+   "title": "Guilelmus Hieron — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30330,
+   "ban_id": 51797,
+   "title": "Michael Himmel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30355,
+   "ban_id": 51822,
+   "title": "Historia ecclesiastica integram ecclesiae Christi ideam, secundum singulas centurias complectens",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30356,
+   "ban_id": 51823,
+   "title": "Historia vera de vita, obitu, sepultura, accusatione haereseos, exhumatione Martini Buceri, et Pauli Fagii. Item historia Catharinae Vermiliae, Petri martyris coniugis exhumatae, eiusque ad honestam sepulturam restitutae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30365,
+   "ban_id": 51832,
+   "title": "Historiarum et chronicorum epitome velut index usque ad annum 34",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30366,
+   "ban_id": 51833,
+   "title": "Petrus Paulus Hochstetter — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30369,
+   "ban_id": 51836,
+   "title": "Bartholomaeus Hofmann — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30371,
+   "ban_id": 51838,
+   "title": "Daniel Hofmann — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30374,
+   "ban_id": 51841,
+   "title": "Calvinianus candor",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30378,
+   "ban_id": 51845,
+   "title": "Jeremias Hombergius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30383,
+   "ban_id": 51850,
+   "title": "Andreas Hondorff — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30395,
+   "ban_id": 51862,
+   "title": "Robert Horn — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30396,
+   "ban_id": 51863,
+   "title": "Hortulus animae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30397,
+   "ban_id": 51864,
+   "title": "Zacharias Hosmarius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30399,
+   "ban_id": 51866,
+   "title": "Rudolph Hospinian — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30402,
+   "ban_id": 51869,
+   "title": "François Hotman — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30421,
+   "ban_id": 51888,
+   "title": "Elias Hutterus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30431,
+   "ban_id": 51898,
+   "title": "Imagines mortis, cum medicina animae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30433,
+   "ban_id": 51900,
+   "title": "Christophorus Imlerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30449,
+   "ban_id": 51916,
+   "title": "Institutio religionis christianae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30453,
+   "ban_id": 51920,
+   "title": "Institutiones grammaticae, et aliarum artium",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30457,
+   "ban_id": 51924,
+   "title": "Instructio, qua vitam aeternam obtinebimus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30470,
+   "ban_id": 51937,
+   "title": "Irenaeus Christoph — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30472,
+   "ban_id": 51939,
+   "title": "Germaniae exegeseos, volumina duodecim",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30496,
+   "ban_id": 51963,
+   "title": "Nicolaus Jagenteuffel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30508,
+   "ban_id": 51975,
+   "title": "De Jesu Christo pontifice maximo, et rege fidelium summo, regnante in ecclesia sanctorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30517,
+   "ban_id": 51984,
+   "title": "Johann Jezler — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30518,
+   "ban_id": 51985,
+   "title": "Solida et ex verbo Dei sumpta confutatio, et condemnatio praecipuarum corruptelarum, sectarum, et errorum hoc tempore grassantium",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30528,
+   "ban_id": 51995,
+   "title": "Charles de Joinville — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30533,
+   "ban_id": 52000,
+   "title": "Joannes Judex — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30534,
+   "ban_id": 52001,
+   "title": "Iudicium, et censura ecclesiarum piarum de dogmate in quibusdam provinciis septentrionalibus contra adorandam Trinitatem per quosdam turbulentos noviter sparso",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30537,
+   "ban_id": 52004,
+   "title": "John Jewel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30538,
+   "ban_id": 52005,
+   "title": "Apologia ecclesiae anglicanae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30547,
+   "ban_id": 52014,
+   "title": "Franciscus Junius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30555,
+   "ban_id": 52022,
+   "title": "Iacobus Justus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30560,
+   "ban_id": 52027,
+   "title": "Justitia brittannica, per quam liquet, aliquot in eo regno cives morte mulctatos esse: propter religionem vero neminem in capitis discrimen vocatum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30574,
+   "ban_id": 52041,
+   "title": "De sanitate gubernanda, secundum sex res non naturales",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30580,
+   "ban_id": 52047,
+   "title": "Iacobus Kimedoncius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30581,
+   "ban_id": 52048,
+   "title": "Commentaria in Vetus Testamentum, tam Hebraice quam Latine per Paulum Fagium et Conradum Pellicanum translata",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30585,
+   "ban_id": 52052,
+   "title": "Kirchenordnung, wie es mit der christlichen Lehre, heiligen Sacramenten und Ceremonien in des Durchleuchtigsten Hochgebornen Fürsten und Herren, Herrn Friderichs Herzogen in Bayern gehalten wird",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30587,
+   "ban_id": 52054,
+   "title": "Timotheus Kirchnerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30590,
+   "ban_id": 52057,
+   "title": "Wilhelm Klebitius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30595,
+   "ban_id": 52062,
+   "title": "In quatuor Institutionum iuris principis Iustiniani libros enarrationes",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30597,
+   "ban_id": 52064,
+   "title": "Ioannes Knewstub — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30602,
+   "ban_id": 52069,
+   "title": "John Knox — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30608,
+   "ban_id": 52075,
+   "title": "Iacobus Kolch — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30613,
+   "ban_id": 52080,
+   "title": "Saxonia",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30615,
+   "ban_id": 52082,
+   "title": "Leonard Krentzheim — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30617,
+   "ban_id": 52084,
+   "title": "Andreas Kreuch — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30620,
+   "ban_id": 52087,
+   "title": "Georg Kuppelich — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30628,
+   "ban_id": 52095,
+   "title": "Iacobus Lachkern — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30632,
+   "ban_id": 52099,
+   "title": "Methodica iuris utriusque traditio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30633,
+   "ban_id": 52100,
+   "title": "Iosua Lagus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30636,
+   "ban_id": 52103,
+   "title": "Exterarum fere omnium, et praecipuarum gentium anni ratio; et cum romano collatio",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30641,
+   "ban_id": 52108,
+   "title": "Nicolaus Lambert — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30655,
+   "ban_id": 52122,
+   "title": "Petrus Landsbergius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30658,
+   "ban_id": 52125,
+   "title": "Andreas Lang — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30662,
+   "ban_id": 52129,
+   "title": "Ioannes Langus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30664,
+   "ban_id": 52131,
+   "title": "Enchiridion militiae christianae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30666,
+   "ban_id": 52133,
+   "title": "Johannes Lapeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30678,
+   "ban_id": 52145,
+   "title": "Christophorus Lasius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30701,
+   "ban_id": 52168,
+   "title": "Conrad Lautenbach — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30704,
+   "ban_id": 52171,
+   "title": "Ludovicus Lavaterus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30717,
+   "ban_id": 52184,
+   "title": "Rodolphus Lemannus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30718,
+   "ban_id": 52185,
+   "title": "Occulta naturae miracula",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30735,
+   "ban_id": 52202,
+   "title": "Nicolaus Lessaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30789,
+   "ban_id": 52256,
+   "title": "Thomas Lever — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30791,
+   "ban_id": 52258,
+   "title": "Johannes Leunclavius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30794,
+   "ban_id": 52261,
+   "title": "Lexicon graecum novum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30800,
+   "ban_id": 52267,
+   "title": "Libellus apostolorum nationis gallicanae, cum constitutione sacri concilii Basileensi, et arresto curiae parlamenti super annatis non solvendis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30826,
+   "ban_id": 52293,
+   "title": "Iacobus Linctor — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30827,
+   "ban_id": 52294,
+   "title": "Epistolae monitoriae, in quibus curam religionis ad magistratum pertinere, et qua ratione missa in veteri ecclesia celebrata fuerit, ostenditur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30846,
+   "ban_id": 52313,
+   "title": "Joannes Lobartus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30847,
+   "ban_id": 52314,
+   "title": "Ambrosius Lobwasser — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30848,
+   "ban_id": 52315,
+   "title": "Martin Lochander — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30852,
+   "ban_id": 52319,
+   "title": "Loci multi integri sacrae doctrinae veteris et novi testamenti ex hebraea, et graeca lingua in latinum, et germanicum sermonem translati",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30854,
+   "ban_id": 52321,
+   "title": "Iosue Loner — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30858,
+   "ban_id": 52325,
+   "title": "Triumphi romanorum, et Iesu Christi in caelum ascendentis collatio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30868,
+   "ban_id": 52335,
+   "title": "Racemationum libri tres, de Missa publica proroganda",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30869,
+   "ban_id": 52336,
+   "title": "Ioannes Lorichius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30874,
+   "ban_id": 52341,
+   "title": "Petrus Villerius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30888,
+   "ban_id": 52355,
+   "title": "Matthaeus Ludecus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30889,
+   "ban_id": 52356,
+   "title": "Liber Lupovicis imperatoris contra sacras imagines",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30890,
+   "ban_id": 52357,
+   "title": "Laurentius Ludovicus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30897,
+   "ban_id": 52364,
+   "title": "Procopius Lupacius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30900,
+   "ban_id": 52367,
+   "title": "Sebastianus Lupulus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30902,
+   "ban_id": 52369,
+   "title": "Curationum medicinalium centuriae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30904,
+   "ban_id": 52371,
+   "title": "Georg Lystenius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30907,
+   "ban_id": 52374,
+   "title": "Gaspar Macer — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30910,
+   "ban_id": 52377,
+   "title": "Ioannes Mackbray — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30912,
+   "ban_id": 52379,
+   "title": "Michael Maestlin — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30914,
+   "ban_id": 52381,
+   "title": "Joachim Magdeburgius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30919,
+   "ban_id": 52386,
+   "title": "Johannes Magirus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30923,
+   "ban_id": 52390,
+   "title": "Epitome annotationum Erasmi in Novum Testamentum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30934,
+   "ban_id": 52401,
+   "title": "Lucas Maius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30938,
+   "ban_id": 52405,
+   "title": "Ioannes Maior — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30954,
+   "ban_id": 52421,
+   "title": "De dignitate et excellentia hominis, libri duo",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30962,
+   "ban_id": 52429,
+   "title": "Ioannes Manlius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30970,
+   "ban_id": 52437,
+   "title": "Philippus Marbachius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30976,
+   "ban_id": 52443,
+   "title": "Reinhold Marcanus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 30997,
+   "ban_id": 52464,
+   "title": "Venere pronuba",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31001,
+   "ban_id": 52468,
+   "title": "Philippe de Marnix, Lord of Saint-Aldegonde — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31012,
+   "ban_id": 52479,
+   "title": "Hypotyposes theologicae ad intelligendos sacrae Scripturae sensus",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31020,
+   "ban_id": 52487,
+   "title": "Iosuae imperatoris historia illustrata, atque explicata",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31021,
+   "ban_id": 52488,
+   "title": "Robert Masson — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31022,
+   "ban_id": 52489,
+   "title": "Libri sex de episcopis Urbis, qui romanam ecclesiam rexerunt",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31027,
+   "ban_id": 52494,
+   "title": "Laurentius Mathesius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31033,
+   "ban_id": 52500,
+   "title": "Johannes Matthaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31034,
+   "ban_id": 52501,
+   "title": "Flores historiarum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31052,
+   "ban_id": 52519,
+   "title": "Georg Meckard — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31053,
+   "ban_id": 52520,
+   "title": "De Iesu Christi hominis divinitate, aequalitateque libellus. Item de restauratione ecclesiae Martini Cellarii, cum epistola praeliminari Fabricii Capitonis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31055,
+   "ban_id": 52522,
+   "title": "Medicina animae pro sanis simul, et aegrotis instante morte",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31060,
+   "ban_id": 52527,
+   "title": "Meditationes sanctorum patrum, quibus dominicae passionis mysterium explicatur, atque historia de passione Christi expenditur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31064,
+   "ban_id": 52531,
+   "title": "Joachim Meister — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31065,
+   "ban_id": 52532,
+   "title": "Sententiae sanctorum patrum de coena dominica",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31066,
+   "ban_id": 52533,
+   "title": "Dionysius Melander — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31071,
+   "ban_id": 52538,
+   "title": "Gaspar Melisander — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31094,
+   "ban_id": 52561,
+   "title": "Hieronymus Mencelius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31100,
+   "ban_id": 52567,
+   "title": "Marcus Menningus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31101,
+   "ban_id": 52568,
+   "title": "Chronologia, hoc est temporum demonstratio ab initio mundi usque ad annum 1568",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31103,
+   "ban_id": 52570,
+   "title": "Johannes Mercerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31104,
+   "ban_id": 52571,
+   "title": "Thesaurus linguae sanctae, sive lexicon hebraicum auctore Sancte Pagnino, auctum et recognitum opera Ioannis Merceri, et Antonii Cevallerii",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31111,
+   "ban_id": 52578,
+   "title": "Philippus Merzilius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31137,
+   "ban_id": 52604,
+   "title": "De re metrica libri tres",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31139,
+   "ban_id": 52606,
+   "title": "Veterum quorumdam brevium theologorum, sive episcoporum, sive presbyterorum elenchus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31150,
+   "ban_id": 52617,
+   "title": "De cruciatu, exilioque cupidinis dialogus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31151,
+   "ban_id": 52618,
+   "title": "Henricus Modec — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31152,
+   "ban_id": 52619,
+   "title": "Defensio insontis libelli, de officio pii viri",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31155,
+   "ban_id": 52622,
+   "title": "Modus confitendi, et modus orandi",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31160,
+   "ban_id": 52627,
+   "title": "Antonius Mokerius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31162,
+   "ban_id": 52629,
+   "title": "Christophorus Molhusensis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31177,
+   "ban_id": 52645,
+   "title": "Johannes Monhemius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31200,
+   "ban_id": 52668,
+   "title": "Monumenta sanctorum patrum orthodoxographa, hoc est theologiae sacrosanctae ac sincerioris fidei doctores numero circiter LXXXV",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31207,
+   "ban_id": 52675,
+   "title": "Dialogi, epistolae et carmina",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31217,
+   "ban_id": 52685,
+   "title": "Mortis Martin — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31222,
+   "ban_id": 52690,
+   "title": "Rodericus Morsius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31224,
+   "ban_id": 52692,
+   "title": "De morte non timenda",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31235,
+   "ban_id": 52703,
+   "title": "Gaspar Motthaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31245,
+   "ban_id": 52713,
+   "title": "Vitus Mullerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31247,
+   "ban_id": 52715,
+   "title": "Andreas Muncer — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31250,
+   "ban_id": 52718,
+   "title": "Abraham a Munsholt — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31255,
+   "ban_id": 52723,
+   "title": "Raphael Musaeus; Simon Musaeus; Andreas Musculus; Wolfgang Musculus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31262,
+   "ban_id": 52730,
+   "title": "Ioannes Leo Nardi — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31263,
+   "ban_id": 52731,
+   "title": "Narratio eorum, quae contigerunt in patria inferiori anno 4566",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31272,
+   "ban_id": 52740,
+   "title": "Melchior Neofanius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31273,
+   "ban_id": 52741,
+   "title": "Nathanael Nesekius (Theodore Beza) — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31279,
+   "ban_id": 52747,
+   "title": "Sylva nuptialis",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31280,
+   "ban_id": 52748,
+   "title": "Samuel Newheuser — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31291,
+   "ban_id": 52759,
+   "title": "Libellus de primatu romani pontificis a Mathia Flacio Illyrico in latinum sermonem conversus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31293,
+   "ban_id": 52761,
+   "title": "Ioannes Nisaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31317,
+   "ban_id": 52785,
+   "title": "Gerardus Geldenhauer — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31321,
+   "ban_id": 52789,
+   "title": "Alexander Nowell — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31329,
+   "ban_id": 52797,
+   "title": "Ius ecclesiasticum universum tractationes",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31331,
+   "ban_id": 52799,
+   "title": "Christoph Obenhin — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31334,
+   "ban_id": 52802,
+   "title": "Obscurorum virorum orationum volumina duo",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31339,
+   "ban_id": 52807,
+   "title": "Wolfgang Ochesius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31342,
+   "ban_id": 52810,
+   "title": "Ioannes Odenbach — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31345,
+   "ban_id": 52813,
+   "title": "Officio pii, et publicae tranquillitatis vere amantis viri in hoc religionis dissidio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31350,
+   "ban_id": 52818,
+   "title": "Gaspar Olevianus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31361,
+   "ban_id": 52829,
+   "title": "Opus magni lapidis per Lucidarium",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31369,
+   "ban_id": 52837,
+   "title": "Oratio dominica cum aliis quibusdam precatiunculis graece, cum latina versione e regione posita, quibus adiunctum est alphabetum graecum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31371,
+   "ban_id": 52839,
+   "title": "Orationes funebres, et elegiae in funere principum Germaniae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31378,
+   "ban_id": 52846,
+   "title": "Ordo baptizandi iuxta ritum s. romanae ecclesiae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31383,
+   "ban_id": 52851,
+   "title": "Ioannes Ornaeus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31386,
+   "ban_id": 52854,
+   "title": "Orthodoxographia, theologiae sacrosanctae, ac sincerioris fidei doctores numero LXXVI, authores partim graeci, partim latini",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31392,
+   "ban_id": 52860,
+   "title": "Lucas Osiander — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31393,
+   "ban_id": 52861,
+   "title": "Quinque librorum Moysis brevis, ac perspicua explicatio; insertis locis communibus in lectione sacra observandis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31396,
+   "ban_id": 52864,
+   "title": "Osianprismus, seu acta Norimbergae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31414,
+   "ban_id": 52882,
+   "title": "Hermannus Pacificus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31419,
+   "ban_id": 52887,
+   "title": "Sonetti diversi",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31424,
+   "ban_id": 52892,
+   "title": "Jacopo Paleologo — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31431,
+   "ban_id": 52899,
+   "title": "Aonius Palearius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31437,
+   "ban_id": 52905,
+   "title": "Chronographia ecclesiae christianae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31446,
+   "ban_id": 52914,
+   "title": "Paracelsus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31451,
+   "ban_id": 52919,
+   "title": "David Pareus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31462,
+   "ban_id": 52930,
+   "title": "Pasquillus extaticus, et Marphorius",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31469,
+   "ban_id": 52937,
+   "title": "Petrus Pateshul — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31470,
+   "ban_id": 52938,
+   "title": "Nova de universis philosophia",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31472,
+   "ban_id": 52940,
+   "title": "Gregorius Pauli — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31473,
+   "ban_id": 52941,
+   "title": "Simon Pauli — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31476,
+   "ban_id": 52944,
+   "title": "Thomas Paynell — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31482,
+   "ban_id": 52950,
+   "title": "Leonardus Rubeaquensis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31497,
+   "ban_id": 52965,
+   "title": "Conrad Perca — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31498,
+   "ban_id": 52966,
+   "title": "Petroselan. Convivialium sermonum liber",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31503,
+   "ban_id": 52971,
+   "title": "De persecutione christianissimi regis, et notata quaedam ad Sfondratae pont. rom. litteras monitoriales, ad cl. v. d. Gasparum Peucerum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31504,
+   "ban_id": 52972,
+   "title": "Hieronymus Peristerius; Wolfgang Peristerius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31507,
+   "ban_id": 52975,
+   "title": "Georgius Perlitius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31509,
+   "ban_id": 52977,
+   "title": "De persecutione barbarorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31515,
+   "ban_id": 52983,
+   "title": "Fridericus Petri — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31518,
+   "ban_id": 52986,
+   "title": "Christoph Pezel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31527,
+   "ban_id": 52995,
+   "title": "Moses Pflacher — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31532,
+   "ban_id": 53000,
+   "title": "Dirk Philips — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31535,
+   "ban_id": 53003,
+   "title": "Philosophia amoris",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31572,
+   "ban_id": 53040,
+   "title": "James Pilkington — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31581,
+   "ban_id": 53049,
+   "title": "Epitome omnium operum d. Aurelii Augustini",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31583,
+   "ban_id": 53051,
+   "title": "Elegiae aliquot de morte coniugis, et liberorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31594,
+   "ban_id": 53062,
+   "title": "Conrad Wolfgang Platz — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31595,
+   "ban_id": 53063,
+   "title": "John Plough — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31599,
+   "ban_id": 53067,
+   "title": "Antonius Pocquius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31606,
+   "ban_id": 53074,
+   "title": "Ioannes Poinetus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31610,
+   "ban_id": 53078,
+   "title": "Tractatio secunda illius quaestionis, quibus verbis Christus Eucharistiae sacramentum confecerit",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31612,
+   "ban_id": 53080,
+   "title": "Lucidarium potestatis papalis, septem libros complectens",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31615,
+   "ban_id": 53083,
+   "title": "Assertiones quorumdam ecclesiae dogmatum, cum ab aliis quondam, tum a Lutherana factione denuo in dubium revocatorum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31616,
+   "ban_id": 53084,
+   "title": "De medico hebraeo enarratio apologetica",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31617,
+   "ban_id": 53085,
+   "title": "De naturalium effectuum admirandorum causis, seu de incantationibus liber",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31620,
+   "ban_id": 53088,
+   "title": "Charon, dialogus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31624,
+   "ban_id": 53092,
+   "title": "Joannes Pontisella — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31626,
+   "ban_id": 53094,
+   "title": "Conradus Porta — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31629,
+   "ban_id": 53097,
+   "title": "Aemilius Portus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31631,
+   "ban_id": 53099,
+   "title": "Potestas (quae regia), quo debent authore solemnes ecclesiae conventus indici, cogique? Compendiosa discussio cl. G. Praet. Sen. authore",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31641,
+   "ban_id": 53109,
+   "title": "Praxis et taxa officinae poenitentiariae papae. Cum ab haereticis sit depravata",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31642,
+   "ban_id": 53110,
+   "title": "Precationes novae ex optimis quibusque scriptis praecipuorum nostri saeculi theologorum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31652,
+   "ban_id": 53120,
+   "title": "Priapeia, sive diversorum veterum poetarum in Priapum lusus",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31661,
+   "ban_id": 53129,
+   "title": "Wolfgang Prisbachius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31666,
+   "ban_id": 53134,
+   "title": "Antoine Arnauld — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31686,
+   "ban_id": 53154,
+   "title": "Protocollum, hoc est acta colloquii inter Palatinos, et Wirtebergicos theologos de ubiquitate",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31690,
+   "ban_id": 53158,
+   "title": "Psalmi aliquot in versus graecos nuper a diversis translati",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31692,
+   "ban_id": 53160,
+   "title": "Psalterium Davidis ex hebraico in latinum, et germanicum sermonem fideliter translatum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31694,
+   "ban_id": 53162,
+   "title": "Francesco Pucci — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31708,
+   "ban_id": 53176,
+   "title": "Flores epigrammatum ex optimis quibusque auctoribus excerpti",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31716,
+   "ban_id": 53184,
+   "title": "Bruno Quinos — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31720,
+   "ban_id": 53188,
+   "title": "Ludovicus Rabus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31725,
+   "ban_id": 53193,
+   "title": "Rodulphus Radclif — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31734,
+   "ban_id": 53202,
+   "title": "John Rainolds — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31737,
+   "ban_id": 53205,
+   "title": "Figurae biblicae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31748,
+   "ban_id": 53216,
+   "title": "Ratio, et forma publice orandi Deum, atque administrandi sacramenta in Anglorum ecclesia, quae Genevae colligitur",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31751,
+   "ban_id": 53219,
+   "title": "Georg Raudt — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31762,
+   "ban_id": 53230,
+   "title": "Recantatio de inferno",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31787,
+   "ban_id": 53255,
+   "title": "Refutatio solida compilationis Zwinglianae et Calvinianae, quam illi consensum orthodoxum appellarunt",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31803,
+   "ban_id": 53271,
+   "title": "Reiner Reineccius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31805,
+   "ban_id": 53273,
+   "title": "Cassiodorus Reinius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31838,
+   "ban_id": 53306,
+   "title": "Michael Rennerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31840,
+   "ban_id": 53308,
+   "title": "Michael Rennigerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31843,
+   "ban_id": 53311,
+   "title": "Repetitio orthodoxae confessionis ecclesiarum, quae sunt sub ditione ducis Electoris Saxoniae, de sacrosancta coena domini nostri Iesu Christi, deque horum temporum controversis articulis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31855,
+   "ban_id": 53323,
+   "title": "De repugnantia doctrinae Christi, ac romani pontificis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31866,
+   "ban_id": 53334,
+   "title": "Exegesis dictionum in psalmos VI",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31867,
+   "ban_id": 53335,
+   "title": "Ambrosius Reudenius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31871,
+   "ban_id": 53339,
+   "title": "Quirinus Reuterus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31873,
+   "ban_id": 53341,
+   "title": "Tristram Revell — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31879,
+   "ban_id": 53347,
+   "title": "Epistola de primatu Petri. Sive seorsum, sive inserta libro X. operis ad Fridericum Nausea",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31881,
+   "ban_id": 53349,
+   "title": "Georg Joachim Rheticus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31886,
+   "ban_id": 53354,
+   "title": "Henricus Rhotus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31902,
+   "ban_id": 53370,
+   "title": "Statera prudentum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31914,
+   "ban_id": 53382,
+   "title": "Petrus Rinaw — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31937,
+   "ban_id": 53405,
+   "title": "Apologia de iuribus principalibus defendendis, et moderandis iuste",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31940,
+   "ban_id": 53408,
+   "title": "Nicolaus Robinson — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31952,
+   "ban_id": 53420,
+   "title": "Guilielmus Rodingus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31965,
+   "ban_id": 53433,
+   "title": "Circulus divinitatis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 31971,
+   "ban_id": 53439,
+   "title": "Ioannes Rosa — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32001,
+   "ban_id": 53469,
+   "title": "Nicolaus Rudingerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32008,
+   "ban_id": 53476,
+   "title": "Iustus Rupeius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32011,
+   "ban_id": 53479,
+   "title": "Ulricus Ruppinensis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32014,
+   "ban_id": 53482,
+   "title": "John Russell — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32016,
+   "ban_id": 53484,
+   "title": "Philippus Rusticus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32017,
+   "ban_id": 53485,
+   "title": "Joannes Ryckes — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32026,
+   "ban_id": 53494,
+   "title": "Siegfrid Saccus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32029,
+   "ban_id": 53497,
+   "title": "Antonius Sadeel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32042,
+   "ban_id": 53510,
+   "title": "Martin Salbach — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32052,
+   "ban_id": 53520,
+   "title": "Johannes Salmuth — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32069,
+   "ban_id": 53537,
+   "title": "Edwin Sandys — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32078,
+   "ban_id": 53546,
+   "title": "Enoch Saracenus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32081,
+   "ban_id": 53549,
+   "title": "Stanisław Sarnicki — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32090,
+   "ban_id": 53558,
+   "title": "Balthasar Sartorius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32098,
+   "ban_id": 53566,
+   "title": "Poemata",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32100,
+   "ban_id": 53568,
+   "title": "Lexicon graeco-latinum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32105,
+   "ban_id": 53573,
+   "title": "Lexicon iuridicum",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32108,
+   "ban_id": 53576,
+   "title": "Iohannes Schechsius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32111,
+   "ban_id": 53579,
+   "title": "De una persona, et duabus naturis Christi",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32112,
+   "ban_id": 53580,
+   "title": "Thomas Schelbachius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32115,
+   "ban_id": 53583,
+   "title": "Nicolaus Scheubelius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32118,
+   "ban_id": 53586,
+   "title": "Zacharias Schilter — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32120,
+   "ban_id": 53588,
+   "title": "De libertate ecclesiarum Germaniae, libri VII",
+   "action": "banned",
+   "to_year": 1685,
+   "basis": "decree"
+  },
+  {
+   "book_id": 32123,
+   "ban_id": 53591,
+   "title": "Valentin Schindler — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32129,
+   "ban_id": 53597,
+   "title": "Commentaria in quatuor libros institutionum iuris civilis Iustiniani",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32131,
+   "ban_id": 53599,
+   "title": "Theodoricus Snepfius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32132,
+   "ban_id": 53600,
+   "title": "Praxis logica, sive scholae et exercitationes dialecticae",
+   "action": "banned",
+   "to_year": 1619,
+   "basis": "decree"
+  },
+  {
+   "book_id": 32139,
+   "ban_id": 53607,
+   "title": "Hartmann Schopper — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32141,
+   "ban_id": 53609,
+   "title": "Iacobus Schopper — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32142,
+   "ban_id": 53610,
+   "title": "Antonius Schorus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32147,
+   "ban_id": 53615,
+   "title": "Lucius Schroteisen — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32149,
+   "ban_id": 53617,
+   "title": "Adam Schubert — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32154,
+   "ban_id": 53622,
+   "title": "Ioannes Schumajerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32159,
+   "ban_id": 53627,
+   "title": "Jeremias Schweiglinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32171,
+   "ban_id": 53639,
+   "title": "John Scory — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32179,
+   "ban_id": 53647,
+   "title": "Enchiridion principis, ac magistratus christiani",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32180,
+   "ban_id": 53648,
+   "title": "Michael Scrinius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32208,
+   "ban_id": 53676,
+   "title": "Historia de morte Ioannis Diazii Hispani, quem frater eius germanus interfecit",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32209,
+   "ban_id": 53677,
+   "title": "Henricus Senensis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32212,
+   "ban_id": 53680,
+   "title": "Sermo de digna praeparatione ad sacramentum Eucharistiae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32214,
+   "ban_id": 53682,
+   "title": "Lutheranorum Serra in servum arbitrium",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32215,
+   "ban_id": 53683,
+   "title": "Jean de Serres — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32220,
+   "ban_id": 53688,
+   "title": "Alexander Seton — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32230,
+   "ban_id": 53698,
+   "title": "Simon Siderus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32231,
+   "ban_id": 53699,
+   "title": "Prediche",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32235,
+   "ban_id": 53703,
+   "title": "Siena sacra, et origo missae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32237,
+   "ban_id": 53705,
+   "title": "Georg Silberschlag — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32248,
+   "ban_id": 53716,
+   "title": "Simon Simon — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32267,
+   "ban_id": 53735,
+   "title": "Rudolph Snellius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32271,
+   "ban_id": 53739,
+   "title": "Iacobus Sobi(us) — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32273,
+   "ban_id": 53741,
+   "title": "Faustus Socinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32275,
+   "ban_id": 53743,
+   "title": "Georg Sohn — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32289,
+   "ban_id": 53757,
+   "title": "Totius Belgicae urbium, abbatiarum, collegiorum divisio ad opprimendum per novos episcopos evangelium",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32292,
+   "ban_id": 53760,
+   "title": "Joannes Soter — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32299,
+   "ban_id": 53767,
+   "title": "Cyriacus Spangenberg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32308,
+   "ban_id": 53776,
+   "title": "Melchior Specker — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32312,
+   "ban_id": 53780,
+   "title": "Speculum iustitiae",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32313,
+   "ban_id": 53781,
+   "title": "Sebastian Sperber — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32318,
+   "ban_id": 53786,
+   "title": "Georg Spindler — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32324,
+   "ban_id": 53792,
+   "title": "Sebastian Spradler — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32328,
+   "ban_id": 53796,
+   "title": "Berthold Sprocovius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32330,
+   "ban_id": 53798,
+   "title": "Daniel Stangius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32337,
+   "ban_id": 53805,
+   "title": "Petrus Statorius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32340,
+   "ban_id": 53808,
+   "title": "Ioachimus Staubius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32345,
+   "ban_id": 53813,
+   "title": "Enarrationes in evangelium s. Lucae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32354,
+   "ban_id": 53822,
+   "title": "Phrases hebraicae, seu loquendi genera hebraica, quae in veteri testamento passim leguntur, ex commentariis hebraeorum explicata",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32356,
+   "ban_id": 53824,
+   "title": "Henri Estienne — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32357,
+   "ban_id": 53825,
+   "title": "L'introductio au traité de la conformité des merveilles anciennes avec les modernes: ou traité preparatif à l'apologie pour Herodote",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32359,
+   "ban_id": 53827,
+   "title": "Luc Sternberger — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32360,
+   "ban_id": 53828,
+   "title": "Coropaedia, sive de moribus, et vita virginum sacrarum",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32362,
+   "ban_id": 53830,
+   "title": "Ioachim Stigius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32364,
+   "ban_id": 53832,
+   "title": "Leonard Stockel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32367,
+   "ban_id": 53835,
+   "title": "Christoph Stolberg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32369,
+   "ban_id": 53837,
+   "title": "Gaspar Stolshagius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32387,
+   "ban_id": 53855,
+   "title": "Johannes Strauss — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32388,
+   "ban_id": 53856,
+   "title": "Laurentius Streicherus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32397,
+   "ban_id": 53865,
+   "title": "Ioannes Stuckius Tigurinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32403,
+   "ban_id": 53871,
+   "title": "Christophorus Stymmelius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32406,
+   "ban_id": 53874,
+   "title": "Henricus Sudphanus, seu Zutphaniensis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32412,
+   "ban_id": 53880,
+   "title": "Summa purioris doctrinae, per Mansfeldenses ad gallicam ecclesiam missa",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32423,
+   "ban_id": 53891,
+   "title": "Hugo Sureau — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32425,
+   "ban_id": 53893,
+   "title": "Susanna. Comoedia tragica",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32429,
+   "ban_id": 53897,
+   "title": "Thomas Swinnerton — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32433,
+   "ban_id": 53901,
+   "title": "Synodus sanctorum patrum convocata ad cognoscendam et diiudicandam controversiam, multos iam annos ecclesiam Christi gravissime exercentem, de maiestate corporis Christi",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32438,
+   "ban_id": 53906,
+   "title": "István Szegedi Kis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32444,
+   "ban_id": 53912,
+   "title": "Johannes Taffin — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32456,
+   "ban_id": 53924,
+   "title": "Gaspar Tauber — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32460,
+   "ban_id": 53928,
+   "title": "Quod animal universum ab unica animae substantia gubernetur",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32472,
+   "ban_id": 53940,
+   "title": "Benedictus Thalmannus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32474,
+   "ban_id": 53942,
+   "title": "Thomas Thanholtzener — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32493,
+   "ban_id": 53961,
+   "title": "David Thoner — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32501,
+   "ban_id": 53969,
+   "title": "Henricus Thylo — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32504,
+   "ban_id": 53972,
+   "title": "De chiromantia, libri tres",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32505,
+   "ban_id": 53973,
+   "title": "Georgius Tilenus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32507,
+   "ban_id": 53975,
+   "title": "Matthias Tinctorius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32524,
+   "ban_id": 53992,
+   "title": "Natalis Tornettus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32527,
+   "ban_id": 53995,
+   "title": "Ioannes Tosarrius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32528,
+   "ban_id": 53996,
+   "title": "Psalmi Davidis ex hebraica veritate latinis versibus expressi",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32529,
+   "ban_id": 53997,
+   "title": "Daniel Tossanus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32537,
+   "ban_id": 54005,
+   "title": "Traditionibus divinis et apostolicis",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32540,
+   "ban_id": 54008,
+   "title": "Bartholomaeus Traheron — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32565,
+   "ban_id": 54033,
+   "title": "Immanuel Tremellius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32569,
+   "ban_id": 54037,
+   "title": "Petrus Trewer — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32573,
+   "ban_id": 54041,
+   "title": "Patricius Tricassus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32577,
+   "ban_id": 54045,
+   "title": "Valentin Trocendorff — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32580,
+   "ban_id": 54048,
+   "title": "Primus Truberus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32584,
+   "ban_id": 54052,
+   "title": "Guilelmus Turacrus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32587,
+   "ban_id": 54055,
+   "title": "Tuningiconum exulum responsio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32588,
+   "ban_id": 54056,
+   "title": "Guilelmus Turner — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32600,
+   "ban_id": 54068,
+   "title": "Guilielmus Udalus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32604,
+   "ban_id": 54072,
+   "title": "Iohannes Conradus Ulmerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32617,
+   "ban_id": 54085,
+   "title": "Zacharias Ursinus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32620,
+   "ban_id": 54088,
+   "title": "Ducissae defensio, quare vitam monasticam deseruerit",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32621,
+   "ban_id": 54089,
+   "title": "Ioannes Ursus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32623,
+   "ban_id": 54091,
+   "title": "Carolus Utenhove — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32632,
+   "ban_id": 54100,
+   "title": "Caput 34 libri VI Elegantiarum, de Eccii persona contra Boethium",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32640,
+   "ban_id": 54108,
+   "title": "Valentinus Vannius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32651,
+   "ban_id": 54119,
+   "title": "Hieronymus Venus; Matthaeus Venus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32658,
+   "ban_id": 54126,
+   "title": "Iustus Velsius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32659,
+   "ban_id": 54127,
+   "title": "Regiae verae, christianaeque philosophiae comprobatoris, atque aemuli, et sophistae, quique Antichristi doctrinam sequitur, per contentionem, comparationemque descriptio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32715,
+   "ban_id": 54183,
+   "title": "Arnaldus de Villanova — All works",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32717,
+   "ban_id": 54185,
+   "title": "Ludovicus Villebois — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32725,
+   "ban_id": 54193,
+   "title": "Querimonia Friderici II imperatoris, qua se a romano Pontifice, et cardinalibus immerito persecutum, et imperio deiectum esse ostendit",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32746,
+   "ban_id": 54214,
+   "title": "Ernst Vogelin — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32748,
+   "ban_id": 54216,
+   "title": "Matthaeus Vogel — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32750,
+   "ban_id": 54218,
+   "title": "David Voitus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32752,
+   "ban_id": 54220,
+   "title": "Andreas Volanus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32756,
+   "ban_id": 54224,
+   "title": "Volradus comes Mansfeldensis — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32763,
+   "ban_id": 54231,
+   "title": "Ioachimus Vomburg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32764,
+   "ban_id": 54232,
+   "title": "Johannes Vorstius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32779,
+   "ban_id": 54247,
+   "title": "Stephan Wacker — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32781,
+   "ban_id": 54249,
+   "title": "Robertus Wakefeldus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32785,
+   "ban_id": 54253,
+   "title": "Georgius Waltherus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32789,
+   "ban_id": 54257,
+   "title": "Leonardus Warmundus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32790,
+   "ban_id": 54258,
+   "title": "Robert Watson — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32794,
+   "ban_id": 54262,
+   "title": "Georg Weiser — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32802,
+   "ban_id": 54270,
+   "title": "Leonard Werner — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32805,
+   "ban_id": 54273,
+   "title": "Matthias Wesenbeck — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32807,
+   "ban_id": 54275,
+   "title": "Joachim Westphal — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32808,
+   "ban_id": 54276,
+   "title": "David Wetterus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32811,
+   "ban_id": 54279,
+   "title": "William Whitaker — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32812,
+   "ban_id": 54280,
+   "title": "Ad decem rationes Edmundi Campiani responsio",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32815,
+   "ban_id": 54283,
+   "title": "Gulielmus White — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32817,
+   "ban_id": 54285,
+   "title": "William Whittingham — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32821,
+   "ban_id": 54289,
+   "title": "Guilielmus Widephus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32826,
+   "ban_id": 54294,
+   "title": "Hieronymus Wildenberg — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32828,
+   "ban_id": 54296,
+   "title": "Ioannes Willingus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32830,
+   "ban_id": 54298,
+   "title": "Thomas Wilsonus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32833,
+   "ban_id": 54301,
+   "title": "Valentinus Winschemius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32835,
+   "ban_id": 54303,
+   "title": "Donatus Wisartus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32845,
+   "ban_id": 54313,
+   "title": "Suidae historica",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32846,
+   "ban_id": 54314,
+   "title": "Martin Wolfius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32847,
+   "ban_id": 54315,
+   "title": "Ambrosius Wolfius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32859,
+   "ban_id": 54327,
+   "title": "Richard Wyse — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32877,
+   "ban_id": 54345,
+   "title": "Caspar Ziegler — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32890,
+   "ban_id": 54358,
+   "title": "Theodorus Zwingerus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32891,
+   "ban_id": 54359,
+   "title": "Theatrum vitae humanae",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32892,
+   "ban_id": 54360,
+   "title": "Huldrych Zwingli — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32924,
+   "ban_id": 54393,
+   "title": "Paulus Dolscius — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32956,
+   "ban_id": 54426,
+   "title": "Philipp Lonicer — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32957,
+   "ban_id": 54427,
+   "title": "Chronica turcica",
+   "action": "restricted",
+   "to_year": 1596,
+   "basis": "clement"
+  },
+  {
+   "book_id": 32969,
+   "ban_id": 54439,
+   "title": "Johannes Pappus — All works",
+   "action": "banned",
+   "to_year": 1596,
+   "basis": "clement"
+  }
+ ]
+}
