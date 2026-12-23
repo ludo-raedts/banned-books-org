@@ -1,15 +1,15 @@
 # Index 1877 import: ban data that the page scan contradicts (2026-12-23)
 
-Nothing has been written to the database. Every "printed" value below was read on the scan of
+**Applied to the database on 2026-12-23** (user approved). Backup of the old rows:
+`data/index-1877-split-rows-backup-2026-12-23.json`. New records: book 40771 (Conring), authors
+35350–35355. Rows after applying: 89 of 89 ban years/actions, 8 of 8 Clement XI bans, 9 of 9
+titles, 7 of 7 moved books and 5 of 5 renames match the change list; integrity audit exit 0.
+The "Now" columns below are the values before applying. Every "printed" value below was read on the scan of
 archive.org item `index-librorum-prohibitorum-catholic` (printed page numbers, linked).
 Change list: `data/index-1877-split-rows-2026-12-23.json`. Script (dry-run by default):
 `scripts/archive/_fix_index_1877_split_rows_2026_12.ts`.
 
-```
-npx tsx --env-file=.env.local scripts/archive/_fix_index_1877_split_rows_2026_12.ts
-```
-
-## What the dry-run would change
+## What changed
 
 111 existing books, plus 1 new record. 90 bans get a new year and/or action (89 from the tables
 below plus the merged Guerrazzi ban), 8 bans lose a wrong year (Clement XI), 2 bans are deleted
@@ -257,9 +257,3 @@ nisi…" are recorded as plain bans. Not swept.
   a wrong year where both readings are common dates. The second check found a wrong year in about
   half its hits, so some errors of these kinds probably remain.
 - Titles and authors were not swept as such; the ones listed here turned up while checking years.
-
-## After applying
-
-1. `refresh_all_materialized_views()`
-2. `npx tsx --env-file=.env.local scripts/audit-integrity.ts` (exit 0)
-3. Bust the changed pages only (`scripts/bust-changed-since.ts`).

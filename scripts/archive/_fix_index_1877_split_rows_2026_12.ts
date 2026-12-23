@@ -5,6 +5,7 @@
 // Every value was read on the scan; the list is data/index-1877-split-rows-2026-12-23.json
 // (review version: the .md next to it).
 // JSON backup before writing, one transaction, every step must touch exactly the planned rows.
+// APPLIED 2026-12-23 (backup data/index-1877-split-rows-backup-2026-12-23.json). Do not run again.
 //   npx tsx --env-file=.env.local scripts/archive/_fix_index_1877_split_rows_2026_12.ts   # dry-run (read only)
 //   … --apply                                                                             # persist
 // After --apply: refresh_all_materialized_views(), scripts/audit-integrity.ts, bust the changed pages.
