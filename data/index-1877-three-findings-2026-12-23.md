@@ -1,6 +1,6 @@
 # Index 1877: three more errors in the import (2026-12-23)
 
-**Not applied.** Script: `scripts/archive/_fix_index_1877_three_findings_2026_12.ts` (dry-run by default).
+**Applied 2026-12-23** (backup: `index-1877-three-findings-backup-2026-12-23.json`). Script: `scripts/archive/_fix_index_1877_three_findings_2026_12.ts` (dry-run by default).
 
 ## 1. #30290 *Assertio septem sacramentorum adversus Lutherum* — remove
 

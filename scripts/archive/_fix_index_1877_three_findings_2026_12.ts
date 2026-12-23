@@ -5,7 +5,7 @@
 //   #29913 Ferus, commentaries (p. 118): excepted in named editions → restricted, text rewritten.
 //   #28987 Quaresimale (p. 46): by Salvatore Cadana, not Damiano Caccini → author and slug.
 // JSON backup before writing, one transaction, every record must still look as reviewed.
-// NOT APPLIED.
+// APPLIED 2026-12-23. Do not run again.
 //   npx tsx --env-file=.env.local scripts/archive/_fix_index_1877_three_findings_2026_12.ts   # dry-run (read only)
 //   … --apply                                                                                  # persist
 // After --apply: refresh_all_materialized_views(), scripts/audit-integrity.ts, bust the printed pages.
