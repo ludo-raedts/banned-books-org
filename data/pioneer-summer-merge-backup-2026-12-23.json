@@ -1,0 +1,319 @@
+{
+ "books": [
+  {
+   "id": 6243,
+   "slug": "summer-in-a-pioneer-tie",
+   "title": "Summer in a Pioneer Tie",
+   "original_language": "ru",
+   "first_published_year": 2021,
+   "isbn13": null,
+   "openlibrary_work_id": null,
+   "cover_url": null,
+   "ai_drafted": false,
+   "created_at": "2026-05-06T09:16:46.151931+00:00",
+   "genres": [
+    "coming-of-age",
+    "historical-fiction",
+    "controversial-non-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "Pioneer Summer (Russian: Лето в пионерском галстуке, romanized: Leto v pionerskom galstuke, lit. 'Summer in a Pioneer Tie') is the first book of a coming-of-age book series co-written by a Ukrainian-Russian duo Katerina Silvanova and Elena Malisova. The series has gained significant attention for its compelling narrative and its portrayal of LGBTQ+ themes within the context of the Soviet Union. The books have experienced both critical acclaim and controversy since their publication by independent publisher Popcorn Books.",
+   "description_ban": "Лето в пионерском галстуке — a young-adult romance between two boys at a late-Soviet pioneer camp by Russian authors Elena Malisova and Katerina Silvanova. Self-published online in 2021, picked up by Popcorn Books in 2022, the novel sold over 200,000 copies and became the public face of Russia's expanded \"LGBT propaganda\" law. Both authors left Russia after harassment, and copies were ordered withdrawn from circulation.",
+   "censorship_context": "\"Summer in a Pioneer Tie\" by Katerina Silvanova was banned in Russia in late 2022 after the publisher, Popcorn Books, withdrew it from retail following the expansion of the \"LGBT propaganda\" law in December 2022. The book was subsequently named in a May 2025 Amnesty International report regarding the criminal case against Russian publishers, following a November 2023 Supreme Court ruling that designated the \"international LGBT movement\" as extremist, making the distribution of the novel grounds for prosecution.",
+   "cover_status": "rejected_placeholder",
+   "cover_checked_at": "2026-06-09T07:55:18.835+00:00",
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in Russia in late 2022 due to the 'LGBT propaganda' law, after the publisher withdrew it from retail amidst governmental harassment against the authors.",
+   "extended_context": null,
+   "bookshop_status": null,
+   "bookshop_checked_at": null,
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-11-16T11:42:11.672395+00:00",
+   "data_quality_status": "flagged",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698+00:00",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-05-19T20:07:58.884+00:00",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-19T20:31:03.694+00:00",
+   "isbn_status": "dup_collision",
+   "isbn_checked_at": "2026-06-15T07:56:50.576+00:00",
+   "description_source_url": "https://en.wikipedia.org/wiki/Pioneer_Summer",
+   "description_source_type": "wikipedia",
+   "censorship_context_status": "pending_review",
+   "description_ban_status": null,
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T15:42:45.698+00:00",
+   "native_title_checked_at": "2026-10-10T22:24:11.532+00:00",
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": "2026-11-16T11:31:10.332+00:00",
+   "censorship_context_check_note": "insufficient: The quotes did not establish a censorship event for Summer in a Pioneer Tie with both an identifiable actor or place and an event date.",
+   "censorship_context_unsourced": null
+  },
+  {
+   "id": 13449,
+   "slug": "summer-in-a-pioneer-scarf",
+   "title": "Summer in a Pioneer Scarf",
+   "original_language": null,
+   "first_published_year": null,
+   "isbn13": null,
+   "openlibrary_work_id": null,
+   "cover_url": null,
+   "ai_drafted": false,
+   "created_at": "2026-05-27T10:21:49.014106+00:00",
+   "genres": [
+    "coming-of-age",
+    "historical-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": null,
+   "description_ban": "\"Summer in a Pioneer Scarf\" by Katerina Silvanova was banned in Belarus at the national level on November 21, 2024, by the Ministry of Information, which added it to the Official List of Publications Harmful to National Interests. The official reason for the ban was its political content.",
+   "censorship_context": null,
+   "cover_status": null,
+   "cover_checked_at": null,
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in Belarus for its political content on November 21, 2024, by the Ministry of Information, which categorized it as harmful to national interests.",
+   "extended_context": null,
+   "bookshop_status": null,
+   "bookshop_checked_at": null,
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-08-10T12:05:38.388721+00:00",
+   "data_quality_status": "default",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698+00:00",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-05-27T11:48:40.869+00:00",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-27T19:25:55.799+00:00",
+   "isbn_status": "not_found",
+   "isbn_checked_at": "2026-06-15T07:56:47.734+00:00",
+   "description_source_url": null,
+   "description_source_type": null,
+   "censorship_context_status": "auto_rejected_low_groundedness",
+   "description_ban_status": null,
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T21:57:12.834+00:00",
+   "native_title_checked_at": null,
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  },
+  {
+   "id": 14325,
+   "slug": "summer-in-a-pioneers-tie",
+   "title": "Summer in a Pioneer's Tie",
+   "original_language": "ru",
+   "first_published_year": 2021,
+   "isbn13": "9798887072531",
+   "openlibrary_work_id": null,
+   "cover_url": null,
+   "ai_drafted": true,
+   "created_at": "2026-05-28T08:51:24.184311+00:00",
+   "genres": [
+    "historical-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "Set in 1986, the novel follows 16-year-old Yurka Konev, who is sent to Pioneer Camp for the summer. Assigned to work on the camp’s theater production, he meets Volodya, a thoughtful troop leader, and the two boys grow close despite fearing the consequences of their illegal attraction. Twenty years later, Yury returns to the abandoned camp to remember their relationship and finds that the past is not entirely behind him.",
+   "description_ban": "In 2025, \"Summer in a Pioneer's Tie\" by Katerina Silvanova was banned at the national level in Russia by the Russian Investigative Committee, which classified the book as 'LGBT propaganda' and 'extremism' due to its depiction of a teenage same-sex relationship. A criminal investigation was launched against the publishers, Popcorn Books and Individuum, resulting in three senior managers being placed under house arrest.",
+   "censorship_context": null,
+   "cover_status": null,
+   "cover_checked_at": null,
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in Russia for its depiction of a teenage same-sex relationship, classified as 'LGBT propaganda' and 'extremism' by the Russian Investigative Committee, leading to a government investigation and house arrest of senior managers of the publishers.",
+   "extended_context": null,
+   "bookshop_status": "not_found",
+   "bookshop_checked_at": "2026-07-04T08:13:35.183+00:00",
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-12-20T20:44:59.451773+00:00",
+   "data_quality_status": "default",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698+00:00",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-05-29T12:59:34.868+00:00",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-29T16:02:10.929+00:00",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-06-11T08:09:13.078+00:00",
+   "description_source_url": "https://play.google.com/store/books/details?id=1nIaEQAAQBAJ&source=gbs_api",
+   "description_source_type": "llm_grounded_single",
+   "censorship_context_status": null,
+   "description_ban_status": "auto_rejected_low_quality",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T22:16:53.502+00:00",
+   "native_title_checked_at": "2026-10-10T22:24:11.532+00:00",
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  }
+ ],
+ "bans": [
+  {
+   "id": 4759,
+   "book_id": 6243,
+   "country_code": "RU",
+   "scope_id": 5,
+   "action_type": "restricted",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2022,
+   "year_ended": null,
+   "actor": null,
+   "description": "Withdrawn from Russian retail in late 2022 by publisher Popcorn Books following passage of the December 2022 expansion of the \"LGBT propaganda\" law. After the November 2023 Russian Supreme Court ruling designating the \"international LGBT movement\" as extremist, distribution of the novel became grounds for prosecution; the title is among those named in the May 2025 Amnesty International report on the criminal case against Russian publishers.",
+   "confidence": "reported",
+   "created_at": "2026-05-06T09:16:46.260023+00:00",
+   "ban_source_links": [
+    {
+     "ban_id": 4759,
+     "locator": null,
+     "source_id": 673
+    },
+    {
+     "ban_id": 4759,
+     "locator": null,
+     "source_id": 674
+    },
+    {
+     "ban_id": 4759,
+     "locator": null,
+     "source_id": 676
+    }
+   ],
+   "ban_reason_links": [
+    {
+     "basis": null,
+     "ban_id": 4759,
+     "reason_id": 1
+    }
+   ]
+  },
+  {
+   "id": 27062,
+   "book_id": 13449,
+   "country_code": "BY",
+   "scope_id": 4,
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2024,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Belarus by addition to the Official List of Publications Harmful to National Interests (Ministry of Information). Decision: 2024-11-21. Country of origin: Russia. Documented by PEN Belarus.",
+   "confidence": "reported",
+   "created_at": "2026-05-27T10:22:15.05916+00:00",
+   "ban_source_links": [
+    {
+     "ban_id": 27062,
+     "locator": "entry #4",
+     "source_id": 2159
+    }
+   ],
+   "ban_reason_links": [
+    {
+     "basis": null,
+     "ban_id": 27062,
+     "reason_id": 2
+    }
+   ]
+  },
+  {
+   "id": 27985,
+   "book_id": 14325,
+   "country_code": "RU",
+   "scope_id": 4,
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2025,
+   "year_ended": null,
+   "actor": null,
+   "description": "Criminal investigation launched in 2025 against publishers Popcorn Books and Individuum over the novel's depiction of a teenage same-sex relationship. Three senior managers placed under house arrest. Book formally classified as 'LGBT propaganda' and 'extremism'. (Distinct from the 2022 distribution restriction already recorded.) Authority: Russian Investigative Committee (criminal case against Popcorn Books / Individuum).",
+   "confidence": "reported",
+   "created_at": "2026-05-28T08:51:29.184439+00:00",
+   "ban_source_links": [
+    {
+     "ban_id": 27985,
+     "locator": "https://meduza.io/en/feature/2026/01/05/a-dark-chapter",
+     "source_id": 2178
+    }
+   ],
+   "ban_reason_links": [
+    {
+     "basis": null,
+     "ban_id": 27985,
+     "reason_id": 1
+    }
+   ]
+  }
+ ],
+ "book_authors": [
+  {
+   "book_id": 6243,
+   "author_id": 4300,
+   "role": "author"
+  },
+  {
+   "book_id": 6243,
+   "author_id": 4299,
+   "role": "author"
+  },
+  {
+   "book_id": 13449,
+   "author_id": 4300,
+   "role": "author"
+  },
+  {
+   "book_id": 13449,
+   "author_id": 4299,
+   "role": "author"
+  },
+  {
+   "book_id": 14325,
+   "author_id": 4300,
+   "role": "author"
+  },
+  {
+   "book_id": 14325,
+   "author_id": 4299,
+   "role": "author"
+  }
+ ],
+ "book_slug_aliases": [],
+ "purchase_links": [],
+ "bluesky_daily_picks": [],
+ "bluesky_excluded_books": [],
+ "bbw_featured_selections": [],
+ "reading_club_classics": [],
+ "reading_club_international": [],
+ "reading_club_theme_books": [],
+ "reading_club_young_readers": [],
+ "reading_club_currently_challenged": []
+}

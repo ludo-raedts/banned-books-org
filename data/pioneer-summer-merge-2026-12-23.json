@@ -1,0 +1,4 @@
+[
+ {"keep":6243,"drop":14325,"keep_title":"Summer in a Pioneer Tie","drop_title":"Summer in a Pioneer's Tie","confidence":"high","reasons":["same two authors, same novel (apostrophe variant)"],"flags":[]},
+ {"keep":6243,"drop":13449,"keep_title":"Summer in a Pioneer Tie","drop_title":"Summer in a Pioneer Scarf","confidence":"high","reasons":["same two authors, same novel (tie/scarf translation variant)"],"flags":[]}
+]
