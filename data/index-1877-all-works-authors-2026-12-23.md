@@ -4,7 +4,8 @@ Source 13482, country VA. 903 "All works" bans on 901 books: the printed Latin n
 database author (889 against the parsed OCR rows; 12 had no matching row, and a search of the OCR text showed
 no error for them). Suspects were then read on the scan (`/page/N/mode/1up` = printed page).
 
-Script: `scripts/archive/_fix_index_1877_all_works_authors_2026_12.ts`. **Not applied.**
+Script: `scripts/archive/_fix_index_1877_all_works_authors_2026_12.ts`. **Applied 2026-12-24** (backup `data/index-1877-all-works-authors-backup-2026-12-23.json`; integrity audit exit 0;
+views refreshed; 119 changed pages busted).
 
 ## Rename the author (23)
 
@@ -61,7 +62,7 @@ The old author record also holds genuine books, so only this one moves.
 Old author and book slugs redirect, except where the old slug names a different real person: `julius-caesar`,
 `johannes-musaeus`, and the book slugs of the three moves.
 
-## Dry-run counts (2026-12-23)
+## Rows changed (dry-run 2026-12-23, identical on apply)
 
 | Change | Rows |
 |---|---|
@@ -73,7 +74,7 @@ Old author and book slugs redirect, except where the old slug names a different 
 | book_authors re-pointed / inserted / deleted | 3 / 1 / 2 |
 | ban_source_links / ban_reason_links deleted | 2 / 2 |
 
-Totals would go from 37,098 to 37,097 books, 57,727 to 57,725 bans, 22,321 to 22,324 authors, 1,042 to 1,064
+Totals went from 37,098 to 37,097 books, 57,727 to 57,725 bans, 22,321 to 22,324 authors, 1,042 to 1,064
 author aliases and 1,480 to 1,502 book aliases.
 
 ## How far to trust "no other errors"

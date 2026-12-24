@@ -9,7 +9,7 @@
 //   delete: Caspar Ziegler "All works" has no entry in the Index.
 // An old slug is kept as an alias unless it names a different real person.
 // JSON backup before writing, one transaction, every record must still look as reviewed.
-// NOT APPLIED (dry-run only, 2026-12-23).
+// APPLIED 2026-12-24. Do not run again.
 //   npx tsx --env-file=.env.local scripts/archive/_fix_index_1877_all_works_authors_2026_12.ts   # dry-run (read only)
 //   … --apply                                                                                     # persist
 // After --apply: refresh_all_materialized_views(), scripts/audit-integrity.ts, bust the printed pages.
