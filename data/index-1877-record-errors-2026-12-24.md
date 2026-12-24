@@ -1,6 +1,6 @@
 # Index 1877: record errors found along the way (2026-12-24)
 
-Review list for `scripts/archive/_fix_index_1877_record_errors_2026_12.ts`. **Nothing has been written to the database.** Page numbers are printed pages of the 1877 edition, read on the scan (the Hortensius and Wesselus second headings, pp. 326 and 344, rest on the first scan reading plus the OCR text).
+Review list for `scripts/archive/_fix_index_1877_record_errors_2026_12.ts`. **Applied on 2026-12-24** (backup: `data/index-1877-record-errors-backup-2026-12-24.json`). Result: books 37,455 → 37,458, bans 58,084 → 58,088, authors 22,661 → 22,663, VA bans 5,525 → 5,529. Page numbers are printed pages of the 1877 edition, read on the scan (the Hortensius and Wesselus second headings, pp. 326 and 344, rest on the first scan reading plus the OCR text).
 
 ## Dry-run counts
 
@@ -69,4 +69,4 @@ Fourteen older "All works" records lack `is_blanket_works`: #6525 Gioberti, #652
 
 ## After applying
 
-`refresh_all_materialized_views()`, `scripts/audit-integrity.ts`, bust the pages the script prints.
+Done: `refresh_all_materialized_views()`, `scripts/audit-integrity.ts` (exit 0, all invariants hold), 78 pages busted including the Cloudflare purge.
