@@ -1,0 +1,2708 @@
+{
+ "add": [
+  {
+   "page": 3,
+   "printed": "Achridenus, seu Acridanus Leo.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Leo of Ohrid"
+  },
+  {
+   "page": 4,
+   "printed": "Aemilius Alph. Chemnicen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Alphonsus Aemilius"
+  },
+  {
+   "page": 4,
+   "printed": "Aemilius Georg. Mansfelden.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Georg Aemilius"
+  },
+  {
+   "page": 4,
+   "printed": "Aenetius Iac.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Jacobus Aenetius"
+  },
+  {
+   "page": 4,
+   "printed": "Aepinus, seu Hepinus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Aepinus"
+  },
+  {
+   "page": 8,
+   "printed": "Alting Iac.",
+   "mark": "omnia",
+   "year": 1757,
+   "name": "Jakob Alting"
+  },
+  {
+   "page": 8,
+   "printed": "Alting. Henr.",
+   "mark": "omnia",
+   "year": 1757,
+   "author_id": 22895,
+   "name": "Heinrich Alting"
+  },
+  {
+   "page": 9,
+   "printed": "Ampelander Wolfgang.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wolfgang Ampelander"
+  },
+  {
+   "page": 9,
+   "printed": "Amplia Ioan. Polonus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Amplia"
+  },
+  {
+   "page": 10,
+   "printed": "Andreae Iac., alias Schmildlinus, pastor Goppingen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Jakob Andreae"
+  },
+  {
+   "page": 17,
+   "printed": "Ashwarby Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "John Ashwarby"
+  },
+  {
+   "page": 21,
+   "printed": "Baldanus Theoph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Theophilus Baldanus"
+  },
+  {
+   "page": 21,
+   "printed": "Balingius Nic.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nicolaus Balingius"
+  },
+  {
+   "page": 21,
+   "printed": "Balistarius Ioan. non ille Carmelita.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Balistarius"
+  },
+  {
+   "page": 26,
+   "printed": "Beierus Carol. Christoph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Carolus Christophorus Beierus"
+  },
+  {
+   "page": 28,
+   "printed": "Benthamus Thom. Anglus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Thomas Bentham"
+  },
+  {
+   "page": 29,
+   "printed": "Berexasius Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Berexasius"
+  },
+  {
+   "page": 29,
+   "printed": "Bergius Math. Brunsvicen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthias Bergius"
+  },
+  {
+   "page": 29,
+   "printed": "Beroaldus Matth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthieu Béroalde"
+  },
+  {
+   "page": 29,
+   "printed": "Berquinus Lud.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Louis de Berquin"
+  },
+  {
+   "page": 30,
+   "printed": "Beumlerus Marc. Tigurinus.",
+   "mark": "app",
+   "year": 1596,
+   "author_id": 23212,
+   "name": "Marc Beumler"
+  },
+  {
+   "page": 31,
+   "printed": "Beyer Christian.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Christian Beyer"
+  },
+  {
+   "page": 31,
+   "printed": "Beyer German.",
+   "mark": "app",
+   "year": 1596,
+   "name": "German Beyer"
+  },
+  {
+   "page": 31,
+   "printed": "Beyer Hartman.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Hartmann Beyer"
+  },
+  {
+   "page": 32,
+   "printed": "Bidenbachius Balthas.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Balthasar Bidembach"
+  },
+  {
+   "page": 32,
+   "printed": "Bidenbachius Wilhelm.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wilhelm Bidembach"
+  },
+  {
+   "page": 34,
+   "printed": "Blaurerus Ambr.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ambrosius Blarer"
+  },
+  {
+   "page": 34,
+   "printed": "Blaurerus Thom.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Thomas Blarer"
+  },
+  {
+   "page": 34,
+   "printed": "Bocerus Ioan. Lubecen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Bocerus Lubecensis",
+   "note": "the existing \"Johannes Bocerus\" (1679 book) looks like another man, so a new record"
+  },
+  {
+   "page": 35,
+   "printed": "Boethius Henr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Henricus Boethius"
+  },
+  {
+   "page": 35,
+   "printed": "Boffinus Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Boffinus"
+  },
+  {
+   "page": 39,
+   "printed": "Bradfordus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "John Bradford"
+  },
+  {
+   "page": 39,
+   "printed": "Brandeburgensis Achatius.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Achatius Brandeburgensis"
+  },
+  {
+   "page": 39,
+   "printed": "Brandmullerus, seu Brandmillerus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Brandmüller"
+  },
+  {
+   "page": 40,
+   "printed": "Brentius Ioan. Filius.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Brentius the Younger",
+   "note": "the existing \"Johannes Brentius\" record carries this entry's 1596 ban; it becomes the father (1564)"
+  },
+  {
+   "page": 40,
+   "printed": "Breschwertibach Vitus",
+   "mark": "app",
+   "year": 1596,
+   "name": "Vitus Breschwertibach"
+  },
+  {
+   "page": 42,
+   "printed": "Bruck, seu Pontanus Greg.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Gregor Brück"
+  },
+  {
+   "page": 42,
+   "printed": "Bruno Tob.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Tobias Bruno"
+  },
+  {
+   "page": 42,
+   "printed": "Brunsvicensis Iac.",
+   "mark": "app",
+   "year": 1596,
+   "author_id": 23401,
+   "name": "Iacobus Brunsvicensis"
+  },
+  {
+   "page": 42,
+   "printed": "Bucerus Mart.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 23412,
+   "name": "Martin Bucer"
+  },
+  {
+   "page": 43,
+   "printed": "Buchananus Georg. Scotus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georgius Buchananus",
+   "note": "\"george-buchanan\" is taken by a modern author"
+  },
+  {
+   "page": 45,
+   "printed": "Burgovius Franc.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Franciscus Burgovius"
+  },
+  {
+   "page": 45,
+   "printed": "Burgundia (a) Iac.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Jacques de Bourgogne"
+  },
+  {
+   "page": 45,
+   "printed": "Buslebius Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Joannes Buslebius"
+  },
+  {
+   "page": 45,
+   "printed": "Buteleius Xist. Augustanus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Xystus Buteleius",
+   "note": "probably Xystus Betuleius (Sixt Birck); printed \"Buteleius\""
+  },
+  {
+   "page": 47,
+   "printed": "Calfhillus Iac.",
+   "mark": "app",
+   "year": 1596,
+   "name": "James Calfhill"
+  },
+  {
+   "page": 47,
+   "printed": "Calvinus Ant.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Antoine Calvin"
+  },
+  {
+   "page": 57,
+   "printed": "Cave Guil.",
+   "mark": "omnia",
+   "year": 1700,
+   "name": "William Cave"
+  },
+  {
+   "page": 58,
+   "printed": "Cellarius Diethelm.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Diethelm Cellarius"
+  },
+  {
+   "page": 58,
+   "printed": "Celsus Minus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Mino Celsi"
+  },
+  {
+   "page": 60,
+   "printed": "Chemnicius Matth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthaeus Chemnitz"
+  },
+  {
+   "page": 60,
+   "printed": "Chemnicius, seu Kemnitius Martin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Martin Chemnitz"
+  },
+  {
+   "page": 61,
+   "printed": "Cholinus Petr.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Petrus Cholinus"
+  },
+  {
+   "page": 64,
+   "printed": "Clarenbach, seu Clarebachus Adolph.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Adolf Clarenbach"
+  },
+  {
+   "page": 66,
+   "printed": "Codomanus Laurent.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Laurentius Codomannus"
+  },
+  {
+   "page": 66,
+   "printed": "Codonius Georg.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georgius Codonius"
+  },
+  {
+   "page": 66,
+   "printed": "Coelestinus Georg.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Georg Coelestin"
+  },
+  {
+   "page": 66,
+   "printed": "Coelestinus Ioan. Frid.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johann Friedrich Coelestin"
+  },
+  {
+   "page": 66,
+   "printed": "Coeltanius Nic.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Nicolaus Coeltanius"
+  },
+  {
+   "page": 66,
+   "printed": "Cognatus Gilbert. Nazarenus.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 23728,
+   "name": "Gilbertus Cognatus"
+  },
+  {
+   "page": 68,
+   "printed": "Collin de Plancy J. A. S.",
+   "mark": "omnia",
+   "year": 1827,
+   "author_id": 23747,
+   "name": "Jacques-Albin-Simon Collin de Plancy"
+  },
+  {
+   "page": 69,
+   "printed": "Colus Guil.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Guilielmus Colus"
+  },
+  {
+   "page": 69,
+   "printed": "Colzeburgius Matth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthias Colzeburgius"
+  },
+  {
+   "page": 78,
+   "printed": "Cordatus Conrad.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Conrad Cordatus"
+  },
+  {
+   "page": 78,
+   "printed": "Corderius Maturenus",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Mathurin Cordier"
+  },
+  {
+   "page": 80,
+   "printed": "Coxus Leonard.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Leonard Cox"
+  },
+  {
+   "page": 80,
+   "printed": "Coxus Richard.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ricardus Coxus",
+   "note": "\"richard-cox\" is taken by a modern author"
+  },
+  {
+   "page": 80,
+   "printed": "Cranmerus Thom.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Thomas Cranmer"
+  },
+  {
+   "page": 80,
+   "printed": "Crellius Fortunat.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Fortunatus Crellius"
+  },
+  {
+   "page": 81,
+   "printed": "Critius Andr. Polonus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andrzej Krzycki"
+  },
+  {
+   "page": 82,
+   "printed": "Curio Coelius Secund.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Celio Secondo Curione"
+  },
+  {
+   "page": 84,
+   "printed": "Dasypodius Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Dasypodius"
+  },
+  {
+   "page": 84,
+   "printed": "Dathaenus Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Dathenus"
+  },
+  {
+   "page": 91,
+   "printed": "Dillerus Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Dillerus"
+  },
+  {
+   "page": 95,
+   "printed": "Toletus Steph.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Étienne Dolet",
+   "note": "printed \"Toletus Steph.\" between Dogninus and Dolscius: a printer's error for Doletus"
+  },
+  {
+   "page": 96,
+   "printed": "Draco, seu Draconites Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 24111,
+   "name": "Johann Draconites"
+  },
+  {
+   "page": 97,
+   "printed": "Dresserus Matth.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 24118,
+   "name": "Matthias Dresser"
+  },
+  {
+   "page": 99,
+   "printed": "Eberstain (ab) Ludov.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ludovicus ab Eberstain"
+  },
+  {
+   "page": 99,
+   "printed": "Ebnerus Erasm.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Erasmus Ebner"
+  },
+  {
+   "page": 102,
+   "printed": "Enchaustius Huldrychus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Huldrychus Enchaustius"
+  },
+  {
+   "page": 103,
+   "printed": "Eobanus Helius Hessus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Helius Eobanus Hessus"
+  },
+  {
+   "page": 106,
+   "printed": "Erbius, seu Erbenus Math.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthias Erbius"
+  },
+  {
+   "page": 114,
+   "printed": "Faber Basil. Soran.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Basilius Faber"
+  },
+  {
+   "page": 114,
+   "printed": "Faber Martin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Martinus Faber"
+  },
+  {
+   "page": 114,
+   "printed": "Fabricius Andr. Chemnicen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Andreas Fabricius"
+  },
+  {
+   "page": 114,
+   "printed": "Fabricius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 24326,
+   "name": "Ioannes Fabricius",
+   "note": "attaches to the existing record, which may hold more than one Johannes Fabricius"
+  },
+  {
+   "page": 117,
+   "printed": "Ferrariensis Petr.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Petrus Ferrariensis"
+  },
+  {
+   "page": 118,
+   "printed": "Feuguereius. seu Frugueraeus Guil.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Guilielmus Feuguereius"
+  },
+  {
+   "page": 118,
+   "printed": "Feurus Richard.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Richardus Feurus"
+  },
+  {
+   "page": 119,
+   "printed": "Figulus Sebast.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Sebastian Figulus"
+  },
+  {
+   "page": 119,
+   "printed": "Filis pastor Halberstadien.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Filis, pastor Halberstadiensis",
+   "note": "name unclear: kept as printed (\"Filis pastor\")"
+  },
+  {
+   "page": 119,
+   "printed": "Filis pastor in Austria.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Filis, pastor in Austria",
+   "note": "name unclear: kept as printed (\"Filis pastor\")"
+  },
+  {
+   "page": 119,
+   "printed": "Fischerus Samuel.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Samuel Fischer"
+  },
+  {
+   "page": 119,
+   "printed": "Fischerus Wilich.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wilich Fischer"
+  },
+  {
+   "page": 123,
+   "printed": "Frechtus Martin.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Martin Frecht"
+  },
+  {
+   "page": 123,
+   "printed": "Frederus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Freder"
+  },
+  {
+   "page": 124,
+   "printed": "Frevhub Andr.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Andreas Frevhub",
+   "note": "\"Frevhub\" is what the page prints"
+  },
+  {
+   "page": 124,
+   "printed": "Freydangus Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Iacobus Freydangus"
+  },
+  {
+   "page": 124,
+   "printed": "Frit Ioan. Londinen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "John Frith"
+  },
+  {
+   "page": 125,
+   "printed": "Froschelius Sebast.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Sebastian Fröschel"
+  },
+  {
+   "page": 125,
+   "printed": "Froscoverus Cristoph.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Christoph Froschauer"
+  },
+  {
+   "page": 125,
+   "printed": "Fulda Andr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andreas Fulda"
+  },
+  {
+   "page": 126,
+   "printed": "Funccius Ioan. Noribergen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johann Funck"
+  },
+  {
+   "page": 126,
+   "printed": "Gajal Rod.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Rodericus Gajal"
+  },
+  {
+   "page": 126,
+   "printed": "Galecus Nic.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nicolaus Galecus"
+  },
+  {
+   "page": 127,
+   "printed": "Gallus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Gallus"
+  },
+  {
+   "page": 127,
+   "printed": "Gallus Nic.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nikolaus Gallus"
+  },
+  {
+   "page": 128,
+   "printed": "Gast. Hiob.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Hiob Gast"
+  },
+  {
+   "page": 128,
+   "printed": "Gastius Ioan. Brisacen.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 24510,
+   "name": "Johann Gast"
+  },
+  {
+   "page": 130,
+   "printed": "Gentilletus, seu Gentiletus Innoc. I. C. Delphinen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Innocent Gentillet"
+  },
+  {
+   "page": 130,
+   "printed": "Gerlachius Steph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Stephan Gerlach"
+  },
+  {
+   "page": 130,
+   "printed": "Gerlachius Theobald. Billicanus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Theobald Gerlach Billicanus"
+  },
+  {
+   "page": 130,
+   "printed": "Gernhard Bartholom.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Bartholomaeus Gernhard"
+  },
+  {
+   "page": 131,
+   "printed": "Gerrarde Phil.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Philip Gerrard"
+  },
+  {
+   "page": 134,
+   "printed": "Gogrenius Mento.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Mento Gogreve"
+  },
+  {
+   "page": 134,
+   "printed": "Gödemann Gasp.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Caspar Gödemann"
+  },
+  {
+   "page": 135,
+   "printed": "Gorlitz (de) Andr. prof. Lipsien.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andreas de Gorlitz"
+  },
+  {
+   "page": 138,
+   "printed": "Grimoaldus Nic.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Nicholas Grimald"
+  },
+  {
+   "page": 138,
+   "printed": "Grindallus Edmund. Anglus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Edmund Grindal"
+  },
+  {
+   "page": 139,
+   "printed": "Grynaeus Georg. Bodicenus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georg Grynaeus"
+  },
+  {
+   "page": 139,
+   "printed": "Grynaeus Iac.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Jakob Grynaeus"
+  },
+  {
+   "page": 139,
+   "printed": "Grynaeus Simon.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Simon Grynaeus"
+  },
+  {
+   "page": 139,
+   "printed": "Gryphius Otho Goarinus Cattus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Otho Gryphius"
+  },
+  {
+   "page": 143,
+   "printed": "Haftitius Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Haftitius"
+  },
+  {
+   "page": 143,
+   "printed": "Haggerus Mich.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Michael Haggerus"
+  },
+  {
+   "page": 143,
+   "printed": "Hallerus Berthold.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Berchtold Haller"
+  },
+  {
+   "page": 143,
+   "printed": "Hallis Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Iacobus Hallis"
+  },
+  {
+   "page": 143,
+   "printed": "Hamelle (de), seu Hamellaeus Godofred.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Godefridus Hamellaeus"
+  },
+  {
+   "page": 144,
+   "printed": "Hanerus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johann Haner"
+  },
+  {
+   "page": 144,
+   "printed": "Hanmerus Meredith.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Meredith Hanmer"
+  },
+  {
+   "page": 144,
+   "printed": "Hantz Gasp.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Caspar Hantz"
+  },
+  {
+   "page": 144,
+   "printed": "Hardebergius Albert.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Albert Hardenberg",
+   "note": "printed \"Hardebergius\""
+  },
+  {
+   "page": 145,
+   "printed": "Heerbrandus Iac.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Jakob Heerbrand"
+  },
+  {
+   "page": 145,
+   "printed": "Heidenreich Esaias.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Esaias Heidenreich"
+  },
+  {
+   "page": 145,
+   "printed": "Heidenreich, seu Hedericus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johann Heidenreich"
+  },
+  {
+   "page": 146,
+   "printed": "Helbach (ab) Wendelin.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Wendelin von Helbach"
+  },
+  {
+   "page": 146,
+   "printed": "Heldelinus Gasp.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Caspar Heldelinus"
+  },
+  {
+   "page": 146,
+   "printed": "Hellingus Maurit.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Mauritius Helling"
+  },
+  {
+   "page": 146,
+   "printed": "Helmboldus Lud.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ludwig Helmbold"
+  },
+  {
+   "page": 146,
+   "printed": "Hempelus, seu Hempelius Mich.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Michael Hempel"
+  },
+  {
+   "page": 146,
+   "printed": "Henning M. Mich. Dresden.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Michael Henning"
+  },
+  {
+   "page": 146,
+   "printed": "Henninges Hieron.",
+   "mark": "app",
+   "year": 1596,
+   "author_id": 24754,
+   "name": "Hieronymus Henninges"
+  },
+  {
+   "page": 147,
+   "printed": "Herforde, seu Herefordius Nic. Anglus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nicholas Hereford"
+  },
+  {
+   "page": 148,
+   "printed": "Herold Basil. Ioan. Acropolita.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Basilius Johannes Herold",
+   "note": "also covers the next line, \"Herold Ioan. Acropolita\""
+  },
+  {
+   "page": 148,
+   "printed": "Hervagius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Herwagen"
+  },
+  {
+   "page": 148,
+   "printed": "Herzbebg Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Herzberg",
+   "note": "printed \"Herzbebg\""
+  },
+  {
+   "page": 148,
+   "printed": "Hesenerus Valent.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Valentinus Hesenerus"
+  },
+  {
+   "page": 148,
+   "printed": "Heshusius Tileman.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Tilemann Heshusius"
+  },
+  {
+   "page": 148,
+   "printed": "Hessus Hehman.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Hehman Hessus"
+  },
+  {
+   "page": 148,
+   "printed": "Hessus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Hessus"
+  },
+  {
+   "page": 148,
+   "printed": "Hetzer Lucas Torgen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Lucas Hetzer"
+  },
+  {
+   "page": 148,
+   "printed": "Hetzer, seu Hetzerus Lud.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ludwig Hätzer"
+  },
+  {
+   "page": 149,
+   "printed": "Heymarius Magdalen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Magdalenus Heymarius"
+  },
+  {
+   "page": 152,
+   "printed": "Hockerius Jodoc.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Jodocus Hocker"
+  },
+  {
+   "page": 153,
+   "printed": "Hofmannus Martin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Martinus Hofmannus"
+  },
+  {
+   "page": 153,
+   "printed": "Hofmannus Melchior.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Melchior Hoffman"
+  },
+  {
+   "page": 153,
+   "printed": "Holderius Wilhelm.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wilhelm Holder"
+  },
+  {
+   "page": 153,
+   "printed": "Hombergius Gasp.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Gaspar Hombergius"
+  },
+  {
+   "page": 154,
+   "printed": "Hoperus, sive Hooperus Ioan. Anglus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "John Hooper"
+  },
+  {
+   "page": 154,
+   "printed": "Hoppius Adam.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Adam Hoppius"
+  },
+  {
+   "page": 155,
+   "printed": "Houwaert Balth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Balthasar Houwaert"
+  },
+  {
+   "page": 155,
+   "printed": "Hugo Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Hugo"
+  },
+  {
+   "page": 155,
+   "printed": "Hunnius Aegid.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Aegidius Hunnius"
+  },
+  {
+   "page": 156,
+   "printed": "Husanus Henr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Heinrich Husanus"
+  },
+  {
+   "page": 156,
+   "printed": "Huschinus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Huschinus"
+  },
+  {
+   "page": 156,
+   "printed": "Huserus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Huserus"
+  },
+  {
+   "page": 156,
+   "printed": "Huss, seu Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jan Hus"
+  },
+  {
+   "page": 156,
+   "printed": "Huttenus Matth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthaeus Huttenus"
+  },
+  {
+   "page": 161,
+   "printed": "Irenaeus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Irenaeus"
+  },
+  {
+   "page": 166,
+   "printed": "Joye Georg. Bedfordien.",
+   "mark": "app",
+   "year": 1596,
+   "name": "George Joye"
+  },
+  {
+   "page": 166,
+   "printed": "Judex Matth.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Matthaeus Judex"
+  },
+  {
+   "page": 167,
+   "printed": "Julius Hadrian.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Hadrianus Julius"
+  },
+  {
+   "page": 169,
+   "printed": "Kednadon Palatinus a Straswick.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Kednadon Palatinus a Straswick",
+   "note": "person not identified"
+  },
+  {
+   "page": 169,
+   "printed": "Kemerius Paul.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Paulus Kemerius"
+  },
+  {
+   "page": 169,
+   "printed": "Kenerus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Kenerus"
+  },
+  {
+   "page": 169,
+   "printed": "Keyser Philip.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Philip Keyser"
+  },
+  {
+   "page": 171,
+   "printed": "Knipperdolling Bernard.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Bernhard Knipperdolling"
+  },
+  {
+   "page": 171,
+   "printed": "Knoblonchus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johann Knobloch"
+  },
+  {
+   "page": 177,
+   "printed": "Lasdenus Baptista.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Baptista Lasdenus"
+  },
+  {
+   "page": 181,
+   "printed": "Lepusculus Sebast.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Sebastian Lepusculus"
+  },
+  {
+   "page": 190,
+   "printed": "Liberinus Abdias.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Abdias Liberinus"
+  },
+  {
+   "page": 194,
+   "printed": "Lollardus Waltherus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Walter Lollard"
+  },
+  {
+   "page": 196,
+   "printed": "Lorichius Reinhard. Hadamarius.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Reinhard Lorichius"
+  },
+  {
+   "page": 197,
+   "printed": "Lukawitz (de) Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes de Lukawitz"
+  },
+  {
+   "page": 198,
+   "printed": "Lycosthenes Conrad.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Conrad Lycosthenes"
+  },
+  {
+   "page": 198,
+   "printed": "Lysmaninus seu Lismaninus Franc.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Francesco Lismanino"
+  },
+  {
+   "page": 198,
+   "printed": "Lyttichius Albert.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Albert Lyttich"
+  },
+  {
+   "page": 201,
+   "printed": "Maler Wolfgang.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Wolfgang Maler"
+  },
+  {
+   "page": 201,
+   "printed": "Malescot (de) Steph.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Étienne de Malescot"
+  },
+  {
+   "page": 202,
+   "printed": "Mantelius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Mantelius"
+  },
+  {
+   "page": 202,
+   "printed": "Mantzius Felix.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 25434,
+   "name": "Felix Mantz",
+   "note": "attaches to the existing record, whose 1621 book may be by another Mantz"
+  },
+  {
+   "page": 205,
+   "printed": "Marloratus Augustin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Augustin Marlorat"
+  },
+  {
+   "page": 205,
+   "printed": "Maroldus Ortolph. Francus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ortolph Maroldus"
+  },
+  {
+   "page": 205,
+   "printed": "Marstaller Christoph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Christoph Marstaller"
+  },
+  {
+   "page": 206,
+   "printed": "Martiniko",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Martiniko",
+   "note": "printed as one word, person not identified"
+  },
+  {
+   "page": 206,
+   "printed": "Martius Wolfgang.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wolfgang Martius"
+  },
+  {
+   "page": 210,
+   "printed": "Megander Gasp. Tigurinus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Kaspar Megander"
+  },
+  {
+   "page": 210,
+   "printed": "Melhoverus Christoph.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Christoph Melhofer"
+  },
+  {
+   "page": 213,
+   "printed": "Mentrius Metterus adversus Balearium episcopum.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Mentrius Metterus",
+   "note": "looks like a pen name; braced with Mento under \"1. Cl. App.\""
+  },
+  {
+   "page": 214,
+   "printed": "Merckel Valentin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Valentin Merckel"
+  },
+  {
+   "page": 214,
+   "printed": "Mercklinus Conrad.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Conrad Mercklin"
+  },
+  {
+   "page": 215,
+   "printed": "Meyer Sebast.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Sebastian Meyer"
+  },
+  {
+   "page": 215,
+   "printed": "Meyer Simon.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Simon Meyer"
+  },
+  {
+   "page": 216,
+   "printed": "Milichius Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jakob Milich"
+  },
+  {
+   "page": 219,
+   "printed": "Molinos (de) Mich.",
+   "mark": "omnia",
+   "year": 1687,
+   "name": "Miguel de Molinos"
+  },
+  {
+   "page": 219,
+   "printed": "Mollerus Henr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Heinrich Moller"
+  },
+  {
+   "page": 219,
+   "printed": "Mollerus Martin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Martin Moller"
+  },
+  {
+   "page": 224,
+   "printed": "Munderus Henr. Stenius.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Henricus Stenius Munderus"
+  },
+  {
+   "page": 225,
+   "printed": "Musculus Abraham.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Abraham Musculus"
+  },
+  {
+   "page": 225,
+   "printed": "Mutius Huldricus Hugvaldus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Huldreich Mutius"
+  },
+  {
+   "page": 225,
+   "printed": "Myconius Frider.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Friedrich Myconius"
+  },
+  {
+   "page": 225,
+   "printed": "Myconius Oswaldus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Oswald Myconius"
+  },
+  {
+   "page": 225,
+   "printed": "Mylius Crato.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Crato Mylius"
+  },
+  {
+   "page": 225,
+   "printed": "Mylius Georg.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georg Mylius"
+  },
+  {
+   "page": 225,
+   "printed": "Mylius Henr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Heinrich Mylius"
+  },
+  {
+   "page": 225,
+   "printed": "Naogeorgus Theodorus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Theodorus Naogeorgus"
+  },
+  {
+   "page": 225,
+   "printed": "Neander Conrad. Borgen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Konrad Neander"
+  },
+  {
+   "page": 225,
+   "printed": "Neander Mich. Soravien.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Michael Neander"
+  },
+  {
+   "page": 226,
+   "printed": "Neccerus, seu Neckerus Georg.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Georg Necker"
+  },
+  {
+   "page": 227,
+   "printed": "Nicolaus Henr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Hendrik Niclaes",
+   "note": "printed \"Nicolaus Henr.\" with \"libri omnes his litteris signati H. N.\"; not the Henricus Nicolai already in the database"
+  },
+  {
+   "page": 227,
+   "printed": "Niger Georg.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georg Niger"
+  },
+  {
+   "page": 227,
+   "printed": "Nigrinus Georg.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georg Nigrinus"
+  },
+  {
+   "page": 231,
+   "printed": "Nycolis Philip.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Philippus Nycolis"
+  },
+  {
+   "page": 232,
+   "printed": "Odonus Ioan. Ang.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Angelus Odonus"
+  },
+  {
+   "page": 233,
+   "printed": "Oldendorpius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johann Oldendorp"
+  },
+  {
+   "page": 233,
+   "printed": "Oldus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Oldus"
+  },
+  {
+   "page": 233,
+   "printed": "Olearius Ioan. Wesalien.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Olearius"
+  },
+  {
+   "page": 234,
+   "printed": "Opitius Iosue.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Josua Opitz"
+  },
+  {
+   "page": 234,
+   "printed": "Oporinus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Oporinus"
+  },
+  {
+   "page": 239,
+   "printed": "Otho Anton. Hertzbergen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Anton Otho"
+  },
+  {
+   "page": 239,
+   "printed": "Ottherus Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jakob Otter"
+  },
+  {
+   "page": 241,
+   "printed": "Palingenius Elias.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Elias Palingenius"
+  },
+  {
+   "page": 241,
+   "printed": "Palladius Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Palladius"
+  },
+  {
+   "page": 242,
+   "printed": "Palmerius Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Palmerius"
+  },
+  {
+   "page": 242,
+   "printed": "Pancratius Andr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andreas Pancratius"
+  },
+  {
+   "page": 242,
+   "printed": "Pandochaeus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Pandochaeus"
+  },
+  {
+   "page": 243,
+   "printed": "Parkerus Matth. pseudo-archiepiscopus Cantuariensis.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthew Parker"
+  },
+  {
+   "page": 243,
+   "printed": "Parkhurstus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "John Parkhurst"
+  },
+  {
+   "page": 244,
+   "printed": "Pastoralis Adamus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Adamus Pastoralis"
+  },
+  {
+   "page": 245,
+   "printed": "Peiferus David Lipsius.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "David Peifer"
+  },
+  {
+   "page": 245,
+   "printed": "Pelhrzimow (de), seu Pelhizimov Nic. Thaborensium pseudo-episcopus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nicholas of Pelhřimov"
+  },
+  {
+   "page": 246,
+   "printed": "Peregrinus Iac.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Iacobus Peregrinus"
+  },
+  {
+   "page": 247,
+   "printed": "Perren Franc.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Franciscus Perren"
+  },
+  {
+   "page": 248,
+   "printed": "Petreus Henr. Herdesian.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Henricus Petreus Herdesianus"
+  },
+  {
+   "page": 248,
+   "printed": "Petrius Andr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andreas Petrius"
+  },
+  {
+   "page": 249,
+   "printed": "Pfeil Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Pfeil"
+  },
+  {
+   "page": 249,
+   "printed": "Philarchus Valerius.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Valerius Philarchus"
+  },
+  {
+   "page": 249,
+   "printed": "Phylargyrus Matth.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Matthias Phylargyrus"
+  },
+  {
+   "page": 250,
+   "printed": "Philologus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Philologus"
+  },
+  {
+   "page": 250,
+   "printed": "Philonius Ioan. Dugo.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Dugo Philonius"
+  },
+  {
+   "page": 252,
+   "printed": "Pincierus Ioan. veteranus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Pincierus"
+  },
+  {
+   "page": 253,
+   "printed": "Pistorius Ierem.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jeremias Pistorius"
+  },
+  {
+   "page": 253,
+   "printed": "Pistorius Ioan. a Worden.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Pistorius a Worden"
+  },
+  {
+   "page": 255,
+   "printed": "Pollicarius Ioan. Cygnaeus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Pollicarius"
+  },
+  {
+   "page": 256,
+   "printed": "Posselius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Posselius"
+  },
+  {
+   "page": 256,
+   "printed": "Pouchenius Andr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andreas Pouchenius"
+  },
+  {
+   "page": 257,
+   "printed": "Poza Ioan. Bapt.",
+   "mark": "omnia",
+   "year": 1632,
+   "author_id": 26101,
+   "name": "Juan Bautista Poza"
+  },
+  {
+   "page": 257,
+   "printed": "Praepositus Iac., ille qui scripsit historiam utriusque captivitatis propter verbum Dei.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jacobus Praepositus"
+  },
+  {
+   "page": 257,
+   "printed": "Praetorius Abdias.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Abdias Praetorius"
+  },
+  {
+   "page": 257,
+   "printed": "Praetorius Zach.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Zacharias Praetorius"
+  },
+  {
+   "page": 261,
+   "printed": "Pullanus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Pullanus"
+  },
+  {
+   "page": 261,
+   "printed": "Pumekchius Hieron.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Hieronymus Pumekchius"
+  },
+  {
+   "page": 261,
+   "printed": "Purpurei Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Purpureus"
+  },
+  {
+   "page": 261,
+   "printed": "Purvey, seu Purvejus Ioan. Anglus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "John Purvey"
+  },
+  {
+   "page": 263,
+   "printed": "Radensis Wilhelm.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Wilhelm Radensis"
+  },
+  {
+   "page": 263,
+   "printed": "Radivil, seu Radzivil Nic. Palatinus Wilnen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Mikołaj Radziwiłł"
+  },
+  {
+   "page": 263,
+   "printed": "Radspinner Samuel.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Samuel Radspinner"
+  },
+  {
+   "page": 264,
+   "printed": "Raida, seu Reida Balth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Balthasar Raida"
+  },
+  {
+   "page": 264,
+   "printed": "Ramus Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Ramus"
+  },
+  {
+   "page": 267,
+   "printed": "Recordus Robert.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Robert Recorde"
+  },
+  {
+   "page": 269,
+   "printed": "Reich Steph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Stephan Reich"
+  },
+  {
+   "page": 269,
+   "printed": "Reiter Christoph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Christoph Reiter"
+  },
+  {
+   "page": 275,
+   "printed": "Rhegius, seu Regius Urban.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Urbanus Rhegius"
+  },
+  {
+   "page": 275,
+   "printed": "Rhellicanus Ioan. Tigurin.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Rhellicanus"
+  },
+  {
+   "page": 275,
+   "printed": "Rhodius Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Rhodius"
+  },
+  {
+   "page": 275,
+   "printed": "Rhodomanus Laurent.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Laurentius Rhodoman"
+  },
+  {
+   "page": 276,
+   "printed": "Richardus Christoph.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Christophorus Richardus"
+  },
+  {
+   "page": 276,
+   "printed": "Richardus Ioan. Ossanaeus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Richardus Ossanaeus"
+  },
+  {
+   "page": 276,
+   "printed": "Ridleius, seu Ridley Nic.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nicholas Ridley"
+  },
+  {
+   "page": 278,
+   "printed": "Ritter Laur.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Laurentius Ritter"
+  },
+  {
+   "page": 278,
+   "printed": "Ritter Matth.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthias Ritter"
+  },
+  {
+   "page": 282,
+   "printed": "Rorarius Georg.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Georg Rörer"
+  },
+  {
+   "page": 282,
+   "printed": "Rosinus Barthol.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Bartholomaeus Rosinus"
+  },
+  {
+   "page": 283,
+   "printed": "Rotingus Mich.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Michael Roting"
+  },
+  {
+   "page": 285,
+   "printed": "Ruthenus.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ruthenus",
+   "note": "one word only, person not identified"
+  },
+  {
+   "page": 290,
+   "printed": "Sarcerius Gul.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wilhelm Sarcerius"
+  },
+  {
+   "page": 293,
+   "printed": "Savonensis Hieron.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Hieronymus Savonensis"
+  },
+  {
+   "page": 293,
+   "printed": "Scamblerus Edmund. pseudo-episcopus Petroburgen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Edmund Scambler"
+  },
+  {
+   "page": 294,
+   "printed": "Schachtius Valentin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Valentin Schacht"
+  },
+  {
+   "page": 294,
+   "printed": "Schadaeus Elias.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Elias Schadaeus"
+  },
+  {
+   "page": 294,
+   "printed": "Schalingius Martin. Faren.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Martin Schalling"
+  },
+  {
+   "page": 294,
+   "printed": "Schegkius Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 26579,
+   "name": "Iacobus Schegkius"
+  },
+  {
+   "page": 294,
+   "printed": "Schelting. Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Schelting"
+  },
+  {
+   "page": 294,
+   "printed": "Schenck Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jakob Schenck"
+  },
+  {
+   "page": 295,
+   "printed": "Schmaltzing Georg.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Georg Schmalzing"
+  },
+  {
+   "page": 295,
+   "printed": "Schmid Adamus.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Adam Schmid"
+  },
+  {
+   "page": 295,
+   "printed": "Schmidius Nic.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Nicolaus Schmidt"
+  },
+  {
+   "page": 295,
+   "printed": "Schneider Math.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Matthias Schneider"
+  },
+  {
+   "page": 295,
+   "printed": "Schnepffius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Schnepff"
+  },
+  {
+   "page": 296,
+   "printed": "Schoppius Andr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Andreas Schoppe"
+  },
+  {
+   "page": 296,
+   "printed": "Schreck Conrad.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Conrad Schreck"
+  },
+  {
+   "page": 296,
+   "printed": "Schreckenfuchsius Erasm-Oswald.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Erasmus Oswald Schreckenfuchs"
+  },
+  {
+   "page": 296,
+   "printed": "Schubertus Clem.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Clemens Schubert"
+  },
+  {
+   "page": 297,
+   "printed": "Schweiglinus Leonard.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Leonhard Schweiglin"
+  },
+  {
+   "page": 300,
+   "printed": "Secerius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Secerius"
+  },
+  {
+   "page": 301,
+   "printed": "Sellarius Mich.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Michael Sellarius"
+  },
+  {
+   "page": 302,
+   "printed": "Sertorius Ioan. Leonard.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Leonardus Sertorius"
+  },
+  {
+   "page": 302,
+   "printed": "Serveto Mich.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 11765,
+   "name": "Michael Servetus"
+  },
+  {
+   "page": 303,
+   "printed": "Simlerus Iosias.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Josias Simler"
+  },
+  {
+   "page": 303,
+   "printed": "Simlerus Petr.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 26708,
+   "name": "Petrus Simler"
+  },
+  {
+   "page": 305,
+   "printed": "Sneyderus Simon.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Simon Sneyderus"
+  },
+  {
+   "page": 305,
+   "printed": "Socinus Lael.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Lelio Sozzini"
+  },
+  {
+   "page": 308,
+   "printed": "Spangenbergius Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 26766,
+   "name": "Johannes Spangenberg"
+  },
+  {
+   "page": 312,
+   "printed": "Steurlin Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Steurlin"
+  },
+  {
+   "page": 312,
+   "printed": "Storkius Nic.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Nikolaus Storch"
+  },
+  {
+   "page": 314,
+   "printed": "Stumpff Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Stumpf"
+  },
+  {
+   "page": 314,
+   "printed": "Suevius Sigismund.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Sigismund Suevus"
+  },
+  {
+   "page": 314,
+   "printed": "Sulcerus, seu Sultzaerus Simon.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Simon Sulzer"
+  },
+  {
+   "page": 318,
+   "printed": "Taverner Ricard.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Richard Taverner"
+  },
+  {
+   "page": 324,
+   "printed": "Tracius Richard. de Todyngton.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Richard Tracy"
+  },
+  {
+   "page": 330,
+   "printed": "Upton Nic.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Nicholas Upton"
+  },
+  {
+   "page": 330,
+   "printed": "Uranius Mich.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Michael Uranius"
+  },
+  {
+   "page": 331,
+   "printed": "Utenhovius Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Utenhove"
+  },
+  {
+   "page": 331,
+   "printed": "Vadianus Ioach.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Joachim Vadian"
+  },
+  {
+   "page": 333,
+   "printed": "Vehus Hieron.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Hieronymus Vehus"
+  },
+  {
+   "page": 334,
+   "printed": "Venatorius, alias Gechauff Thom.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Thomas Venatorius"
+  },
+  {
+   "page": 334,
+   "printed": "Vergerius Petr. Paul.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 24584,
+   "name": "Pietro Paolo Vergerio"
+  },
+  {
+   "page": 335,
+   "printed": "Verus Gratian.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Gratianus Verus"
+  },
+  {
+   "page": 338,
+   "printed": "Vinitor.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Vinitor",
+   "note": "one word only, person not identified"
+  },
+  {
+   "page": 342,
+   "printed": "Wagnerus Phil.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Philipp Wagner"
+  },
+  {
+   "page": 343,
+   "printed": "Waldnerus Wolfgang.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Wolfgang Waldner"
+  },
+  {
+   "page": 343,
+   "printed": "Waldus Petr.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Peter Waldo"
+  },
+  {
+   "page": 343,
+   "printed": "Warenborg, seu Warenburgus Petr. ab Altenkirchen.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Warenburgus"
+  },
+  {
+   "page": 343,
+   "printed": "Wattes Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Wattes"
+  },
+  {
+   "page": 343,
+   "printed": "Wellerus Hieron. Friburgen.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Hieronymus Weller"
+  },
+  {
+   "page": 343,
+   "printed": "Welpius Henr. Lingen.",
+   "mark": "trid",
+   "year": 1564,
+   "author_id": 27264,
+   "name": "Henricus Welpius",
+   "note": "attaches to the existing record (books banned 1646 and 1661)"
+  },
+  {
+   "page": 344,
+   "printed": "Wesenbecius Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Wesenbecius"
+  },
+  {
+   "page": 344,
+   "printed": "Westhemerus, seu Vesthemerus Bartholom.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Bartholomaeus Westheimer"
+  },
+  {
+   "page": 344,
+   "printed": "Whitgiftus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "name": "John Whitgift"
+  },
+  {
+   "page": 344,
+   "printed": "Whithedus, seu Withedus David.",
+   "mark": "app",
+   "year": 1596,
+   "name": "David Whitehead"
+  },
+  {
+   "page": 344,
+   "printed": "Wibalius Ioan. Monten.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Ioannes Wibalius"
+  },
+  {
+   "page": 345,
+   "printed": "Wick Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Johannes Wick"
+  },
+  {
+   "page": 345,
+   "printed": "Wiclefus Ioan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "John Wycliffe"
+  },
+  {
+   "page": 345,
+   "printed": "Wildius Melch.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Melchior Wild"
+  },
+  {
+   "page": 345,
+   "printed": "Willebrochius Ioan. Dantiscan.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Ioannes Willebrochius"
+  },
+  {
+   "page": 345,
+   "printed": "Willichius Iodoc.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jodocus Willich"
+  },
+  {
+   "page": 346,
+   "printed": "Wirth Petr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Petrus Wirth"
+  },
+  {
+   "page": 346,
+   "printed": "Wissenburgius, sive Lumburgensis Otho.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Otho Wissenburgius"
+  },
+  {
+   "page": 346,
+   "printed": "Wistadius Thom.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Thomas Wistadius"
+  },
+  {
+   "page": 346,
+   "printed": "Wolfius Henr.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Heinrich Wolf"
+  },
+  {
+   "page": 346,
+   "printed": "Wolfius Thom.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Thomas Wolf"
+  },
+  {
+   "page": 346,
+   "printed": "Wolfius, seu Wolphius Iohan. Tigurin.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Johannes Wolf"
+  },
+  {
+   "page": 348,
+   "printed": "Xylander Gulielm.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Wilhelm Xylander"
+  },
+  {
+   "page": 349,
+   "printed": "Zanchius, seu Zanchus Hieron.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Girolamo Zanchi"
+  },
+  {
+   "page": 349,
+   "printed": "Zander Otho.",
+   "mark": "app",
+   "year": 1596,
+   "name": "Otho Zander"
+  },
+  {
+   "page": 349,
+   "printed": "Zangerus Ioan.",
+   "mark": "app",
+   "year": 1596,
+   "author_id": 27334,
+   "name": "Johannes Zanger"
+  },
+  {
+   "page": 349,
+   "printed": "Zieglerus Iac.",
+   "mark": "trid",
+   "year": 1564,
+   "name": "Jacob Ziegler"
+  }
+ ],
+ "covered": [
+  {
+   "page": 29,
+   "printed": "Bernardi Barthol. Cembergen. Pastor.",
+   "why": "Bartholomaeus Bernardi (#28723), second line \"— Idem\" of the same entry"
+  },
+  {
+   "page": 42,
+   "printed": "Brunus Iord.",
+   "why": "Giordano Bruno — All works (#6553)"
+  },
+  {
+   "page": 43,
+   "printed": "Bugenhagius Ioan. Pomeran.",
+   "why": "Johannes Bugenhagen (#28951), listed a second time as Pomeranus"
+  },
+  {
+   "page": 53,
+   "printed": "Cassander Georg. Brugen.",
+   "why": "Georg Cassander, the \"Opera\" entry is stored as book #29078"
+  },
+  {
+   "page": 116,
+   "printed": "Faventinus Didimus, qui et Philippus Melanchthon.",
+   "why": "Philipp Melanchthon (#29887), listed under the pen name Faventinus Didimus"
+  },
+  {
+   "page": 117,
+   "printed": "Felinus Aretinus, qui et Martinus Bucerus.",
+   "why": "Martin Bucer, listed under the pen name Felinus"
+  },
+  {
+   "page": 130,
+   "printed": "Gerardus Andr. Hyperius.",
+   "why": "Andreas Hyperius (#30425), same man"
+  },
+  {
+   "page": 132,
+   "printed": "Gioberti Vinc.",
+   "why": "Vincenzo Gioberti — All works (#6525)"
+  },
+  {
+   "page": 145,
+   "printed": "Heiland. Valent.",
+   "why": "combined record \"Valentin Heiland; Philipp Heilbrunner\" (#30273)"
+  },
+  {
+   "page": 148,
+   "printed": "Herold Ioan. Acropolita.",
+   "why": "same man as the line above (Herold Basil. Ioan. Acropolita)"
+  },
+  {
+   "page": 152,
+   "printed": "Hobbes Thom.",
+   "why": "Thomas Hobbes — All works (#6592, dated 1649; this entry prints 1709)"
+  },
+  {
+   "page": 155,
+   "printed": "Huebmeir, seu Hubmtyer Balth. Pacimontanus.",
+   "why": "Balthasar Hubmaier (#31415), listed a second time as Pacimontanus"
+  },
+  {
+   "page": 155,
+   "printed": "Hume David.",
+   "why": "David Hume — All works (#6598, dated 1761; this entry prints 1827)"
+  },
+  {
+   "page": 156,
+   "printed": "Hutten (de), seu Huttenus Ulric.",
+   "why": "S. Abydenus Corallus (Ulrich Hutten) (#29392), same man"
+  },
+  {
+   "page": 181,
+   "printed": "Leti Greg.",
+   "why": "Gregorio Leti — All works (#6636)"
+  },
+  {
+   "page": 198,
+   "printed": "Machiavellus Nic.",
+   "why": "Niccolò Machiavelli — All works (#6548)"
+  },
+  {
+   "page": 213,
+   "printed": "Mento M., qui et Mento Gogrenius.",
+   "why": "same man as Gogrenius Mento (p. 134)"
+  },
+  {
+   "page": 225,
+   "printed": "Musaeus Raph.",
+   "why": "combined record \"Raphael Musaeus; Simon Musaeus; Andreas Musculus; Wolfgang Musculus\" (#31255)"
+  },
+  {
+   "page": 225,
+   "printed": "Musaeus Simon.",
+   "why": "combined record (#31255)"
+  },
+  {
+   "page": 225,
+   "printed": "Musculus Andr.",
+   "why": "combined record (#31255)"
+  },
+  {
+   "page": 242,
+   "printed": "Pandocheus Elias, qui et Guglielmus Postellus.",
+   "why": "Guillaume Postel (#31435), listed under the pen name Pandocheus"
+  },
+  {
+   "page": 246,
+   "printed": "Peristerius Hieron.",
+   "why": "combined record \"Hieronymus Peristerius; Wolfgang Peristerius\" (#31504)"
+  },
+  {
+   "page": 260,
+   "printed": "Proudhon P. J.",
+   "why": "Pierre-Joseph Proudhon — All works (#6529)"
+  },
+  {
+   "page": 261,
+   "printed": "Pupperus Ioan. Gocchianus, seu Gocchius.",
+   "why": "Johannes Pupper (#30128), listed a second time as Gocchius"
+  },
+  {
+   "page": 290,
+   "printed": "Sartorius Ioan.",
+   "why": "Ioannes Tosarrius (#32527), who is \"qui et Ioannes Sartorius\" on p. 324"
+  },
+  {
+   "page": 295,
+   "printed": "Schmidlinus Iac., qui et Iacobus Andreae.",
+   "why": "same man as Andreae Iac. (p. 10)"
+  }
+ ],
+ "skipped": [
+  {
+   "page": 21,
+   "printed": "Balzac (de) H.",
+   "why": "not a first-class mark; \"et omnia scripta eiusdem auctoris\" (1864), already stored as one record (#28614)"
+  },
+  {
+   "page": 49,
+   "printed": "Capite (a) Fontium Christoph.",
+   "why": "not first class; \"reliqua vero ipsius opera\" prohibited until corrected"
+  },
+  {
+   "page": 50,
+   "printed": "Cardanus Hieron.",
+   "why": "all works except the medical ones, until corrected; no \"1. Cl.\""
+  },
+  {
+   "page": 194,
+   "printed": "Locke Jean.",
+   "why": "\"1. Cl.\" stands against one work only (Le christianisme raisonnable)"
+  },
+  {
+   "page": 203,
+   "printed": "Marchetti Alessand.",
+   "why": "\"1. Cl.\" stands against one work only (the Lucretius translation)"
+  },
+  {
+   "page": 349,
+   "printed": "Zasius Udalric.",
+   "why": "\"Opera omnia. Donec corrig.\" carries no decree date"
+  }
+ ]
+}
