@@ -1,6 +1,6 @@
 # Index 1877: first-class authors the import left out (2026-12-24)
 
-Review list for `scripts/archive/_fix_index_1877_missing_authors_2026_12.ts`. **Nothing has been written to the database.** The script's input is `index-1877-missing-authors-2026-12-24.json`.
+Review list for `scripts/archive/_fix_index_1877_missing_authors_2026_12.ts`. **Applied 2026-12-24** (backup: `index-1877-missing-authors-backup-2026-12-24.json`; do not run again). The text below describes the state before applying. The script's input is `index-1877-missing-authors-2026-12-24.json`.
 
 ## Summary
 
