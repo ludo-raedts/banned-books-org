@@ -453,6 +453,14 @@ const CATEGORIES: readonly Category[] = [
         match: ['index-librorum-prohibitorum-1938'],
       },
       {
+        name: 'Catalogus librorum a Commissione Caes. Reg. Aulica prohibitorum — Habsburg court censorship commission (Vienna, 1774; Wienbibliothek im Rathaus scan)',
+        url: 'https://www.digital.wienbibliothek.at/content/titleinfo/1444087',
+        description:
+          'The printed catalogue of books prohibited by the censorship commission at the court in Vienna, from the public-domain scan of the Wienbibliothek. It gives no date or reason for the individual prohibition, so the Austrian bans we take from it carry no year. Books on the catalogue that we already document carry a ban attributed to it; the other titles are kept as a register and not counted in our ban totals. The transcription is our own and machine-read, so single entries can contain reading errors; every entry links to its page of the scan, and entries still unverified are not yet listed.',
+        match: ['digital.wienbibliothek.at/content/titleinfo/1444087'],
+        register: { href: '/registers/at-1774', label: 'Browse the further titles kept as a register' },
+      },
+      {
         name: 'Liste der auszusondernden Literatur — Soviet occupation zone / GDR, 1946–1953 (transcription by Olaf Simons, polunbi.de)',
         url: 'http://www.polunbi.de/bibliothek/1946-nslit.html',
         description:
