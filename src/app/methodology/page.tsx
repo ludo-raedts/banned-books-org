@@ -13,7 +13,7 @@ const METHODOLOGY_ONLINE_DATE = '2025-08-01'
 export const metadata: Metadata = {
   title: 'Methodology — Why the US Dominates This Data',
   description:
-    'An honest explanation of why the United States accounts for most bans in this catalogue, and what that says about transparency, advocacy, and the limits of available data.',
+    'Why the United States accounts for more than half of the ban records in this catalogue, what is counted, and where coverage is thin.',
   alternates: {
     canonical: '/methodology',
     types: { 'text/markdown': '/methodology.md' },
@@ -39,14 +39,14 @@ export default function MethodologyPage() {
             ← Back to Stats
           </Link>
 
-          <Eyebrow>Essay · Methodology and coverage notes</Eyebrow>
+          <Eyebrow>Methodology and coverage notes</Eyebrow>
 
           <h1 className="font-serif text-4xl md:text-5xl font-semibold tracking-tight leading-[1.05] text-gray-900">
             Why the United States dominates this data.
           </h1>
 
           <p className="mt-6 font-serif text-lg md:text-xl leading-relaxed text-gray-900">
-            The US accounts for the overwhelming majority of bans in this catalogue. That is not because American libraries burn the most books — it is because America counts them.
+            US records make up more than half of the ban records in this catalogue. Each school-district removal is recorded separately, and US removals are tracked systematically. Both raise the count.
           </p>
         </div>
       </section>
@@ -55,12 +55,12 @@ export default function MethodologyPage() {
       <SectionShell tone="cream">
         <article className="max-w-3xl mx-auto prose prose-gray prose-headings:font-serif prose-headings:font-semibold prose-headings:tracking-tight prose-h2:text-2xl md:prose-h2:text-3xl prose-h2:mt-10 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-oxblood/30 prose-a:text-oxblood prose-a:no-underline hover:prose-a:underline prose-strong:text-gray-900">
 
-          <h2>Transparency creates a paper trail</h2>
+          <h2>How US removals are tracked</h2>
           <p>
-            The United States has two organisations that do something unusual in the world: they systematically count book bans. PEN America publishes an annual Index of School Book Bans, tracking every recorded school-district removal across the country. The American Library Association&apos;s Office for Intellectual Freedom has maintained its list of challenged and banned books since the 1990s. These organisations work with local journalists, librarians, and parents to surface and verify individual cases.
+            PEN America and the American Library Association systematically count book bans in the United States. PEN America publishes an annual Index of School Book Bans, tracking recorded school-district removals across the country. The American Library Association&apos;s Office for Intellectual Freedom has maintained its list of challenged and banned books since the 1990s. These organisations work with local journalists, librarians, and parents to surface and verify individual cases.
           </p>
           <p>
-            The result is a dataset with thousands of entries, each with a date, a location, an institution, and often a reason. No comparable infrastructure exists anywhere else on Earth.
+            The result is a large set of records that usually name a school district and a school year. We have not found a source of comparable detail for school removals in most other countries.
           </p>
 
           <h2>School bans are structurally different</h2>
@@ -70,29 +70,25 @@ export default function MethodologyPage() {
             <Link href="/books/gender-queer">Gender Queer</Link>{' '}from its shelves. These are local administrative decisions, not national law. The book remains available in bookshops, public libraries in other cities, and online. The restriction is real — children in that district cannot access it through their school — but it is a different kind of restriction than a government banning a book nationwide.
           </p>
           <p>
-            In this catalogue, we document both. A school ban in Florida and a government ban in Iran are both recorded as bans, though we distinguish them by scope (&ldquo;school&rdquo; vs. &ldquo;government&rdquo;) and status (&ldquo;active&rdquo; vs. &ldquo;historical&rdquo;). The US number is high partly because school-level decisions are included and tracked. Most countries&apos; equivalents are never reported. See our{' '}
+            In this catalogue, we document both. A school ban in Florida and a government ban in Iran are both recorded as bans, though we distinguish them by scope (for example school or government) and status (active, historical, rescinded or unclear). The US number is high partly because school-level decisions are included and tracked. We have few comparable school-level records for other countries. See our{' '}
             <Link href="/challenged-books">challenged books page</Link>
-            {' '}for the full list of school-scope bans and an explanation of challenge vs. ban terminology.
+            {' '}for an explanation of challenge and ban terminology.
           </p>
 
-          <blockquote className="not-italic border-l-4 border-oxblood pl-6 my-10 font-serif text-xl md:text-2xl leading-snug text-gray-900">
-            The United States doesn&apos;t ban more books than authoritarian states — it just records the ones it does ban.
-          </blockquote>
-
-          <h2>Authoritarian states ban more, document less</h2>
+          <h2>Where records are scarce</h2>
           <p>
-            Iran, China, North Korea, Saudi Arabia, and Belarus all maintain comprehensive censorship regimes in which vast categories of literature are simply unavailable. Works on religion, sexuality, political dissent, or historical memory are systematically suppressed. But because there is no free press, no civil society watchdog, and no tradition of public reporting on censorship decisions, these bans rarely appear in any accessible database.
+            Iran, China, North Korea, Saudi Arabia and Belarus restrict publishing and access to books. Many decisions there are not published or are hard to trace, so this catalogue holds only part of them. We cannot estimate how large that part is.
           </p>
           <p>
-            When a North Korean novel is deemed counter-revolutionary, no librarian files a report. When an Iranian publisher is told not to print a certain title, there is no press conference. The bans exist, but they are invisible to the data. Our catalogue records only a fraction of what likely occurs in closed societies.
+            Refusals to license or print a book may leave no public record. Such cases are largely missing here.
           </p>
 
           <h2>What counts as a ban?</h2>
           <p>
-            This catalogue uses a broad definition: any formal removal, import restriction, publication prohibition, or sustained challenge resulting in a book becoming unavailable through an official channel. We include both hard bans (legally prohibited nationwide) and soft bans (withdrawn from a school or library after pressure), as long as there is a documented decision.
+            We record bans, restrictions and challenges. A ban removes a book from access. A restriction limits access, or removes a book while it is under review. A challenge is a request to remove or restrict a book. A record marked &ldquo;challenged&rdquo; does not mean the book was removed: some were kept, and for many the outcome is not known. Challenge records are far from complete.
           </p>
           <p>
-            We do not include: books that are simply out of print, books a publisher chose not to distribute, or books that are technically available but culturally stigmatised. The restriction must have an institutional actor and a documented decision.
+            We do not include books that are out of print or that a publisher chose not to distribute. Most records name a measure and who took it; some challenge records, such as those from anonymous library surveys, name neither the library nor the outcome.
           </p>
           <p>
             High-profile US titles like{' '}
@@ -101,10 +97,10 @@ export default function MethodologyPage() {
 
           <h2>How to read the numbers</h2>
           <p>
-            The raw country rankings in this catalogue should be read as a proxy for <em>documentation quality</em> as much as for the scale of censorship. A high count for the United States reflects a free and watchful civil society. A low count for Belarus reflects the absence of one.
+            Country counts depend on how censorship is recorded, which sources we have imported, the period they cover and whether one decision or each local removal is counted. They are not estimates of total censorship or a ranking of freedom of expression.
           </p>
           <p>
-            The catalogue is most useful when looked at comparatively within categories — US school bans versus US library bans, or government bans across European democracies — rather than treating the global total as a straightforward ranking of repression. The country pages include background context on each country&apos;s censorship history to help frame the numbers.
+            The catalogue is most useful for comparisons within one category, such as US school bans and US library bans, or government bans across European democracies. The country pages include background on each country&apos;s censorship history.
           </p>
 
         </article>
@@ -116,7 +112,7 @@ export default function MethodologyPage() {
           <div className="border border-neutral-200 bg-white rounded-sm p-6">
             <p className="text-xs uppercase tracking-wider text-neutral-500 mb-2">About this catalogue</p>
             <p className="text-sm text-neutral-700 leading-relaxed">
-              Data is drawn from PEN America, the American Library Association, Wikipedia, Reporters Without Borders, and Index on Censorship. Every ban entry links to its source. The catalogue is a work in progress — if you know of a ban we&apos;ve missed, or spot an error,{' '}
+              Sources include official lists and decisions, data from PEN America and other organisations, academic indexes, news reports and Wikipedia. They differ in authority. Every ban record links to its source. The catalogue is a work in progress — if you know of a ban we&apos;ve missed, or spot an error,{' '}
               <a
                 href="https://github.com/ludo-raedts/banned-books-org/issues"
                 target="_blank"

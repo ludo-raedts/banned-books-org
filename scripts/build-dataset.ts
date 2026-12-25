@@ -416,10 +416,10 @@ Source:    https://www.banned-books.org
   "Various", "Unknown") that aggregate unrelated books. Filter these out
   if you're computing per-author statistics.
 - \`books.data_quality_status\` and \`authors.data_quality_status\` are one of
-  \`confident\` (high-confidence canonical-id + descriptions + extra evidence),
+  \`confident\` (complete record: identifier, descriptions and one further signal; not a fact check),
   \`default\` (imported, no hard verification), or \`flagged\` (at least one
-  data-quality problem). Useful for filtering down to the high-confidence
-  subset for academic citation.
+  data-quality problem). The label measures completeness and does not replace
+  checking the sources.
 - \`books.archive_org_id\` is the archive.org identifier (path segment after
   \`/details/\`) when a full-text scan is available; NULL otherwise.
 - \`ban_sources.verification_status\` is one of \`verified\` (URL works and

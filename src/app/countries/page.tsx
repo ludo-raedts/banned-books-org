@@ -84,8 +84,8 @@ export default async function CountriesPage() {
       {/* Context banner */}
       <div className="bg-amber-50 border border-amber-200 rounded-xl px-5 py-4 mb-6 text-sm text-amber-900 leading-relaxed">
         <strong>Note on coverage:</strong> The United States appears first because US bans are
-        systematically tracked by PEN America and the ALA. Bans in authoritarian states are
-        far more common but often undocumented.{' '}
+        systematically tracked by PEN America and the ALA. Where few records exist, that does
+        not mean there is little censorship.{' '}
         <Link href="/methodology" className="underline hover:text-amber-700">
           Read more about how this data is collected →
         </Link>
@@ -107,9 +107,8 @@ export default async function CountriesPage() {
 
       <div className="text-sm text-gray-500 border-t border-gray-200 pt-6">
         <p>
-          Coverage is uneven: well-documented democracies like the United States appear to have more bans
-          because their censorship attempts are systematically recorded. Bans in closed authoritarian states
-          often go undocumented. This catalogue is a work in progress.
+          Coverage is uneven. Counts reflect which decisions are recorded and which sources we
+          have imported. This catalogue is a work in progress.
         </p>
       </div>
     </main>

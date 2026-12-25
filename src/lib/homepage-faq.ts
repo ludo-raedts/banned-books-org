@@ -35,12 +35,12 @@ export function buildHomepageFaq({
 
   items.push({
     q: 'How many books are banned worldwide?',
-    a: `We document ${total.toLocaleString('en')} books with at least one recorded ban, across ${countryCount} countries.${registerTitles > 0 ? ` Beyond those, more than ${roundedThousands(registerTitles)} further titles appear on official ban lists that we keep as [registers](/registers): listed with their source, but without a page of their own.` : ''} The real total is higher — closed societies systematically under-report, and historical bans often go unrecorded. Every entry in our catalogue traces to a verifiable source.`,
+    a: `We document ${total.toLocaleString('en')} books with at least one recorded ban, across ${countryCount} countries.${registerTitles > 0 ? ` Beyond those, more than ${roundedThousands(registerTitles)} further titles appear on official ban lists that we keep as [registers](/registers): listed with their source, but without a page of their own.` : ''} The real total is higher: many decisions are never published, and many historical ones are not yet in the catalogue. Every ban record links to a source.`,
   })
 
   items.push({
     q: 'Who bans books?',
-    a: 'Governments, school boards, libraries, courts, and religious authorities — it varies by jurisdiction. School-board removals dominate the US data; national-government bans dominate the data from authoritarian states. See [the reasons taxonomy](/reasons) for the patterns we track.',
+    a: 'Governments, school boards, libraries, courts, and religious authorities — it varies by jurisdiction. School-board removals dominate the US data. Outside the US, most records are national government measures. See [the reasons taxonomy](/reasons) for the patterns we track.',
   })
 
   items.push({
@@ -62,12 +62,12 @@ export function buildHomepageFaq({
 
   items.push({
     q: 'Why is the United States so prominent in your data?',
-    a: "Two reasons. First, US school-board challenges are tracked and published by PEN America, the American Library Association, and EveryLibrary — no comparable infrastructure exists in most other countries. Second, the 2020s have seen a real, unprecedented surge in US school bans. We don't claim the US bans more books than China or Iran; we claim the US data is more visible. See [methodology](/methodology) for the full disclaimer.",
+    a: "Two reasons. First, US school-board challenges are tracked and published by PEN America, the American Library Association, and EveryLibrary — we have not found comparable tracking in most other countries. Second, PEN America has recorded a sharp rise in US school bans since 2021. These counts cannot show whether one country censors more than another. See [methodology](/methodology) for the full disclaimer.",
   })
 
   items.push({
     q: 'Where does this data come from?',
-    a: 'Every entry traces back to a verifiable source: court records, school-board minutes, news reports, and NGO databases (PEN America, Index on Censorship, ALA, NCAC, Freedom to Read Canada). See [our sources page](/sources) for the full list.',
+    a: 'Every ban record links to a source. Sources include official lists and decisions, data from PEN America and other organisations, academic indexes, news reports and Wikipedia. They differ in authority. See [our sources page](/sources) for the full list.',
   })
 
   items.push({

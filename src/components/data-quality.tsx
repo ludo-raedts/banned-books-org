@@ -13,8 +13,8 @@ export function QualityCheck({ status }: { status: DataQualityStatus }) {
   return (
     <Link
       href={EXPLAINER_HREF}
-      title="High-confidence record — see how we classify data quality"
-      aria-label="High-confidence record — see how we classify data quality"
+      title="Complete record — see how we classify data quality"
+      aria-label="Complete record — see how we classify data quality"
       className="inline-flex items-center justify-center w-5 h-5 rounded-full text-emerald-600 hover:bg-emerald-50 transition-colors align-middle ml-2 shrink-0"
     >
       <svg
@@ -90,7 +90,7 @@ export function QualityFooterLine({
 }) {
   const label =
     status === 'confident'
-      ? 'High-confidence record'
+      ? 'Complete record'
       : status === 'flagged'
         ? 'Limited verification'
         : 'Automated import — not individually verified'
@@ -106,7 +106,7 @@ export function QualityFooterLine({
           {' '}
           ·{' '}
           <time dateTime={evaluatedAt}>
-            evaluated{' '}
+            label set{' '}
             {new Date(evaluatedAt).toLocaleDateString('en-GB', {
               day: 'numeric',
               month: 'long',

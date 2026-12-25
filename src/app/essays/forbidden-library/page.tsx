@@ -152,9 +152,8 @@ export default function ForbiddenLibraryPage() {
         <p>
           That is this site&rsquo;s methodology, written better than I have managed to write
           it. Our{' '}
-          <Link href="/methodology">methodology page</Link> makes the same point at length:
-          the United States does not ban more books than authoritarian states, it just
-          records the ones it bans. And{' '}
+          <Link href="/methodology">methodology page</Link> describes the same limits: country
+          counts show what has been recorded, and they do not rank countries by censorship. And{' '}
           <Link href="/essays/what-we-document"><em>What we document</em></Link> is a whole
           essay about where the line is drawn and why. Most people who reuse a dataset like
           this lead with the biggest number. Afonin led with the limits. Then he made a piece

@@ -53,11 +53,11 @@ export async function GET() {
   lines.push('# Banned Books')
   lines.push('')
   lines.push(
-    `> A free, international database of ${total.toLocaleString('en')} books censored by governments, schools, and libraries across ${countryCount} countries. Every entry citation-backed.`,
+    `> A free, international catalogue of ${total.toLocaleString('en')} books censored by governments, schools, and libraries across ${countryCount} countries. Every ban record links to at least one source.`,
   )
   lines.push('')
   lines.push(
-    'Banned Books documents the who, where, when, and why of literary censorship — historical and contemporary, worldwide. It is distinct from PEN America and ALA because the scope is global (every country with a documented ban, not US schools only), each record carries per-book context with source citations, and the catalogue includes morally objectionable titles when their censorship is historically significant — documentation is not endorsement. Every book and author is classified as `confident` (canonical IDs + multiple sources), `default` (auto-imported, not individually verified), or `flagged` (at least one quality signal failed), and the classification is published on the page. The project does not link to Amazon.',
+    'Banned Books documents the who, where, when, and why of literary censorship — historical and contemporary, worldwide. It is distinct from PEN America and ALA because the scope is global (every country with a documented ban, not US schools only), each ban record links to a source and many books have a short account of the ban, and the catalogue includes morally objectionable titles when their censorship is historically significant — documentation is not endorsement. Every book and author is classified as `confident` (complete record: identifier and descriptions; not a fact check), `default` (auto-imported, not individually verified), or `flagged` (at least one quality signal failed), and the classification is published on the page. The project does not link to Amazon.',
   )
   lines.push('')
 

@@ -67,10 +67,10 @@ export default async function AboutPage() {
 
   const differentiators = [
     { icon: '🌍', title: 'Global scope', body: `${stats.countries} countries including defunct states like the Soviet Union, Czechoslovakia, and East Germany.` },
-    { icon: '📖', title: 'Per-book context', body: 'Each title has a "Why it was banned" section explaining who banned it, why, and what happened next.' },
+    { icon: '📖', title: 'Per-book context', body: 'Many titles have a short account of the ban. Where we have no reliable account, we show the recorded facts and sources only.' },
     { icon: '🔍', title: 'Browsable by country, reason, and author', body: 'Not just a flat list — filter by geography, ideology, or the people behind the books.' },
     { icon: '📗', title: 'Free reading links', body: 'Where a book is in the public domain, we link to the free text on Project Gutenberg.' },
-    { icon: '🔗', title: 'Source citations on every ban', body: 'PEN America, ALA, Index on Censorship, Freedom to Read Canada — every ban traces back to a source.' },
+    { icon: '🔗', title: 'Source citations on every ban', body: 'Each ban record links to the source we took it from.' },
   ]
 
   return (
@@ -123,10 +123,10 @@ export default async function AboutPage() {
               Banned Books started in April 2026 as a personal project by Ludo Raedts, a Dutch entrepreneur based in Groningen, the Netherlands. Frustrated by the lack of a single, structured, international reference for book censorship data, he built one from scratch — using open data sources, public records, and AI-assisted tooling.
             </p>
             <p>
-              The mission is simple: make censorship visible. A ban that is not recorded is a ban that can be denied. Every entry in this catalogue represents a documented act of suppression — a government, school board, or institution that decided a book was too dangerous for its citizens or students to read.
+              The mission is simple: make censorship visible. Each record describes a ban, restriction or challenge reported by the linked source. Reasons differ, and are not always stated.
             </p>
             <p>
-              The catalogue currently documents <strong>{stats.books.toLocaleString('en')} books</strong> and <strong>{stats.bans.toLocaleString('en')} bans</strong> across <strong>{stats.countries} countries and territories</strong>, from ancient Rome ({formatYear(stats.earliest.year)}) and the Vatican&apos;s Index Librorum Prohibitorum to school board removals in 2025. The site is free, non-commercial, and built in the open.
+              The catalogue currently documents <strong>{stats.books.toLocaleString('en')} books</strong> and <strong>{stats.bans.toLocaleString('en')} bans</strong> across <strong>{stats.countries} countries and territories</strong>, from ancient Rome ({formatYear(stats.earliest.year)}) and the Vatican&apos;s Index Librorum Prohibitorum to recent school board removals. The site is free to read and built in the open. It is funded in part by affiliate links and paid data licences.
             </p>
             {stats.registerTitles > 0 && (
               <p>
@@ -139,10 +139,10 @@ export default async function AboutPage() {
 
             <h2>What counts as a ban</h2>
             <p>
-              We use &ldquo;ban&rdquo; as a broad umbrella for three related phenomena. A <strong>ban</strong> removes a book from access: a government law or court order that makes possessing or distributing it a criminal act, or an institution such as a school district pulling it from its library (this is how PEN America records most U.S. school removals, and we keep its wording). A <strong>restriction</strong> limits access without removing the book outright, or removes it pending a review — for example a prison service blocking access, a public library system withdrawing a book under political pressure. A <strong>challenge</strong> is a documented formal complaint that resulted in removal or restriction, typically reported through PEN America or the American Library Association.
+              We record bans, restrictions and challenges. A <strong>ban</strong> removes a book from access: a government law or court order that makes possessing or distributing it a criminal act, or an institution such as a school district pulling it from its library (this is how PEN America records most U.S. school removals, and we keep its wording). A <strong>restriction</strong> limits access, or removes a book while it is under review. A <strong>challenge</strong> is a request to remove or restrict a book. A record marked &ldquo;challenged&rdquo; does not mean the book was removed: some were kept, and for many the outcome is not known. Challenge records are far from complete.
             </p>
             <p>
-              We do not record unsuccessful challenges (complaints that were rejected), informal social pressure, or self-censorship by publishers. Every entry requires a verifiable source: a court judgment, a government decree, a news report, a PEN America data export, or an ALA challenged books report. Entries without sources are not published.
+              We do not record informal social pressure or self-censorship by publishers. Every ban record links to at least one source. A link shows where the information comes from; it does not mean we have checked each detail against an original document.
             </p>
             <p>
               Books are selected for inclusion when there is credible documented evidence of a ban, restriction, or challenge. We do not make editorial judgments about whether a ban was justified — we document what happened.
@@ -155,14 +155,14 @@ export default async function AboutPage() {
 
             <h2>Data transparency</h2>
             <p>
-              The database is updated continuously. This page was last rendered on <strong>{stats.updatedAt}</strong>. There are currently <strong>{stats.sources.toLocaleString('en')} source citations</strong> attached to bans in the catalogue, drawn primarily from PEN America, the American Library Association, Index on Censorship, Freedom to Read Canada, and Wikipedia&apos;s lists of banned books. See the{' '}
-              <Link href="/sources">full list of sources</Link>{' '}for details.
+              The database is updated continuously. This page was last rendered on <strong>{stats.updatedAt}</strong>. There are currently <strong>{stats.sources.toLocaleString('en')} source citations</strong> attached to bans in the catalogue, Large sources include PEN America, the Texas Freedom to Read Project, official and historical ban lists, and Wikipedia&apos;s lists of banned books. See the{' '}
+              <Link href="/sources">full list of sources</Link>.
             </p>
             <p>
-              <strong>Coverage gaps we acknowledge openly:</strong> The data is heavily skewed toward the United States, the United Kingdom, Canada, and Western Europe — countries with active civil society organisations that systematically track censorship. Bans in authoritarian states (China, Russia, Iran, North Korea, Saudi Arabia) are far more common but far less documented. We record what we can verify; we do not extrapolate. The United States appearing prominently in our data reflects systematic reporting, not uniquely American censorship.
+              <strong>Coverage gaps:</strong> Coverage is uneven. More than half of all ban records are from the United States. Other large blocks come from specific lists, such as the Vatican Index, Nazi-era German lists, South Africa and Malaysia. For many countries, including China, Iran, North Korea and Saudi Arabia, we hold only a small number of records. A low number does not mean little censorship.
             </p>
             <p>
-              We do not have comprehensive coverage of non-English-language sources. A book banned in Uzbekistan in 2019 is unlikely to appear in our catalogue unless it generated coverage in an English-language source we index. This is a structural limitation we are working to address.
+              Non-English sources are covered unevenly. Some official lists in other languages have been imported; many countries have no imported source at all.
             </p>
 
           </article>
@@ -196,7 +196,7 @@ export default async function AboutPage() {
               This site documents censorship. It does not endorse it — and it does not endorse the books it catalogues either. Some of the titles in this database contain material that many readers will find offensive, disturbing, or morally objectionable. That is not a reason to exclude them. A catalogue of banned books that omits controversial titles is not a catalogue of banned books.
             </p>
             <p>
-              We link to legal purchase options for every book (Bookshop.org, Kobo). We deliberately do not link to Amazon, which has itself been involved in book removal decisions. Where available, we also link to free Project Gutenberg texts and Internet Archive scans.
+              We link to legal purchase options for every book (Bookshop.org, Kobo). We deliberately do not link to Amazon, which has itself been involved in book removal decisions (<Link href="/why-not-amazon">why not Amazon</Link>). Where available, we also link to free Project Gutenberg texts and Internet Archive scans.
             </p>
             <p>
               Some outbound book links are affiliate links (Bookshop.org and Kobo). They help support independent bookstores and this project at no extra cost to you. We do not run tracking pixels, third-party scripts, or sponsored content alongside the catalogue, and the affiliate links never determine which books we include.
@@ -256,7 +256,7 @@ export default async function AboutPage() {
               We welcome media inquiries, data requests, and collaboration proposals. If you are writing about book censorship, literary freedom, or library policy, we are happy to provide context, data, or a comment.
             </p>
             <p>
-              The catalogue is a work in progress. Coverage is strongest for the United States, Western Europe, and prominent historical cases. We say so explicitly wherever it matters.
+              The catalogue is a work in progress. Coverage is strongest for the United States and for countries and periods where we have imported a complete list.
             </p>
             <p>
               For systematic analysis, the entire catalogue is available as a{' '}

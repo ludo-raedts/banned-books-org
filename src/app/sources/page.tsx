@@ -1668,8 +1668,8 @@ export default async function SourcesPage() {
           <p>
             This catalogue is not a neutral global census of book bans — it is a record of what has
             been documented. Coverage is strongest for the United States, where PEN America and the
-            ALA provide structured, annual data. It is weakest for closed authoritarian states,
-            where censorship is pervasive but rarely reported through accessible channels.
+            ALA provide structured, annual data. It is weakest where decisions
+            are not published or we have not imported a source.
           </p>
           <p>
             US bans are also structurally different: most are school-district removals — local

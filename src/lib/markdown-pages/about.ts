@@ -38,9 +38,9 @@ Banned Books is an independent, open catalogue of books banned, challenged, or r
 
 Banned Books started in April 2026 as a personal project by Ludo Raedts, a Dutch entrepreneur based in Groningen, the Netherlands. Frustrated by the lack of a single, structured, international reference for book censorship data, he built one from scratch — using open data sources, public records, and AI-assisted tooling.
 
-The mission is simple: make censorship visible. A ban that is not recorded is a ban that can be denied. Every entry in this catalogue represents a documented act of suppression — a government, school board, or institution that decided a book was too dangerous for its citizens or students to read.
+The mission is simple: make censorship visible. Each record describes a ban, restriction or challenge reported by the linked source. Reasons differ, and are not always stated.
 
-The catalogue currently documents **${n(stats.books)} books** and **${n(stats.bans)} bans** across **${stats.countries} countries and territories**, from ancient Rome (${formatYear(stats.earliest.year)}) and the Vatican's Index Librorum Prohibitorum to school board removals in 2025. The site is free, non-commercial, and built in the open.
+The catalogue currently documents **${n(stats.books)} books** and **${n(stats.bans)} bans** across **${stats.countries} countries and territories**, from ancient Rome (${formatYear(stats.earliest.year)}) and the Vatican's Index Librorum Prohibitorum to recent school board removals. The site is free to read and built in the open. It is funded in part by affiliate links and paid data licences.
 
 ## By the numbers
 
@@ -53,9 +53,9 @@ ${stats.registerTitles > 0 ? `- ${n(stats.registerTitles)} further titles on off
 
 ## What counts as a ban
 
-We use "ban" as a broad umbrella for three related phenomena. A **ban** removes a book from access: a government law or court order that makes possessing or distributing it a criminal act, or an institution such as a school district pulling it from its library (this is how PEN America records most U.S. school removals, and we keep its wording). A **restriction** limits access without removing the book outright, or removes it pending a review — for example a prison service blocking access, a public library system withdrawing a book under political pressure. A **challenge** is a documented formal complaint that resulted in removal or restriction, typically reported through PEN America or the American Library Association.
+We record bans, restrictions and challenges. A **ban** removes a book from access: a government law or court order that makes possessing or distributing it a criminal act, or an institution such as a school district pulling it from its library (this is how PEN America records most U.S. school removals, and we keep its wording). A **restriction** limits access, or removes a book while it is under review. A **challenge** is a request to remove or restrict a book. A record marked "challenged" does not mean the book was removed: some were kept, and for many the outcome is not known. Challenge records are far from complete.
 
-We do not record unsuccessful challenges (complaints that were rejected), informal social pressure, or self-censorship by publishers. Every entry requires a verifiable source: a court judgment, a government decree, a news report, a PEN America data export, or an ALA challenged books report. Entries without sources are not published.
+We do not record informal social pressure or self-censorship by publishers. Every ban record links to at least one source. A link shows where the information comes from; it does not mean we have checked each detail against an original document.
 
 Books are selected for inclusion when there is credible documented evidence of a ban, restriction, or challenge. We do not make editorial judgments about whether a ban was justified — we document what happened.
 
@@ -63,25 +63,25 @@ See the [full methodology](https://www.banned-books.org/methodology) and the [ch
 
 ## Data transparency
 
-The database is updated continuously. This page was last rendered on **${today}**. There are currently **${n(stats.sources)} source citations** attached to bans in the catalogue, drawn primarily from PEN America, the American Library Association, Index on Censorship, Freedom to Read Canada, and Wikipedia's lists of banned books. See the [full list of sources](https://www.banned-books.org/sources) for details.
+The database is updated continuously. This page was last rendered on **${today}**. There are currently **${n(stats.sources)} source citations** attached to bans in the catalogue. Large sources include PEN America, the Texas Freedom to Read Project, official and historical ban lists, and Wikipedia's lists of banned books. See the [full list of sources](https://www.banned-books.org/sources).
 
-**Coverage gaps we acknowledge openly:** The data is heavily skewed toward the United States, the United Kingdom, Canada, and Western Europe — countries with active civil society organisations that systematically track censorship. Bans in authoritarian states (China, Russia, Iran, North Korea, Saudi Arabia) are far more common but far less documented. We record what we can verify; we do not extrapolate. The United States appearing prominently in our data reflects systematic reporting, not uniquely American censorship.
+**Coverage gaps:** Coverage is uneven. More than half of all ban records are from the United States. Other large blocks come from specific lists, such as the Vatican Index, Nazi-era German lists, South Africa and Malaysia. For many countries, including China, Iran, North Korea and Saudi Arabia, we hold only a small number of records. A low number does not mean little censorship.
 
-We do not have comprehensive coverage of non-English-language sources. A book banned in Uzbekistan in 2019 is unlikely to appear in our catalogue unless it generated coverage in an English-language source we index. This is a structural limitation we are working to address.
+Non-English sources are covered unevenly. Some official lists in other languages have been imported; many countries have no imported source at all.
 
 ## What makes it different
 
 - **Global scope** — ${stats.countries} countries including defunct states like the Soviet Union, Czechoslovakia, and East Germany.
-- **Per-book context** — each title has a "Why it was banned" section explaining who banned it, why, and what happened next.
+- **Per-book context** — many titles have a short account of the ban. Where we have no reliable account, we show the recorded facts and sources only.
 - **Browsable by country, reason, and author** — not just a flat list; filter by geography, ideology, or the people behind the books.
 - **Free reading links** — where a book is in the public domain, we link to the free text on Project Gutenberg.
-- **Source citations on every ban** — PEN America, ALA, Index on Censorship, Freedom to Read Canada — every ban traces back to a source.
+- **Source citations on every ban** — each ban record links to the source we took it from.
 
 ## Editorial stance
 
 This site documents censorship. It does not endorse it — and it does not endorse the books it catalogues either. Some of the titles in this database contain material that many readers will find offensive, disturbing, or morally objectionable. That is not a reason to exclude them. A catalogue of banned books that omits controversial titles is not a catalogue of banned books.
 
-We link to legal purchase options for every book (Bookshop.org, Kobo). We deliberately do not link to Amazon, which has itself been involved in book removal decisions. Where available, we also link to free Project Gutenberg texts and Internet Archive scans.
+We link to legal purchase options for every book (Bookshop.org, Kobo). We deliberately do not link to Amazon, which has itself been involved in book removal decisions ([why not Amazon](https://www.banned-books.org/why-not-amazon)). Where available, we also link to free Project Gutenberg texts and Internet Archive scans.
 
 Some outbound book links are affiliate links (Bookshop.org and Kobo). They help support independent bookstores and this project at no extra cost to you. We do not run tracking pixels, third-party scripts, or sponsored content alongside the catalogue, and the affiliate links never determine which books we include.
 
@@ -107,7 +107,7 @@ The principle of the project is to document, not endorse: to include books I dis
 
 We welcome media inquiries, data requests, and collaboration proposals. If you are writing about book censorship, literary freedom, or library policy, we are happy to provide context, data, or a comment.
 
-The catalogue is a work in progress. Coverage is strongest for the United States, Western Europe, and prominent historical cases. We say so explicitly wherever it matters.
+The catalogue is a work in progress. Coverage is strongest for the United States and for countries and periods where we have imported a complete list.
 
 For systematic analysis, the entire catalogue is available as a [downloadable dataset](https://www.banned-books.org/dataset) — CSV, JSON, and SQLite — under a personal/research-use license.
 

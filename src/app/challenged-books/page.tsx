@@ -199,7 +199,7 @@ export default async function ChallengedBooksPage() {
             </div>
 
             <p className="mt-6 font-serif text-lg md:text-xl leading-relaxed text-gray-900">
-              {distinctBooks.toLocaleString('en')} books have been formally challenged and removed or restricted from U.S. schools and libraries — most documented by PEN America and the American Library Association.
+              {distinctBooks.toLocaleString('en')} books have been removed, restricted or challenged in U.S. schools and libraries — most documented by PEN America and the American Library Association.
             </p>
 
             <p className="mt-5 text-sm md:text-base leading-relaxed text-gray-700">

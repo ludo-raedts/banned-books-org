@@ -28,7 +28,7 @@ Lately his work has turned to what he calls archival studies: public datasets tu
 
 The part of the post I keep going back to is not the video. It is the caption. Before any titles, Afonin lists what the sculpture leaves out. It only counts bans by states. It only counts bans someone documented, so it shows the record, not how far censorship actually went. Closed states rarely publish their lists. And then: “no record is not no censorship.”
 
-That is this site’s methodology, written better than I have managed to write it. Our [methodology page](https://www.banned-books.org/methodology) makes the same point at length: the United States does not ban more books than authoritarian states, it just records the ones it bans. And [*What we document*](https://www.banned-books.org/essays/what-we-document) is a whole essay about where the line is drawn and why. Most people who reuse a dataset like this lead with the biggest number. Afonin led with the limits. Then he made a piece in which the limits are the thing you see.
+That is this site’s methodology, written better than I have managed to write it. Our [methodology page](https://www.banned-books.org/methodology) describes the same limits: country counts show what has been recorded, and they do not rank countries by censorship. And [*What we document*](https://www.banned-books.org/essays/what-we-document) is a whole essay about where the line is drawn and why. Most people who reuse a dataset like this lead with the biggest number. Afonin led with the limits. Then he made a piece in which the limits are the thing you see.
 
 ## What the barbs actually show
 

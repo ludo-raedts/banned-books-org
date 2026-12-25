@@ -130,7 +130,7 @@ export default async function Top100Page() {
             </div>
 
             <p className="mt-6 text-sm md:text-base leading-relaxed text-gray-700">
-              Ranked by the number of countries that have banned each title, with raw ban-event count as a tiebreaker. Ranking by geographic spread (rather than raw event count) prevents one country&apos;s per-district reporting from dominating the list. A &ldquo;ban&rdquo; means a formal government prohibition, a court-ordered removal, or a documented school or library challenge resulting in restriction — each with a verifiable source. See our{' '}
+              Ranked by the number of countries that have banned each title, with raw ban-event count as a tiebreaker. Ranking by geographic spread (rather than raw event count) prevents one country&apos;s per-district reporting from dominating the list. A &ldquo;ban&rdquo; means a formal government prohibition, a court-ordered removal, or a school or library removal, restriction or challenge — each record with a linked source. See our{' '}
               <Link href="/methodology" className="text-oxblood hover:underline">methodology</Link>{' '}for the full definition.
             </p>
           </div>

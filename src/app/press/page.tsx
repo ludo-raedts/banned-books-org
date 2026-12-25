@@ -97,13 +97,13 @@ const BRAND_COLORS = [
 const STORY_ANGLES = [
   {
     title: 'The defunct-state censorship archive',
-    body: 'What the USSR, East Germany, Czechoslovakia, and Yugoslavia banned — and how their successor states have inherited (or abandoned) those prohibitions.',
+    body: 'What the USSR, East Germany, Czechoslovakia, and Yugoslavia banned. Whether a measure was later lifted is recorded only where a source says so.',
     href: '/countries',
     linkLabel: 'Countries index',
   },
   {
-    title: 'Why the United States dominates banned-books data — and why that’s misleading',
-    body: 'The US accounts for most records in international ban catalogues. The reason is documentation infrastructure, not exceptional repression.',
+    title: 'Why the United States dominates banned-books data, and how to read it',
+    body: 'More than half of the ban records are from the US. Documentation and the way school removals are counted explain much of this.',
     href: '/methodology',
     linkLabel: 'Methodology',
   },
@@ -127,7 +127,7 @@ const STORY_ANGLES = [
   },
   {
     title: 'What governments ban that schools don’t (and vice versa)',
-    body: 'School-board removals and national prohibitions overlap less than headlines suggest. The two scopes target different books for different reasons.',
+    body: 'School-board removals and national prohibitions are different measures. Compare which titles appear under each.',
     href: '/scope/government',
     linkLabel: 'Government vs. school bans',
   },
@@ -239,28 +239,28 @@ export default async function PressPage() {
     : ''
 
   const boilerplate50 =
-    `Banned Books (banned-books.org) is an independent, citation-backed database of ${bookCount} books banned, challenged, or restricted across ${countryCount} countries. The catalogue documents censorship by governments, schools, and libraries — historical and contemporary, worldwide — with verifiable sources on every record.`
+    `Banned Books (banned-books.org) is an independent catalogue of ${bookCount} books banned, challenged, or restricted across ${countryCount} countries. The catalogue documents censorship by governments, schools, and libraries — historical and contemporary, worldwide — with at least one source linked to every ban record.`
 
   const boilerplate100 =
-    `Banned Books (banned-books.org) is an independent, citation-backed catalogue of book censorship covering ${bookCount} titles and ${banCount} ban records across ${countryCount} countries and territories, from ${minYear} to ${maxYear}. ` +
+    `Banned Books (banned-books.org) is an independent catalogue of book censorship covering ${bookCount} titles and ${banCount} ban records across ${countryCount} countries and territories, from ${minYear} to ${maxYear}. ` +
     `Built by Ludo Raedts in Groningen, the Netherlands, the project documents prohibitions, removals, and challenges by governments, schools, and libraries. ` +
-    `Every record cites a verifiable source.${registerNote} The site is free to read; a structured dataset is available for researchers. ` +
+    `Every ban record links to a source.${registerNote} The site is free to read; a structured dataset is available for researchers. ` +
     `The catalogue documents censorship — it does not endorse the bans or the books — and accepts no funding from publishers, governments, or advocacy organisations.`
 
   const boilerplate250 =
-    `Banned Books (banned-books.org) is an independent, citation-backed catalogue of book censorship, documenting ${bookCount} titles and ${banCount} ban records across ${countryCount} countries and territories. ` +
-    `The catalogue spans ${minYear} to ${maxYear}, from the Vatican’s Index Librorum Prohibitorum to twenty-first-century school-board removals. It includes defunct states — the Soviet Union, East Germany, Czechoslovakia, Yugoslavia — to preserve censorship history that successor regimes have an incentive to forget. ` +
-    `Each record distinguishes formal government bans, institutional restrictions (libraries, schools, prisons), and documented challenges that resulted in removal. Every entry carries a verifiable source: a court judgment, a government decree, a news report, a PEN America export, or an American Library Association challenged-books report. Unsuccessful challenges and informal social pressure are not recorded. ` +
+    `Banned Books (banned-books.org) is an independent catalogue of book censorship, documenting ${bookCount} titles and ${banCount} ban records across ${countryCount} countries and territories. ` +
+    `The catalogue spans ${minYear} to ${maxYear}, from the Vatican’s Index Librorum Prohibitorum to twenty-first-century school-board removals. It includes records from states that no longer exist, such as the Soviet Union and East Germany. ` +
+    `Each record is marked as a ban, a restriction or a challenge, and links to at least one source. A challenge record does not mean the book was removed. Sources include official lists and decisions, data from PEN America and other organisations, academic indexes, news reports and Wikipedia. They differ in authority. ` +
     `The project was started in April 2026 by Ludo Raedts, a Dutch entrepreneur based in Groningen, the Netherlands, working with open data and AI-assisted tooling. ` +
     `Banned Books documents censorship without endorsing either the bans or the books that have been banned. The catalogue deliberately includes morally objectionable titles with extended context rather than excluding them; a catalogue of banned books that omits controversial books is not a catalogue of banned books. ` +
-    `The site is free and non-commercial. A structured dataset (CSV, JSON, SQLite) is available for journalists and researchers. Outbound book links point to Bookshop.org and Kobo; the project does not link to Amazon. Banned Books receives no funding from publishers, governments, or advocacy organisations.`
+    `The site is free to read. It is funded in part by affiliate links and paid data licences. A structured dataset (CSV, JSON, SQLite) is available for journalists and researchers. Outbound book links point to Bookshop.org and Kobo; the project does not link to Amazon. Banned Books receives no funding from publishers, governments, or advocacy organisations.`
 
   const quotableClaims = [
-    `Banned Books is the first international database of book censorship covering governments, schools, and libraries across ${countryCount} countries with ${banCount} citation-backed records.`,
-    'The Banned Books catalogue includes defunct states — the Soviet Union, East Germany, Czechoslovakia, Yugoslavia — to document censorship that history has hidden.',
+    `Banned Books is an independent international catalogue of book censorship by governments, schools and libraries, with ${banCount} ban records across ${countryCount} countries and territories. Each record links to at least one source.`,
+    'The Banned Books catalogue includes records from states that no longer exist, such as the Soviet Union, East Germany, Czechoslovakia and Yugoslavia.',
     'Banned Books documents censorship; it does not endorse the books or the bans. The catalogue includes morally objectionable titles with extended context rather than excluding them.',
-    'The United States dominates the Banned Books data because the United States counts. Countries that ban more — Iran, China, Russia, North Korea — document less.',
-    'Every ban record on banned-books.org links to a verifiable source citation.',
+    'US records make up more than half of the ban records in Banned Books. This largely reflects how systematically school removals are documented there, so country counts should not be read as a ranking of censorship.',
+    'Every ban record on banned-books.org links to at least one source.',
     'Banned Books is independent. It accepts no funding from publishers, governments, or advocacy organisations.',
     `The Banned Books catalogue spans ${minYear} to ${maxYear}, from the Vatican’s Index Librorum Prohibitorum to twenty-first-century school-board removals.`,
     'Banned Books deliberately does not link to Amazon. Outbound book links point to Bookshop.org, Kobo, and Project Gutenberg.',
