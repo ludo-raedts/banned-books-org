@@ -10,7 +10,7 @@
 //                the school removals: ~16,900 school rows are 'banned')
 //   restricted — access limited, or removal pending a review (PEN's 'Banned by
 //                Restriction' / 'Pending Investigation'; library and prison cases)
-//   challenged — a formal complaint that resulted in removal or restriction
+//   challenged — a request to remove or restrict; the outcome may be unknown
 //
 // Colour intensity tracks severity and matches the timeline's fill weight
 // (banned = strongest/solid, challenged = lightest/outline).
@@ -30,7 +30,7 @@ const ACTIONS: Record<string, ActionMeta> = {
   },
   challenged: {
     label: 'Challenged',
-    definition: 'A formal complaint that resulted in removal or restriction.',
+    definition: 'A request to remove or restrict a book. It does not mean the book was removed.',
     classes: 'bg-gray-200 text-gray-700',
   },
   // Legacy values that may still appear in old rows — folded onto the canonical three.

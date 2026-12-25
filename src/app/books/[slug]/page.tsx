@@ -14,6 +14,7 @@
 export const revalidate = 604800
 
 import SupportCard from '@/components/support-card'
+import { confirmedBans } from '@/lib/unconfirmed-bans'
 import { cachedForBuild } from '@/lib/build-cache'
 import React, { cache } from 'react'
 import type { Metadata } from 'next'
@@ -108,8 +109,9 @@ function isHeadlineReason(link: { basis?: string | null; reasons: { slug: string
 function buildBanSummary(
   bookTitle: string,
   authorStr: string,
-  sortedBans: Ban_[],
+  allBans: Ban_[],
 ): { topic: Topic; facts: string[]; faqItems: FaqItem[] } | null {
+  const sortedBans = confirmedBans(allBans)
   if (sortedBans.length === 0) return null
 
   const baseTitle = authorStr ? `${bookTitle} by ${authorStr}` : bookTitle
@@ -415,10 +417,11 @@ export async function generateMetadata({
 
   type MetaBan = {
     country_code: string
+    description?: string | null
     countries: { name_en: string } | null
     ban_reason_links: { basis?: string | null; reasons: { slug: string } | null }[]
   }
-  const bans = (data.bans as unknown as MetaBan[]) ?? []
+  const bans = confirmedBans((data.bans as unknown as MetaBan[]) ?? [])
   const authorList = (data.book_authors as unknown as { authors: { display_name: string } | null }[])
     .map((ba) => ba.authors?.display_name).filter((s): s is string => !!s)
   const author = authorList.join(', ')
@@ -845,9 +848,10 @@ function clusterBans(bans: Ban[]): BanCluster[] {
       if (s && !c.sources.some((x) => x.source_url === s.source_url)) c.sources.push(s)
     }
     if (c.description == null && ban.description) c.description = ban.description
-    // 'historical' wins over 'active' for cluster status if any member is lifted —
-    // surfaces the "some bans rescinded" signal without losing it in the aggregate.
-    if ((ban.status === 'historical' || ban.status === 'rescinded') && c.status !== 'historical') c.status = 'historical'
+    // 'rescinded' wins, then 'historical': surfaces that part of the group has ended
+    // without calling a merely historical record "lifted".
+    if (ban.status === 'rescinded') c.status = 'rescinded'
+    else if (ban.status === 'historical' && c.status !== 'rescinded') c.status = 'historical'
 
     if (ban.region === 'Nation') {
       c.nation_count++
@@ -1171,7 +1175,7 @@ export default async function BookPage({
   // Distinct country count across all bans (includes bans with NULL year_started,
   // unlike timelineRows which filters those). Used for the headline label and
   // share-text so the displayed "country" count is always semantically correct.
-  const distinctCountries = new Set(book.bans.map(b => b.country_code)).size
+  const distinctCountries = new Set(confirmedBans(book.bans).map(b => b.country_code)).size
 
   // Flagged works banned in France link to the Loi Gayssot explainer — the
   // statute under which Holocaust-denial titles were banned/prosecuted.
@@ -2073,9 +2077,9 @@ export default async function BookPage({
                                 </Link>
                               )
                               : (c.year_started ?? '—')}
-                            {c.status === 'historical' && (
+                            {(c.status === 'rescinded' || c.status === 'historical') && (
                               <span className="ml-1 inline-flex items-center px-1 py-0.5 rounded text-[10px] font-medium bg-gray-100 text-gray-500">
-                                lifted
+                                {c.status === 'rescinded' ? 'lifted' : 'past'}
                               </span>
                             )}
                           </td>
@@ -2253,11 +2257,15 @@ export default async function BookPage({
               <BanActionBadge action="restricted" /> <span>access limited, or removal pending review</span>
             </div>
             <div className="flex items-center gap-1.5">
-              <BanActionBadge action="challenged" /> <span>formal complaint that led to removal</span>
+              <BanActionBadge action="challenged" /> <span>a request to remove or restrict; the book was not necessarily removed</span>
             </div>
             <div className="flex items-center gap-1.5">
               <span className="inline-flex items-center px-1 py-0.5 rounded text-[10px] font-medium bg-gray-100 text-gray-500">lifted</span>
               <span>ban since rescinded</span>
+            </div>
+            <div className="flex items-center gap-1.5">
+              <span className="inline-flex items-center px-1 py-0.5 rounded text-[10px] font-medium bg-gray-100 text-gray-500">past</span>
+              <span>historical record; whether it was lifted is not always recorded</span>
             </div>
             {banClusters.some((c) => [...c.reason_slugs].some((s) => !c.stated_reason_slugs.has(s))) && (
               <div className="flex items-center gap-1.5">

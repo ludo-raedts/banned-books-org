@@ -80,7 +80,7 @@ type Ban = {
   year_ended: number | null
   action_type: string
   countries: { name_en: string } | null
-  ban_reason_links: { reasons: { slug: string } | null }[]
+  ban_reason_links: { basis?: string | null; reasons: { slug: string } | null }[]
 }
 
 type Book = {
@@ -160,7 +160,7 @@ const getBooksForAuthor = cache(async (authorId: number): Promise<Book[]> => {
       .from('books')
       .select(`
         id, title, slug, cover_url, first_published_year, genres, is_blanket_works,
-        bans(id, status, country_code, year_started, year_ended, action_type, countries(name_en), ban_reason_links(reasons(slug)))
+        bans(id, status, country_code, year_started, year_ended, action_type, countries(name_en), ban_reason_links(basis, reasons(slug)))
       `)
       .in('id', bookIds.slice(i, i + CHUNK))
     out.push(...(((data as unknown as Book[]) ?? [])))
@@ -202,7 +202,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     for (const b of banRows) {
       for (const link of b.ban_reason_links) {
         const s = link.reasons?.slug
-        if (s) reasonCounts.set(s, (reasonCounts.get(s) ?? 0) + 1)
+        if (s && s !== 'other' && link.basis !== 'inferred') reasonCounts.set(s, (reasonCounts.get(s) ?? 0) + 1)
       }
     }
     topReasonSlug = [...reasonCounts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null
@@ -587,7 +587,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
       for (const ban of b.bans) {
         for (const link of ban.ban_reason_links) {
           const slug = link.reasons?.slug
-          if (slug) reasonSlugCounts.set(slug, (reasonSlugCounts.get(slug) ?? 0) + 1)
+          if (slug && slug !== 'other' && link.basis !== 'inferred') reasonSlugCounts.set(slug, (reasonSlugCounts.get(slug) ?? 0) + 1)
         }
       }
     }

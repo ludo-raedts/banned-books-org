@@ -538,7 +538,7 @@ export default function BanTimeline({
             <>
               <span className="hidden sm:inline-block w-px h-3 bg-gray-300" aria-hidden="true" />
               <span className="inline-flex items-center gap-1">
-                <span aria-hidden="true" className="font-bold text-gray-600">*</span> lifted, end year unknown (bar fades out)
+                <span aria-hidden="true" className="font-bold text-gray-600">*</span> ended or historical, end year unknown (bar fades out)
               </span>
             </>
           )}
