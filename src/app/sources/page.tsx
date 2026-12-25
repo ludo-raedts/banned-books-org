@@ -925,6 +925,13 @@ const CATEGORIES: readonly Category[] = [
       'Reporting on bans in jurisdictions without a public register. Used as the citation of record when the originating ministry hasn\'t published the title list itself.',
     entries: [
       {
+        name: 'infoDOCKET (Library Journal)',
+        url: 'https://www.infodocket.com/2011/02/18/books-pulled-from-shelves-in-tennessee-and-new-hampshire/',
+        description:
+          'Library news digest, cited for the 2011 removal of a title in the Bedford School District, New Hampshire.',
+        match: ['infodocket.com'],
+      },
+      {
         name: 'DVB (Democratic Voice of Burma)',
         url: 'https://english.dvb.no',
         description:
@@ -1454,6 +1461,148 @@ const CATEGORIES: readonly Category[] = [
         description:
           'Dominican daily; cited for its roster of books prohibited under the Trujillo dictatorship (Galíndez, Requena and others).',
         match: ['eldia.com.do'],
+      },
+    ],
+  },
+  {
+    heading: 'Sources for country profiles',
+    blurb:
+      'Used to check the introductory texts on the country pages (December 2026). They are background sources and do not add ban records. Sources listed elsewhere on this page are not repeated.',
+    entries: [
+      {
+        name: 'Acts Online',
+        url: 'https://www.acts.co.za/films/16__classification_of_publications',
+        description: 'Cited for the text on the country page for South Africa.',
+      },
+      {
+        name: 'American Civil Liberties Union',
+        url: 'https://www.aclu.org/cases/e-k-v-department-of-defense-education-activity',
+        description: 'Cited for the text on the country page for the United States.',
+      },
+      {
+        name: 'Attorney General\'s Chambers of Malaysia',
+        url: 'https://lom.agc.gov.my/ilims/upload/portal/akta/LOM/EN/Act%20301%20-%20Printing%20Presses%20And%20Publications%20Act%201984.pdf',
+        description: 'Cited for the text on the country page for Malaysia.',
+      },
+      {
+        name: 'Bundeszentrale für politische Bildung',
+        url: 'https://www.bpb.de/apuz/32144/die-hauptverwaltung-des-leselandes?p=all',
+        description: 'Cited for the text on the country page for Germany.',
+      },
+      {
+        name: 'CELS',
+        url: 'https://www.cels.org.ar/web/en/2017/03/rodolfo-walsh-40-anos-de-su-desaparicion',
+        description: 'Cited for the text on the country page for Argentina.',
+      },
+      {
+        name: 'Comisión Provincial por la Memoria',
+        url: 'https://www.comisionporlamemoria.org/archivos/educacion/memoria-en-las-aulas/dossierlibros.pdf',
+        description: 'Cited for the text on the country page for Argentina.',
+      },
+      {
+        name: 'Congressional-Executive Commission on China',
+        url: 'https://www.cecc.gov/resources/legal-provisions/regulation-on-the-administration-of-publishing-chinese-and-english-text',
+        description: 'Cited for the text on the country page for China.',
+      },
+      {
+        name: 'Daily NK',
+        url: 'https://www.dailynk.com/english/reactionary-culture-law-explained/',
+        description: 'Cited for the text on the country page for North Korea.',
+      },
+      {
+        name: 'EBSCO Research Starters',
+        url: 'https://www.ebsco.com/research-starters/politics-and-government/history-censorship-south-africa',
+        description: 'Cited for the text on the country page for South Africa.',
+      },
+      {
+        name: 'Federal Ministry of Justice',
+        url: 'https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html',
+        description: 'Cited for the text on the country page for Germany.',
+      },
+      {
+        name: 'Jewish Telegraphic Agency',
+        url: 'https://www.jta.org/archive/two-ships-seized-in-palestine-for-transporting-jews-censor-bans-u-s-books',
+        description: 'Cited for the text on the country page for Palestine.',
+      },
+      {
+        name: 'Legal Information Institute',
+        url: 'https://www.law.cornell.edu/constitution/first_amendment',
+        description: 'Cited for the text on the country page for the United States.',
+      },
+      {
+        name: 'LitNet',
+        url: 'https://www.litnet.co.za/andre-brinks-kennis-van-die-aand-published-50-years-ago-was-the-first-afrikaans-literary-work-to-be-banned/',
+        description: 'Cited for the text on the country page for South Africa.',
+      },
+      {
+        name: 'Military.com',
+        url: 'https://www.military.com/daily-news/2025/10/23/judge-orders-military-schools-restore-banned-books.html',
+        description: 'Cited for the text on the country page for the United States.',
+      },
+      {
+        name: 'Ministry of Home Affairs',
+        url: 'https://www.mha.gov.sg/media-room/newsroom/mha-statement-in-response-to-media-queries-on-red-lines/',
+        description: 'Cited for the text on the country page for Singapore.',
+      },
+      {
+        name: 'New Zealand Gazette',
+        url: 'https://gazette.howison.co.nz/nzg/1965/issue/1/page/22',
+        description: 'Cited for the text on the country page for New Zealand.',
+      },
+      {
+        name: 'NPR / Associated Press',
+        url: 'https://wnyc.org/npr/g-s1-133697',
+        description: 'Cited for the text on the country page for China.',
+      },
+      {
+        name: 'numbers.sg',
+        url: 'https://numbers.sg/singapore/banned/',
+        description: 'Cited for the text on the country page for Singapore.',
+      },
+      {
+        name: 'Penang Institute',
+        url: 'https://penanginstitute.org/issues/1018-the-policing-and-politics-of-the-malay-language/',
+        description: 'Cited for the text on the country page for Malaysia.',
+      },
+      {
+        name: 'South African Government',
+        url: 'https://www.gov.za/documents/constitution/chapter-2-bill-rights',
+        description: 'Cited for the text on the country page for South Africa.',
+      },
+      {
+        name: 'SOVA Center',
+        url: 'https://www.sova-center.ru/en/misuse/news-releases/2026/10/d47149/',
+        description: 'Cited for the text on the country page for Russia.',
+      },
+      {
+        name: 'Texas Public Radio',
+        url: 'https://www.tpr.org/news/2026-10-09/pen-america-reports-record-school-book-bans-with-texas-accounting-for-over-8-000-titles',
+        description: 'Cited for the text on the country page for the United States.',
+      },
+      {
+        name: 'Tiempo Argentino',
+        url: 'https://www.tiempoar.com.ar/ta_article/memoria-encendida-quema-libros/',
+        description: 'Cited for the text on the country page for Argentina.',
+      },
+      {
+        name: 'Ushuaia Anda Leyendo',
+        url: 'https://ushuaiaandaleyendo.org/2022/03/24/dia-de-la-memoria-por-la-verdad-y-la-justicia/',
+        description: 'Cited for the text on the country page for Argentina.',
+      },
+      {
+        name: 'Wilson Center',
+        url: 'https://www.wilsoncenter.org/article/part-2-timeline-irans-fatwa-rushdie',
+        description: 'Cited for the text on the country page for Iran.',
+      },
+      {
+        name: 'Xinhua',
+        url: 'https://www.xinhuanet.com/english/2018-03/21/c_137055471.htm',
+        description: 'Cited for the text on the country page for China.',
+      },
+      {
+        name: 'Yahoo News Singapore',
+        url: 'https://sg.news.yahoo.com/book-political-cartoons-censorship-cherian-george-sonny-liew-blocked-imda-122700585.html',
+        description: 'Cited for the text on the country page for Singapore.',
       },
     ],
   },
