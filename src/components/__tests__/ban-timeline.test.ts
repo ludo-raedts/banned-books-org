@@ -113,7 +113,7 @@ describe('BanTimeline', () => {
     // footnote that explains the fade. The active US ban stays "present".
     expect(out).toContain('banned 1939–unknown')
     expect(out).toContain('url(#ban-timeline-fade)')
-    expect(out).toContain('lifted, end year unknown')
+    expect(out).toContain('ended or historical, end year unknown')
     expect(out).toContain('2023–present')
   })
 
