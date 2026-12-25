@@ -94,7 +94,8 @@ export function buildBanRowSummary(title: string, bans: SummaryBan[]): BanSummar
     const first = group[0]
     const action = group.reduce((best, b) =>
       (ACTION_RANK[b.action_type] ?? 0) > (ACTION_RANK[best] ?? 0) ? b.action_type : best, first.action_type)
-    const years = formatYears(group.map(b => b.year_started).filter((y): y is number => y != null))
+    // Years belong to the action named in the sentence: a 2021 challenge must not read as a 2021 removal.
+    const years = formatYears(group.filter(b => b.action_type === action).map(b => b.year_started).filter((y): y is number => y != null))
     const actor = actorClause(group.find(b => b.actor)?.actor)
     const place = placeLabel(first)
     // Every ban in the group reversed (status 'rescinded') → say so.
