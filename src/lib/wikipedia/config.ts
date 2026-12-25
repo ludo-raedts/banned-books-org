@@ -135,9 +135,11 @@ const CHINA: SourceConfig = {
 //              the Weimar Republic table is imported in this iteration.
 //   - Russia:  2 wikitables; only the first is imported.
 
-const STD5: ColumnMap = { title: 0, authors: 1, year: 2, state: null, notes: 4 }
-const STD7: ColumnMap = { title: 0, authors: 1, year: 2, state: null, notes: 6 }
-const US6:  ColumnMap = { title: 0, authors: 1, year: 2, state: null, notes: 5 }
+// Column 2 is "Year published" in every table of this page — never map it to `year` (that is the
+// ban year). Only the 7-column tables have "Year banned" (column 3); the rest get no year and go to review.
+const STD5: ColumnMap = { title: 0, authors: 1, year: null, state: null, notes: 4 }
+const STD7: ColumnMap = { title: 0, authors: 1, year: 3, state: null, notes: 6 }
+const US6:  ColumnMap = { title: 0, authors: 1, year: null, state: null, notes: 5 }
 
 type CountryEntry = readonly [heading: string, iso: string, columns: ColumnMap]
 
@@ -231,7 +233,7 @@ const BANNED_BY_GOVERNMENTS: SourceConfig = {
 //   0 Title (wrapped in {{Sort|key|display}})
 //   1 Author (wrapped in {{Sortname|First|Last}})
 //   2 Reason(s) for Challenge   ← canonical reason text; notes_end=2
-//   3 Year(s) published         ← first 4-digit run wins ("1885; 2018" → 1885)
+//   3 Year(s) published         ← not a challenge year, so not mapped
 //   4 ALA rank 2010–2019
 //   5 ALA rank 2000–2009
 //   6 ALA rank 1990–1999
@@ -250,7 +252,7 @@ const ALA: SourceConfig = {
       action_type_default: 'challenged',
       scope_default: 'school',
       status_default: 'historical',
-      columns: { title: 0, authors: 1, year: 3, state: null, notes: 2, notes_end: 2 },
+      columns: { title: 0, authors: 1, year: null, state: null, notes: 2, notes_end: 2 },
       // A handful of ALA rows have an empty notes cell where Wikipedia omits
       // the per-challenge rationale. ALA's framing for school challenges is
       // overwhelmingly age-appropriateness / moral-content based ("unsuited
@@ -278,7 +280,7 @@ const NZ_SECTION_BASE = {
   action_type_default: 'banned' as const,
   scope_default: 'government',
   status_default: 'historical' as const,
-  columns: { title: 1, authors: 2, year: 0, state: null, notes: 7 },
+  columns: { title: 1, authors: 2, year: 5, state: null, notes: 7 }, // 5 = "Banned"; 0 is "Published"
 }
 
 const NEW_ZEALAND: SourceConfig = {
