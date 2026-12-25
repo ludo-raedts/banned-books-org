@@ -1,0 +1,3275 @@
+{
+ "bans": [
+  {
+   "id": "612",
+   "book_id": "570",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1885,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:20.299Z"
+  },
+  {
+   "id": "617",
+   "book_id": "574",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1966,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:25.193Z"
+  },
+  {
+   "id": "635",
+   "book_id": "587",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1963,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:33.664Z"
+  },
+  {
+   "id": "638",
+   "book_id": "590",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1978,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:37.094Z"
+  },
+  {
+   "id": "657",
+   "book_id": "602",
+   "country_code": "BD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1999,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:52.565Z"
+  },
+  {
+   "id": "658",
+   "book_id": "603",
+   "country_code": "BD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2003,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:53.680Z"
+  },
+  {
+   "id": "663",
+   "book_id": "606",
+   "country_code": "CA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1956,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:57.014Z"
+  },
+  {
+   "id": "676",
+   "book_id": "618",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1992,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:56:40.012Z"
+  },
+  {
+   "id": "681",
+   "book_id": "622",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1984,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:56:43.794Z"
+  },
+  {
+   "id": "682",
+   "book_id": "622",
+   "country_code": "AE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1984,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:56:43.940Z"
+  },
+  {
+   "id": "697",
+   "book_id": "635",
+   "country_code": "NG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:56:57.704Z"
+  },
+  {
+   "id": "701",
+   "book_id": "639",
+   "country_code": "HU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1950,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:57:01.234Z"
+  },
+  {
+   "id": "702",
+   "book_id": "640",
+   "country_code": "HU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:57:02.129Z"
+  },
+  {
+   "id": "750",
+   "book_id": "684",
+   "country_code": "PL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1953,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:11.927Z"
+  },
+  {
+   "id": "752",
+   "book_id": "686",
+   "country_code": "PL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1953,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:13.606Z"
+  },
+  {
+   "id": "761",
+   "book_id": "695",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1978,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:21.690Z"
+  },
+  {
+   "id": "763",
+   "book_id": "697",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1979,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:23.366Z"
+  },
+  {
+   "id": "766",
+   "book_id": "700",
+   "country_code": "DD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1965,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:26.621Z"
+  },
+  {
+   "id": "767",
+   "book_id": "701",
+   "country_code": "DD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1964,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:27.501Z"
+  },
+  {
+   "id": "772",
+   "book_id": "706",
+   "country_code": "YU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1957,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:34.550Z"
+  },
+  {
+   "id": "773",
+   "book_id": "707",
+   "country_code": "YU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1962,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:35.369Z"
+  },
+  {
+   "id": "776",
+   "book_id": "710",
+   "country_code": "CU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1992,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:38.439Z"
+  },
+  {
+   "id": "780",
+   "book_id": "714",
+   "country_code": "CU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:41.967Z"
+  },
+  {
+   "id": "787",
+   "book_id": "721",
+   "country_code": "JP",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1901,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:52.779Z"
+  },
+  {
+   "id": "789",
+   "book_id": "723",
+   "country_code": "JP",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1910,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:59.656Z"
+  },
+  {
+   "id": "790",
+   "book_id": "724",
+   "country_code": "JP",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1929,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:56:02.197Z"
+  },
+  {
+   "id": "800",
+   "book_id": "734",
+   "country_code": "IR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2003,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:56:17.856Z"
+  },
+  {
+   "id": "830",
+   "book_id": "762",
+   "country_code": "US",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1900,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:16.965Z"
+  },
+  {
+   "id": "835",
+   "book_id": "766",
+   "country_code": "ES",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1944,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:20.478Z"
+  },
+  {
+   "id": "838",
+   "book_id": "769",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1945,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:23.297Z"
+  },
+  {
+   "id": "839",
+   "book_id": "770",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1950,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:24.516Z"
+  },
+  {
+   "id": "843",
+   "book_id": "774",
+   "country_code": "ID",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1985,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:30.103Z"
+  },
+  {
+   "id": "848",
+   "book_id": "779",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1975,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:36.234Z"
+  },
+  {
+   "id": "849",
+   "book_id": "780",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1977,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:37.031Z"
+  },
+  {
+   "id": "850",
+   "book_id": "781",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1982,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:37.778Z"
+  },
+  {
+   "id": "851",
+   "book_id": "782",
+   "country_code": "UG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1998,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:38.555Z"
+  },
+  {
+   "id": "853",
+   "book_id": "784",
+   "country_code": "ET",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1974,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:40.279Z"
+  },
+  {
+   "id": "855",
+   "book_id": "786",
+   "country_code": "MA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1973,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:42.086Z"
+  },
+  {
+   "id": "856",
+   "book_id": "787",
+   "country_code": "MX",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1962,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:43.019Z"
+  },
+  {
+   "id": "869",
+   "book_id": "799",
+   "country_code": "BD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2003,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:52.963Z"
+  },
+  {
+   "id": "870",
+   "book_id": "800",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2005,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:53.767Z"
+  },
+  {
+   "id": "874",
+   "book_id": "806",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1929,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:58.217Z"
+  },
+  {
+   "id": "886",
+   "book_id": "815",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1852,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:26.234Z"
+  },
+  {
+   "id": "889",
+   "book_id": "817",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1907,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:29.744Z"
+  },
+  {
+   "id": "895",
+   "book_id": "822",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1955,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:38.571Z"
+  },
+  {
+   "id": "924",
+   "book_id": "850",
+   "country_code": "PH",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1891,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:31.203Z"
+  },
+  {
+   "id": "928",
+   "book_id": "854",
+   "country_code": "VN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1990,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:34.875Z"
+  },
+  {
+   "id": "930",
+   "book_id": "856",
+   "country_code": "ID",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1988,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:37.963Z"
+  },
+  {
+   "id": "931",
+   "book_id": "857",
+   "country_code": "ID",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1960,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:38.802Z"
+  },
+  {
+   "id": "932",
+   "book_id": "858",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1977,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:39.676Z"
+  },
+  {
+   "id": "934",
+   "book_id": "860",
+   "country_code": "MZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1964,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:41.365Z"
+  },
+  {
+   "id": "938",
+   "book_id": "864",
+   "country_code": "TN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2009,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:44.995Z"
+  },
+  {
+   "id": "943",
+   "book_id": "868",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1977,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:48.664Z"
+  },
+  {
+   "id": "948",
+   "book_id": "873",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1962,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:52.854Z"
+  },
+  {
+   "id": "950",
+   "book_id": "875",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": "Gujarat",
+   "institution": null,
+   "year_started": 2009,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:54.639Z"
+  },
+  {
+   "id": "962",
+   "book_id": "878",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1984,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:41:50.404Z"
+  },
+  {
+   "id": "963",
+   "book_id": "879",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:41:51.806Z"
+  },
+  {
+   "id": "975",
+   "book_id": "885",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1976,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:23.827Z"
+  },
+  {
+   "id": "979",
+   "book_id": "889",
+   "country_code": "IQ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1989,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:27.204Z"
+  },
+  {
+   "id": "983",
+   "book_id": "893",
+   "country_code": "MX",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1940,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:30.560Z"
+  },
+  {
+   "id": "985",
+   "book_id": "895",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1930,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:32.388Z"
+  },
+  {
+   "id": "990",
+   "book_id": "897",
+   "country_code": "SG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": 2010,
+   "year_ended": null,
+   "actor": null,
+   "description": "Reported: in July 2010 the retailer pulled the book after the media authority's intervention, which said it was not formally banned; the author, Alan Shadrake, was convicted of contempt in November 2010. No formal prohibition order was found.",
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:44:50.769Z"
+  },
+  {
+   "id": "991",
+   "book_id": "898",
+   "country_code": "MY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1970,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:44:51.595Z"
+  },
+  {
+   "id": "992",
+   "book_id": "899",
+   "country_code": "TW",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1965,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:44:52.483Z"
+  },
+  {
+   "id": "1005",
+   "book_id": "909",
+   "country_code": "HT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1966,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:47:32.551Z"
+  },
+  {
+   "id": "1006",
+   "book_id": "910",
+   "country_code": "GT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1983,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:47:33.395Z"
+  },
+  {
+   "id": "1043",
+   "book_id": "929",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1937,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:53:36.703Z"
+  },
+  {
+   "id": "1049",
+   "book_id": "935",
+   "country_code": "VN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1955,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:53:42.331Z"
+  },
+  {
+   "id": "1052",
+   "book_id": "938",
+   "country_code": "PL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1979,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:53:44.787Z"
+  },
+  {
+   "id": "1062",
+   "book_id": "941",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2009,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:58:25.151Z"
+  },
+  {
+   "id": "1065",
+   "book_id": "944",
+   "country_code": "IE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1941,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:58:28.219Z"
+  },
+  {
+   "id": "1070",
+   "book_id": "948",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1976,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:58:31.922Z"
+  },
+  {
+   "id": "1079",
+   "book_id": "951",
+   "country_code": "LB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1980,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:32.211Z"
+  },
+  {
+   "id": "1082",
+   "book_id": "952",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1936,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:33.460Z"
+  },
+  {
+   "id": "1083",
+   "book_id": "952",
+   "country_code": "DE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1936,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:33.604Z"
+  },
+  {
+   "id": "1086",
+   "book_id": "954",
+   "country_code": "PY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1974,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:35.325Z"
+  },
+  {
+   "id": "1088",
+   "book_id": "955",
+   "country_code": "PY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1960,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:36.316Z"
+  },
+  {
+   "id": "1090",
+   "book_id": "957",
+   "country_code": "TR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:38.120Z"
+  },
+  {
+   "id": "1091",
+   "book_id": "958",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1952,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:38.933Z"
+  },
+  {
+   "id": "1095",
+   "book_id": "10",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1928,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:40.335Z"
+  },
+  {
+   "id": "1100",
+   "book_id": "53",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1934,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:41.698Z"
+  },
+  {
+   "id": "1101",
+   "book_id": "53",
+   "country_code": "DK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1934,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:41.952Z"
+  },
+  {
+   "id": "1102",
+   "book_id": "191",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1965,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:42.180Z"
+  },
+  {
+   "id": "1103",
+   "book_id": "191",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1965,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:42.447Z"
+  },
+  {
+   "id": "1105",
+   "book_id": "8",
+   "country_code": "LY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1945,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:42.983Z"
+  },
+  {
+   "id": "1107",
+   "book_id": "4",
+   "country_code": "RO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1949,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:43.496Z"
+  },
+  {
+   "id": "1109",
+   "book_id": "50",
+   "country_code": "NG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1958,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:44.427Z"
+  },
+  {
+   "id": "1110",
+   "book_id": "106",
+   "country_code": "LB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1997,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:44.750Z"
+  },
+  {
+   "id": "1127",
+   "book_id": "973",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2008,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: the cited list does not record this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:29.199Z"
+  },
+  {
+   "id": "1128",
+   "book_id": "973",
+   "country_code": "QA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2008,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: the cited list does not record this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:29.379Z"
+  },
+  {
+   "id": "1129",
+   "book_id": "973",
+   "country_code": "MY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2008,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: the cited list does not record this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:29.571Z"
+  },
+  {
+   "id": "1133",
+   "book_id": "977",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2020,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T10:36:32.996Z"
+  },
+  {
+   "id": "1138",
+   "book_id": "19",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1987,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:34.311Z"
+  },
+  {
+   "id": "1143",
+   "book_id": "4",
+   "country_code": "BG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1949,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:35.754Z"
+  },
+  {
+   "id": "1144",
+   "book_id": "4",
+   "country_code": "AL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1949,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:36.010Z"
+  },
+  {
+   "id": "1161",
+   "book_id": "771",
+   "country_code": "DE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1933,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T11:06:00.949Z"
+  },
+  {
+   "id": "1164",
+   "book_id": "576",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1954,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: no source found that records this ban in this country.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T11:06:06.349Z"
+  },
+  {
+   "id": "4868",
+   "book_id": "6345",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1885,
+   "year_ended": null,
+   "actor": null,
+   "description": "Sexually explicit.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T08:24:44.497Z"
+  },
+  {
+   "id": "4874",
+   "book_id": "6351",
+   "country_code": "US",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2010,
+   "year_ended": null,
+   "actor": null,
+   "description": "In September 2010, the United States Department of Defense (DoD) overrode the Army's January approval for publication. The DoD then purchased and destroyed all 9,500 first edition copies, citing concerns that it contained classified information which could damage national security. The publisher, St. Martin's Press, in conjunction with the DoD created a second, redacted edition; which contains blacked out words, lines, paragraphs, and portions of the index.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T08:24:49.025Z"
+  },
+  {
+   "id": "4877",
+   "book_id": "6354",
+   "country_code": "ER",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2014,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Eritrea in 2014 for its criticism of civil liberties under President Isaias Afewerki.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T08:33:53.856Z"
+  },
+  {
+   "id": "4881",
+   "book_id": "6358",
+   "country_code": "PL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1618,
+   "year_ended": null,
+   "actor": null,
+   "description": "Because this pamphlet published in 1618 was one of the causes of the anti-Jewish riots in Cracow, it was banned by Sigismund III Vasa.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T08:33:57.034Z"
+  },
+  {
+   "id": "5194",
+   "book_id": "180",
+   "country_code": "ID",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1950,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Indonesia in 1950, for containing \"subversive\" material, including an attempt to promote Marxist–Leninist thought and other Communist theories. As of 2006, the ban is still in effect.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:51.006Z"
+  },
+  {
+   "id": "5877",
+   "book_id": "7326",
+   "country_code": "PT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1933,
+   "year_ended": null,
+   "actor": null,
+   "description": "The book was banned by the Portuguese government without any clear reason. According to the author, one possible reason was because he was from the \"current of thought what claims that the discovery of Brazil happened 'by random or by the fact he \"have registered the history of the 1600 years cut to the Arabian navy by Vasco da Gama\".",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:33.998Z"
+  },
+  {
+   "id": "5884",
+   "book_id": "4",
+   "country_code": "VN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1949,
+   "year_ended": null,
+   "actor": null,
+   "description": "Source needed: a single list entry says the book could not obtain certification for publication in Vietnam; no further source or date has been found.",
+   "confidence": "unverified",
+   "created_at": "2026-05-15T11:45:37.164Z"
+  },
+  {
+   "id": "5957",
+   "book_id": "7383",
+   "country_code": "UG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2000,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-18T13:18:43.737Z"
+  },
+  {
+   "id": "12932",
+   "book_id": "7665",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2005,
+   "year_ended": null,
+   "actor": null,
+   "description": "Currently banned in Saudi Arabia for suggesting the Hebrews originated in Yemen and their Israelite successors established their original pre 586 B.C.E. kingdoms of Israel and Judah between Medina and Yemen.",
+   "confidence": "reported",
+   "created_at": "2026-05-20T11:19:04.623Z"
+  },
+  {
+   "id": "29242",
+   "book_id": "12249",
+   "country_code": "SG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1992,
+   "year_ended": null,
+   "actor": null,
+   "description": "Madonna's 1992 photo book (titled 'Sex'); banned in Singapore for explicit sexual content under the Undesirable Publications Act 1967.",
+   "confidence": "reported",
+   "created_at": "2026-05-29T13:29:50.046Z"
+  },
+  {
+   "id": "29390",
+   "book_id": "16659",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1960,
+   "year_ended": null,
+   "actor": null,
+   "description": "Children's non-fiction banned in apartheid South Africa for its celebration of Black African culture. Exact ban year unknown; set to publication year.",
+   "confidence": "reported",
+   "created_at": "2026-05-30T17:15:37.316Z"
+  },
+  {
+   "id": "29392",
+   "book_id": "16661",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": "Foundational Black Power text banned in apartheid South Africa. Exact ban year unknown; set to publication year.",
+   "confidence": "reported",
+   "created_at": "2026-05-30T17:15:38.002Z"
+  }
+ ],
+ "links": [
+  {
+   "ban_id": "612",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "617",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "635",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "638",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "657",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "658",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "663",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "676",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "681",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "682",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "697",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "701",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "702",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "750",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "752",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "761",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "763",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "766",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "767",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "772",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "773",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "776",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "780",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "787",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "789",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "790",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "800",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "830",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "835",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "838",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "839",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "843",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "848",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "849",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "850",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "851",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "853",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "855",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "856",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "869",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "870",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "874",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "886",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "889",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "895",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "924",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "928",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "930",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "931",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "932",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "934",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "938",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "943",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "948",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "950",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "962",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "963",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "975",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "979",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "983",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "985",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "990",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "991",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "992",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1005",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1006",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1043",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1049",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1052",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1062",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1065",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1070",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1079",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1082",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1083",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1086",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1088",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1090",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1091",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1095",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1100",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1101",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1102",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1103",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1105",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1107",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1109",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1110",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1127",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1128",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1129",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1133",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1138",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1143",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1144",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1161",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1164",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "4868",
+   "source_id": "775",
+   "locator": null
+  },
+  {
+   "ban_id": "4874",
+   "source_id": "779",
+   "locator": null
+  },
+  {
+   "ban_id": "4877",
+   "source_id": "783",
+   "locator": null
+  },
+  {
+   "ban_id": "4881",
+   "source_id": "788",
+   "locator": null
+  },
+  {
+   "ban_id": "5194",
+   "source_id": "947",
+   "locator": null
+  },
+  {
+   "ban_id": "5877",
+   "source_id": "777",
+   "locator": null
+  },
+  {
+   "ban_id": "5884",
+   "source_id": "799",
+   "locator": null
+  },
+  {
+   "ban_id": "5957",
+   "source_id": "797",
+   "locator": null
+  },
+  {
+   "ban_id": "12932",
+   "source_id": "1930",
+   "locator": null
+  },
+  {
+   "ban_id": "29242",
+   "source_id": "808",
+   "locator": "Wikipedia: Madonna / Sex"
+  },
+  {
+   "ban_id": "29390",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "29392",
+   "source_id": "554",
+   "locator": null
+  }
+ ],
+ "books": [
+  {
+   "id": "982",
+   "slug": "i-am-not-a-kid-wong",
+   "description_ban": "Banned in Hong Kong in 2020 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "857",
+   "slug": "hoa-kiau",
+   "description_ban": "Banned in Indonesia in 1960 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "860",
+   "slug": "we-killed-mangy-dog",
+   "description_ban": "Banned in Mozambique in 1964 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "165",
+   "slug": "mao-the-unknown-story",
+   "description_ban": "Banned in China in 2005 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "152",
+   "slug": "el-senor-presidente",
+   "description_ban": "Banned in Guatemala in 1946 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "684",
+   "slug": "the-captive-mind",
+   "description_ban": "Banned in communist Poland and Czechoslovakia for its analysis of intellectual conformity under totalitarian regimes, circulating mainly in exile or underground.",
+   "censorship_context": null
+  },
+  {
+   "id": "695",
+   "slug": "the-power-of-the-powerless",
+   "description_ban": "Banned in Czechoslovakia in 1978 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "770",
+   "slug": "the-moon-and-the-bonfires",
+   "description_ban": "Banned in Italy in 1950 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "777",
+   "slug": "don-quixote",
+   "description_ban": "Banned in Venezuela in 2005 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "780",
+   "slug": "petals-of-blood",
+   "description_ban": "Banned in Kenya after publication due to its critique of postcolonial corruption and inequality; the author was detained without trial.",
+   "censorship_context": null
+  },
+  {
+   "id": "782",
+   "slug": "abyssinian-chronicles",
+   "description_ban": "Reported as banned in Uganda for political criticism and sexual content, but detailed documentation of the banning authority is limited.",
+   "censorship_context": null
+  },
+  {
+   "id": "799",
+   "slug": "dwikhandita",
+   "description_ban": "Banned in Bangladesh and parts of India in 2003 after religious and political objections to its criticism of Islam, patriarchy, and social hypocrisy.",
+   "censorship_context": "\"Dwikhandito\" was banned in West Bengal, India, on November 28, 2003, by the CPI(M) government due to concerns that it could incite communal discord. This ban followed a defamation suit filed by poet Syed Hasmat Jalal, which led to an injunction against the book's publication issued by the Calcutta High Court. The court lifted the ban on September 22, 2005, allowing the book to be published once again."
+  },
+  {
+   "id": "947",
+   "slug": "hopscotch-cortazar",
+   "description_ban": "Banned in Argentina in 1976 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "823",
+   "slug": "gypsy-ballads-lorca",
+   "description_ban": "Banned in Spain in 1939 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "170",
+   "slug": "unfree-speech",
+   "description_ban": "Banned in China in 2020 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "603",
+   "slug": "ka-taslima-nasrin",
+   "description_ban": "Banned in Bangladesh in 2003 due to its explicit sexual content and criticism of religious norms, contributing to ongoing controversies around the author's work.",
+   "censorship_context": null
+  },
+  {
+   "id": "779",
+   "slug": "zero-ignacio-loyola-brandao",
+   "description_ban": "Banned in Brazil in 1975 by the military dictatorship because its experimental satire attacked censorship, authoritarianism, and social decay under the regime.",
+   "censorship_context": null
+  },
+  {
+   "id": "826",
+   "slug": "marinero-en-tierra",
+   "description_ban": "Banned in Spain in 1939 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "858",
+   "slug": "i-will-marry-when-i-want",
+   "description_ban": "Banned in Kenya in 1977 after the play's performance drew large audiences and openly criticized land inequality, capitalism, and postcolonial elites; the author was detained shortly after.",
+   "censorship_context": null
+  },
+  {
+   "id": "16661",
+   "slug": "black-power-the-politics-of-liberation",
+   "description_ban": "In 1967, **Black Power: The Politics of Liberation** was banned at the national level in apartheid South Africa due to its political content, marking it as a foundational text of the Black Power movement. The exact year of the ban is unknown, but it coincided with the book's publication. The ban reflected the government's efforts to suppress literature that challenged the status quo and addressed the roots of racism in the United States.",
+   "censorship_context": null
+  },
+  {
+   "id": "850",
+   "slug": "el-filibusterismo",
+   "description_ban": "Banned by Spanish colonial authorities in the Philippines because it attacked clerical abuses and colonial rule, contributing to the author's prosecution and execution.",
+   "censorship_context": null
+  },
+  {
+   "id": "878",
+   "slug": "confessions-of-an-albino-terrorist",
+   "description_ban": "Banned in apartheid South Africa in 1984 because it detailed the author's imprisonment and criticized the regime, contributing to broader suppression of dissident voices.",
+   "censorship_context": null
+  },
+  {
+   "id": "784",
+   "slug": "ye-burka-zemita",
+   "description_ban": "Banned in Ethiopia after 1974 because its political themes and social criticism conflicted with the new revolutionary government's control over cultural expression.",
+   "censorship_context": null
+  },
+  {
+   "id": "929",
+   "slug": "captains-of-the-sands",
+   "description_ban": "Banned in Brazil for its depiction of street children and social injustice under an authoritarian regime.",
+   "censorship_context": null
+  },
+  {
+   "id": "174",
+   "slug": "the-hive",
+   "description_ban": "Banned in Spain in 1936 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "10",
+   "slug": "lady-chatterleys-lover",
+   "description_ban": "\"Lady Chatterley's Lover\" was banned in the United Kingdom in 1928 by the government due to its sexual content. The book faced similar bans in Norway, New Zealand, Australia, Japan, and South Africa throughout the late 1920s to mid-1950s, with Japan's ban resulting in a landmark Supreme Court case in 1957 that upheld the conviction of the translator and editor for obscenity. The official reason for these bans consistently cited explicit sexual content, reflecting the societal norms and legal standards of the time.",
+   "censorship_context": "In England, the Director of Public Prosecutions instituted proceedings against Penguin Books Limited over its publication of Lady Chatterley’s Lover under the Obscene Publications Act, 1959; a jury returned a not-guilty verdict in October 1960. Importation of Lady Chatterley’s Lover was barred on grounds of obscenity in the United States and England. China, Japan, and Australia banned Lady Chatterley’s Lover."
+  },
+  {
+   "id": "901",
+   "slug": "human-landscapes-from-my-country",
+   "description_ban": "Banned in Turkey in 1938 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "915",
+   "slug": "the-mushroom-picker",
+   "description_ban": "Banned in Soviet Union in 1975 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "638",
+   "slug": "embers-sandor-marai",
+   "description_ban": "Banned in Hungary in 1948 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "697",
+   "slug": "the-book-of-laughter-and-forgetting",
+   "description_ban": "Banned in communist Czechoslovakia after publication in 1979 because of its critique of totalitarianism and memory manipulation, circulating mainly through underground networks.",
+   "censorship_context": null
+  },
+  {
+   "id": "710",
+   "slug": "before-night-falls",
+   "description_ban": "Banned in Cuba because of its criticism of the Castro regime and its open treatment of gay identity and persecution.",
+   "censorship_context": null
+  },
+  {
+   "id": "724",
+   "slug": "the-factory-ship",
+   "description_ban": "Banned in Japan in 1929 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "734",
+   "slug": "reading-lolita-in-tehran",
+   "description_ban": "Banned in Iran in 2003 because it critiques the Islamic Republic and explores Western literature in a politically sensitive context.",
+   "censorship_context": null
+  },
+  {
+   "id": "766",
+   "slug": "nada-carmen-laforet",
+   "description_ban": "Suppressed under Franco's regime despite initial approval, as its bleak portrayal of postwar Spain conflicted with official narratives.",
+   "censorship_context": null
+  },
+  {
+   "id": "806",
+   "slug": "tintin-in-the-land-of-soviets",
+   "description_ban": "Banned in the Soviet Union shortly after publication due to its anti-communist propaganda and depiction of the Bolshevik regime.",
+   "censorship_context": null
+  },
+  {
+   "id": "833",
+   "slug": "the-palace-of-dreams",
+   "description_ban": "Banned in Albania in 1982 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "876",
+   "slug": "looking-on-darkness",
+   "description_ban": "Banned in South Africa in 1974 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "889",
+   "slug": "republic-of-fear",
+   "description_ban": "Banned in Iraq in 1989 because it critically examined Saddam Hussein's regime and methods of control.",
+   "censorship_context": null
+  },
+  {
+   "id": "893",
+   "slug": "the-power-and-the-glory",
+   "description_ban": "Banned in Mexico in 1940 and criticized by the Vatican because its depiction of a flawed, alcoholic priest was seen as defaming the Church.",
+   "censorship_context": null
+  },
+  {
+   "id": "952",
+   "slug": "bread-and-wine-silone",
+   "description_ban": "Banned in Fascist Italy and Nazi Germany because of its anti-fascist political themes and critique of authoritarian rule.",
+   "censorship_context": null
+  },
+  {
+   "id": "175",
+   "slug": "homage-to-catalonia",
+   "description_ban": "Banned in Spain in 1939 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "701",
+   "slug": "dialektik-ohne-dogma",
+   "description_ban": "Banned in East Germany (DDR) in 1964 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "7383",
+   "slug": "from-third-world-to-first",
+   "description_ban": "In 2000, the Ugandan government banned \"From Third World to First\" by Lee Kuan Yew at the national level. The book remains banned in Uganda as of the latest available information.",
+   "censorship_context": "In 2000, \"From Third World to First\" by Lee Kuan Yew was banned in Uganda at the national government level. This ban reflects the Ugandan government's broader pattern of restricting access to literature that critiques or challenges political authority. The specific details surrounding the decision, including any formal complaints or challenges, remain undocumented in public records."
+  },
+  {
+   "id": "980",
+   "slug": "hong-kong-nationalism",
+   "description_ban": "Banned in Hong Kong in 2020 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "166",
+   "slug": "the-private-life-of-chairman-mao",
+   "description_ban": "Banned in China in 1994 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "885",
+   "slug": "too-loud-a-solitude",
+   "description_ban": "Banned in Czechoslovakia in 1976 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "587",
+   "slug": "requiem-akhmatova",
+   "description_ban": "Banned in the Soviet Union due to its depiction of political repression and Stalinist terror; circulated privately for decades before official publication.",
+   "censorship_context": null
+  },
+  {
+   "id": "668",
+   "slug": "masses-man-toller",
+   "description_ban": "Banned in Germany in 1933 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "795",
+   "slug": "ukraine-is-not-russia",
+   "description_ban": "Banned in Russia in 2014 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "706",
+   "slug": "the-new-class-djilas",
+   "description_ban": "Banned in Yugoslavia in 1957 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "590",
+   "slug": "i-write-what-i-like",
+   "description_ban": "Banned in apartheid South Africa in 1978 because it articulated Black Consciousness ideology and challenged white minority rule; possession and distribution were restricted under security laws.",
+   "censorship_context": null
+  },
+  {
+   "id": "776",
+   "slug": "the-subversive-philippines",
+   "description_ban": "Banned in the Philippines in 1972 under Marcos martial law because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "586",
+   "slug": "the-first-circle",
+   "description_ban": "Banned in Soviet Union in 1968 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "612",
+   "slug": "we-are-arrested",
+   "description_ban": "Banned in Turkey in 2016 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "661",
+   "slug": "magnus-hirschfeld-portrait",
+   "description_ban": "Banned in Germany in 1933 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "686",
+   "slug": "the-seizure-of-power",
+   "description_ban": "Banned in Poland in 1953 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "700",
+   "slug": "the-wire-harp-wolf-biermann",
+   "description_ban": "Banned in East Germany in 1965 because of its critical political content and the author's opposition to the regime, leading to his later expatriation.",
+   "censorship_context": null
+  },
+  {
+   "id": "707",
+   "slug": "conversations-with-stalin",
+   "description_ban": "Banned in Yugoslavia after 1962 because it sharply criticized Stalinist power and the communist system from the perspective of a former insider.",
+   "censorship_context": null
+  },
+  {
+   "id": "681",
+   "slug": "the-open-sore-of-a-continent",
+   "description_ban": "Banned in Nigeria in 1996 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "711",
+   "slug": "the-palace-of-the-white-skunks",
+   "description_ban": "Banned in Cuba in 1972 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "712",
+   "slug": "el-monte-lydia-cabrera",
+   "description_ban": "Banned in Cuba in 1960 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "718",
+   "slug": "livro-sexto-sophia",
+   "description_ban": "Banned in Portugal in 1962 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "828",
+   "slug": "the-forging-of-a-rebel",
+   "description_ban": "Banned in Spain in 1941 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "831",
+   "slug": "time-of-silence-martin-santos",
+   "description_ban": "Banned in Spain in 1962 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "834",
+   "slug": "the-general-of-the-dead-army",
+   "description_ban": "Banned in Albania in 1972 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "951",
+   "slug": "the-story-of-zahra",
+   "description_ban": "Banned in Lebanon, Saudi Arabia, and Egypt for its frank portrayal of sexuality, war, and abuse, which conflicted with local moral standards.",
+   "censorship_context": "Hanan al-Shaykh's The Story of Zahra depicts an Arab Muslim family in Beirut before and during the civil war. Lebanese publishers were unwilling to print it, so al-Shaykh published it herself. When it came out in 1980 it caused such an uproar that it was banned in several Arab countries, with its frankness about sexual and personal issues cited as the reason."
+  },
+  {
+   "id": "180",
+   "slug": "the-fugitive-pramoedya",
+   "description_ban": "Banned in Indonesia in 1965 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "622",
+   "slug": "cities-of-salt",
+   "description_ban": "For example, Saudi Arabia did not lift the ban on cinemas until 2018. Cities of Salt was banned in Saudi Arabia and few other countries because it satirizes Arab elitist government, exposes Americans' cruel treatment, and has the potential of evoking rebellious emotions. Source: Wikipedia",
+   "censorship_context": null
+  },
+  {
+   "id": "635",
+   "slug": "the-man-died",
+   "description_ban": "Banned in Nigeria in 1972 due to its account of imprisonment and criticism of military rule; the author himself was detained, reflecting direct political repression.",
+   "censorship_context": null
+  },
+  {
+   "id": "148",
+   "slug": "life-and-death-in-shanghai",
+   "description_ban": "Banned in China in 1987 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "640",
+   "slug": "the-case-worker",
+   "description_ban": "Banned in Hungary in 1969 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "948",
+   "slug": "kiss-of-the-spider-woman",
+   "description_ban": "Banned in Argentina during the military dictatorship because of its political themes and depiction of a same-sex relationship.",
+   "censorship_context": null
+  },
+  {
+   "id": "6345",
+   "slug": "fra-kristiania-bohemen",
+   "description_ban": "In 1885, \"Fra Kristiania-Bohêmen\" by Hans Jæger was banned at the national level in Norway due to its sexually explicit content, classified as obscenity. The book remained banned for its explicit themes, reflecting the societal norms of the time.",
+   "censorship_context": null
+  },
+  {
+   "id": "762",
+   "slug": "sister-carrie",
+   "description_ban": "Suppressed in the United States upon publication in 1900 due to its portrayal of sexuality and moral ambiguity, limiting its initial distribution.",
+   "censorship_context": "In 1900, Theodore Dreiser's novel \"Sister Carrie\" was published by Doubleday, Page & Company. The publisher's wife objected to the book's content, leading to the suppression of an undetermined number of advance copies. The remaining edition was printed, but the publisher made no effort to advertise the book, resulting in only 456 copies sold out of 1,008 printed. The novel was not widely available until 1981, when the University of Pennsylvania Press issued a scholarly edition based on the original manuscript. The suppression was due to the book's frank portrayal of sexuality and moral ambiguity, which were considered controversial at the time."
+  },
+  {
+   "id": "768",
+   "slug": "the-house-of-bernarda-alba",
+   "description_ban": "Banned in Spain in 1939 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "907",
+   "slug": "voices-from-chernobyl",
+   "description_ban": "Banned in Belarus in 2022 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "957",
+   "slug": "they-burn-the-thistles",
+   "description_ban": "Banned in Turkey in 1969 due to its portrayal of Kurdish identity and criticism of social inequality, reflecting broader suppression of minority narratives.",
+   "censorship_context": null
+  },
+  {
+   "id": "815",
+   "slug": "napoleon-le-petit",
+   "description_ban": "Banned in France for its direct political attack on Napoleon III and the Second Empire.",
+   "censorship_context": null
+  },
+  {
+   "id": "694",
+   "slug": "the-garden-party-havel",
+   "description_ban": "Banned in Czechoslovakia in 1968 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "909",
+   "slug": "the-comedians-greene",
+   "description_ban": "Banned in Haiti in 1966 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "723",
+   "slug": "a-handful-of-sand-takuboku",
+   "description_ban": "Reported as suppressed in Japan because of politically sensitive or socialist associations, but specific ban documentation is limited.",
+   "censorship_context": null
+  },
+  {
+   "id": "725",
+   "slug": "the-fear-peter-godwin",
+   "description_ban": "Banned in Zimbabwe in 2010 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "733",
+   "slug": "touba-and-the-meaning-of-night",
+   "description_ban": "Banned in Iran in 1992 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "736",
+   "slug": "the-colonel-dowlatabadi",
+   "description_ban": "Banned in Iran in 1983 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "916",
+   "slug": "tongolele-no-sabia-bailar",
+   "description_ban": "Banned in Nicaragua in 2021 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "751",
+   "slug": "the-dwarf-cho-se-hui",
+   "description_ban": "Banned in South Korea in 1979 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "787",
+   "slug": "the-death-of-artemio-cruz",
+   "description_ban": "Banned in Mexico in 1962 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "16659",
+   "slug": "the-first-book-of-africa",
+   "description_ban": "In 1960, \"The First Book of Africa\" by Langston Hughes was banned at the national level in South Africa due to its celebration of Black African culture during the apartheid era. The official reason given for the ban was its focus on race and colonialism, reflecting the government's efforts to suppress literature that promoted African identity and history.",
+   "censorship_context": null
+  },
+  {
+   "id": "805",
+   "slug": "the-reluctant-fundamentalist",
+   "description_ban": "Banned in Pakistan in 2010 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "827",
+   "slug": "marks-of-identity",
+   "description_ban": "Banned in Spain in 1966 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "851",
+   "slug": "the-conjugal-dictatorship",
+   "description_ban": "Banned in the Philippines in 1976 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "856",
+   "slug": "house-of-glass-pramoedya",
+   "description_ban": "Banned in Indonesia in 1988 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "895",
+   "slug": "the-foundation-pit",
+   "description_ban": "Banned in Soviet Union in 1930 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "935",
+   "slug": "the-quiet-american",
+   "description_ban": "Banned in South Vietnam in 1955 because its critical portrayal of U.S. involvement and Vietnamese society was considered politically subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "938",
+   "slug": "a-minor-apocalypse",
+   "description_ban": "Banned in communist Poland because its satire of political decay and authoritarian control challenged the state's legitimacy.",
+   "censorship_context": "In 1979, \"A Minor Apocalypse\" was banned in Poland at the national level due to its political content. The novel circulated in samizdat, an underground publishing movement, as it critiqued both the government and the opposition, highlighting the absurdities of life under totalitarianism. The ban was part of a broader crackdown on dissenting literature during a time when the regime sought to suppress any form of opposition leading up to the rise of the Solidarity movement in the early 1980s."
+  },
+  {
+   "id": "941",
+   "slug": "the-fat-years",
+   "description_ban": "Banned in China in 2009 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "944",
+   "slug": "the-land-of-spices",
+   "description_ban": "Banned in Ireland in 1941 after a brief reference to homosexuality triggered action by the Censorship Board.",
+   "censorship_context": null
+  },
+  {
+   "id": "954",
+   "slug": "i-the-supreme",
+   "description_ban": "Banned in Paraguay and later Argentina because its fictionalized portrait of dictatorship was interpreted as a direct critique of authoritarian regimes.",
+   "censorship_context": null
+  },
+  {
+   "id": "958",
+   "slug": "stalingrad-grossman",
+   "description_ban": "Suppressed in the Soviet Union because it diverged from official war narratives and contained politically sensitive material.",
+   "censorship_context": null
+  },
+  {
+   "id": "714",
+   "slug": "fuera-del-juego",
+   "description_ban": "Banned in Cuba after the Padilla affair because its poetry was seen as counterrevolutionary.",
+   "censorship_context": null
+  },
+  {
+   "id": "732",
+   "slug": "haji-agha-hedayat",
+   "description_ban": "Banned in Iran in 1979 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "6351",
+   "slug": "operation-dark-heart-2010",
+   "description_ban": "In September 2010, the United States Department of Defense banned \"Operation Dark Heart\" at the national level, overriding the Army's earlier approval for publication. The DoD purchased and destroyed all 9,500 first edition copies, citing concerns that the book contained classified information that could damage national security. A redacted edition was subsequently published by St. Martin's Press, which included significant portions of text blacked out.",
+   "censorship_context": null
+  },
+  {
+   "id": "983",
+   "slug": "i-am-not-a-hero-wong",
+   "description_ban": "Banned in Hong Kong in 2020 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "781",
+   "slug": "devil-on-the-cross",
+   "description_ban": "Banned in Kenya because its satire of neocolonial elites, corruption, and exploitation was politically threatening; it belongs to the same period of repression around Ngũgĩ wa Thiong'o's work.",
+   "censorship_context": null
+  },
+  {
+   "id": "940",
+   "slug": "the-noodle-maker",
+   "description_ban": "Banned in China in 1991 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "875",
+   "slug": "jinnah-india-partition-independence",
+   "description_ban": "Banned in several Indian states in 2009 after political protests argued that its portrayal of Muhammad Ali Jinnah was sympathetic and contradicted dominant nationalist narratives.",
+   "censorship_context": null
+  },
+  {
+   "id": "12249",
+   "slug": "madonna-erotica",
+   "description_ban": "In 1993, \"Madonna Erotica\" was banned in Malaysia by the Ministry of Home Affairs under the Printing Presses and Publications Act, with the ban officially gazetted on March 25, 1993.",
+   "censorship_context": null
+  },
+  {
+   "id": "618",
+   "slug": "princess-jean-sasson",
+   "description_ban": "Banned in Saudi Arabia for its critical depiction of women's lives under the kingdom's social and political system, considered damaging to the country's image.",
+   "censorship_context": null
+  },
+  {
+   "id": "6354",
+   "slug": "scouting-for-the-reaper-2014",
+   "description_ban": "In 2014, \"Scouting for the Reaper\" by Jacob M. Appel was banned by the government of Eritrea due to its political content, specifically criticizing civil liberties under President Isaias Afewerki.",
+   "censorship_context": "\"Scouting for the Reaper\" by Jacob M. Appel was banned in Eritrea in 2014 at the national level due to its political content, specifically its criticism of civil liberties under President Isaias Afewerki. The ban reflects the government's broader efforts to suppress dissenting voices and control the narrative surrounding civil rights in the country."
+  },
+  {
+   "id": "727",
+   "slug": "the-stone-virgins",
+   "description_ban": "Banned in Zimbabwe in 2002 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "864",
+   "slug": "la-regente-de-carthage",
+   "description_ban": "Banned in Tunisia due to its critical portrayal of political leadership and alleged corruption.",
+   "censorship_context": null
+  },
+  {
+   "id": "873",
+   "slug": "nine-hours-to-rama",
+   "description_ban": "Banned in India in 1962 because it fictionalized the assassination of Mahatma Gandhi and was seen as politically sensitive and potentially inflammatory.",
+   "censorship_context": null
+  },
+  {
+   "id": "898",
+   "slug": "the-malay-dilemma",
+   "description_ban": "Banned in Malaysia in 1970 because it addressed racial inequality and criticized government policy, leading to its suppression until political conditions changed.",
+   "censorship_context": null
+  },
+  {
+   "id": "769",
+   "slug": "christ-stopped-at-eboli",
+   "description_ban": "Suppressed in Fascist Italy because of its critique of poverty and neglect under the regime.",
+   "censorship_context": null
+  },
+  {
+   "id": "899",
+   "slug": "formosa-betrayed",
+   "description_ban": "Banned in Taiwan during martial law because it criticized the Kuomintang regime and documented political repression.",
+   "censorship_context": null
+  },
+  {
+   "id": "774",
+   "slug": "footsteps-pramoedya",
+   "description_ban": "Banned in Indonesia under Suharto because of its critique of colonialism and political repression.",
+   "censorship_context": null
+  },
+  {
+   "id": "50",
+   "slug": "things-fall-apart",
+   "description_ban": "Challenged in U.S. schools for violence, religious conflict, and colonial themes; reports of a ban in Nigeria at publication are inconsistent and not well documented.",
+   "censorship_context": "Chinua Achebe’s Things Fall Apart has faced restrictions and removals in parts of Nigeria and other countries due to its portrayal of colonialism and traditional culture. While not universally banned, it has been contested in educational contexts, reflecting tensions around how colonial history and cultural identity are represented."
+  },
+  {
+   "id": "817",
+   "slug": "les-onze-mille-verges",
+   "description_ban": "Banned in France due to explicit sexual content and obscenity.",
+   "censorship_context": "In 1907, Guillaume Apollinaire's novel \"Les Onze Mille Verges\" was banned in France at the national level due to its explicit sexual content and perceived obscenity. The book remained censored in France until 1970. In 1999, Turkish publisher Rahmi Akdaş published a Turkish translation of the novel, leading to his conviction under Turkish law for publishing obscene material. The European Court of Human Rights ruled in 2010 that Turkey violated Akdaş's freedom of expression, stating that the censorship hindered public access to a work belonging to the European literary heritage. The court found the seizure and destruction of the book and the heavy fine imposed on Akdaş were not proportionate to the legitimate aim pursued and thus violated Article 10 of the European Convention on Human Rights."
+  },
+  {
+   "id": "574",
+   "slug": "cancer-ward",
+   "description_ban": "Banned in the Soviet Union because it criticized the Soviet system and was circulated only in samizdat or abroad.",
+   "censorship_context": "Cancer Ward was among the books sent to Palestinian security prisoners at the Ketziot detention camp in the Negev that were confiscated."
+  },
+  {
+   "id": "786",
+   "slug": "for-bread-alone",
+   "description_ban": "Banned in Morocco due to explicit depictions of sexuality, poverty, and social taboos.",
+   "censorship_context": "Interior Minister Driss Basri banned the Arabic edition at the national level in Morocco in 1983 following advice from religious authorities; censorship remained in effect until being lifted in 2000. Removal from the syllabus of a modern Arabic literature course at the American University in Cairo occurred in 1999 under pressure over sexually explicit passages, with parliamentary examination ensuing and no court case name documented."
+  },
+  {
+   "id": "189",
+   "slug": "the-sleepwalkers-broch",
+   "description_ban": "Banned in Germany in 1933 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "570",
+   "slug": "germinal",
+   "description_ban": "Banned in Tsarist Russia due to its depiction of labor struggle and socialist ideas.",
+   "censorship_context": null
+  },
+  {
+   "id": "151",
+   "slug": "lysistrata",
+   "description_ban": "Banned in Greece in 1967 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": "In 1954 a copy of Aristophanes's Lysistrata, consigned to a Beverly Hills book dealer, was intercepted by the U.S. Post Office as obscene and returned only after a suit aided by the ACLU; the year is approximate. In 1967 the military clique then ruling Greece banned a number of classic plays, among them Lysistrata, in Athens, presumably because of their independent and antiwar themes."
+  },
+  {
+   "id": "868",
+   "slug": "em-camara-lenta",
+   "description_ban": "Banned in Brazil in 1977 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "985",
+   "slug": "under-the-keystone",
+   "description_ban": "Banned in Hong Kong in 2020 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "721",
+   "slug": "imperialism-kotoku-shusui",
+   "description_ban": "Banned in Japan in 1901 for its anarchist critique of imperialism and capitalism; the author was later executed in a high-profile treason case, intensifying suppression of his work.",
+   "censorship_context": null
+  },
+  {
+   "id": "981",
+   "slug": "the-future-of-the-rule-of-law-in-hong-kong",
+   "description_ban": "Banned in Hong Kong in 2020 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "879",
+   "slug": "yakhalinkomo",
+   "description_ban": null,
+   "censorship_context": null
+  },
+  {
+   "id": "976",
+   "slug": "viral-murong-xuecun",
+   "description_ban": "Banned in China in 2021 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "955",
+   "slug": "son-of-man-roa-bastos",
+   "description_ban": "Banned in Paraguay due to its critique of dictatorship and social injustice.",
+   "censorship_context": null
+  },
+  {
+   "id": "7665",
+   "slug": "queen-of-sheba-and-biblical-scholarship",
+   "description_ban": "In 2005, the government of Saudi Arabia banned \"Queen of Sheba and Biblical Scholarship\" by Bernard Leeman due to its political content, specifically for suggesting that the Hebrews originated in Yemen and that their Israelite successors established their original kingdoms of Israel and Judah between Medina and Yemen prior to 586 B.C.E. The official reason given for the ban was its controversial historical assertions.",
+   "censorship_context": null
+  },
+  {
+   "id": "53",
+   "slug": "tropic-of-cancer",
+   "description_ban": "Banned in the United States, UK, Australia, and several other countries for decades after publication in 1934 because of explicit sexual content; a landmark U.S. Supreme Court ruling in 1964 lifted the ban.",
+   "censorship_context": "Tropic of Cancer was intercepted at an American port of entry and subjected to forfeiture proceedings as obscene; a district court found it obscene and ordered it destroyed. On June 22, 1964, the U.S. Supreme Court ruled in Grove Press v. Gerstein that Tropic of Cancer was not obscene because of its literary merits and dismissed the lower court decisions."
+  },
+  {
+   "id": "690",
+   "slug": "the-passive-organ-paul-goma",
+   "description_ban": "Banned in Romania in 1975 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "902",
+   "slug": "the-epic-of-sheikh-bedreddin",
+   "description_ban": "Banned in Turkey in 1938 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "576",
+   "slug": "the-story-of-o",
+   "description_ban": "Banned in France, Australia, the UK, and several Scandinavian countries in the 1950s–1960s for its explicit sadomasochistic sexual content.",
+   "censorship_context": "In New Zealand, the Indecent Publications Tribunal restricted Pauline Réage's The Story of O in 1967 to professional psychiatrists. In 1976, the terms of its circulation were expanded to include clinical psychologists. In 2014, the OFLC gave it an R16 classification."
+  },
+  {
+   "id": "106",
+   "slug": "the-god-of-small-things",
+   "description_ban": "Faced obscenity charges in India in 1997 for its depiction of an inter-caste sexual relationship; also banned in Lebanon.",
+   "censorship_context": "Arundhati Roy's The God of Small Things was followed by an obscenity case in Kerala in 1997. In an interview published on September 30, 1997, Roy was reported to face obscenity charges brought by an individual lawyer, Sabu Thomas. She said she had appealed to the high court the previous week, and that the court decided to give the case to a lower court."
+  },
+  {
+   "id": "771",
+   "slug": "fontamara",
+   "description_ban": "Banned in Fascist Italy and Nazi Germany because of its anti-fascist message and portrayal of peasant exploitation.",
+   "censorship_context": "Ignazio Silone's Fontamara could not be published in Fascist Italy in 1933, so it was first published in German in Zurich that year. In 1944 the British circulated an Italian-language version to Italian prisoners of war. The original Italian edition appeared later; it was not published in Italy until 1945."
+  },
+  {
+   "id": "19",
+   "slug": "beloved",
+   "description_ban": "Beloved has been challenged in schools for sexual content, violence, infanticide, and its unflinching depiction of slavery and its aftermath.",
+   "censorship_context": "Toni Morrison's Beloved was the subject of a complaint in Fairfax County in February 2013, when a parent asked for it to be removed from AP English classrooms because, she said, it had given her son nightmares. The Fairfax County school board did not take up the complaint."
+  },
+  {
+   "id": "973",
+   "slug": "the-jewel-of-medina",
+   "description_ban": "Banned in Saudi Arabia, Qatar, and Malaysia in 2008 following religious objections that its fictionalized portrayal of Aisha, wife of the Prophet Muhammad, was blasphemous; the controversy also led to publisher withdrawals and security concerns.",
+   "censorship_context": "Sherry Jones's The Jewel of Medina was cancelled by Random House ahead of its 2008 release, over concerns about possible inflammatory content. After the novel appeared in Serbia in August 2008, the Serbian publisher Beobook withdrew it from stores following strong reactions from the Serbian Muslim community, then returned it to shelves shortly after. The government banned the novel in Malaysia in 2009."
+  },
+  {
+   "id": "822",
+   "slug": "ragazzi-di-vita",
+   "description_ban": "Banned in Italy in 1955 and subject to obscenity trials due to its depiction of prostitution, poverty, and youth sexuality in postwar Rome.",
+   "censorship_context": "Pier Paolo Pasolini's Ragazzi di vita was published by Garzanti on 21 April 1955. In 1955, three months after publication, the Servizio spettacolo, informazione e proprietà intellettuale presso la Presidenza del Consiglio referred it to the Procura della Repubblica presso il Tribunale di Milano, citing pornographic and obscene content. On 4 July 1956, the Tribunale Civile e Penale di Milano acquitted Pasolini and Livio Garzanti, ruling that the act did not constitute a crime."
+  },
+  {
+   "id": "6358",
+   "slug": "mirror-of-the-polish-crown-1618",
+   "description_ban": "In 1618, \"Mirror of the Polish Crown\" by Sebastian Miczyński was banned by the Polish government under Sigismund III Vasa due to its role in inciting anti-Jewish riots in Cracow. The official reason for the ban was related to themes of race and colonialism.",
+   "censorship_context": "By a decree of 20 August 1618, sent to the Consulibus Cracoviensibus, King Zygmunt III Waza banned the printing and sale of Mirror of the Polish Crown, a work published in 1618 by Sebastian Miczyński, because it provoked tumults. The pamphlet had been sent to the Sejm and contributed to the anti-Jewish riots in Cracow."
+  },
+  {
+   "id": "191",
+   "slug": "the-painted-bird",
+   "description_ban": "Banned in Poland, Czechoslovakia, and the Soviet Union in the 1960s because of its graphic depictions of wartime atrocities and sexual violence, which authorities considered offensive and politically problematic.",
+   "censorship_context": "The Painted Bird was banned in Poland under Communist rule until 1989."
+  },
+  {
+   "id": "7326",
+   "slug": "historia-do-mundo-para-as-criancas",
+   "description_ban": "In 1933, the Portuguese government banned \"História do Mundo para as Crianças\" by Monteiro Lobato, citing political content as the reason for the prohibition. The ban was enacted without a clear explanation, although Lobato suggested it may have been due to his views on the discovery of Brazil.",
+   "censorship_context": "The Portuguese government banned História do Mundo para as Crianças in 1933 without a clear reason; its author, Monteiro Lobato, suggested two possible reasons related to its account of the discovery of Brazil and Vasco da Gama."
+  },
+  {
+   "id": "602",
+   "slug": "amar-meyebela",
+   "description_ban": "Banned in Bangladesh because of criticism of religion, patriarchy, and social norms; the author's work has repeatedly triggered state bans and Islamist opposition.",
+   "censorship_context": "Taslima Nasrin's Amar Meyebela (My Girlhood), published in 1999, was banned by the government of Bangladesh. The book was described as anti-Islamic, and protests by Islamic fundamentalists were cited as a reason for the ban."
+  },
+  {
+   "id": "639",
+   "slug": "one-sentence-about-tyranny",
+   "description_ban": "Banned in Hungary after the 1956 uprising because of its clear critique of dictatorship; circulated underground for years before official publication.",
+   "censorship_context": null
+  },
+  {
+   "id": "4",
+   "slug": "1984",
+   "description_ban": "Nineteen Eighty-Four was banned in the Soviet Union from its publication until 1988, when the first publicly available Russian edition appeared — underground samizdat copies had circulated among dissidents from the mid-1950s. In China the novel was restricted to trusted officials and intellectuals until the late 1980s, reflecting the government's sensitivity to its themes of surveillance and state control. It has also been periodically challenged in American school districts for its political content and sexual references.",
+   "censorship_context": "For much of the twentieth century 1984 was kept from readers less by formal ban orders than by refusing to publish it. The Soviet Union printed it in no language until 1988, when the Moldavian journal Kodry ran it; Novyi Mir followed in 1989. A translation had been made in a few hundred numbered copies for senior officials in the late 1950s (sources say 1958 or 1959), and people found with samizdat copies risked prosecution. Poland's first official edition appeared in 1988, Hungary's in 1989, after a Hungarian edition had come out in Novi Sad in 1986. Francoist censors refused the publisher Destino permission in 1950 because of the book's sexual content, then allowed a heavily cut translation in 1952. China published it first in a restricted-circulation edition in 1985 and openly in 1988, so it is better described as restricted than banned. More recently, Belarusian bookshops were ordered in May 2022 to withdraw all editions by 19 May, and about 200 copies were seized. A United Nations Special Rapporteur reported in 2023 that the book had been de facto banned since 2021 without a court decision. In the United States the recorded cases are school and library challenges and removals, the first in 1981, when a Florida school board was asked to remove the novel as pro-communist and sexually explicit."
+  },
+  {
+   "id": "865",
+   "slug": "the-oath-of-the-barbarians",
+   "description_ban": "Banned in Algeria in 2000 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "804",
+   "slug": "the-general-in-his-labyrinth",
+   "description_ban": "Banned in Colombia in 1989 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "8",
+   "slug": "animal-farm",
+   "description_ban": "Orwell's satire of the Russian Revolution and Stalinism was kept from readers by communist states (in Czechoslovakia after 1948, in the Soviet Union until 1988), and it has been objected to elsewhere for other reasons: for its talking pigs in the Gulf, where the United Arab Emirates barred it from private schools in 2002, and for its \"political theories\" in some US schools.",
+   "censorship_context": "Orwell wrote Animal Farm in 1943-44, and four publishers turned it down. One of them had accepted it, then consulted the Ministry of Information and withdrew, calling the book highly ill-advised to publish at the present time. Secker & Warburg published it in August 1945. In 1947 a Ukrainian edition was printed in Munich for refugees in displaced-persons camps; Orwell wrote its preface, and according to later accounts American soldiers stopped much of the print run and handed it to Soviet repatriation officials. A Czech translation appeared in Prague in 1946, but after the communist takeover of 1948 the book was prohibited in Czechoslovakia and circulated only in samizdat and exile editions until 1989. In Poland, copies of an exile edition were reprinted illegally from 1979. In the Soviet Union it is reported as banned, and its first Soviet printing is recorded in 1988; it was reportedly kept off display at the 1977 Moscow Book Fair. A Vietnamese edition of 2013 was followed by rumours of a recall that were never confirmed, and China censored online posts about the book in 2018 while it stayed on sale. In 2002 the United Arab Emirates barred it from private schools. In 1987 a Florida superintendent removed it from Bay County schools; it was reinstated after parents sued."
+  },
+  {
+   "id": "662",
+   "slug": "the-sleepless-world",
+   "description_ban": "Banned in Germany in 1933 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "630",
+   "slug": "the-girl-with-seven-names",
+   "description_ban": "Banned in North Korea in 2015 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "796",
+   "slug": "the-second-chechen-war",
+   "description_ban": "Banned in Russia in 2022 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "897",
+   "slug": "once-a-jolly-hangman",
+   "description_ban": "Banned in Singapore after publication in 2010 due to criticism of the country's death penalty system; the author was also convicted of contempt of court.",
+   "censorship_context": null
+  },
+  {
+   "id": "610",
+   "slug": "endgame-ahmet-altan",
+   "description_ban": "Banned in Turkey in 2016 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "699",
+   "slug": "the-guinea-pigs-vaculik",
+   "description_ban": "Banned in Czechoslovakia in 1970 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "738",
+   "slug": "the-corpse-walker",
+   "description_ban": "Banned in China in 2008 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "740",
+   "slug": "we-uyghurs-have-no-say",
+   "description_ban": "Banned in China in 2014 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  },
+  {
+   "id": "800",
+   "slug": "the-argumentative-indian",
+   "description_ban": "Reportedly restricted in parts of India after publication due to its critique of nationalism and political discourse, though clear documentation of a formal nationwide ban is limited and likely reflects localized institutional decisions.",
+   "censorship_context": null
+  },
+  {
+   "id": "854",
+   "slug": "novel-without-a-name",
+   "description_ban": "Banned in Vietnam because it portrayed the psychological toll of war and criticized official narratives about the Vietnam War; circulated abroad before being allowed domestically.",
+   "censorship_context": null
+  },
+  {
+   "id": "910",
+   "slug": "i-rigoberta-menchu",
+   "description_ban": "Suppressed in Guatemala during the civil war because it documented state violence against indigenous communities and challenged the official narrative.",
+   "censorship_context": null
+  },
+  {
+   "id": "977",
+   "slug": "wuhan-diary-fang-fang",
+   "description_ban": "Suppressed in China after its online publication because it documented life under lockdown in Wuhan and criticized official failures during the early COVID-19 outbreak.",
+   "censorship_context": null
+  },
+  {
+   "id": "606",
+   "slug": "peyton-place",
+   "description_ban": "Banned in Canada (1956) and Australia (1957) for its explicit portrayal of sexuality, adultery, and abortion in a small-town setting, which authorities deemed obscene and morally offensive.",
+   "censorship_context": "Grace Metalious's Peyton Place was banned in Canada in 1956, when Customs officials banned the novel. On 6 December 1957, the original Dell edition was placed on Australia's banned list, where it remained until 11 February 1971. In 1958, Dell Publishing appealed the ban to the Tariff Board, which found the novel had been misclassified as indecent and allowed it into Canada."
+  },
+  {
+   "id": "629",
+   "slug": "escape-from-camp-14",
+   "description_ban": "Banned in North Korea in 2012 because its political content, criticism of authority, or association with dissident ideas was considered subversive.",
+   "censorship_context": null
+  }
+ ]
+}
