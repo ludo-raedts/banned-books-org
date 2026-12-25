@@ -1,0 +1,2470 @@
+{
+ "changes": [
+  {
+   "id": 1208,
+   "slug": "married-love",
+   "from": 1918,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 1229,
+   "slug": "a-handbook-of-marxism",
+   "from": 1935,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 1232,
+   "slug": "soviet-foreign-policy-finland",
+   "from": 1940,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5010,
+   "slug": "my-life-and-loves",
+   "from": 1922,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5014,
+   "slug": "a-way-of-love",
+   "from": 1959,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5017,
+   "slug": "juliette",
+   "from": 1797,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5081,
+   "slug": "janes-fighting-ships",
+   "from": 1898,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5104,
+   "slug": "a-lesbian-happening",
+   "from": 1967,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5150,
+   "slug": "karl-marx-in-his-earlier-writings",
+   "from": 1940,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5198,
+   "slug": "six-chapters-in-a-mans-life",
+   "from": 1903,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5226,
+   "slug": "for-the-rest-of-our-lives",
+   "from": 1947,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5229,
+   "slug": "industrial-history-in-wartime",
+   "from": 1940,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5912,
+   "slug": "programme-of-the-world-revolution",
+   "from": 1920,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5917,
+   "slug": "the-land-of-socialism-today-and-tomorrow-reports-and-speeches-at-the-18th-congress-of-the-communist-party-of-the-soviet-union-bolsheviks-march-10-21-1939",
+   "from": 1939,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5918,
+   "slug": "the-poverty-of-philosophy",
+   "from": 1847,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5920,
+   "slug": "what-will-it-be-like",
+   "from": 1942,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5921,
+   "slug": "hands-off-the-daily-worker",
+   "from": 1940,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5922,
+   "slug": "c-o-s-hansard",
+   "from": 1916,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5923,
+   "slug": "the-room",
+   "from": 1971,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5982,
+   "slug": "fair-play-for-servicemen-and-their-families",
+   "from": 1940,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5983,
+   "slug": "indias-demand-for-freedom",
+   "from": 1939,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  },
+  {
+   "id": 5996,
+   "slug": "an-autobiography",
+   "from": 1941,
+   "to": null,
+   "why": "NZ list gives no ban year"
+  }
+ ],
+ "unmatched": [
+  "germinal",
+  "cancer-ward",
+  "requiem-akhmatova",
+  "i-write-what-i-like",
+  "amar-meyebela",
+  "ka-taslima-nasrin",
+  "peyton-place",
+  "princess-jean-sasson",
+  "cities-of-salt",
+  "cities-of-salt",
+  "the-man-died",
+  "one-sentence-about-tyranny",
+  "the-case-worker",
+  "the-captive-mind",
+  "the-seizure-of-power",
+  "the-power-of-the-powerless",
+  "the-book-of-laughter-and-forgetting",
+  "the-wire-harp-wolf-biermann",
+  "dialektik-ohne-dogma",
+  "the-new-class-djilas",
+  "conversations-with-stalin",
+  "before-night-falls",
+  "fuera-del-juego",
+  "imperialism-kotoku-shusui",
+  "a-handful-of-sand-takuboku",
+  "the-factory-ship",
+  "reading-lolita-in-tehran",
+  "sister-carrie",
+  "nada-carmen-laforet",
+  "christ-stopped-at-eboli",
+  "the-moon-and-the-bonfires",
+  "footsteps-pramoedya",
+  "zero-ignacio-loyola-brandao",
+  "petals-of-blood",
+  "devil-on-the-cross",
+  "abyssinian-chronicles",
+  "ye-burka-zemita",
+  "for-bread-alone",
+  "the-death-of-artemio-cruz",
+  "dwikhandita",
+  "the-argumentative-indian",
+  "tintin-in-the-land-of-soviets",
+  "napoleon-le-petit",
+  "les-onze-mille-verges",
+  "ragazzi-di-vita",
+  "novel-without-a-name",
+  "house-of-glass-pramoedya",
+  "hoa-kiau",
+  "i-will-marry-when-i-want",
+  "we-killed-mangy-dog",
+  "la-regente-de-carthage",
+  "em-camara-lenta",
+  "nine-hours-to-rama",
+  "jinnah-india-partition-independence",
+  "confessions-of-an-albino-terrorist",
+  "yakhalinkomo",
+  "too-loud-a-solitude",
+  "republic-of-fear",
+  "the-power-and-the-glory",
+  "the-foundation-pit",
+  "once-a-jolly-hangman",
+  "the-malay-dilemma",
+  "formosa-betrayed",
+  "the-comedians-greene",
+  "i-rigoberta-menchu",
+  "captains-of-the-sands",
+  "the-quiet-american",
+  "a-minor-apocalypse",
+  "the-fat-years",
+  "the-land-of-spices",
+  "kiss-of-the-spider-woman",
+  "the-story-of-zahra",
+  "bread-and-wine-silone",
+  "bread-and-wine-silone",
+  "i-the-supreme",
+  "son-of-man-roa-bastos",
+  "they-burn-the-thistles",
+  "stalingrad-grossman",
+  "tropic-of-cancer",
+  "tropic-of-cancer",
+  "the-painted-bird",
+  "the-painted-bird",
+  "1984",
+  "things-fall-apart",
+  "the-god-of-small-things",
+  "the-jewel-of-medina",
+  "the-jewel-of-medina",
+  "the-jewel-of-medina",
+  "wuhan-diary-fang-fang",
+  "beloved",
+  "1984",
+  "1984",
+  "fontamara",
+  "the-story-of-o",
+  "fra-kristiania-bohemen",
+  "operation-dark-heart-2010",
+  "scouting-for-the-reaper-2014",
+  "mirror-of-the-polish-crown-1618",
+  "the-fugitive-pramoedya",
+  "historia-do-mundo-para-as-criancas",
+  "1984",
+  "from-third-world-to-first",
+  "madonna-erotica"
+ ],
+ "restrict": [
+  5104,
+  5841,
+  5810,
+  5793,
+  5802,
+  5815,
+  6062,
+  5837,
+  4767,
+  1239,
+  5826,
+  4766,
+  5818,
+  5812,
+  5779,
+  1238,
+  5836,
+  5816,
+  5803,
+  5824,
+  5811,
+  5785,
+  5821,
+  5842,
+  5807,
+  5825,
+  5819,
+  5099,
+  5843,
+  1237,
+  5833,
+  5797,
+  5923,
+  4768,
+  5788,
+  5831,
+  5832
+ ],
+ "reprint": [
+  {
+   "id": "33021",
+   "slug": "5-tage-im-juni",
+   "pub": 1974,
+   "ban": 1960
+  },
+  {
+   "id": "22690",
+   "slug": "a-condicao-humana",
+   "pub": 1998,
+   "ban": 1961
+  },
+  {
+   "id": "16597",
+   "slug": "a-czech-dreambook",
+   "pub": 2018,
+   "ban": 1980
+  },
+  {
+   "id": "22897",
+   "slug": "a-guerra-civil-de-espanha",
+   "pub": 2005,
+   "ban": 1972
+  },
+  {
+   "id": "36989",
+   "slug": "a-sentimental-journey",
+   "pub": 1970,
+   "ban": 1945
+  },
+  {
+   "id": "37169",
+   "slug": "affairs",
+   "pub": 1980,
+   "ban": 1970
+  },
+  {
+   "id": "36191",
+   "slug": "aku-no-hana",
+   "pub": 1968,
+   "ban": 1940
+  },
+  {
+   "id": "36720",
+   "slug": "alrededor-de-un-dia-de-abril",
+   "pub": 1981,
+   "ban": 1966
+  },
+  {
+   "id": "5431",
+   "slug": "angel",
+   "pub": 2024,
+   "ban": 2005
+  },
+  {
+   "id": "16931",
+   "slug": "asteptand-ceasul-de-apoi",
+   "pub": 2010,
+   "ban": 1960
+  },
+  {
+   "id": "720",
+   "slug": "ate-amanha-camaradas",
+   "pub": 1974,
+   "ban": 1963
+  },
+  {
+   "id": "832",
+   "slug": "autobiografia-de-federico-sanchez",
+   "pub": 1977,
+   "ban": 1964
+  },
+  {
+   "id": "22580",
+   "slug": "avelina",
+   "pub": 2016,
+   "ban": 1971
+  },
+  {
+   "id": "36706",
+   "slug": "azizname",
+   "pub": 1973,
+   "ban": 1948
+  },
+  {
+   "id": "33039",
+   "slug": "berliner-geschichten",
+   "pub": 1995,
+   "ban": 1975
+  },
+  {
+   "id": "22596",
+   "slug": "bichos",
+   "pub": 1987,
+   "ban": 1953
+  },
+  {
+   "id": "36702",
+   "slug": "bitmeyen-ask",
+   "pub": 2017,
+   "ban": 1985
+  },
+  {
+   "id": "36707",
+   "slug": "bolsevik-partisi-tarihi",
+   "pub": 1998,
+   "ban": 1971
+  },
+  {
+   "id": "36700",
+   "slug": "boyle-bir-sevmek",
+   "pub": 2000,
+   "ban": 1980
+  },
+  {
+   "id": "40549",
+   "slug": "boynu-bukuk-olduler",
+   "pub": 2017,
+   "ban": 1983
+  },
+  {
+   "id": "35485",
+   "slug": "busshitsu-no-tetsugakuteki-gainen",
+   "pub": 1982,
+   "ban": 1934
+  },
+  {
+   "id": "22617",
+   "slug": "cancioneiro-popular",
+   "pub": 1990,
+   "ban": 1969
+  },
+  {
+   "id": "22619",
+   "slug": "cantares",
+   "pub": 1992,
+   "ban": 1967
+  },
+  {
+   "id": "37533",
+   "slug": "catch-me-a-phoenix",
+   "pub": 1974,
+   "ban": 1964
+  },
+  {
+   "id": "14593",
+   "slug": "cellule-93",
+   "pub": 1955,
+   "ban": 1940
+  },
+  {
+   "id": "7469",
+   "slug": "censoring-an-iranian-love-story",
+   "pub": 2009,
+   "ban": 1979
+  },
+  {
+   "id": "945",
+   "slug": "clandestine-poems-dalton",
+   "pub": 1975,
+   "ban": 1965
+  },
+  {
+   "id": "22683",
+   "slug": "comuna-de-paris-1871",
+   "pub": 2021,
+   "ban": 1971
+  },
+  {
+   "id": "10914",
+   "slug": "concerning-marxism-in-linguistics",
+   "pub": 1968,
+   "ban": 1952
+  },
+  {
+   "id": "6504",
+   "slug": "confessions-of-a-pimp",
+   "pub": 2011,
+   "ban": 1971
+  },
+  {
+   "id": "16539",
+   "slug": "critique-of-religious-discourse",
+   "pub": 2018,
+   "ban": 1995
+  },
+  {
+   "id": "30680",
+   "slug": "de-censu-tractatus-nomico-politicus",
+   "pub": 1668,
+   "ban": 1619
+  },
+  {
+   "id": "30187",
+   "slug": "de-iure-belli-ac-pacis-libri-tres",
+   "pub": 1670,
+   "ban": 1627
+  },
+  {
+   "id": "36387",
+   "slug": "det-raker-ikke-andersen",
+   "pub": 1970,
+   "ban": 1944
+  },
+  {
+   "id": "22751",
+   "slug": "dez-dias-que-abalaram-o-mundo",
+   "pub": 2010,
+   "ban": 1970
+  },
+  {
+   "id": "16764",
+   "slug": "di-bawah-lentera-merah",
+   "pub": 1999,
+   "ban": 1966
+  },
+  {
+   "id": "36440",
+   "slug": "die-andere-seite",
+   "pub": 1967,
+   "ban": 1944
+  },
+  {
+   "id": "15038",
+   "slug": "double-crime-sur-la-ligne-maginot",
+   "pub": 1951,
+   "ban": 1940
+  },
+  {
+   "id": "36248",
+   "slug": "du-skal-svare",
+   "pub": 1976,
+   "ban": 1944
+  },
+  {
+   "id": "36827",
+   "slug": "dva-mira",
+   "pub": 1958,
+   "ban": 1948
+  },
+  {
+   "id": "36742",
+   "slug": "el-cuarto-poder",
+   "pub": 1984,
+   "ban": 1969
+  },
+  {
+   "id": "7477",
+   "slug": "emergency",
+   "pub": 1990,
+   "ban": 1964
+  },
+  {
+   "id": "16782",
+   "slug": "en-mi-jardin-pastan-los-heroes",
+   "pub": 1981,
+   "ban": 1971
+  },
+  {
+   "id": "14035",
+   "slug": "escritos-sobre-literatura",
+   "pub": 1998,
+   "ban": 1976
+  },
+  {
+   "id": "36743",
+   "slug": "escuadra-hacia-la-muerte",
+   "pub": 1964,
+   "ban": 1953
+  },
+  {
+   "id": "29784",
+   "slug": "esprit",
+   "pub": 1778,
+   "ban": 1759
+  },
+  {
+   "id": "12067",
+   "slug": "expert-lovemaking",
+   "pub": 2008,
+   "ban": 1991
+  },
+  {
+   "id": "10765",
+   "slug": "eye-the",
+   "pub": 1966,
+   "ban": 1951
+  },
+  {
+   "id": "912",
+   "slug": "for-a-song-and-a-hundred-songs",
+   "pub": 2013,
+   "ban": 1997
+  },
+  {
+   "id": "6680",
+   "slug": "for-the-rest-of-our-lives",
+   "pub": 1965,
+   "ban": 1947
+  },
+  {
+   "id": "36607",
+   "slug": "godnatt-da-du",
+   "pub": 1994,
+   "ban": 1944
+  },
+  {
+   "id": "584",
+   "slug": "heart-of-a-dog",
+   "pub": 1968,
+   "ban": 1925
+  },
+  {
+   "id": "6508",
+   "slug": "hello-sex",
+   "pub": 2004,
+   "ban": 1973
+  },
+  {
+   "id": "16431",
+   "slug": "histoire-ou-anecdotes-sur-la-revolution-de-russie-en-lannee-1762",
+   "pub": 1797,
+   "ban": 1768
+  },
+  {
+   "id": "11436",
+   "slug": "honeymoon-hotel",
+   "pub": 2016,
+   "ban": 1972
+  },
+  {
+   "id": "40593",
+   "slug": "hoste-od-svateho-divise",
+   "pub": 1992,
+   "ban": 1970
+  },
+  {
+   "id": "901",
+   "slug": "human-landscapes-from-my-country",
+   "pub": 1966,
+   "ban": 1938
+  },
+  {
+   "id": "34133",
+   "slug": "hurskas-kurjuus",
+   "pub": 1971,
+   "ban": 1944
+  },
+  {
+   "id": "32183",
+   "slug": "idea-concionum-dominicalium-ad-populum-heidelbergensem-habitarum",
+   "pub": 1661,
+   "ban": 1613
+  },
+  {
+   "id": "34850",
+   "slug": "ihmismetsastajia-ja-eramiehia",
+   "pub": 1962,
+   "ban": 1944
+  },
+  {
+   "id": "16909",
+   "slug": "il-garofano-rosso",
+   "pub": 1948,
+   "ban": 1934
+  },
+  {
+   "id": "775",
+   "slug": "in-our-image",
+   "pub": 1989,
+   "ban": 1972
+  },
+  {
+   "id": "6330",
+   "slug": "india-independent",
+   "pub": 1989,
+   "ban": 1976
+  },
+  {
+   "id": "34853",
+   "slug": "isasta-poikaan",
+   "pub": 1960,
+   "ban": 1944
+  },
+  {
+   "id": "1047",
+   "slug": "islam-gordon",
+   "pub": 2002,
+   "ban": 1992
+  },
+  {
+   "id": "34171",
+   "slug": "itameren-tytar",
+   "pub": 1960,
+   "ban": 1944
+  },
+  {
+   "id": "11525",
+   "slug": "its-getting-harder-all-the-time",
+   "pub": 2008,
+   "ban": 1974
+  },
+  {
+   "id": "36558",
+   "slug": "jeg-er-ingen-proletar",
+   "pub": 1974,
+   "ban": 1944
+  },
+  {
+   "id": "34209",
+   "slug": "jermut",
+   "pub": 1964,
+   "ban": 1944
+  },
+  {
+   "id": "35560",
+   "slug": "jinsei-no-mokuteki",
+   "pub": 1949,
+   "ban": 1935
+  },
+  {
+   "id": "14996",
+   "slug": "juifs-1938-tortures-1938",
+   "pub": 1959,
+   "ban": 1940
+  },
+  {
+   "id": "6605",
+   "slug": "karl-marx-in-his-earlier-writings",
+   "pub": 1965,
+   "ban": 1940
+  },
+  {
+   "id": "6607",
+   "slug": "khaak-aur-khoon",
+   "pub": 1987,
+   "ban": 1950
+  },
+  {
+   "id": "914",
+   "slug": "kolyma-tales",
+   "pub": 1978,
+   "ban": 1951
+  },
+  {
+   "id": "34854",
+   "slug": "komisario-palmun-erehdys",
+   "pub": 1976,
+   "ban": 1944
+  },
+  {
+   "id": "30640",
+   "slug": "la-chute-dun-ange-episode",
+   "pub": 1885,
+   "ban": 1838
+  },
+  {
+   "id": "36741",
+   "slug": "la-fam",
+   "pub": 2003,
+   "ban": 1976
+  },
+  {
+   "id": "14407",
+   "slug": "la-fin-de-lapres-guerre",
+   "pub": 1950,
+   "ban": 1940
+  },
+  {
+   "id": "6551",
+   "slug": "la-question-du-divorce",
+   "pub": 1880,
+   "ban": 1863
+  },
+  {
+   "id": "273",
+   "slug": "lawn-boy",
+   "pub": 2018,
+   "ban": 2001
+  },
+  {
+   "id": "14967",
+   "slug": "le-guide-des-egares",
+   "pub": 1963,
+   "ban": 1940
+  },
+  {
+   "id": "33214",
+   "slug": "leila-fogazzaro",
+   "pub": 1931,
+   "ban": 1911
+  },
+  {
+   "id": "32966",
+   "slug": "lettere-amorose-pallavicino",
+   "pub": 1652,
+   "ban": 1642
+  },
+  {
+   "id": "16393",
+   "slug": "lheure-decisive-de-la-lutte-entre-leurope-et-le-bolchevisme",
+   "pub": 2019,
+   "ban": 1990
+  },
+  {
+   "id": "575",
+   "slug": "life-and-fate",
+   "pub": 1980,
+   "ban": 1960
+  },
+  {
+   "id": "10762",
+   "slug": "life-of-soviet-workers",
+   "pub": 1975,
+   "ban": 1951
+  },
+  {
+   "id": "11993",
+   "slug": "lone-wolf-and-cub",
+   "pub": 2014,
+   "ban": 1989
+  },
+  {
+   "id": "34131",
+   "slug": "loppuun-saakka",
+   "pub": 1964,
+   "ban": 1944
+  },
+  {
+   "id": "16941",
+   "slug": "love-and-garbage",
+   "pub": 1986,
+   "ban": 1969
+  },
+  {
+   "id": "14569",
+   "slug": "maldagne",
+   "pub": 1980,
+   "ban": 1940
+  },
+  {
+   "id": "36665",
+   "slug": "martin-tranmael",
+   "pub": 1979,
+   "ban": 1944
+  },
+  {
+   "id": "7247",
+   "slug": "master-baiter",
+   "pub": 2018,
+   "ban": 1971
+  },
+  {
+   "id": "7440",
+   "slug": "memories-of-my-melancholy-whores-persian-translation",
+   "pub": 2004,
+   "ban": 1979
+  },
+  {
+   "id": "36197",
+   "slug": "meoto-zenzai",
+   "pub": 1974,
+   "ban": 1940
+  },
+  {
+   "id": "23054",
+   "slug": "montanha",
+   "pub": 1976,
+   "ban": 1941
+  },
+  {
+   "id": "36014",
+   "slug": "morioka-waidanshu",
+   "pub": 1950,
+   "ban": 1930
+  },
+  {
+   "id": "35616",
+   "slug": "nakano-shigeharu-shishu",
+   "pub": 1951,
+   "ban": 1935
+  },
+  {
+   "id": "34741",
+   "slug": "napue",
+   "pub": 1964,
+   "ban": 1944
+  },
+  {
+   "id": "12256",
+   "slug": "necron",
+   "pub": 2010,
+   "ban": 1993
+  },
+  {
+   "id": "14018",
+   "slug": "nuestra-america-y-otros-escritos",
+   "pub": 2006,
+   "ban": 1976
+  },
+  {
+   "id": "22621",
+   "slug": "o-canto-e-as-armas",
+   "pub": 1978,
+   "ban": 1967
+  },
+  {
+   "id": "22829",
+   "slug": "o-estado-e-revolucao",
+   "pub": 1983,
+   "ban": 1971
+  },
+  {
+   "id": "22974",
+   "slug": "o-jogo-da-cabra-cega",
+   "pub": 1963,
+   "ban": 1934
+  },
+  {
+   "id": "22983",
+   "slug": "o-kama-sutra",
+   "pub": 2009,
+   "ban": 1965
+  },
+  {
+   "id": "22995",
+   "slug": "o-libertino-passeia-por-braga-a-idolatrica-o-seu-esplendor",
+   "pub": 1992,
+   "ban": 1970
+  },
+  {
+   "id": "23308",
+   "slug": "o-sol-nascera-um-dia",
+   "pub": 1983,
+   "ban": 1951
+  },
+  {
+   "id": "36885",
+   "slug": "oboronnye-stikhi",
+   "pub": 1968,
+   "ban": 1941
+  },
+  {
+   "id": "693",
+   "slug": "on-clowns-norman-manea",
+   "pub": 1992,
+   "ban": 1981
+  },
+  {
+   "id": "11033",
+   "slug": "on-the-colonial-question",
+   "pub": 1967,
+   "ban": 1951
+  },
+  {
+   "id": "22771",
+   "slug": "os-direitos-e-deveres-naturais-do-homem-e",
+   "pub": 1974,
+   "ban": 1963
+  },
+  {
+   "id": "37003",
+   "slug": "ot-nekrasova-do-esenina",
+   "pub": 1962,
+   "ban": 1951
+  },
+  {
+   "id": "7253",
+   "slug": "over-exposure",
+   "pub": 2005,
+   "ban": 1973
+  },
+  {
+   "id": "23127",
+   "slug": "paraisos-artificiais",
+   "pub": 2021,
+   "ban": 1971
+  },
+  {
+   "id": "15039",
+   "slug": "peloton-dexecution",
+   "pub": 1954,
+   "ban": 1940
+  },
+  {
+   "id": "11592",
+   "slug": "playgirl",
+   "pub": 1992,
+   "ban": 1975
+  },
+  {
+   "id": "23154",
+   "slug": "poemas",
+   "pub": 1975,
+   "ban": 1961
+  },
+  {
+   "id": "40594",
+   "slug": "pruvodce-ceskymi-dejinami-20-stoleti",
+   "pub": 2011,
+   "ban": 1970
+  },
+  {
+   "id": "6276",
+   "slug": "quotations-from-chairman-mao-zedong",
+   "pub": 2011,
+   "ban": 1975
+  },
+  {
+   "id": "34856",
+   "slug": "rakkaus-vainoaikaan",
+   "pub": 1994,
+   "ban": 1944
+  },
+  {
+   "id": "939",
+   "slug": "red-dust-ma-jian",
+   "pub": 2001,
+   "ban": 1987
+  },
+  {
+   "id": "35276",
+   "slug": "rekishigaku-hihan-josetsu",
+   "pub": 1948,
+   "ban": 1932
+  },
+  {
+   "id": "7234",
+   "slug": "reverend-insanity",
+   "pub": 2022,
+   "ban": 2012
+  },
+  {
+   "id": "33029",
+   "slug": "rumba-auf-einen-herbst",
+   "pub": 1992,
+   "ban": 1966
+  },
+  {
+   "id": "33028",
+   "slug": "rummelplatz",
+   "pub": 2007,
+   "ban": 1965
+  },
+  {
+   "id": "23260",
+   "slug": "rumo-a-vitoria",
+   "pub": 1974,
+   "ban": 1964
+  },
+  {
+   "id": "37063",
+   "slug": "russkie-liriki",
+   "pub": 1980,
+   "ban": 1949
+  },
+  {
+   "id": "35895",
+   "slug": "ryukyu-no-kenkyu",
+   "pub": 1975,
+   "ban": 1941
+  },
+  {
+   "id": "36904",
+   "slug": "sestry",
+   "pub": 1965,
+   "ban": 1941
+  },
+  {
+   "id": "36829",
+   "slug": "sever",
+   "pub": 1968,
+   "ban": 1948
+  },
+  {
+   "id": "6438",
+   "slug": "sex",
+   "pub": 1992,
+   "ban": 1972
+  },
+  {
+   "id": "7304",
+   "slug": "sex-marchers",
+   "pub": 2007,
+   "ban": 1969
+  },
+  {
+   "id": "12164",
+   "slug": "sexuality-in-islam",
+   "pub": 2012,
+   "ban": 1992
+  },
+  {
+   "id": "36882",
+   "slug": "skazki-pesni-zagadki",
+   "pub": 1955,
+   "ban": 1936
+  },
+  {
+   "id": "11807",
+   "slug": "sketches-from-church-history",
+   "pub": 2007,
+   "ban": 1985
+  },
+  {
+   "id": "16994",
+   "slug": "smile-as-they-bow",
+   "pub": 2007,
+   "ban": 1994
+  },
+  {
+   "id": "36608",
+   "slug": "stakkars-napoleon",
+   "pub": 1974,
+   "ban": 1944
+  },
+  {
+   "id": "6383",
+   "slug": "storytellers-ii",
+   "pub": 2005,
+   "ban": 1964
+  },
+  {
+   "id": "36704",
+   "slug": "sudaki-iz",
+   "pub": 2013,
+   "ban": 1985
+  },
+  {
+   "id": "34352",
+   "slug": "summa-sotamiehen-silmin",
+   "pub": 1958,
+   "ban": 1944
+  },
+  {
+   "id": "931",
+   "slug": "suor-amado",
+   "pub": 1948,
+   "ban": 1937
+  },
+  {
+   "id": "34858",
+   "slug": "tanssi-yli-hautojen",
+   "pub": 1987,
+   "ban": 1944
+  },
+  {
+   "id": "23326",
+   "slug": "terra-do-nosso-pao",
+   "pub": 1975,
+   "ban": 1964
+  },
+  {
+   "id": "10973",
+   "slug": "the-agency",
+   "pub": 1994,
+   "ban": 1969
+  },
+  {
+   "id": "12692",
+   "slug": "the-carnal-prayer-mat",
+   "pub": 2016,
+   "ban": 1999
+  },
+  {
+   "id": "736",
+   "slug": "the-colonel-dowlatabadi",
+   "pub": 2009,
+   "ban": 1983
+  },
+  {
+   "id": "37778",
+   "slug": "the-deceivers",
+   "pub": 1968,
+   "ban": 1958
+  },
+  {
+   "id": "16982",
+   "slug": "the-devils-dance",
+   "pub": 2016,
+   "ban": 1992
+  },
+  {
+   "id": "16293",
+   "slug": "the-english-governess",
+   "pub": 2004,
+   "ban": 1961
+  },
+  {
+   "id": "37046",
+   "slug": "the-formal-method-in-literary-scholarship",
+   "pub": 1991,
+   "ban": 1948
+  },
+  {
+   "id": "6554",
+   "slug": "the-goddess-game",
+   "pub": 1985,
+   "ban": 1971
+  },
+  {
+   "id": "6651",
+   "slug": "the-heart-of-india",
+   "pub": 2007,
+   "ban": 1959
+  },
+  {
+   "id": "174",
+   "slug": "the-hive",
+   "pub": 1951,
+   "ban": 1936
+  },
+  {
+   "id": "38535",
+   "slug": "the-judas-boy",
+   "pub": 1979,
+   "ban": 1969
+  },
+  {
+   "id": "16620",
+   "slug": "the-kama-sutra",
+   "pub": 1994,
+   "ban": 1968
+  },
+  {
+   "id": "11239",
+   "slug": "the-koran",
+   "pub": 1983,
+   "ban": 1961
+  },
+  {
+   "id": "16472",
+   "slug": "the-last-will-of-a-russian-fascist",
+   "pub": 2023,
+   "ban": 2007
+  },
+  {
+   "id": "10600",
+   "slug": "the-life-and-amours-of-kate-percival",
+   "pub": 2010,
+   "ban": 1969
+  },
+  {
+   "id": "16257",
+   "slug": "the-loins-of-amon",
+   "pub": 1983,
+   "ban": 1956
+  },
+  {
+   "id": "57",
+   "slug": "the-master-and-margarita",
+   "pub": 1967,
+   "ban": 1940
+  },
+  {
+   "id": "7464",
+   "slug": "the-mourners-of-bayal",
+   "pub": 2018,
+   "ban": 1979
+  },
+  {
+   "id": "915",
+   "slug": "the-mushroom-picker",
+   "pub": 1987,
+   "ban": 1975
+  },
+  {
+   "id": "16282",
+   "slug": "the-organisation",
+   "pub": 2005,
+   "ban": 1959
+  },
+  {
+   "id": "23410",
+   "slug": "the-pilgrimage",
+   "pub": 1975,
+   "ban": 1961
+  },
+  {
+   "id": "39356",
+   "slug": "the-real-cool-killers",
+   "pub": 1969,
+   "ban": 1959
+  },
+  {
+   "id": "12261",
+   "slug": "the-sex-machine",
+   "pub": 2008,
+   "ban": 1993
+  },
+  {
+   "id": "11880",
+   "slug": "the-torn-veil",
+   "pub": 2004,
+   "ban": 1988
+  },
+  {
+   "id": "704",
+   "slug": "the-truth-that-killed",
+   "pub": 1984,
+   "ban": 1969
+  },
+  {
+   "id": "7392",
+   "slug": "the-wifes-handbook",
+   "pub": 1917,
+   "ban": 1888
+  },
+  {
+   "id": "7447",
+   "slug": "the-zahir",
+   "pub": 2005,
+   "ban": 1979
+  },
+  {
+   "id": "36986",
+   "slug": "theory-of-prose",
+   "pub": 1991,
+   "ban": 1949
+  },
+  {
+   "id": "23362",
+   "slug": "um-sonho-americano",
+   "pub": 2007,
+   "ban": 1968
+  },
+  {
+   "id": "36698",
+   "slug": "umut",
+   "pub": 1998,
+   "ban": 1968
+  },
+  {
+   "id": "36721",
+   "slug": "una-educacion-sentimental",
+   "pub": 2001,
+   "ban": 1965
+  },
+  {
+   "id": "23377",
+   "slug": "vagao-j",
+   "pub": 1974,
+   "ban": 1947
+  },
+  {
+   "id": "34511",
+   "slug": "valitut-teokset",
+   "pub": 1959,
+   "ban": 1944
+  },
+  {
+   "id": "16777",
+   "slug": "ve-kinh-bac",
+   "pub": 1994,
+   "ban": 1982
+  },
+  {
+   "id": "36568",
+   "slug": "vi-pynter-oss-med-horn",
+   "pub": 1987,
+   "ban": 1944
+  },
+  {
+   "id": "7297",
+   "slug": "your-sex-drive",
+   "pub": 1994,
+   "ban": 1973
+  },
+  {
+   "id": "36861",
+   "slug": "zanaveshennye-kartinki",
+   "pub": 1972,
+   "ban": 1947
+  },
+  {
+   "id": "40673",
+   "slug": "zapasy-o-smysl-moderni-tvorby",
+   "pub": 2012,
+   "ban": 1969
+  }
+ ],
+ "bans": [
+  {
+   "id": "963",
+   "book_id": "879",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:41:51.806Z"
+  },
+  {
+   "id": "1208",
+   "book_id": "597",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1918,
+   "year_ended": null,
+   "actor": null,
+   "description": "Listed in Wikipedia's list of books banned in New Zealand as restricted by the Customs Department in 1918; now unrestricted. (Exact nature of the 1918 measure not detailed.)",
+   "confidence": "reported",
+   "created_at": "2026-05-01T05:58:03.235Z"
+  },
+  {
+   "id": "1229",
+   "book_id": "1020",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1935,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-01T05:58:26.819Z"
+  },
+  {
+   "id": "1232",
+   "book_id": "1023",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1940,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-01T05:58:30.494Z"
+  },
+  {
+   "id": "1237",
+   "book_id": "1028",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1975,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-01T05:58:36.594Z"
+  },
+  {
+   "id": "1238",
+   "book_id": "1029",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1976,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-01T05:58:37.794Z"
+  },
+  {
+   "id": "1239",
+   "book_id": "1030",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1975,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-01T05:58:38.626Z"
+  },
+  {
+   "id": "4766",
+   "book_id": "752",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": "On 1 Nov 1967 the Indecent Publications Tribunal ruled the hardcover indecent except in the hands of adults engaged in work or research in sociological and related fields.",
+   "confidence": "reported",
+   "created_at": "2026-05-06T17:45:34.808Z"
+  },
+  {
+   "id": "4767",
+   "book_id": "577",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1965,
+   "year_ended": null,
+   "actor": null,
+   "description": "In 1965 the NZ Indecent Publications Tribunal classified an expurgated paperback edition as indecent for persons under 18, restricting sale to adults 18 and over.",
+   "confidence": "reported",
+   "created_at": "2026-05-06T17:45:35.232Z"
+  },
+  {
+   "id": "4768",
+   "book_id": "576",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": "The NZ Indecent Publications Tribunal restricted the book in 1967 to professional psychiatrists (expanded 1976); the Classification Office rated it R16 in 2014 (per Wikipedia list).",
+   "confidence": "reported",
+   "created_at": "2026-05-06T17:45:35.616Z"
+  },
+  {
+   "id": "5010",
+   "book_id": "6489",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1922,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned before the Indecent Publications Act 1964. Found not indecent by the IPT in 1967.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T14:55:59.389Z"
+  },
+  {
+   "id": "5014",
+   "book_id": "6494",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1959,
+   "year_ended": null,
+   "actor": null,
+   "description": "\"The novel was banned under the censorship provisions in place before the setting up of the Indecent Publications Tribunal in 1964.\"",
+   "confidence": "reported",
+   "created_at": "2026-05-14T14:56:01.619Z"
+  },
+  {
+   "id": "5017",
+   "book_id": "6497",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1797,
+   "year_ended": null,
+   "actor": null,
+   "description": "In 1969 it was ruled indecent except in the hands of bona fide students over the age of 20 years engaged in work or research in sociological and related fields.",
+   "confidence": "reported",
+   "created_at": "2026-05-14T14:56:06.194Z"
+  },
+  {
+   "id": "5081",
+   "book_id": "6536",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1898,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:05.351Z"
+  },
+  {
+   "id": "5099",
+   "book_id": "6554",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:12.501Z"
+  },
+  {
+   "id": "5104",
+   "book_id": "6559",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:14.423Z"
+  },
+  {
+   "id": "5150",
+   "book_id": "6605",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1940,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:33.453Z"
+  },
+  {
+   "id": "5198",
+   "book_id": "6652",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1903,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:53.113Z"
+  },
+  {
+   "id": "5226",
+   "book_id": "6680",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1947,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:38:04.203Z"
+  },
+  {
+   "id": "5229",
+   "book_id": "6683",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1940,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:38:05.268Z"
+  },
+  {
+   "id": "5779",
+   "book_id": "7240",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:05.813Z"
+  },
+  {
+   "id": "5785",
+   "book_id": "7246",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:08.167Z"
+  },
+  {
+   "id": "5788",
+   "book_id": "7249",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:09.453Z"
+  },
+  {
+   "id": "5793",
+   "book_id": "7254",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:11.411Z"
+  },
+  {
+   "id": "5797",
+   "book_id": "7259",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:13.063Z"
+  },
+  {
+   "id": "5802",
+   "book_id": "7264",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1976,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:14.879Z"
+  },
+  {
+   "id": "5803",
+   "book_id": "7265",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:15.237Z"
+  },
+  {
+   "id": "5807",
+   "book_id": "7269",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:16.773Z"
+  },
+  {
+   "id": "5810",
+   "book_id": "7272",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:17.967Z"
+  },
+  {
+   "id": "5811",
+   "book_id": "7273",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:18.389Z"
+  },
+  {
+   "id": "5812",
+   "book_id": "7274",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1979,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:18.779Z"
+  },
+  {
+   "id": "5815",
+   "book_id": "7277",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1979,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:20.079Z"
+  },
+  {
+   "id": "5816",
+   "book_id": "7278",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:20.453Z"
+  },
+  {
+   "id": "5818",
+   "book_id": "7280",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:21.227Z"
+  },
+  {
+   "id": "5819",
+   "book_id": "7281",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:21.593Z"
+  },
+  {
+   "id": "5821",
+   "book_id": "7283",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:22.335Z"
+  },
+  {
+   "id": "5824",
+   "book_id": "7286",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:23.451Z"
+  },
+  {
+   "id": "5825",
+   "book_id": "7287",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:23.824Z"
+  },
+  {
+   "id": "5826",
+   "book_id": "7288",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:24.193Z"
+  },
+  {
+   "id": "5831",
+   "book_id": "7293",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": "Restricted to readers aged 18 and over by New Zealand’s Indecent Publications Tribunal in 1968 (Perry 1980, p. 43, as cited in Wikipedia’s list of books banned in New Zealand).",
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:26.011Z"
+  },
+  {
+   "id": "5832",
+   "book_id": "7294",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1992,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:26.437Z"
+  },
+  {
+   "id": "5833",
+   "book_id": "7295",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1973,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:26.809Z"
+  },
+  {
+   "id": "5836",
+   "book_id": "7298",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:27.967Z"
+  },
+  {
+   "id": "5837",
+   "book_id": "7299",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1973,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:28.345Z"
+  },
+  {
+   "id": "5841",
+   "book_id": "7303",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1973,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:29.869Z"
+  },
+  {
+   "id": "5842",
+   "book_id": "7304",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:30.235Z"
+  },
+  {
+   "id": "5843",
+   "book_id": "6667",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1966,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T22:00:36.742Z"
+  },
+  {
+   "id": "5912",
+   "book_id": "7348",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1920,
+   "year_ended": null,
+   "actor": null,
+   "description": "In 1920 future prime minister Walter Nash, a bookseller at the time, was arrested and fined £12 for importing Programme of the World Revolution.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:49.517Z"
+  },
+  {
+   "id": "5917",
+   "book_id": "7353",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1939,
+   "year_ended": null,
+   "actor": null,
+   "description": "Withheld and held for decision by a higher authority.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:51.342Z"
+  },
+  {
+   "id": "5918",
+   "book_id": "7354",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1847,
+   "year_ended": null,
+   "actor": null,
+   "description": "Withheld and held for decision by a higher authority in 1939 or 1940.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:51.708Z"
+  },
+  {
+   "id": "5920",
+   "book_id": "7356",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1942,
+   "year_ended": null,
+   "actor": null,
+   "description": "Withheld from Wellington booksellers according to a 19 March 1942 House of Commons question from MP J. A. Lee.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:52.457Z"
+  },
+  {
+   "id": "5921",
+   "book_id": "7357",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1940,
+   "year_ended": null,
+   "actor": null,
+   "description": "Released in 1942 after being withheld by the Controller of Censorship.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:52.824Z"
+  },
+  {
+   "id": "5922",
+   "book_id": "7358",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1916,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned for pacifism by November 1942.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:53.184Z"
+  },
+  {
+   "id": "5923",
+   "book_id": "7359",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": "Given an R18 classification in 1973.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:53.546Z"
+  },
+  {
+   "id": "5982",
+   "book_id": "7411",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1940,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-19T09:01:51.750Z"
+  },
+  {
+   "id": "5983",
+   "book_id": "7412",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1939,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-19T09:01:51.956Z"
+  },
+  {
+   "id": "5996",
+   "book_id": "7426",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1941,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-19T09:01:55.139Z"
+  },
+  {
+   "id": "6062",
+   "book_id": "7494",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1977,
+   "year_ended": null,
+   "actor": null,
+   "description": "Restricted 18 unless instructed by parents or professional advisers. An interim restriction order was made.",
+   "confidence": "reported",
+   "created_at": "2026-05-19T13:43:08.700Z"
+  }
+ ],
+ "books": [
+  {
+   "id": "597",
+   "slug": "married-love",
+   "description_ban": "Married Love was seized by US Customs under the Comstock laws upon its attempted import, blocking American readers from 1918 until 1931, when Judge John M. Woolsey ruled it could be legally imported for legitimate purposes. The book's frank advocacy of birth control and women's sexual health made it a target of moral censorship in multiple countries and drew condemnation from religious institutions.",
+   "censorship_context": "Marie Stopes's Married Love was barred from import by US customs for more than two decades. In 1931, a judge in the Southern District of New York dismissed a case brought under the Tariff Act against the book.",
+   "censorship_context_status": "narrative_curated"
+  },
+  {
+   "id": "1020",
+   "slug": "a-handbook-of-marxism",
+   "description_ban": "Emile Burns's 1935 anthology of Marxist writings, banned in New Zealand during the Second World War as seditious or politically dangerous under the Indecent Publications Act. Part of a wave of left-wing and communist publications prohibited in New Zealand in the late 1930s and 1940s.",
+   "censorship_context": "In 1935, \"A Handbook of Marxism\" by Emile Burns was banned in New Zealand at the national level under the New Zealand Indecent Publications Act 1963, which classified the book as objectionable due to its political content. This ban reflected broader concerns about Marxist ideology during a time of political tension and was part of a pattern of censorship aimed at leftist literature. The classification status of the book remains historical, as the Act was superseded by the Films, Videos, and Publications Classification Act 1993, but the ban itself has not been formally contested or overturned.",
+   "censorship_context_status": "pending_review"
+  },
+  {
+   "id": "1023",
+   "slug": "soviet-foreign-policy-finland",
+   "description_ban": "A 1940 pamphlet by Soviet Foreign Minister Vyacheslav Molotov justifying the Winter War against Finland, banned in New Zealand during the Second World War as pro-Soviet propaganda. Part of a wave of communist and Soviet publications prohibited under wartime censorship.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6489",
+   "slug": "my-life-and-loves",
+   "description_ban": "In 1922, \"My Life and Loves\" by Frank Harris was banned in New Zealand at the national level for obscenity, prior to the establishment of the Indecent Publications Act in 1964. The book was later found not indecent by the Indecent Publications Tribunal in 1967, leading to its reinstatement.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6494",
+   "slug": "a-way-of-love",
+   "description_ban": "In 1959, \"A Way of Love\" by James Courage was banned at the national level in New Zealand due to obscenity, under the censorship provisions that existed prior to the establishment of the Indecent Publications Tribunal in 1964. The ban reflected societal attitudes towards same-sex love during that era. The book remained banned until the censorship laws were reformed, allowing for a more nuanced approach to literature.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6497",
+   "slug": "juliette",
+   "description_ban": "In 1797, \"Juliette\" by Marquis de Sade was banned in New Zealand at the national government level due to its classification as obscene. In 1969, a ruling allowed the book to be deemed indecent except for bona fide students over the age of 20 engaged in sociological research. The official reason for the initial ban was its obscenity.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6536",
+   "slug": "janes-fighting-ships",
+   "description_ban": "In 1898, \"Jane's Fighting Ships\" by John Frederick Thomas Jane was banned at the national level in New Zealand due to its political content. The ban reflects the government's stance on controlling information related to military and naval affairs during that period.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6559",
+   "slug": "a-lesbian-happening",
+   "description_ban": "In 1967, \"A Lesbian Happening\" by Tony Trelos was banned at the national level in New Zealand due to its classification as obscene.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6605",
+   "slug": "karl-marx-in-his-earlier-writings",
+   "description_ban": "In 1940, \"Karl Marx in his Earlier Writings\" by H. P. Adams was banned at the national level in New Zealand due to its political content. The ban reflected concerns over the book's themes of class struggle and capitalism, which were deemed controversial at the time.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6652",
+   "slug": "six-chapters-in-a-mans-life",
+   "description_ban": "In 1903, \"Six Chapters in a Man's Life\" by Victoria Cross was banned at the national level in New Zealand due to concerns over religious blasphemy. The ban reflected the government's stance on maintaining religious standards in literature at the time.",
+   "censorship_context": "In 1903, \"Six Chapters in a Man's Life\" by Victoria Cross was banned in New Zealand at the national level due to concerns over religious content and allegations of blasphemy. This ban reflected the broader societal tensions of the time regarding the interpretation of religious texts and their appropriateness in public discourse. The decision was part of a larger movement during this period to regulate literature deemed offensive to religious sensibilities.",
+   "censorship_context_status": "pending_review"
+  },
+  {
+   "id": "6680",
+   "slug": "for-the-rest-of-our-lives",
+   "description_ban": "In 1947, \"For the Rest of Our Lives\" by Dan Davin was banned at the national level in New Zealand due to its classification as obscene.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "6683",
+   "slug": "industrial-history-in-wartime",
+   "description_ban": "In 1940, \"Industrial History in Wartime\" by Wal Hannington was banned at the national level in New Zealand due to its political content. The ban reflected concerns over the book's themes related to labor rights and social change during wartime.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7348",
+   "slug": "programme-of-the-world-revolution",
+   "description_ban": "In 1920, the New Zealand government banned \"Programme of the World Revolution\" by Nikolai Bukharin due to its political content, leading to the arrest and fine of future prime minister Walter Nash for importing the book. The ban reflected concerns over the promotion of Marxist ideology and the potential influence on workers' movements.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7353",
+   "slug": "the-land-of-socialism-today-and-tomorrow-reports-and-speeches-at-the-18th-congress-of-the-communist-party-of-the-soviet-union-bolsheviks-march-10-21-1939",
+   "description_ban": "In 1939, the Government of New Zealand banned \"The Land of Socialism Today and Tomorrow\" due to its political content, with the decision withheld for review by a higher authority. The ban reflected concerns over the promotion of Marxist ideology and the implications of state progress as articulated by the Communist Party of the Soviet Union.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7354",
+   "slug": "the-poverty-of-philosophy",
+   "description_ban": "In 1847, the New Zealand government banned \"The Poverty of Philosophy\" due to its political content. The decision was withheld for review by a higher authority in 1939 or 1940, but no further action was documented regarding its reinstatement.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7356",
+   "slug": "what-will-it-be-like",
+   "description_ban": "In 1942, \"What Will It Be Like?\" by Richard Acland was banned at the national level in New Zealand due to its political content, as indicated by a question in the House of Commons from MP J. A. Lee on March 19, 1942, which noted that the book was withheld from Wellington booksellers.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7357",
+   "slug": "hands-off-the-daily-worker",
+   "description_ban": "In 1940, the New Zealand government banned \"Hands off the Daily Worker\" by J. B. S. Haldane due to its political content, with the book being withheld by the Controller of Censorship until its eventual release in 1942. The ban reflected the authorities' concerns over the influence of Communist ideology during a politically charged period.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7358",
+   "slug": "c-o-s-hansard",
+   "description_ban": "In 1916, \"C. O.'s Hansard\" was banned in New Zealand at the government level due to its political content, specifically for promoting pacifism. The ban remained in effect until November 1942, when it was officially noted for its anti-military stance.",
+   "censorship_context": "\"C. O.'s Hansard\" was banned in New Zealand in 1916 due to its political content advocating for pacifism during a time of war. The ban was upheld by the government, reflecting the societal pressures faced by conscientious objectors and the prevailing attitudes towards military service. By November 1942, the book remained banned, illustrating the ongoing resistance to pacifist literature during wartime.",
+   "censorship_context_status": "pending_review"
+  },
+  {
+   "id": "7359",
+   "slug": "the-room",
+   "description_ban": "In 1971, \"The Room\" by Hubert Selby Jr. was banned at the national level in New Zealand due to its classification as obscene. The book was later given an R18 classification in 1973, allowing it to be available to adult readers.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7411",
+   "slug": "fair-play-for-servicemen-and-their-families",
+   "description_ban": "In 1940, \"Fair Play for Servicemen and their Families\" by D. F. Springhall was banned at the national level in New Zealand due to its political content. The ban reflected concerns over the book's alignment with political ideologies during a tumultuous period in history.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7412",
+   "slug": "indias-demand-for-freedom",
+   "description_ban": "In 1939, the New Zealand government banned \"India's Demand for Freedom\" by the University Labour Federation due to its political content. The ban was enacted at the national level.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  },
+  {
+   "id": "7426",
+   "slug": "an-autobiography",
+   "description_ban": "In 1941, \"An Autobiography\" by Jawaharlal Nehru was banned at the national level in New Zealand due to its political content. The ban reflected concerns over the book's potential influence on public opinion during a time of global conflict.",
+   "censorship_context": null,
+   "censorship_context_status": "insufficient_evidence"
+  }
+ ]
+}

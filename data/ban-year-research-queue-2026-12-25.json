@@ -1,0 +1,765 @@
+[
+ {
+  "ban_id": 612,
+  "slug": "germinal",
+  "title": "Germinal",
+  "country": "RU",
+  "year_now": 1885
+ },
+ {
+  "ban_id": 617,
+  "slug": "cancer-ward",
+  "title": "Cancer Ward",
+  "country": "SU",
+  "year_now": 1966
+ },
+ {
+  "ban_id": 635,
+  "slug": "requiem-akhmatova",
+  "title": "Requiem",
+  "country": "SU",
+  "year_now": 1963
+ },
+ {
+  "ban_id": 638,
+  "slug": "i-write-what-i-like",
+  "title": "I Write What I Like",
+  "country": "ZA",
+  "year_now": 1978
+ },
+ {
+  "ban_id": 657,
+  "slug": "amar-meyebela",
+  "title": "Amar Meyebela",
+  "country": "BD",
+  "year_now": 1999
+ },
+ {
+  "ban_id": 658,
+  "slug": "ka-taslima-nasrin",
+  "title": "Ka",
+  "country": "BD",
+  "year_now": 2003
+ },
+ {
+  "ban_id": 663,
+  "slug": "peyton-place",
+  "title": "Peyton Place",
+  "country": "CA",
+  "year_now": 1956
+ },
+ {
+  "ban_id": 676,
+  "slug": "princess-jean-sasson",
+  "title": "Princess: A True Story of Life Behind the Veil in Saudi Arabia",
+  "country": "SA",
+  "year_now": 1992
+ },
+ {
+  "ban_id": 681,
+  "slug": "cities-of-salt",
+  "title": "Cities of Salt",
+  "country": "SA",
+  "year_now": 1984
+ },
+ {
+  "ban_id": 682,
+  "slug": "cities-of-salt",
+  "title": "Cities of Salt",
+  "country": "AE",
+  "year_now": 1984
+ },
+ {
+  "ban_id": 697,
+  "slug": "the-man-died",
+  "title": "The Man Died: Prison Notes",
+  "country": "NG",
+  "year_now": 1972
+ },
+ {
+  "ban_id": 701,
+  "slug": "one-sentence-about-tyranny",
+  "title": "One Sentence About Tyranny",
+  "country": "HU",
+  "year_now": 1950
+ },
+ {
+  "ban_id": 702,
+  "slug": "the-case-worker",
+  "title": "The Case Worker",
+  "country": "HU",
+  "year_now": 1969
+ },
+ {
+  "ban_id": 750,
+  "slug": "the-captive-mind",
+  "title": "The Captive Mind",
+  "country": "PL",
+  "year_now": 1953
+ },
+ {
+  "ban_id": 752,
+  "slug": "the-seizure-of-power",
+  "title": "The Seizure of Power",
+  "country": "PL",
+  "year_now": 1953
+ },
+ {
+  "ban_id": 761,
+  "slug": "the-power-of-the-powerless",
+  "title": "The Power of the Powerless",
+  "country": "CS",
+  "year_now": 1978
+ },
+ {
+  "ban_id": 763,
+  "slug": "the-book-of-laughter-and-forgetting",
+  "title": "The Book of Laughter and Forgetting",
+  "country": "CS",
+  "year_now": 1979
+ },
+ {
+  "ban_id": 766,
+  "slug": "the-wire-harp-wolf-biermann",
+  "title": "The Wire Harp",
+  "country": "DD",
+  "year_now": 1965
+ },
+ {
+  "ban_id": 767,
+  "slug": "dialektik-ohne-dogma",
+  "title": "Dialektik ohne Dogma",
+  "country": "DD",
+  "year_now": 1964
+ },
+ {
+  "ban_id": 772,
+  "slug": "the-new-class-djilas",
+  "title": "The New Class: An Analysis of the Communist System",
+  "country": "YU",
+  "year_now": 1957
+ },
+ {
+  "ban_id": 773,
+  "slug": "conversations-with-stalin",
+  "title": "Conversations with Stalin",
+  "country": "YU",
+  "year_now": 1962
+ },
+ {
+  "ban_id": 776,
+  "slug": "before-night-falls",
+  "title": "Before Night Falls",
+  "country": "CU",
+  "year_now": 1992
+ },
+ {
+  "ban_id": 780,
+  "slug": "fuera-del-juego",
+  "title": "Fuera del juego",
+  "country": "CU",
+  "year_now": 1968
+ },
+ {
+  "ban_id": 787,
+  "slug": "imperialism-kotoku-shusui",
+  "title": "Imperialism: The Spectre of the Twentieth Century",
+  "country": "JP",
+  "year_now": 1901
+ },
+ {
+  "ban_id": 789,
+  "slug": "a-handful-of-sand-takuboku",
+  "title": "A Handful of Sand",
+  "country": "JP",
+  "year_now": 1910
+ },
+ {
+  "ban_id": 790,
+  "slug": "the-factory-ship",
+  "title": "The Factory Ship",
+  "country": "JP",
+  "year_now": 1929
+ },
+ {
+  "ban_id": 800,
+  "slug": "reading-lolita-in-tehran",
+  "title": "Reading Lolita in Tehran",
+  "country": "IR",
+  "year_now": 2003
+ },
+ {
+  "ban_id": 830,
+  "slug": "sister-carrie",
+  "title": "Sister Carrie",
+  "country": "US",
+  "year_now": 1900
+ },
+ {
+  "ban_id": 835,
+  "slug": "nada-carmen-laforet",
+  "title": "Nada",
+  "country": "ES",
+  "year_now": 1944
+ },
+ {
+  "ban_id": 838,
+  "slug": "christ-stopped-at-eboli",
+  "title": "Christ Stopped at Eboli",
+  "country": "IT",
+  "year_now": 1945
+ },
+ {
+  "ban_id": 839,
+  "slug": "the-moon-and-the-bonfires",
+  "title": "The Moon and the Bonfires",
+  "country": "IT",
+  "year_now": 1950
+ },
+ {
+  "ban_id": 843,
+  "slug": "footsteps-pramoedya",
+  "title": "Footsteps",
+  "country": "ID",
+  "year_now": 1985
+ },
+ {
+  "ban_id": 848,
+  "slug": "zero-ignacio-loyola-brandao",
+  "title": "Zero",
+  "country": "BR",
+  "year_now": 1975
+ },
+ {
+  "ban_id": 849,
+  "slug": "petals-of-blood",
+  "title": "Petals of Blood",
+  "country": "KE",
+  "year_now": 1977
+ },
+ {
+  "ban_id": 850,
+  "slug": "devil-on-the-cross",
+  "title": "Devil on the Cross",
+  "country": "KE",
+  "year_now": 1982
+ },
+ {
+  "ban_id": 851,
+  "slug": "abyssinian-chronicles",
+  "title": "Abyssinian Chronicles",
+  "country": "UG",
+  "year_now": 1998
+ },
+ {
+  "ban_id": 853,
+  "slug": "ye-burka-zemita",
+  "title": "Ye Burka Zemita",
+  "country": "ET",
+  "year_now": 1974
+ },
+ {
+  "ban_id": 855,
+  "slug": "for-bread-alone",
+  "title": "For Bread Alone",
+  "country": "MA",
+  "year_now": 1973
+ },
+ {
+  "ban_id": 856,
+  "slug": "the-death-of-artemio-cruz",
+  "title": "The Death of Artemio Cruz",
+  "country": "MX",
+  "year_now": 1962
+ },
+ {
+  "ban_id": 869,
+  "slug": "dwikhandita",
+  "title": "Dwikhandita",
+  "country": "BD",
+  "year_now": 2003
+ },
+ {
+  "ban_id": 870,
+  "slug": "the-argumentative-indian",
+  "title": "The Argumentative Indian",
+  "country": "IN",
+  "year_now": 2005
+ },
+ {
+  "ban_id": 874,
+  "slug": "tintin-in-the-land-of-soviets",
+  "title": "The Tintin series",
+  "country": "SU",
+  "year_now": 1929
+ },
+ {
+  "ban_id": 886,
+  "slug": "napoleon-le-petit",
+  "title": "Napoléon le Petit",
+  "country": "FR",
+  "year_now": 1852
+ },
+ {
+  "ban_id": 889,
+  "slug": "les-onze-mille-verges",
+  "title": "Les Onze Mille Verges",
+  "country": "FR",
+  "year_now": 1907
+ },
+ {
+  "ban_id": 895,
+  "slug": "ragazzi-di-vita",
+  "title": "Ragazzi di vita",
+  "country": "IT",
+  "year_now": 1955
+ },
+ {
+  "ban_id": 924,
+  "slug": "el-filibusterismo",
+  "title": "El Filibusterismo",
+  "country": "PH",
+  "year_now": 1891
+ },
+ {
+  "ban_id": 928,
+  "slug": "novel-without-a-name",
+  "title": "Novel Without a Name",
+  "country": "VN",
+  "year_now": 1990
+ },
+ {
+  "ban_id": 930,
+  "slug": "house-of-glass-pramoedya",
+  "title": "House of Glass",
+  "country": "ID",
+  "year_now": 1988
+ },
+ {
+  "ban_id": 931,
+  "slug": "hoa-kiau",
+  "title": "Hoa Kiau",
+  "country": "ID",
+  "year_now": 1960
+ },
+ {
+  "ban_id": 932,
+  "slug": "i-will-marry-when-i-want",
+  "title": "I Will Marry When I Want",
+  "country": "KE",
+  "year_now": 1977
+ },
+ {
+  "ban_id": 934,
+  "slug": "we-killed-mangy-dog",
+  "title": "We Killed Mangy-Dog and Other Stories",
+  "country": "MZ",
+  "year_now": 1964
+ },
+ {
+  "ban_id": 938,
+  "slug": "la-regente-de-carthage",
+  "title": "La Régente de Carthage",
+  "country": "TN",
+  "year_now": 2009
+ },
+ {
+  "ban_id": 943,
+  "slug": "em-camara-lenta",
+  "title": "Em Câmara Lenta",
+  "country": "BR",
+  "year_now": 1977
+ },
+ {
+  "ban_id": 948,
+  "slug": "nine-hours-to-rama",
+  "title": "Nine Hours to Rama",
+  "country": "IN",
+  "year_now": 1962
+ },
+ {
+  "ban_id": 950,
+  "slug": "jinnah-india-partition-independence",
+  "title": "Jinnah: India, Partition, Independence",
+  "country": "IN",
+  "year_now": 2009
+ },
+ {
+  "ban_id": 962,
+  "slug": "confessions-of-an-albino-terrorist",
+  "title": "The True Confessions of an Albino Terrorist",
+  "country": "ZA",
+  "year_now": 1984
+ },
+ {
+  "ban_id": 963,
+  "slug": "yakhalinkomo",
+  "title": "Yakhal'inkomo",
+  "country": "ZA",
+  "year_now": 1972
+ },
+ {
+  "ban_id": 975,
+  "slug": "too-loud-a-solitude",
+  "title": "Too Loud a Solitude",
+  "country": "CS",
+  "year_now": 1976
+ },
+ {
+  "ban_id": 979,
+  "slug": "republic-of-fear",
+  "title": "Republic of Fear",
+  "country": "IQ",
+  "year_now": 1989
+ },
+ {
+  "ban_id": 983,
+  "slug": "the-power-and-the-glory",
+  "title": "The Power and the Glory",
+  "country": "MX",
+  "year_now": 1940
+ },
+ {
+  "ban_id": 985,
+  "slug": "the-foundation-pit",
+  "title": "The Foundation Pit",
+  "country": "SU",
+  "year_now": 1930
+ },
+ {
+  "ban_id": 990,
+  "slug": "once-a-jolly-hangman",
+  "title": "Once a Jolly Hangman",
+  "country": "SG",
+  "year_now": 2010
+ },
+ {
+  "ban_id": 991,
+  "slug": "the-malay-dilemma",
+  "title": "The Malay Dilemma",
+  "country": "MY",
+  "year_now": 1970
+ },
+ {
+  "ban_id": 992,
+  "slug": "formosa-betrayed",
+  "title": "Formosa Betrayed",
+  "country": "TW",
+  "year_now": 1965
+ },
+ {
+  "ban_id": 1005,
+  "slug": "the-comedians-greene",
+  "title": "The Comedians",
+  "country": "HT",
+  "year_now": 1966
+ },
+ {
+  "ban_id": 1006,
+  "slug": "i-rigoberta-menchu",
+  "title": "I, Rigoberta Menchú",
+  "country": "GT",
+  "year_now": 1983
+ },
+ {
+  "ban_id": 1043,
+  "slug": "captains-of-the-sands",
+  "title": "Captains of the Sands",
+  "country": "BR",
+  "year_now": 1937
+ },
+ {
+  "ban_id": 1049,
+  "slug": "the-quiet-american",
+  "title": "The Quiet American",
+  "country": "VN",
+  "year_now": 1955
+ },
+ {
+  "ban_id": 1052,
+  "slug": "a-minor-apocalypse",
+  "title": "A Minor Apocalypse",
+  "country": "PL",
+  "year_now": 1979
+ },
+ {
+  "ban_id": 1062,
+  "slug": "the-fat-years",
+  "title": "The Fat Years",
+  "country": "CN",
+  "year_now": 2009
+ },
+ {
+  "ban_id": 1065,
+  "slug": "the-land-of-spices",
+  "title": "The Land of Spices",
+  "country": "IE",
+  "year_now": 1941
+ },
+ {
+  "ban_id": 1070,
+  "slug": "kiss-of-the-spider-woman",
+  "title": "Kiss of the Spider Woman",
+  "country": "AR",
+  "year_now": 1976
+ },
+ {
+  "ban_id": 1079,
+  "slug": "the-story-of-zahra",
+  "title": "The Story of Zahra",
+  "country": "LB",
+  "year_now": 1980
+ },
+ {
+  "ban_id": 1082,
+  "slug": "bread-and-wine-silone",
+  "title": "Bread and Wine",
+  "country": "IT",
+  "year_now": 1936
+ },
+ {
+  "ban_id": 1083,
+  "slug": "bread-and-wine-silone",
+  "title": "Bread and Wine",
+  "country": "DE",
+  "year_now": 1936
+ },
+ {
+  "ban_id": 1086,
+  "slug": "i-the-supreme",
+  "title": "I, the Supreme",
+  "country": "PY",
+  "year_now": 1974
+ },
+ {
+  "ban_id": 1088,
+  "slug": "son-of-man-roa-bastos",
+  "title": "Son of Man",
+  "country": "PY",
+  "year_now": 1960
+ },
+ {
+  "ban_id": 1090,
+  "slug": "they-burn-the-thistles",
+  "title": "They Burn the Thistles",
+  "country": "TR",
+  "year_now": 1969
+ },
+ {
+  "ban_id": 1091,
+  "slug": "stalingrad-grossman",
+  "title": "Stalingrad",
+  "country": "SU",
+  "year_now": 1952
+ },
+ {
+  "ban_id": 1095,
+  "slug": "lady-chatterleys-lover",
+  "title": "Lady Chatterley's Lover",
+  "country": "NO",
+  "year_now": 1928
+ },
+ {
+  "ban_id": 1100,
+  "slug": "tropic-of-cancer",
+  "title": "Tropic of Cancer",
+  "country": "NO",
+  "year_now": 1934
+ },
+ {
+  "ban_id": 1101,
+  "slug": "tropic-of-cancer",
+  "title": "Tropic of Cancer",
+  "country": "DK",
+  "year_now": 1934
+ },
+ {
+  "ban_id": 1102,
+  "slug": "the-painted-bird",
+  "title": "The Painted Bird",
+  "country": "CS",
+  "year_now": 1965
+ },
+ {
+  "ban_id": 1103,
+  "slug": "the-painted-bird",
+  "title": "The Painted Bird",
+  "country": "SU",
+  "year_now": 1965
+ },
+ {
+  "ban_id": 1105,
+  "slug": "animal-farm",
+  "title": "Animal Farm",
+  "country": "LY",
+  "year_now": 1945
+ },
+ {
+  "ban_id": 1107,
+  "slug": "1984",
+  "title": "1984",
+  "country": "RO",
+  "year_now": 1949
+ },
+ {
+  "ban_id": 1109,
+  "slug": "things-fall-apart",
+  "title": "Things Fall Apart",
+  "country": "NG",
+  "year_now": 1958
+ },
+ {
+  "ban_id": 1110,
+  "slug": "the-god-of-small-things",
+  "title": "The God of Small Things",
+  "country": "LB",
+  "year_now": 1997
+ },
+ {
+  "ban_id": 1127,
+  "slug": "the-jewel-of-medina",
+  "title": "The Jewel of Medina",
+  "country": "SA",
+  "year_now": 2008
+ },
+ {
+  "ban_id": 1128,
+  "slug": "the-jewel-of-medina",
+  "title": "The Jewel of Medina",
+  "country": "QA",
+  "year_now": 2008
+ },
+ {
+  "ban_id": 1129,
+  "slug": "the-jewel-of-medina",
+  "title": "The Jewel of Medina",
+  "country": "MY",
+  "year_now": 2008
+ },
+ {
+  "ban_id": 1133,
+  "slug": "wuhan-diary-fang-fang",
+  "title": "Wuhan Diary",
+  "country": "CN",
+  "year_now": 2020
+ },
+ {
+  "ban_id": 1138,
+  "slug": "beloved",
+  "title": "Beloved",
+  "country": "ZA",
+  "year_now": 1987
+ },
+ {
+  "ban_id": 1143,
+  "slug": "1984",
+  "title": "1984",
+  "country": "BG",
+  "year_now": 1949
+ },
+ {
+  "ban_id": 1144,
+  "slug": "1984",
+  "title": "1984",
+  "country": "AL",
+  "year_now": 1949
+ },
+ {
+  "ban_id": 1161,
+  "slug": "fontamara",
+  "title": "Fontamara",
+  "country": "DE",
+  "year_now": 1933
+ },
+ {
+  "ban_id": 1164,
+  "slug": "the-story-of-o",
+  "title": "The Story of O",
+  "country": "NO",
+  "year_now": 1954
+ },
+ {
+  "ban_id": 4868,
+  "slug": "fra-kristiania-bohemen",
+  "title": "Fra Kristiania-Bohêmen",
+  "country": "NO",
+  "year_now": 1885
+ },
+ {
+  "ban_id": 4874,
+  "slug": "operation-dark-heart-2010",
+  "title": "Operation Dark Heart",
+  "country": "US",
+  "year_now": 2010
+ },
+ {
+  "ban_id": 4877,
+  "slug": "scouting-for-the-reaper-2014",
+  "title": "Scouting for the Reaper",
+  "country": "ER",
+  "year_now": 2014
+ },
+ {
+  "ban_id": 4881,
+  "slug": "mirror-of-the-polish-crown-1618",
+  "title": "Mirror of the Polish Crown",
+  "country": "PL",
+  "year_now": 1618
+ },
+ {
+  "ban_id": 5194,
+  "slug": "the-fugitive-pramoedya",
+  "title": "The Fugitive",
+  "country": "ID",
+  "year_now": 1950
+ },
+ {
+  "ban_id": 5877,
+  "slug": "historia-do-mundo-para-as-criancas",
+  "title": "História do Mundo para as Crianças",
+  "country": "PT",
+  "year_now": 1933
+ },
+ {
+  "ban_id": 5884,
+  "slug": "1984",
+  "title": "1984",
+  "country": "VN",
+  "year_now": 1949
+ },
+ {
+  "ban_id": 5957,
+  "slug": "from-third-world-to-first",
+  "title": "From Third World to First",
+  "country": "UG",
+  "year_now": 2000
+ },
+ {
+  "ban_id": 12932,
+  "slug": "queen-of-sheba-and-biblical-scholarship",
+  "title": "Queen of Sheba and Biblical Scholarship",
+  "country": "SA",
+  "year_now": 2005
+ },
+ {
+  "ban_id": 29242,
+  "slug": "madonna-erotica",
+  "title": "Madonna Erotica",
+  "country": "SG",
+  "year_now": 1992
+ },
+ {
+  "ban_id": 29390,
+  "slug": "the-first-book-of-africa",
+  "title": "The First Book of Africa",
+  "country": "ZA",
+  "year_now": 1960
+ },
+ {
+  "ban_id": 29392,
+  "slug": "black-power-the-politics-of-liberation",
+  "title": "Black Power: The Politics of Liberation",
+  "country": "ZA",
+  "year_now": 1967
+ }
+]
