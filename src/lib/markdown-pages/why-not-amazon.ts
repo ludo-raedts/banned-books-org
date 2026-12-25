@@ -30,15 +30,15 @@ Amazon removed digital copies of *Nineteen Eighty-Four* and *Animal Farm* from u
 
 ### Policy-based removal of a book on gender identity (2021)
 
-Amazon removed *When Harry Became Sally* by Ryan T. Anderson following a policy update. Sources: [The Wall Street Journal](https://www.wsj.com/articles/amazon-removes-book-critical-of-transgender-treatments-11615335966), [BBC News](https://www.bbc.com/news/world-us-canada-56220471).
+Amazon removed *When Harry Became Sally* by Ryan T. Anderson following a policy update, and later put it back on sale. Sources: [The Wall Street Journal](https://www.wsj.com/articles/amazon-removes-book-critical-of-transgender-treatments-11615335966), [Amazon's statement](https://www.aboutamazon.com/md/news/company-news/amazon-statement-on-when-harry-became-sally).
 
-### Misclassification affecting LGBTQ+ books (2019)
+### LGBTQ+ books dropped from sales rankings (2009)
 
-Some LGBTQ+-related titles were incorrectly categorised as "adult content," reducing their visibility. Source: [The Guardian](https://www.theguardian.com/books/2019/apr/08/amazon-glitch-hides-lgbt-books-from-search-results).
+Gay and lesbian titles lost their sales rankings, which made them harder to find. Amazon called it a cataloguing error that also affected other categories. Source: [MIT Technology Review](https://www.technologyreview.com/2009/04/14/214244/amazon-blames-book-delisting-on-ham-fisted-error/).
 
-### Ongoing removals under evolving content policies
+### Removals without a clear rule (2020)
 
-Books have been taken down or restricted under guidelines related to hate speech or "offensive content," often without detailed public explanation. Sources: [Reuters](https://www.reuters.com/article/us-amazon-books-idUSKBN2B22E9), [BBC News](https://www.bbc.com/news/technology-56270617).
+Amazon stopped selling a number of books, including titles by white supremacists. Booksellers said its rules were vague, and the company declined to give a list of banned titles. Source: [The New York Times, reprinted by the Arkansas Democrat-Gazette](https://www.arkansasonline.com/news/2020/feb/11/amazon-s-book-bans-draws-concern-202002/).
 
 ## Why this matters for our project
 

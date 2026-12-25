@@ -925,6 +925,24 @@ const CATEGORIES: readonly Category[] = [
       'Reporting on bans in jurisdictions without a public register. Used as the citation of record when the originating ministry hasn\'t published the title list itself.',
     entries: [
       {
+        name: 'Amazon — statement on When Harry Became Sally',
+        url: 'https://www.aboutamazon.com/md/news/company-news/amazon-statement-on-when-harry-became-sally',
+        description:
+          'Cited in our essay on why we do not link to Amazon, for the removal of the book and its later return to the store.',
+      },
+      {
+        name: 'MIT Technology Review — Amazon sales rankings (2009)',
+        url: 'https://www.technologyreview.com/2009/04/14/214244/amazon-blames-book-delisting-on-ham-fisted-error/',
+        description:
+          'Cited in the same essay for gay and lesbian titles losing their sales rankings in April 2009 and for the explanation Amazon gave.',
+      },
+      {
+        name: 'The New York Times, reprinted by the Arkansas Democrat-Gazette (2020)',
+        url: 'https://www.arkansasonline.com/news/2020/feb/11/amazon-s-book-bans-draws-concern-202002/',
+        description:
+          'Cited in the same essay for the books Amazon stopped selling and booksellers’ account of its rules.',
+      },
+      {
         name: 'infoDOCKET (Library Journal)',
         url: 'https://www.infodocket.com/2011/02/18/books-pulled-from-shelves-in-tennessee-and-new-hampshire/',
         description:

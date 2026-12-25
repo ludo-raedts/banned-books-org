@@ -4,7 +4,7 @@ export const frontmatter: MarkdownFrontmatter = {
   title: 'In whose name: the reasons people give for banning books',
   url: 'https://www.banned-books.org/essays/in-whose-name',
   description:
-    'Nobody bans a book and says they want to hide it — there is always a reason, and the reason always names someone who must be protected. What the catalogue\'s reason data reveals about the vocabulary of censorship.',
+    'People who ban a book rarely say they want to hide it — they give a reason, and the reason usually names someone who must be protected. What the catalogue\'s reason data reveals about the vocabulary of censorship.',
   published_at: '2026-06-03',
 }
 

@@ -6,7 +6,7 @@ import { buildCitationMeta } from '@/lib/citation-meta'
 const essay = essayBySlug('the-grey-zone')!
 
 const NOS_SOURCE_URL =
-  'https://nos-nl.translate.goog/artikel/2613565-nederlandse-strip-met-gewelddadige-seksuele-fantasieen-van-leeslijst-belgische-school?_x_tr_sl=it&_x_tr_tl=en&_x_tr_hl=nl&_x_tr_pto=wapp&_x_tr_hist=true'
+  'https://nos.nl/artikel/2613565-nederlandse-strip-met-gewelddadige-seksuele-fantasieen-van-leeslijst-belgische-school'
 
 export const metadata: Metadata = {
   title: essay.title,

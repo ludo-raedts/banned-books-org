@@ -40,5 +40,5 @@ Whichever way a given book left the shelf — collateral or clearance — the lo
 
 None of this makes every reader who questions a book a censor. A parent weighing whether *Push* belongs in a middle-school library is having a real conversation, and it deserves a real answer — one about placement, age, and choice, not removal for everyone. But a chapter book about a boy with autism is not that conversation. When *A Boy Called Bat* comes off the shelf, no argument has been won. A child has only been told, without anyone quite saying it, that there was not room for him.
 
-PEN counts 377 of them in a single year. Some were targeted, most were collateral, a few defy any account but the plainest — that a disabled child in a book is easier to remove than to defend. The figure grows every year. The least a catalogue can do is write down which books they were, and who was inside them, so the disappearance leaves a mark. Bat wanted to keep the skunk. The record can at least keep Bat.
+PEN counts 377 of them in a single year. Some were targeted, most were collateral, a few defy any account but the plainest — that a disabled child in a book is easier to remove than to defend. The least a catalogue can do is write down which books they were, and who was inside them, so the disappearance leaves a mark. Bat wanted to keep the skunk. The record can at least keep Bat.
 `

@@ -82,7 +82,7 @@ export default function WhyNotAmazonPage() {
 
         <h3>Policy-based removal of a book on gender identity (2021)</h3>
         <p>
-          Amazon removed <em>When Harry Became Sally</em> by Ryan T. Anderson following a policy update.
+          Amazon removed <em>When Harry Became Sally</em> by Ryan T. Anderson following a policy update, and later put it back on sale.
           <br />
           <a
             href="https://www.wsj.com/articles/amazon-removes-book-critical-of-transgender-treatments-11615335966"
@@ -93,47 +93,40 @@ export default function WhyNotAmazonPage() {
           </a>
           {' '}·{' '}
           <a
-            href="https://www.bbc.com/news/world-us-canada-56220471"
+            href="https://www.aboutamazon.com/md/news/company-news/amazon-statement-on-when-harry-became-sally"
             target="_blank"
             rel="noopener noreferrer"
           >
-            BBC News
+            Amazon&apos;s statement
           </a>
         </p>
 
-        <h3>Misclassification affecting LGBTQ+ books (2019)</h3>
+        <h3>LGBTQ+ books dropped from sales rankings (2009)</h3>
         <p>
-          Some LGBTQ+-related titles were incorrectly categorised as &ldquo;adult content,&rdquo;
-          reducing their visibility.
+          Gay and lesbian titles lost their sales rankings, which made them harder to find. Amazon
+          called it a cataloguing error that also affected other categories.
           <br />
           <a
-            href="https://www.theguardian.com/books/2019/apr/08/amazon-glitch-hides-lgbt-books-from-search-results"
+            href="https://www.technologyreview.com/2009/04/14/214244/amazon-blames-book-delisting-on-ham-fisted-error/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            The Guardian
+            MIT Technology Review
           </a>
         </p>
 
-        <h3>Ongoing removals under evolving content policies</h3>
+        <h3>Removals without a clear rule (2020)</h3>
         <p>
-          Books have been taken down or restricted under guidelines related to hate speech or
-          &ldquo;offensive content,&rdquo; often without detailed public explanation.
+          Amazon stopped selling a number of books, including titles by white supremacists.
+          Booksellers said its rules were vague, and the company declined to give a list of banned
+          titles.
           <br />
           <a
-            href="https://www.reuters.com/article/us-amazon-books-idUSKBN2B22E9"
+            href="https://www.arkansasonline.com/news/2020/feb/11/amazon-s-book-bans-draws-concern-202002/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Reuters
-          </a>
-          {' '}·{' '}
-          <a
-            href="https://www.bbc.com/news/technology-56270617"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            BBC News
+            The New York Times, reprinted by the Arkansas Democrat-Gazette
           </a>
         </p>
 

@@ -154,8 +154,7 @@ export default function TheLineWePretendNotToDrawPage() {
           There is a fact that should end the &ldquo;parents versus
           librarians&rdquo; framing entirely, and it comes from the people
           tracking this most closely. The American Library Association reported
-          that in 2025, fewer than three percent of book challenges came from
-          parents. The overwhelming majority came from organised pressure groups
+          that in 2025, fewer than three percent of book challenges came from individual parents. The overwhelming majority came from organised pressure groups
           and the officials responding to them. So the picture of an anxious
           mother at a school board meeting, while real and sympathetic, is not
           what is driving the numbers. Treating it as the central case is a

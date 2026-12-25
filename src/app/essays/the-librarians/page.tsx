@@ -78,7 +78,7 @@ export default function TheLibrariansPage() {
           </a>
           , Kim A. Snyder&rsquo;s documentary about the Americans caught in the middle of the
           country&rsquo;s book-ban movement. It premiered at Sundance in January 2025, reached
-          US theaters that October, and airs on PBS&rsquo;s <em>Independent Lens</em>{' '}
+          US theaters that October, and was broadcast on PBS&rsquo;s <em>Independent Lens</em>{' '}
           in February 2026, with Sarah Jessica Parker as an executive producer and a score by
           Nico Muhly. It is, by most accounts, a good film &mdash; 93% on Rotten Tomatoes,
           &ldquo;profiles in courage&rdquo; in the <em>New York Times</em>.
@@ -124,11 +124,10 @@ export default function TheLibrariansPage() {
           wrong. This was never funny.
         </p>
 
-        <h2>Nobody arrested a librarian</h2>
+        <h2>The arrest</h2>
 
         <p>
-          The arrest is the part that isn&rsquo;t true &mdash; and, to its credit, the film
-          never claims it is. I went looking for a case of an American librarian arrested
+          The arrest is the part that does not hold up &mdash; and, to its credit, the film never claims it. I went looking for a case of an American librarian arrested
           purely for defending or lending a book, and I could not confirm one.
         </p>
 
@@ -161,8 +160,7 @@ export default function TheLibrariansPage() {
           into six seconds: a growing number of states have passed or proposed laws stripping
           the exemptions that once kept school and public librarians out of reach of obscenity
           statutes. Remove that shield and the arrest stops being hyperbole and becomes a
-          policy waiting for a prosecutor. Nobody has been arrested for defending a book.
-          Several states have spent the last few years making sure somebody could be.
+          policy waiting for a prosecutor. No arrest for defending a book could be confirmed. Several states have spent the last few years making sure somebody could be.
         </p>
 
         <h2>What the film actually documents</h2>
@@ -197,8 +195,7 @@ export default function TheLibrariansPage() {
           <Link href="/essays/the-line-we-pretend-not-to-draw">
             <em>The line we pretend not to draw</em>
           </Link>
-          ). When you say <em>they&rsquo;re arresting librarians</em> and it turns out no one
-          was arrested, the person doing the banning gets to wave the entire thing away as
+          ). When you say <em>they&rsquo;re arresting librarians</em> and no arrest can be shown, the person doing the banning gets to wave the entire thing away as
           hysteria &mdash; and pocket the firing, the doxxing, and the new law unremarked.
           Overstatement is a gift to the censor. The exact account is the one he can&rsquo;t
           answer.

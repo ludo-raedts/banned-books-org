@@ -1,0 +1,151 @@
+[
+ {
+  "table": "reading_club_young_readers",
+  "key": "book_id",
+  "value": 1363,
+  "column": "custom_blurb",
+  "from": "/American school libraries spent five decades.*$/s",
+  "to": "Some librarians have answered by drawing shorts on Mickey, taping paper diapers over him, or removing the book. The cartoon nudity of a small boy remains the dominant cited reason for the challenges.",
+  "old": "Mickey tumbles out of bed and into a dream-bakery at midnight, where three Oliver-Hardy-mustachioed bakers nearly bake him into the morning cake. Maurice Sendak drew Mickey nude through several pages of the bakery odyssey — an unselfconscious child in an unselfconscious story. American school libraries spent five decades drawing pants on Mickey in pen, taping over the page, or removing the book entirely. The cartoon nudity of a small boy remains the dominant cited reason for the challenges — for a story written for children that age."
+ },
+ {
+  "table": "reading_club_young_readers",
+  "key": "book_id",
+  "value": 1363,
+  "column": "discussion_questions_ban",
+  "from": "/^The people who objected said.*$/",
+  "to": "What harm might objectors have had in mind, and do the pictures support that?",
+  "old": [
+   "In the Night Kitchen has been challenged again and again simply because Mickey is drawn without clothes. Does a small boy undressed in a dream strike you as a problem, and why do you think it troubles some adults so much?",
+   "Some libraries even drew or pasted clothes onto Mickey. What does it tell you when grown-ups change the pictures in a children's book rather than remove it?",
+   "What might a young reader lose if a joyful, harmless dream were treated as something shameful?",
+   "The people who objected said they were protecting children. What were they really uncomfortable with — the drawing, or what they imagined adults might read into it?",
+   "Why are grown-ups so often more disturbed by a child's body in a picture than children are — and whose discomfort is the ban really about?"
+  ]
+ },
+ {
+  "table": "reading_club_young_readers",
+  "key": "book_id",
+  "value": 1363,
+  "column": "discussion_questions_ban",
+  "from": "/^Why are grown-ups so often.*$/",
+  "to": "Do children and adults see the drawing differently, and why might that be?",
+  "old": [
+   "In the Night Kitchen has been challenged again and again simply because Mickey is drawn without clothes. Does a small boy undressed in a dream strike you as a problem, and why do you think it troubles some adults so much?",
+   "Some libraries even drew or pasted clothes onto Mickey. What does it tell you when grown-ups change the pictures in a children's book rather than remove it?",
+   "What might a young reader lose if a joyful, harmless dream were treated as something shameful?",
+   "What harm might objectors have had in mind, and do the pictures support that?",
+   "Why are grown-ups so often more disturbed by a child's body in a picture than children are — and whose discomfort is the ban really about?"
+  ]
+ },
+ {
+  "table": "reading_club_young_readers",
+  "key": "book_id",
+  "value": 7,
+  "column": "custom_blurb",
+  "from": "/The book itself is forty pages.*$/s",
+  "to": "Objections have centred on its two male penguins raising a chick.",
+  "old": "The true story of two male chinstrap penguins at the Central Park Zoo who raise an abandoned egg together. Roy and Silo's pairing was documented by a real zookeeper; Justin Richardson and Peter Parnell wrote the children's-book version. It has been challenged in the United States and Canada since 2006, Singapore's National Library Board pulled it from its children's section in 2014, and Venice withdrew it from municipal preschools in 2015. The book itself is forty pages of nonfiction about birds — no agenda, no didactics. The challenges are not about what the book contains. They are about what the banning adult wants children not to know exists."
+ },
+ {
+  "table": "reading_club_young_readers",
+  "key": "book_id",
+  "value": 7,
+  "column": "discussion_questions_ban",
+  "from": "/^The people who challenged it said.*$/",
+  "to": "What reasons were given for calling this story controversial, and how do they compare with the book?",
+  "old": [
+   "And Tango Makes Three is one of the most challenged books in America, removed in places from Florida to Singapore. It's a quiet picture book about penguins — so what do you think the objections are really about?",
+   "Some places pulled it for being \"contrary to family values.\" Whose families, and whose values, were being protected — and whose were being left out?",
+   "What might a child with two mums or two dads feel if they could never find a family like theirs in any book at school?",
+   "The people who challenged it said they were protecting children. What were they saying they were protecting against — and what does a true story about penguins actually ask a child to believe?",
+   "When a real story about real animals is called too controversial for children, what does the strength of that reaction say about the grown-ups, rather than the book?"
+  ]
+ },
+ {
+  "table": "reading_club_currently_challenged",
+  "key": "book_id",
+  "value": 132,
+  "column": "discussion_questions",
+  "from": "/^When a book about a child being silenced.*$/",
+  "to": "What do those removing this book want to protect readers from, and what might readers lose?",
+  "old": [
+   "Sold tells a story of child trafficking in spare, fragmentary verse rather than dense prose. How does that stripped-down form change the way Lakshmi's experience reaches you?",
+   "Lakshmi is lured from Nepal with the promise of honest work as a maid. How does the novel show the way exploitation so often arrives disguised as opportunity?",
+   "The book is challenged for its sexual content, yet it is itself about sexual exploitation. Is there a real difference between a book that contains harm and one that endorses it, and how should that difference shape what teenagers are allowed to read?",
+   "Even inside Happiness House, Lakshmi forms bonds with the other girls. Why might the novel insist on showing connection and small acts of care inside a place of such cruelty?",
+   "McCormick built the book from interviews with trafficked girls. What does a novelist take on when turning real suffering into a story for young readers, and can fiction reach people that statistics cannot?",
+   "When a book about a child being silenced and sold is itself removed from shelves to protect children, what is actually being protected — and from what?"
+  ]
+ },
+ {
+  "table": "reading_club_international",
+  "key": "book_id",
+  "value": 125,
+  "column": "discussion_questions",
+  "from": "/^Satrapi has defended the book.*$/",
+  "to": "What can a personal account of a revolution offer a young reader, and why might some adults think it unsuitable?",
+  "old": [
+   "Satrapi tells the story of a revolution through the eyes of a child growing up in Tehran. What does a child's point of view let her show about political upheaval that an adult narrator would explain away?",
+   "The memoir keeps returning to the gap between private life at home and public life on the street. Where did that double life strike you most, and what does it cost the people who have to live it?",
+   "Why might Satrapi have chosen to tell this story as a comic, and how would it read differently as a prose memoir?",
+   "After her teenage years in Vienna, Marjane returns to Iran and later leaves for good. What does the book suggest about belonging to a country you cannot live in?",
+   "Our records show the book banned in Iran, and in March 2013 the head of Chicago Public Schools ordered it removed from seventh-grade classrooms over graphic language and images. What do two such different authorities have in common when they decide a book about a childhood is not for children?",
+   "Satrapi has defended the book as personal testimony. Can one person's account of living through a revolution be \"inappropriate\" — and who gets to decide that on behalf of readers?"
+  ]
+ },
+ {
+  "table": "authors",
+  "key": "id",
+  "value": 8,
+  "column": "bio",
+  "from": "/^.*$/s",
+  "to": "Justin Richardson (born 1963) is an American psychiatrist and author, co-author with Peter Parnell of And Tango Makes Three.",
+  "old": "Justin Richardson (born 1963) is an American author and psychiatrist best known for co-authoring And Tango Makes Three with Peter Parnell. Richardson was profiled in The New York Times in 1997 in an article entitled \"Elite Schools Face the Gay Issue.\" The article detailed his work with numerous New York independent schools (Trinity, Dalton, Brearley, and Spence are mentioned), speaking to teachers, students and parents about sexual orientation development in children and teens. \"Dr. Richardson,\" the author wrote,\"— pedigreed, carefully spoken, determinedly nonthreatening — has become the schools' gay issues consultant of choice."
+ },
+ {
+  "table": "books",
+  "key": "id",
+  "value": 2669,
+  "column": "censorship_context",
+  "from": "/The episode is often cited.*$/s",
+  "to": "PEN America lists Insect as removed in Manatee County in June 2023 and pulled pending investigation in Hillsborough County in June 2025; no reason is recorded.",
+  "old": "Manatee County became a national flashpoint in January 2023 when staff, reading HB 1467's mandate strictly, covered or emptied entire bookshelves until each volume could be individually approved — producing widely circulated photographs of bare classrooms. The episode is often cited as an example of how a broad pre-clearance requirement sweeps up uncontroversial nonfiction, leaving a science guide to insects shelved alongside the targeted subjects the law was written to address."
+ },
+ {
+  "table": "content_blocks",
+  "key": "slug",
+  "value": "reading-club-why",
+  "column": "body_markdown",
+  "from": "/Every act of censorship.*?It refuses the premise\\./s",
+  "to": "Book censorship takes many forms and has many motives. Reading the book lets you judge the objection for yourself.",
+  "old": "Reading a banned book is not about virtue signalling. It is about preserving the option of reading the book at all.\n\nEvery act of censorship — from a school-library removal to a state-level prohibition — works on the same principle: that the book in question is too dangerous, too corrupting, or too inconvenient to be read freely. Reading the book is the simplest, most direct response to that argument. It refuses the premise.\n\nReading with other people adds something a solo reader cannot reach. A discussion partner sees the parts you missed. A reader from another generation will notice things — assumptions, jokes, taboos — that look invisible to a reader of your own. A reader from another country reads the same passage against an entirely different baseline. None of this is unique to banned books, but banned books concentrate it: the very fact that the book was challenged signals that it touches something a society is uneasy with, and that unease tends to be where the most interesting reading lives.\n\nThere is also a freedom-of-conscience argument that this site takes seriously. To read a book is, briefly, to think someone else's thoughts. The freedom to do that — to enter, on your own time, the inside of a viewpoint you might never adopt — is one of the freedoms the censor most wants to remove. Practising it on a contested book is a small but real exercise of the freedom itself.\n\nA banned book in the United States and a banned book in Iran or Belarus are not the same kind of object. Reading both, in the same week, is the cleanest way to understand how different the world's censorship regimes actually are. Statistics can show you the shape of the problem; the books themselves let you feel it."
+ },
+ {
+  "table": "content_blocks",
+  "key": "slug",
+  "value": "track-young-readers-intro",
+  "column": "body_markdown",
+  "from": "Every challenge claims to protect a child.",
+  "to": "Many challenges are made in the name of protecting children.",
+  "old": "Books written for children that adults tried to keep from them.\n\nEach book on this list was made for children — picture books, middle grade, young adult — by the same culture that later tried to remove it from libraries and classrooms. Every challenge claims to protect a child. We document who tried, where, when, and on what grounds. The audience category on each book comes from the publisher, not from us — we don't assign age ranges.\n\nWhat you read with the young reader in your life is your decision. This track exists so that decision can be informed by what the book was written to do, and what the people who tried to ban it actually said about why.\n\nWhy no age recommendations?\nWe document who tried to keep these books from young readers — not who should read them. Age suitability is a decision for a specific child, their household, their school, their community. Replacing that judgement with our judgement would reproduce exactly the move we’re documenting.\n\nWhat does “audience as published” mean?\nThe publisher’s own audience categorization, taken from back-cover copy, library catalogs, or standard publishing-industry categories (picture book, middle grade, young adult). It’s a citation, not our recommendation. Where possible we link the source.\n\nWhere can I see specific challenges to a book?\nClick any book on this page. The detail page shows the documented ban history — country, year, scope (school, public library, government), stated reason, source. The book-club PDF download repeats that record in printable form.\n\nWhy two discussion-question sets per book?\nOne set asks about the book itself — characters, choices, what the author was trying to do. The other asks about the censorship history — who tried to remove it, what they said they were protecting, what gets lost. Use the same set with any reader in your group; we don’t separate parent-questions from child-questions."
+ },
+ {
+  "table": "content_blocks",
+  "key": "slug",
+  "value": "reading-club-why",
+  "column": "body_html",
+  "from": "/Every act of censorship.*?It refuses the premise\\./s",
+  "to": "Book censorship takes many forms and has many motives. Reading the book lets you judge the objection for yourself.",
+  "old": "<p>Reading a banned book is not about virtue signalling. It is about preserving the option of reading the book at all.</p>\n<p>Every act of censorship — from a school-library removal to a state-level prohibition — works on the same principle: that the book in question is too dangerous, too corrupting, or too inconvenient to be read freely. Reading the book is the simplest, most direct response to that argument. It refuses the premise.</p>\n<p>Reading with other people adds something a solo reader cannot reach. A discussion partner sees the parts you missed. A reader from another generation will notice things — assumptions, jokes, taboos — that look invisible to a reader of your own. A reader from another country reads the same passage against an entirely different baseline. None of this is unique to banned books, but banned books concentrate it: the very fact that the book was challenged signals that it touches something a society is uneasy with, and that unease tends to be where the most interesting reading lives.</p>\n<p>There is also a freedom-of-conscience argument that this site takes seriously. To read a book is, briefly, to think someone else's thoughts. The freedom to do that — to enter, on your own time, the inside of a viewpoint you might never adopt — is one of the freedoms the censor most wants to remove. Practising it on a contested book is a small but real exercise of the freedom itself.</p>\n<p>A banned book in the United States and a banned book in Iran or Belarus are not the same kind of object. Reading both, in the same week, is the cleanest way to understand how different the world's censorship regimes actually are. Statistics can show you the shape of the problem; the books themselves let you feel it.</p>\n"
+ },
+ {
+  "table": "content_blocks",
+  "key": "slug",
+  "value": "track-young-readers-intro",
+  "column": "body_html",
+  "from": "Every challenge claims to protect a child.",
+  "to": "Many challenges are made in the name of protecting children.",
+  "old": "<p>Books written for children that adults tried to keep from them.</p>\n<p>Each book on this list was made for children — picture books, middle grade, young adult — by the same culture that later tried to remove it from libraries and classrooms. Every challenge claims to protect a child. We document who tried, where, when, and on what grounds. The audience category on each book comes from the publisher, not from us — we don't assign age ranges.</p>\n<p>What you read with the young reader in your life is your decision. This track exists so that decision can be informed by what the book was written to do, and what the people who tried to ban it actually said about why.</p>\n<p>Why no age recommendations?\nWe document who tried to keep these books from young readers — not who should read them. Age suitability is a decision for a specific child, their household, their school, their community. Replacing that judgement with our judgement would reproduce exactly the move we’re documenting.</p>\n<p>What does “audience as published” mean?\nThe publisher’s own audience categorization, taken from back-cover copy, library catalogs, or standard publishing-industry categories (picture book, middle grade, young adult). It’s a citation, not our recommendation. Where possible we link the source.</p>\n<p>Where can I see specific challenges to a book?\nClick any book on this page. The detail page shows the documented ban history — country, year, scope (school, public library, government), stated reason, source. The book-club PDF download repeats that record in printable form.</p>\n<p>Why two discussion-question sets per book?\nOne set asks about the book itself — characters, choices, what the author was trying to do. The other asks about the censorship history — who tried to remove it, what they said they were protecting, what gets lost. Use the same set with any reader in your group; we don’t separate parent-questions from child-questions.</p>\n"
+ }
+]

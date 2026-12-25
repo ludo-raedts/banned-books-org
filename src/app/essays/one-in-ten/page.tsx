@@ -180,7 +180,7 @@ export default function OneInTenPage() {
         <p>
           PEN counts 377 of them in a single year. Some were targeted, most were collateral,
           a few defy any account but the plainest &mdash; that a disabled child in a book is
-          easier to remove than to defend. The figure grows every year. The least a catalogue
+          easier to remove than to defend. The least a catalogue
           can do is write down which books they were, and who was inside them, so the
           disappearance leaves a mark. Bat wanted to keep the skunk. The record can at least
           keep Bat.

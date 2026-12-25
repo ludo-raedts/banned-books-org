@@ -4,7 +4,7 @@ export const frontmatter: MarkdownFrontmatter = {
   title: 'The First Amendment paradox: when "free speech" is invoked to remove books from schools',
   url: 'https://www.banned-books.org/essays/first-amendment-paradox',
   description:
-    'The same coalition that loudest invokes "free speech" has built a movement to remove thousands of books from US school libraries. The contradiction is not incidental — it is the argument. A look at how the rhetoric collides with the First Amendment doctrine it claims to uphold.',
+    'Some of the loudest invocations of "free speech" come from a movement that has sought to remove thousands of books from US school libraries. The contradiction is not incidental — it is the argument. A look at how the rhetoric collides with the First Amendment doctrine it claims to uphold.',
   published_at: '2026-05-24',
 }
 

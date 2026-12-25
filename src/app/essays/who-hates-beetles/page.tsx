@@ -68,15 +68,15 @@ export default function WhoHatesBeetlesPage() {
             shelves for thirty years: close-up photographs of a stag beetle&rsquo;s jaws, a
             cutaway of a honeybee, a spread on how a dragonfly&rsquo;s wings work. It teaches
             a seven-year-old the difference between an exoskeleton and a spine. And it is, by
-            the record, a banned book — pulled from school libraries in two Florida counties.
+            the record, a banned book — removed from school libraries
+            in one Florida county and pulled pending review in another.
           </p>
 
           <p>
             I checked it three times. I assumed it was a data error — a title collision, a
             stray import, a novel with a misleadingly literal name. It was not.{' '}
             <em>Insect</em> is in the catalogue because PEN America&rsquo;s Index of School
-            Book Bans lists it: removed in the School District of Manatee County, restricted
-            in Hillsborough County. The book about beetles really did come off the shelf.
+            Book Bans lists it: removed in the School District of Manatee County, pulled pending review in Hillsborough County. The book about beetles really did come off the shelf.
           </p>
 
           <p>
@@ -86,8 +86,7 @@ export default function WhoHatesBeetlesPage() {
           </p>
 
           <p>
-            The answer is the part that stops being funny. <strong>No one objected to the
-            beetles.</strong> And that is worse than if someone had.
+            The answer is the part that stops being funny. <strong>No objection to the beetles is on record.</strong> And that is worse than if someone had.
           </p>
 
           <h2>Two kinds of banning</h2>
@@ -171,8 +170,8 @@ export default function WhoHatesBeetlesPage() {
             libraries with paper and trash bags, or emptied the shelves, because the
             alternative — leaving an unapproved book within a child&rsquo;s reach — carried
             the threat of felony prosecution. Among the casualties that month:{' '}
-            <em>Dragons Love Tacos</em>. <em>Sneezy the Snowman</em>. A reference book about
-            insects.
+            <em>Dragons Love Tacos</em> and <em>Sneezy the Snowman</em>. PEN dates the removal of
+            the insect book later, to June 2023, as an administrative removal from libraries.
           </p>
 
           <p>
@@ -203,8 +202,7 @@ export default function WhoHatesBeetlesPage() {
           <p>
             Which is why the answer to a removal that needs no hatred and leaves no trace is
             the one thing it cannot survive: being written down. <em>Insect</em>, a DK
-            Eyewitness reference, photographs of a stag beetle&rsquo;s jaws — removed in
-            Manatee County, restricted in Hillsborough, PEN America&rsquo;s Index as the
+            Eyewitness reference, photographs of a stag beetle&rsquo;s jaws — removed in Manatee County, pulled pending review in Hillsborough, PEN America&rsquo;s Index as the
             source. Not because it is a great book. Because the measure of how far a
             censorship movement has travelled is not whether it can bring itself to ban the
             dangerous book. It is whether it can make a child&rsquo;s book about beetles
@@ -213,7 +211,7 @@ export default function WhoHatesBeetlesPage() {
           </p>
 
           <p>
-            Who hates beetles? No one. That was never the point. It no longer takes hatred to
+            Who hates beetles? Nobody on record. That was never the point. It no longer takes hatred to
             ban a book — only a default, a penalty, and a shelf no one is brave enough to
             defend. The least we can do is refuse the last step and keep the list.
           </p>
