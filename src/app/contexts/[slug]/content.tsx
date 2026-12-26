@@ -305,7 +305,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
   'malaysia-banned-publications': {
     dek:
-      'In Malaysia the Minister of Home Affairs can ban a book outright by gazette order under the Printing Presses and Publications Act 1984. Hundreds of titles — religious works, political writing and literature — have been prohibited this way, and most are obscure outside the country. The books here are those caught by that register.',
+      'In Malaysia the Minister of Home Affairs can ban a book outright by gazette order, since 1984 under the Printing Presses and Publications Act. The ministry’s register reaches back to the 1950s and holds religious works, political writing and literature, most of them obscure outside the country. The books here are those caught by that register.',
     body: (
       <>
         <h2>The law</h2>
@@ -316,7 +316,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
           likely to be prejudicial to public order, morality or national security. A banned title
           is named in a gazette order and its printing, sale, distribution or possession becomes
           an offence. The Act replaced the colonial-era Printing Presses Act 1948 and the Control
-          of Imported Publications Act 1958.
+          of Imported Publications Act 1958. The ministry’s register also holds older orders, made before 1984.
         </p>
 
         <h2>How far the minister’s discretion reaches</h2>
@@ -471,7 +471,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
   'index-librorum-prohibitorum': {
     dek:
-      'For more than four centuries the Catholic Church maintained the Index Librorum Prohibitorum, a list of books the faithful were forbidden to read without permission. Its final edition named some 4,000 works — from Galileo to Sartre — before the Church abolished it in 1966. The books here are among those it once condemned.',
+      'For more than four centuries the Catholic Church maintained the Index Librorum Prohibitorum, a list of books the faithful were forbidden to read without permission. It took in authors from Galileo in the 17th century to Sartre in the 20th, and its final edition listed some 4,000 works; it lost the force of Church law in 1966. The books here are among those it once condemned.',
     body: (
       <>
         <h2>What it was</h2>
@@ -545,7 +545,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
   'loi-gayssot': {
     dek:
-      'France’s 1990 Gayssot Act made it a crime to deny the Nazi crimes against humanity established at Nuremberg. It is the legal basis under which several books in this archive were banned or prosecuted.',
+      'France’s 1990 Gayssot Act made it a crime to deny the Nazi crimes against humanity established at Nuremberg. The denial works listed here were banned by ministerial order under the 1949 law on publications for young people, not under this Act.',
     hero: {
       src: '/laws/oradour.jpg',
       alt: 'The preserved ruins of Oradour-sur-Glane, the French village destroyed in the 1944 SS massacre.',
@@ -605,8 +605,8 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
         <h2>Why these books appear here — and how to read them</h2>
         <p>
           We document a book because the <em>act of banning or prosecuting it</em> is a
-          censorship event worth recording — not because the book has any merit. For works banned
-          under the Gayssot Act this distinction matters more than usual. Our editorial notes
+          censorship event worth recording — not because the book has any merit. For denial
+          works this distinction matters more than usual. Our editorial notes
           describe what each author <em>claims</em> or <em>argues</em>; they never restate
           denialist assertions as fact. The historical record is not in doubt: the Nazi genocide
           of roughly six million Jews, the operation of the extermination camps, and massacres
@@ -616,9 +616,9 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
         </p>
       </>
     ),
-    listHeading: 'Books in this archive tied to the Gayssot Act',
+    listHeading: 'Holocaust-denial works in this archive banned in France',
     listIntro:
-      'Denial works banned or prosecuted under the negationism statute. Each carries an editorial note; commercial links are suppressed.',
+      'Denial works banned by ministerial order under Article 14 of the 1949 law. Each carries an editorial note; commercial links are suppressed.',
     sources: (
       <ul className="list-disc pl-5 space-y-1">
         <li>
@@ -654,7 +654,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
   'portugal-estado-novo': {
     dek:
-      'For four decades Portugal’s authoritarian Estado Novo subjected the printed word to prior censorship. From 1933 until the Carnation Revolution of 25 April 1974, the regime of António de Oliveira Salazar — and, after 1968, Marcelo Caetano — decided what could be published, cutting and banning books it judged a threat to the regime, the Church, the colonies or public morals. The Portuguese-edition titles in this archive are drawn from the inventory of works it suppressed.',
+      'For four decades Portugal’s authoritarian Estado Novo censored the printed word. From 1933 until the Carnation Revolution of 25 April 1974, the regime of António de Oliveira Salazar — and, after 1968, Marcelo Caetano — decided what could be published, cutting and banning books it judged a threat to the regime, the Church, the colonies or public morals. The Portuguese-edition titles in this archive are drawn from the inventory of works it suppressed.',
     body: (
       <>
         <h2>What it was</h2>
@@ -664,9 +664,9 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
           Constitution and led for most of its life by{' '}
           <strong>António de Oliveira Salazar</strong>, and after 1968 by{' '}
           <strong>Marcelo Caetano</strong>. It fell in the{' '}
-          <strong>Carnation Revolution of 25 April 1974</strong>. Throughout, the state controlled
-          publishing through <em>censura prévia</em> — prior censorship — administered by the
-          censorship services and backed, ultimately, by the political police (PIDE/DGS).
+          <strong>Carnation Revolution of 25 April 1974</strong>. The press was subject to <em>censura prévia</em> — prior censorship — administered by the
+          censorship services; books were also seized and banned after publication, with the
+          political police (PIDE/DGS) enforcing.
         </p>
 
         <h2>How books were censored</h2>
@@ -773,8 +773,8 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
           after they were made. At a stroke, thousands of banned literary works — including most of
           the Irish canon listed here — ceased to be prohibited, without any need for appeal. The
           Board continued to sit, but its book bans dwindled; the last book was prohibited in{' '}
-          <strong>2016</strong>. Today the register holds only a few hundred periodicals and a small
-          number of pre-1990s titles concerning abortion, which pre-date the twelve-year rule.
+          <strong>2016</strong>. A book ban made under the 1967 Act runs for twelve years unless the Board renews it,
+          so the 2016 prohibition is still within its term.
         </p>
 
         <h2>How to read these entries</h2>

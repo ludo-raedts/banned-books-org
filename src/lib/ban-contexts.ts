@@ -89,7 +89,7 @@ export const BAN_CONTEXTS: BanContext[] = [
     countryCard: {
       title: 'Russia’s Federal List of Extremist Materials →',
       blurb:
-        'The state register of works Russian courts have ruled “extremist,” maintained by the Ministry of Justice since 2007 — illegal to produce, store or distribute.',
+        'The state register of works Russian courts have ruled “extremist,” maintained by the Ministry of Justice since 2007 — illegal to distribute, or to produce or store for distribution.',
     },
     match: {
       sourceUrlIncludes: ['minjust.gov.ru', 'federal_list_of_extremist_materials'],
@@ -100,13 +100,13 @@ export const BAN_CONTEXTS: BanContext[] = [
     title: 'The Loi Gayssot',
     badge: 'France · 1990 law',
     short:
-      'This book was banned or prosecuted in France under the Loi Gayssot, the 1990 law that makes it a criminal offence to deny the Nazi crimes against humanity established at Nuremberg.',
+      'This book was banned in France by ministerial order under Article 14 of the 1949 law on publications for young people, not under the Loi Gayssot. The Loi Gayssot of 1990 is France’s wider law on Holocaust denial: it makes it a criminal offence to dispute the Nazi crimes against humanity established at Nuremberg.',
     hasHub: true,
     country: 'FR',
     countryCard: {
       title: 'The Loi Gayssot — France’s Holocaust-denial law →',
       blurb:
-        'The 1990 statute under which several books here were banned or prosecuted for Holocaust denial, and why documenting that is not endorsement.',
+        'France’s 1990 Holocaust-denial statute, the denial works here that were banned by ministerial order, and why documenting that is not endorsement.',
     },
     match: {
       bookSlugs: [
@@ -122,13 +122,13 @@ export const BAN_CONTEXTS: BanContext[] = [
     title: 'Malaysia’s banned-publications register',
     badge: 'Malaysia · ongoing',
     short:
-      'This title has been banned in Malaysia by order of the Minister of Home Affairs under the Printing Presses and Publications Act 1984, which lets the minister prohibit any publication judged prejudicial to public order, morality or security.',
+      'This title is in the Malaysian Home Ministry’s register of prohibition orders. Since 1984 such orders are made under the Printing Presses and Publications Act, which lets the Minister of Home Affairs prohibit publications judged prejudicial to public order, morality or security, among other grounds; older entries in the register predate that Act.',
     hasHub: true,
     country: 'MY',
     countryCard: {
       title: 'Malaysia’s banned-publications register →',
       blurb:
-        'Titles prohibited by the Minister of Home Affairs under the Printing Presses and Publications Act 1984 — gazetted bans spanning religious works, political writing and literature.',
+        'Titles in the Home Ministry’s register of prohibited publications, from gazette orders of the 1950s to bans under the Printing Presses and Publications Act 1984 — religious works, political writing and literature.',
     },
     match: { sourceUrlIncludes: ['epq.kdn.gov.my'] },
   },
@@ -152,28 +152,28 @@ export const BAN_CONTEXTS: BanContext[] = [
     title: 'The Index Librorum Prohibitorum',
     badge: 'Catholic Church · 1559–1966',
     short:
-      'This work was placed on the Index Librorum Prohibitorum, the Catholic Church’s list of forbidden books. Catholics were barred from reading it without permission until the Index was abolished in 1966.',
+      'This work was placed on the Index Librorum Prohibitorum, the Catholic Church’s list of forbidden books. Catholics were barred from reading listed works without permission. Some works were later taken off the list; the Index as a whole lost the force of Church law in 1966.',
     hasHub: true,
     country: 'VA',
     countryCard: {
       title: 'The Index Librorum Prohibitorum →',
       blurb:
-        'The Catholic Church’s list of forbidden books (1559–1966) — some 4,000 works Catholics were barred from reading, from Galileo to Sartre.',
+        'The Catholic Church’s list of forbidden books (1559–1966), from Galileo in the 17th century to Sartre in the 20th. Its final edition listed some 4,000 works.',
     },
-    match: { sourceUrlIncludes: ['index_librorum_prohibitorum', 'index-librorum-prohibitorum-catholic'] },
+    match: { sourceUrlIncludes: ['index_librorum_prohibitorum', 'index-librorum-prohibitorum-catholic', 'index-librorum-prohibitorum-1938'] },
   },
   {
     slug: 'portugal-estado-novo',
     title: 'Portugal’s Estado Novo censorship (1933–1974)',
     badge: 'Portugal · 1933–1974',
     short:
-      'This title was banned in Portugal under the Estado Novo, the authoritarian regime of António de Oliveira Salazar and Marcelo Caetano. From 1933 the state placed books under prior censorship; this title appears in the inventory of works it suppressed.',
+      'This title was banned in Portugal under the Estado Novo, the authoritarian regime of António de Oliveira Salazar and Marcelo Caetano. The regime censored publications and seized and banned books; this title appears in the inventory of works it suppressed.',
     hasHub: true,
     country: 'PT',
     countryCard: {
       title: 'Censorship under the Estado Novo (1933–1974) →',
       blurb:
-        'Books suppressed by Portugal’s authoritarian Estado Novo, which subjected publishing to prior censorship from 1933 until the Carnation Revolution of 1974.',
+        'Books suppressed by Portugal’s authoritarian Estado Novo, which censored, seized and banned publications from 1933 until the Carnation Revolution of 1974.',
     },
     match: { sourceUrlIncludes: ['bibliblogue.wordpress.com', '200412livrosproibidos33_74'] },
   },
@@ -182,13 +182,13 @@ export const BAN_CONTEXTS: BanContext[] = [
     title: 'The Irish Censorship of Publications Board',
     badge: 'Ireland · 1930–2016',
     short:
-      'This title was banned by Ireland’s Censorship of Publications Board, the statutory body that prohibited more than 12,000 books and periodicals as “indecent or obscene” between 1930 and 2016. Book-ban orders lapsed automatically after twelve years under the 1967 Act, so this prohibition has long since expired.',
+      'This title was banned by Ireland’s Censorship of Publications Board, the statutory body that prohibited more than 12,000 books and periodicals as “indecent or obscene” between 1930 and 2016. Under the 1967 Act, a ban on a book as indecent or obscene lapses after twelve years unless the Board bans it again.',
     hasHub: true,
     country: 'IE',
     countryCard: {
       title: 'The Irish Censorship of Publications Board →',
       blurb:
-        'The statutory board that banned more than 12,000 books and magazines in Ireland between 1930 and 2016 — sweeping up nearly every major Irish writer before the bans quietly lapsed.',
+        'The statutory board that banned more than 12,000 books and magazines in Ireland between 1930 and 2016 — sweeping up many major Irish writers before most of the bans quietly lapsed.',
     },
     match: {
       sourceUrlIncludes: [
@@ -209,7 +209,7 @@ export const BAN_CONTEXTS: BanContext[] = [
     short:
       'This title appears in the Texas Freedom to Read Project’s record of school library removals and restrictions in the 2025–26 school year, compiled from public information requests to Texas districts. That school year began under Senate Bills 12 and 13, in effect from September 1, 2025; SB 13 gives school boards approval over new library purchases and bars student access to a challenged book until the challenge is decided. The group reports that most removals followed internal reviews by administrators rather than formal challenges.',
     hasHub: false,
-    match: { sourceUrlIncludes: ['txftrp.org'] },
+    match: { sourceUrlIncludes: ['txftrp.org/one_year_of_sb_12_and_sb_13'] },
   },
   {
     // Sources (read 2026-11-09): § 1006.28(2)(a)2 and (2)(e), Florida Statutes
@@ -261,7 +261,13 @@ export const BAN_CONTEXTS: BanContext[] = [
     short:
       'This title is on one of Belarus’s official lists: the Republican List of Extremist Materials (court-ordered) or the list of publications harmful to national interests (Ministry of Information). Distributing it in Belarus is illegal.',
     hasHub: false,
-    match: { sourceUrlIncludes: ['bannedbooks.penbelarus.org'] },
+    match: {
+      sourceUrlIncludes: [
+        'bannedbooks.penbelarus.org/en/harmful_list',
+        'bannedbooks.penbelarus.org/en/extremist_list',
+        'bannedbooks.penbelarus.org/en/breath-of-freedom',
+      ],
+    },
   },
   {
     slug: 'mein-kampf',
