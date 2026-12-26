@@ -1,0 +1,325 @@
+[
+ {
+  "ban_id": 846,
+  "op": "delete",
+  "fields": {},
+  "sources": [
+   {
+    "name": "Christian Science Monitor 2005 (search result only)",
+    "url": "https://csmonitor.com/2005/0525/p01s03-woam.html"
+   }
+  ],
+  "why": "No source for a ban: the cited list no longer has a Don Quixote/Venezuela entry. In 2005 the government handed out about a million free copies. Book keeps its US ban."
+ },
+ {
+  "ban_id": 67,
+  "op": "delete",
+  "fields": {},
+  "sources": [
+   {
+    "name": "Wikipedia: Madame Bovary",
+    "url": "https://en.wikipedia.org/wiki/Madame_Bovary"
+   }
+  ],
+  "why": "Duplicate of the same prosecution as 29099, and no ban: Flaubert was acquitted. Move its Wikipedia source link to 29099. Book has other bans."
+ },
+ {
+  "ban_id": 29099,
+  "op": "update",
+  "fields": {
+   "year_started": 1857,
+   "action_type": "challenged",
+   "status": "historical",
+   "description": "Prosecuted over its serialisation in La Revue de Paris (indicted 1856); Flaubert was acquitted on 7 February 1857."
+  },
+  "sources": [
+   {
+    "name": "Wikipedia: Madame Bovary",
+    "url": "https://en.wikipedia.org/wiki/Madame_Bovary"
+   },
+   {
+    "name": "University of Kansas exhibition",
+    "url": "https://wayback.archive-it.org/3577/20170328173203/http://liblamp.vm.ku.edu/spencer/exhibits/bannedbooks/france.html"
+   }
+  ],
+  "why": "A prosecution ending in acquittal is a challenge, not a restriction. Acquittal 7 Feb 1857 (indictment dated 1856 by the KU exhibit)."
+ },
+ {
+  "ban_id": 29583,
+  "op": "source_needed",
+  "fields": {
+   "year_started": null,
+   "status": "unclear",
+   "confidence": "unverified",
+   "description": "Source needed: a Bangladeshi order or legal basis naming this pamphlet. The 1924 action was in British India, before Bangladesh existed."
+  },
+  "sources": [
+   {
+    "name": "Wikipedia: Rangila Rasul",
+    "url": "https://en.wikipedia.org/wiki/Rangila_Rasul"
+   }
+  ],
+  "why": "1924 predates Bangladesh (the 1924 case is British India, ban 945). Wikipedia only says it 'remains banned in India, Pakistan and Bangladesh given their penal codes'; no Bangladeshi order found."
+ },
+ {
+  "ban_id": 13134,
+  "op": "update",
+  "fields": {
+   "year_started": 1935,
+   "action_type": "challenged",
+   "status": "historical",
+   "description": "In 1935 a Bern district court convicted two distributors of the Protocols under a cantonal law on obscene or trash literature and found the text a forgery. The cantonal Obergericht acquitted both on 1 November 1937: the law did not cover political publications. It did not dispute the forgery finding."
+  },
+  "sources": [
+   {
+    "name": "Wikipedia: Protocols, Berne Trial section",
+    "url": "https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion"
+   },
+   {
+    "name": "Wikipedia: Berne Trial",
+    "url": "https://en.wikipedia.org/wiki/Berne_Trial"
+   }
+  ],
+  "why": "1935 was a conviction of two distributors under a cantonal trash-literature law, not a ban on the book; the Bern Obergericht acquitted both on 1 November 1937."
+ },
+ {
+  "ban_id": 13126,
+  "op": "delete",
+  "fields": {},
+  "sources": [
+   {
+    "name": "Times of Israel",
+    "url": "https://www.timesofisrael.com/alice-walker-refuses-to-authorize-hebrew-version-of-the-color-purple/"
+   }
+  ],
+  "why": "Author's own refusal to licence a new Hebrew edition (2012); no authority banned it, and it had appeared in Hebrew before. Book has many other bans."
+ },
+ {
+  "ban_id": 5990,
+  "op": "source_needed",
+  "fields": {
+   "year_started": null,
+   "status": "unclear",
+   "confidence": "unverified",
+   "description": "Source needed: a Saudi order banning this book, with a date. Press accounts say it is banned but give neither; 1920 is not a ban date."
+  },
+  "sources": [
+   {
+    "name": "Telangana Today (says banned, no date)",
+    "url": "https://telanganatoday.com/demystifying-tablighi-jamaat"
+   },
+   {
+    "name": "Wikipedia: List of books banned by governments",
+    "url": "https://en.wikipedia.org/wiki/List_of_books_banned_by_governments"
+   }
+  ],
+  "why": "Year 1920 is wrong: Wikipedia's '1920s to 1950s' is the writing period. The ban claim rests on one opinion piece without date or order. The 2021 Saudi measure targeted the Tablighi Jamaat movement, not the book."
+ },
+ {
+  "ban_id": 1297,
+  "op": "delete",
+  "fields": {},
+  "sources": [
+   {
+    "name": "Wikipedia: List of books banned by governments",
+    "url": "https://en.wikipedia.org/wiki/List_of_books_banned_by_governments"
+   },
+   {
+    "name": "Korea Times 2024-06-27",
+    "url": "https://koreatimes.co.kr/www/art/2024/06/142_377574.html"
+   }
+  ],
+  "why": "No source for a military-barracks restriction. The list attributes the 2024 measure to the Publication Ethics Commission; its Ministry of Defense lists are 2008 and 2011. Delete; 13067 covers the event."
+ },
+ {
+  "ban_id": 13067,
+  "op": "update",
+  "fields": {
+   "year_started": 2024,
+   "year_ended": 2024,
+   "action_type": "restricted",
+   "status": "historical",
+   "confidence": "verified",
+   "description": "In April 2024 the Publication Ethics Commission rated the book harmful to youth: no sales to under-19s, removal from school shelves and limited access in public libraries. After an appeal by the publisher it overturned the decision in June 2024."
+  },
+  "sources": [
+   {
+    "name": "Korea Times 2024-06-27",
+    "url": "https://koreatimes.co.kr/www/art/2024/06/142_377574.html"
+   }
+  ],
+  "why": "Real event: April 2024 'harmful to youth' ruling (no sales under 19, off school shelves), overturned by the same commission in June 2024."
+ },
+ {
+  "ban_id": 875,
+  "op": "update",
+  "fields": {
+   "year_started": 2012,
+   "year_ended": 2012,
+   "action_type": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "description": "In September 2012 the youth library at Kulturhuset in Stockholm took the Tintin albums off its shelves; after public criticism the decision was reversed within about a day."
+  },
+  "sources": [
+   {
+    "name": "The Local 2012-09-25",
+    "url": "https://www.thelocal.com/20120925/43428"
+   },
+   {
+    "name": "CBLDF",
+    "url": "https://cbldf.org/2012/10/zut-alors-stockholm-library-briefly-bans-tintin/"
+   }
+  ],
+  "why": "Kulturhuset's youth library pulled the Tintin albums in September 2012 (not 2011) and reversed within about a day. Sources read do not say which albums beyond Wikipedia (which gives 2011)."
+ },
+ {
+  "ban_id": 29839,
+  "op": "update",
+  "fields": {
+   "action_type": "restricted"
+  },
+  "sources": [
+   {
+    "name": "Freedom to Read",
+    "url": "https://www.freedomtoread.ca/challenged-works/lives-of-girls-and-women/"
+   }
+  ],
+  "why": "Removal from a Grade 13 reading list is a restriction, not a ban. Source page confirms the 1976 removal."
+ },
+ {
+  "ban_id": 885,
+  "op": "update",
+  "fields": {
+   "year_started": 1985,
+   "action_type": "challenged",
+   "status": "historical",
+   "confidence": "reported",
+   "description": "Its publisher Ernst Zündel was prosecuted under Canada's false-news law (convicted 1985, retried 1988). The Supreme Court struck that law down in 1992. No ban on the pamphlet itself is documented."
+  },
+  "sources": [
+   {
+    "name": "Canadian Encyclopedia: Zundel case",
+    "url": "https://www.thecanadianencyclopedia.ca/en/article/zundel-case"
+   },
+   {
+    "name": "Wikipedia: Did Six Million Really Die?",
+    "url": "https://en.wikipedia.org/wiki/Did_Six_Million_Really_Die%3F"
+   }
+  ],
+  "why": "No ban on the pamphlet in Canada found; what happened is a false-news prosecution of its publisher Zündel. Supreme Court struck the law down in 1992. A Canada Customs ban was searched for, not found."
+ },
+ {
+  "ban_id": 29289,
+  "op": "update",
+  "fields": {
+   "scope_id": 1,
+   "status": "unclear",
+   "description": "In 2015 Venice mayor Luigi Brugnaro had the book withdrawn from the city's nursery schools and kindergartens with dozens of others. Most were later allowed back; books dealing with same-sex parents stayed excluded."
+  },
+  "sources": [
+   {
+    "name": "CBLDF",
+    "url": "https://cbldf.org/2015/07/newly-elected-mayor-of-venice-bans-50-books-from-kindergartens/"
+   },
+   {
+    "name": "Avvenire 2015-08-27",
+    "url": "https://www.avvenire.it/attualita/dal-vaticano-nessun-avallo-ai-libri-gender_20789"
+   }
+  ],
+  "why": "Removal from Venice nursery schools: scope is school, not government. CBLDF: most books returned, only those on homosexuality stayed excluded (Piccolo uovo not named there; a search summary of Star-Advertiser names it). Pope claim is wrong: the Vatican said its reply was no endorsement."
+ },
+ {
+  "ban_id": 29290,
+  "op": "update",
+  "fields": {
+   "scope_id": 1,
+   "year_started": 2015,
+   "year_ended": 2015,
+   "action_type": "restricted",
+   "status": "historical",
+   "description": "In 2015 Venice mayor Luigi Brugnaro had the book withdrawn from the city's nursery schools and kindergartens with dozens of others. It returned a few weeks later after public protest."
+  },
+  "sources": [
+   {
+    "name": "Avvenire",
+    "url": "https://www.avvenire.it/rubriche/di-elefanti-e-topolini/la-paura-di-piccolo-blu-e-piccolo-giallo_113241"
+   },
+   {
+    "name": "CBLDF",
+    "url": "https://cbldf.org/2015/07/newly-elected-mayor-of-venice-bans-50-books-from-kindergartens/"
+   }
+  ],
+  "why": "Temporary removal from Venice nursery schools; Avvenire says it was back a few weeks later."
+ },
+ {
+  "ban_id": 29286,
+  "op": "update",
+  "fields": {
+   "year_started": 2021,
+   "action_type": "restricted",
+   "status": "unclear",
+   "description": "In January 2021 the Budapest Government Office ordered the publisher, Labrisz, to add a disclaimer that the book shows behaviour inconsistent with traditional gender roles. A court later found the procedure unlawful and ordered it redone. The book itself was not banned."
+  },
+  "sources": [
+   {
+    "name": "Reuters via Yahoo",
+    "url": "https://uk.news.yahoo.com/hungarys-government-orders-disclaimers-books-183113508.html"
+   },
+   {
+    "name": "Telex 2022-03-04",
+    "url": "https://telex.hu/belfold/2022/03/04/meseorszag-mindenkie-perek-rendorseg-kormanyhivatal"
+   }
+  ],
+  "why": "Not banned: in January 2021 the Budapest Government Office ordered a disclaimer. A court later found that procedure unlawful and ordered a new one (Telex, March 2022); outcome of the new procedure not found."
+ },
+ {
+  "ban_id": 4721,
+  "op": "source_needed",
+  "fields": {
+   "year_started": null,
+   "status": "unclear",
+   "confidence": "unverified",
+   "description": "Source needed: the 1930 New Zealand ban found so far concerns the film, not the book."
+  },
+  "sources": [
+   {
+    "name": "Papers Past 1930 (search result only)",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/TS19300628.2.110"
+   },
+   {
+    "name": "Te Ara: Censorship (search result only)",
+    "url": "https://teara.govt.nz/en/censorship/page-2"
+   }
+  ],
+  "why": "The 1930 New Zealand ban was on the film (lifted within weeks); contemporary reports say the book was not banned. Book has other bans. Evidence is search summaries of Papers Past: pages could not be loaded."
+ },
+ {
+  "ban_id": 6101,
+  "op": "keep",
+  "fields": {},
+  "sources": [],
+  "why": "Already handled per the task; not re-checked."
+ },
+ {
+  "ban_id": 844,
+  "op": "source_needed",
+  "fields": {
+   "year_started": null,
+   "status": "unclear",
+   "confidence": "unverified",
+   "description": "Source needed: evidence of a Philippine ban. The book was published in 1989, so it cannot have been banned in 1972."
+  },
+  "sources": [
+   {
+    "name": "Wikipedia: List of books banned by governments",
+    "url": "https://en.wikipedia.org/wiki/List_of_books_banned_by_governments"
+   },
+   {
+    "name": "Wikipedia: In Our Image",
+    "url": "https://en.wikipedia.org/wiki/In_Our_Image:_America%27s_Empire_in_the_Philippines"
+   }
+  ],
+  "why": "Impossible date: the book appeared in 1989, after martial law. The cited list no longer includes it. Possibly confused with Pedrosa's Untold Story of Imelda Marcos (banned 1972). Only ban of this book, so no delete."
+ }
+]
