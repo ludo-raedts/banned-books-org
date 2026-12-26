@@ -1,0 +1,330 @@
+{
+ "blurbs": [
+  {
+   "id": "17510",
+   "slug": "american-gods-vol-2-my-ainsel",
+   "verdict": "wrong_work",
+   "why": "German text about Gaiman's 2001 novel, not this graphic-novel adaptation volume"
+  },
+  {
+   "id": "5439",
+   "slug": "art-from-cave-painting-to-street-art-40-000-years-of-creativity",
+   "verdict": "wrong_subject",
+   "why": "Bio of painter/author Stephen Farthing, not the art-history book"
+  },
+  {
+   "id": "36711",
+   "slug": "arte-de-las-putas",
+   "verdict": "non_english",
+   "why": "French; right work (Moratín's poem)"
+  },
+  {
+   "id": "2659",
+   "slug": "assassination-classroom-vol-21",
+   "verdict": "wrong_work",
+   "why": "French text on the whole Assassination Classroom series and anime, not vol. 21"
+  },
+  {
+   "id": "6864",
+   "slug": "ben-tu-min-zhu-fan-gong-huang-yumin-zheng-lun-ji",
+   "verdict": "wrong_subject",
+   "why": "Bio of actress Huang Yi; book is by Huang Yumin"
+  },
+  {
+   "id": "26576",
+   "slug": "black-butler-vol-12",
+   "verdict": "wrong_work",
+   "why": "French text on the whole Black Butler series, not this volume"
+  },
+  {
+   "id": "27034",
+   "slug": "black-butler-vol-8",
+   "verdict": "wrong_work",
+   "why": "French text on the whole Black Butler series, not this volume"
+  },
+  {
+   "id": "1372",
+   "slug": "calvin",
+   "verdict": "wrong_subject",
+   "why": "Bio of Calvin Ford (businessman), not J. R. Ford's Calvin"
+  },
+  {
+   "id": "13327",
+   "slug": "chase-me",
+   "verdict": "wrong_subject",
+   "why": "Bio of actor Bailey Chase, not Tessa Bailey's Chase Me"
+  },
+  {
+   "id": "5484",
+   "slug": "chihuly-on-fire",
+   "verdict": "wrong_subject",
+   "why": "German bio of artist Dale Chihuly, not the book"
+  },
+  {
+   "id": "2661",
+   "slug": "christian-the-hugging-lion",
+   "verdict": "wrong_subject",
+   "why": "Bio of broadcaster Robin Banks, not Christian, the Hugging Lion"
+  },
+  {
+   "id": "26759",
+   "slug": "clinton",
+   "verdict": "wrong_subject",
+   "why": "Bio of motocross rider Clinton Moore, not Jim Moore's Clinton"
+  },
+  {
+   "id": "22777",
+   "slug": "domingo-a-tarde",
+   "verdict": "wrong_work",
+   "why": "French text about the film adaptation of Namora's novel"
+  },
+  {
+   "id": "8909",
+   "slug": "france-a-history-in-art",
+   "verdict": "wrong_subject",
+   "why": "Bio of actress Francesca Marie Smith, not Bradley Smith's book"
+  },
+  {
+   "id": "27227",
+   "slug": "fushigi-yugi-genbu-kaiden-vol-3",
+   "verdict": "wrong_work",
+   "why": "French text on the original Fushigi Yugi manga, not the Genbu Kaiden volume"
+  },
+  {
+   "id": "27228",
+   "slug": "fushigi-yugi-genbu-kaiden-vol-4",
+   "verdict": "wrong_work",
+   "why": "French text on the original Fushigi Yugi manga, not the Genbu Kaiden volume"
+  },
+  {
+   "id": "27229",
+   "slug": "fushigi-yugi-genbu-kaiden-vol-5",
+   "verdict": "wrong_work",
+   "why": "French text on the original Fushigi Yugi manga, not the Genbu Kaiden volume"
+  },
+  {
+   "id": "27230",
+   "slug": "fushigi-yugi-genbu-kaiden-vol-6",
+   "verdict": "wrong_work",
+   "why": "French text on the original Fushigi Yugi manga, not the Genbu Kaiden volume"
+  },
+  {
+   "id": "38128",
+   "slug": "gem-of-the-prairie",
+   "verdict": "wrong_subject",
+   "why": "Bio of author Herbert Asbury that only mentions the book in passing"
+  },
+  {
+   "id": "38328",
+   "slug": "hollywood-babylon",
+   "verdict": "non_english",
+   "why": "French; right work"
+  },
+  {
+   "id": "34133",
+   "slug": "hurskas-kurjuus",
+   "verdict": "non_english",
+   "why": "German; right work"
+  },
+  {
+   "id": "4561",
+   "slug": "i-kill-giants",
+   "verdict": "wrong_work",
+   "why": "German text about the 2017 film adaptation, not the comic"
+  },
+  {
+   "id": "9699",
+   "slug": "infinity",
+   "verdict": "wrong_subject",
+   "why": "About game studio Infinity Ward, not Rachel Ward's Infinity"
+  },
+  {
+   "id": "16953",
+   "slug": "juhannustanssit",
+   "verdict": "wrong_subject",
+   "why": "Bio of author Hannu Salama, not the novel"
+  },
+  {
+   "id": "21794",
+   "slug": "kirche-religion-u-sozialdemokratie",
+   "verdict": "wrong_subject",
+   "why": "Bio of historian Wilfried Feldenkirchen; book is by Emil Felden"
+  },
+  {
+   "id": "30065",
+   "slug": "lelia-sand",
+   "verdict": "non_english",
+   "why": "French; right work (also describes the 1839 revision)"
+  },
+  {
+   "id": "22988",
+   "slug": "lenine-gorki",
+   "verdict": "wrong_subject",
+   "why": "French biography of Lenin himself, not Gorky's book about him"
+  },
+  {
+   "id": "10828",
+   "slug": "marx",
+   "verdict": "wrong_subject",
+   "why": "Bio of Chico Marx"
+  },
+  {
+   "id": "11961",
+   "slug": "me",
+   "verdict": "wrong_subject",
+   "why": "About the Anonymous hacktivist collective, not the 1976 book 'Me'"
+  },
+  {
+   "id": "27400",
+   "slug": "michael-vey-rise-of-the-elgen",
+   "verdict": "wrong_subject",
+   "why": "Bio of author Richard Paul Evans, not this novel"
+  },
+  {
+   "id": "9584",
+   "slug": "minecraft-volume-2",
+   "verdict": "wrong_work",
+   "why": "German text about the Minecraft video game, not this graphic-novel volume"
+  },
+  {
+   "id": "9585",
+   "slug": "minecraft-volume-3",
+   "verdict": "wrong_work",
+   "why": "German text about the Minecraft video game, not this graphic-novel volume"
+  },
+  {
+   "id": "16571",
+   "slug": "mohammed-vi-le-grand-malentendu",
+   "verdict": "wrong_subject",
+   "why": "Bio of footballer Mohammed Kamara"
+  },
+  {
+   "id": "815",
+   "slug": "napoleon-le-petit",
+   "verdict": "non_english",
+   "why": "French; right work"
+  },
+  {
+   "id": "13630",
+   "slug": "no",
+   "verdict": "wrong_subject",
+   "why": "Bio of tennis player Andrey Kuznetsov"
+  },
+  {
+   "id": "7162",
+   "slug": "si-cheng",
+   "verdict": "wrong_subject",
+   "why": "German bio of darts player Han Xicheng"
+  },
+  {
+   "id": "9405",
+   "slug": "talking-in-the-dark-a-poetry-memoir",
+   "verdict": "wrong_subject",
+   "why": "Bio of author Billy Merrell; mentions the book only in passing"
+  },
+  {
+   "id": "33015",
+   "slug": "und-die-bibel-hat-doch-recht",
+   "verdict": "non_english",
+   "why": "German; right work"
+  },
+  {
+   "id": "28941",
+   "slug": "vindiciae-contra-tyrannos-sive-de-principis-in-populum-populique-in-principem",
+   "verdict": "non_english",
+   "why": "French; right work"
+  },
+  {
+   "id": "17734",
+   "slug": "will",
+   "verdict": "wrong_subject",
+   "why": "Bio of politician Will Boyd, not Maria Boyd's novel"
+  },
+  {
+   "id": "6130",
+   "slug": "world-art",
+   "verdict": "wrong_subject",
+   "why": "Bio of cartoonist Larry Marder, not World Art"
+  },
+  {
+   "id": "7661",
+   "slug": "zheng-xi-ren",
+   "verdict": "wrong_subject",
+   "why": "Bio of sprinter Zheng Chen"
+  }
+ ],
+ "oldtexts": [
+  {
+   "id": "870",
+   "slug": "rangila-rasul",
+   "field": "description_book",
+   "old_sentence_exact": "M.A. Chamupati's 1927 Punjabi pamphlet depicted the Prophet Muhammad in an unflattering light, triggering widespread riots across British India.",
+   "new_sentence_or_empty": "Pandit Chamupati's pamphlet, published anonymously in Urdu in Lahore in 1924, depicted the Prophet Muhammad in an unflattering light; in 1927 the controversy over it fed riots in British India.",
+   "source_url": "https://en.wikipedia.org/wiki/Rangila_Rasul",
+   "why": "Wrong year and language: published May 1924 in Urdu."
+  },
+  {
+   "id": "870",
+   "slug": "rangila-rasul",
+   "field": "description_book",
+   "old_sentence_exact": "A Muslim publisher was arrested for printing it; the Hindu publisher who had commissioned it was assassinated.",
+   "new_sentence_or_empty": "Its Hindu publisher, Mahashe Rajpal, was prosecuted, acquitted on appeal, and assassinated in 1929.",
+   "source_url": "https://en.wikipedia.org/wiki/Rangila_Rasul",
+   "why": "There was no Muslim publisher; the one publisher was Rajpal. He was acquitted by the High Court in 1927; the source also reports a later magistrate sentence, freed on appeal 1928."
+  },
+  {
+   "id": "870",
+   "slug": "rangila-rasul",
+   "field": "description_book",
+   "old_sentence_exact": "The British colonial government, unwilling to be seen as taking sides, passed legislation criminalizing attacks on religious beliefs — a law whose descendants still shape Pakistan's blasphemy laws today.",
+   "new_sentence_or_empty": "In 1927 the colonial government passed legislation criminalising deliberate insults to religious belief (Section 295A), the basis of later blasphemy provisions in Pakistan.",
+   "source_url": "https://en.wikipedia.org/wiki/Rangila_Rasul",
+   "why": "The motive ('unwilling to be seen as taking sides') is unsupported."
+  },
+  {
+   "id": "53",
+   "slug": "tropic-of-cancer",
+   "field": "censorship_context",
+   "old_sentence_exact": "On June 22, 1964, the U.S. Supreme Court ruled in Grove Press v. Gerstein that Tropic of Cancer was not obscene because of its literary merits and dismissed the lower court decisions.",
+   "new_sentence_or_empty": "On June 22, 1964, the U.S. Supreme Court reversed a Florida judgment against Tropic of Cancer in a brief unsigned ruling, Grove Press v. Gerstein.",
+   "source_url": "https://supreme.justia.com/cases/federal/us/378/577/",
+   "why": "The per curiam gives no reasoning (no majority 'literary merits' holding) and reversed one Florida judgment; it did not dismiss 'the lower court decisions'. The preceding sentence (port seizure, district court ordered destruction) checks out."
+  },
+  {
+   "id": "10",
+   "slug": "lady-chatterleys-lover",
+   "field": "ban_note:1810",
+   "old_sentence_exact": "Banned under apartheid Publications Act for explicit sexual content.",
+   "new_sentence_or_empty": "Banned in South Africa for explicit sexual content.",
+   "source_url": "https://lawlibrary.org.za/akn/za/act/1974/42/eng@1974-10-09/source",
+   "why": "Ban is dated 1955, but the Publications and Entertainments Act is from 1963 and the Publications Act from 1974. The year 1955 itself could not be verified either way."
+  },
+  {
+   "id": "10",
+   "slug": "lady-chatterleys-lover",
+   "field": "ban_note:4723",
+   "old_sentence_exact": "Translator Sei Itō and editor Kyujiro Koyama were convicted by the Supreme Court in 1957 in the landmark Chatterley Case.",
+   "new_sentence_or_empty": "In 1957 the Supreme Court upheld the convictions of translator Sei Itō and publisher Hisajirō Oyama in the landmark Chatterley Case.",
+   "source_url": "https://en.wikipedia.org/wiki/Lady_Chatterley%27s_Lover",
+   "why": "Name misread (小山久二郎 = Oyama Hisajirō), he was the publisher, and the Supreme Court upheld convictions rather than convicting."
+  },
+  {
+   "id": "10",
+   "slug": "lady-chatterleys-lover",
+   "field": "ban.status:13107",
+   "old_sentence_exact": "active",
+   "new_sentence_or_empty": "historical",
+   "source_url": "https://en.wikipedia.org/wiki/Lady_Chatterley%27s_Lover",
+   "why": "Not a text sentence: the Canada row is 'active', but the Supreme Court of Canada held in 1962 that the book was not obscene. Optional note addition: 'The Court ruled 5-4 that the book was not obscene.'"
+  },
+  {
+   "id": "64",
+   "slug": "all-quiet-on-the-western-front",
+   "field": "ban_note:13084",
+   "old_sentence_exact": "Banned in Austria as it was considered anti-war propaganda.",
+   "new_sentence_or_empty": "In 1929 Austrian soldiers were forbidden to read the book.",
+   "source_url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front",
+   "why": "Source documents only a prohibition on soldiers, not a national ban (also check scope/action_type of this row)."
+  }
+ ]
+}
