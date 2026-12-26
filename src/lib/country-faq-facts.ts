@@ -62,7 +62,7 @@ export const COUNTRY_FAQ_FACTS: Record<string, CountryFaqFacts> = {
       'the Ministry of Justice (which maintains the Federal List of Extremist Materials) and Roskomnadzor',
     readingLegal: 'criminal',
     readingNote:
-      'Possession of materials on the Federal List of Extremist Materials is an offence under Articles 20.29 and 282.2. Russia’s 2022 "discrediting the armed forces" law and 2023 expansion of the "LGBT propaganda" ban have extended the list to anti-war and LGBTQ+ titles. Risk of prosecution depends on the title and the readers’ visibility (libraries, schools, journalists most exposed).',
+      'Mass distribution of materials on the Federal List of Extremist Materials, or producing or storing them for that purpose, is an administrative offence under Article 20.29 of the Code of Administrative Offences. Russia’s 2022 "discrediting the armed forces" law and 2023 expansion of the "LGBT propaganda" ban have extended the list to anti-war and LGBTQ+ titles. Risk of prosecution depends on the title and the readers’ visibility (libraries, schools, journalists most exposed).',
     purchaseLegal: 'restricted',
     purchaseNote:
       'Books on the extremist register are pulled from Russian booksellers; importing physical copies risks customs seizure. Online and e-book channels persist via VPN but are themselves increasingly restricted.',

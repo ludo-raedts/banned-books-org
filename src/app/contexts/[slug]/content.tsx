@@ -210,7 +210,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
   'russia-federal-extremist-list': {
     dek:
-      'Russia’s Federal List of Extremist Materials is the state register of works that courts have ruled “extremist.” Maintained by the Ministry of Justice since 2007, it had grown past 5,300 entries — books, leaflets, websites, songs and videos — and ranges from genuine hate literature to peaceful religious and political texts. Producing, storing or distributing a listed work is a criminal offence in Russia.',
+      'Russia’s Federal List of Extremist Materials is the state register of works that courts have ruled “extremist.” Maintained by the Ministry of Justice since 2007, it had grown past 5,300 entries — books, leaflets, websites, songs and videos — and ranges from genuine hate literature to peaceful religious and political texts. Distributing a listed work, or producing or storing it for distribution, is prohibited in Russia.',
     body: (
       <>
         <h2>What it is</h2>
@@ -228,9 +228,10 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
           The list rests on <strong>Federal Law No. 114-FZ, “On Countering Extremist
           Activity,”</strong> enacted on <strong>25 July 2002</strong>. Article 13 of that law
           directs the Ministry of Justice to maintain a single federal list; the ministry has
-          published it since <strong>14 July 2007</strong>. Once a work is listed, its production,
-          storage and distribution — including online quotation outside academic work — becomes an
-          offence.
+          published it since <strong>14 July 2007</strong>. Once a work is listed, its distribution, and its
+          production or storage for distribution, are prohibited; mass distribution, or production or
+          storage for that purpose, is an administrative offence (Code of Administrative Offences,
+          Article 20.29).
         </p>
 
         <h2>How material is added</h2>
@@ -321,10 +322,11 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
         <h2>How far the minister’s discretion reaches</h2>
         <p>
-          A 1987 amendment inserted an <strong>ouster clause</strong> that placed the minister’s
-          decisions beyond review by the courts — for years a ban was effectively final. A 2012
-          amendment rolled back the annual-licence requirement and the language of “absolute
-          discretion,” restoring a measure of judicial oversight. The power to prohibit
+          A 1987 amendment inserted an <strong>ouster clause</strong> (section 13A) stopping the courts
+          from questioning the minister’s decisions to refuse, revoke or suspend printing licences
+          and permits. Book bans could still be challenged: in 2010 the High Court quashed a ban on a
+          book published by Sisters in Islam. A 2012 amendment deleted the ouster wording and, for
+          licences and newspaper permits, the words &ldquo;absolute discretion&rdquo;. The power to prohibit
           publications, however, remains.
         </p>
 
@@ -545,12 +547,12 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
 
   'loi-gayssot': {
     dek:
-      'France’s 1990 Gayssot Act made it a crime to deny the Nazi crimes against humanity established at Nuremberg. The denial works listed here were banned by ministerial order under the 1949 law on publications for young people, not under this Act.',
+      'France’s 1990 Gayssot Act made it a crime to deny the Nazi crimes against humanity established at Nuremberg. The denial works listed here were banned by ministerial order under Article 14 of the 1881 press law, which then let the Interior Minister ban foreign publications (repealed in 2004), not under this Act.',
     hero: {
       src: '/laws/oradour.jpg',
       alt: 'The preserved ruins of Oradour-sur-Glane, the French village destroyed in the 1944 SS massacre.',
       caption:
-        'The ruins of Oradour-sur-Glane, kept as a memorial to the 642 civilians killed by the Waffen-SS in June 1944. Vincent Reynouard’s attempt to recast that massacre was prosecuted under the Gayssot Act.',
+        'The ruins of Oradour-sur-Glane, kept as a memorial to the 642 civilians killed by the Waffen-SS in June 1944. Vincent Reynouard’s book attempting to recast that massacre was banned by ministerial order in 1997; a court annulled the ban in 2002.',
       credit: '© L. Raedts',
     },
     body: (
@@ -586,8 +588,8 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
           Faurisson was among the first convicted under the new statute. The philosopher Roger
           Garaudy was convicted in 1998 for <em>Les Mythes fondateurs de la politique
           israélienne</em>. Vincent Reynouard has been convicted repeatedly and has spent years
-          as a fugitive across Europe. Several of the works documented in this archive were
-          banned by ministerial decree or prosecuted on this basis.
+          as a fugitive across Europe. The denial works listed here, however, were
+          banned by ministerial order under a different law, not under this Act.
         </p>
 
         <h2>It remains contested</h2>
@@ -618,7 +620,7 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
     ),
     listHeading: 'Holocaust-denial works in this archive banned in France',
     listIntro:
-      'Denial works banned by ministerial order under Article 14 of the 1949 law. Each carries an editorial note; commercial links are suppressed.',
+      'Denial works banned by ministerial order under Article 14 of the 1881 press law, on foreign publications. Each carries an editorial note; commercial links are suppressed.',
     sources: (
       <ul className="list-disc pl-5 space-y-1">
         <li>
@@ -672,8 +674,11 @@ export const CONTEXT_CONTENT: Record<string, ContextContent> = {
         <h2>How books were censored</h2>
         <p>
           Brandão dates the censorship of books to{' '}
-          <strong>Decreto n.º 22 469 of 11 April 1933</strong>, which placed books under prior
-          censorship alongside the press. The censors’ blue pencil — the <em>lápis azul</em> — cut
+          <strong>Decreto n.º 22 469 of 11 April 1933</strong>, which in his account extended prior
+          censorship to books. The decree’s article 2, however, keeps prior censorship for
+          periodicals and for leaflets, pamphlets, posters and other publications on political or
+          social matters without naming books, and the Gulbenkian art library notes that literary
+          works were generally censored after publication, by seizing the edition. The censors’ blue pencil — the <em>lápis azul</em> — cut
           and suppressed works throughout the regime’s life. Targets included communist and
           socialist texts, the <strong>neo-realist</strong> writers (Alves Redol, Soeiro Pereira
           Gomes), best-selling novelists such as <strong>Jorge Amado</strong> and{' '}

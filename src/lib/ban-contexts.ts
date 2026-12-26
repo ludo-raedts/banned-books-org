@@ -100,7 +100,7 @@ export const BAN_CONTEXTS: BanContext[] = [
     title: 'The Loi Gayssot',
     badge: 'France · 1990 law',
     short:
-      'This book was banned in France by ministerial order under Article 14 of the 1949 law on publications for young people, not under the Loi Gayssot. The Loi Gayssot of 1990 is France’s wider law on Holocaust denial: it makes it a criminal offence to dispute the Nazi crimes against humanity established at Nuremberg.',
+      'This book was banned in France by ministerial order under Article 14 of the 1881 press law, which then let the Interior Minister ban foreign publications (repealed in 2004), not under the Loi Gayssot. The Loi Gayssot of 1990 is France’s wider law on Holocaust denial: it makes it a criminal offence to dispute the Nazi crimes against humanity established at Nuremberg.',
     hasHub: true,
     country: 'FR',
     countryCard: {
