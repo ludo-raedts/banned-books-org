@@ -1,0 +1,2006 @@
+[
+ {
+  "slug": "wu-gui-yuan-zhu",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "high",
+    "claim": "Record describes the banned 物歸原主 as a 2011 adult title with genres political non-fiction/memoir",
+    "evidence": "The listed 物歸原主 is a title by the CUHK Centre for Sign Linguistics and Deaf Studies with Zunzi (a sign-language children's series: neighbouring rows are \"Mum's good helper\", \"A walk in the park\"), removed from public libraries 2023-05-12. The record has been merged with a different work of the same romanisation: a construction-law textbook.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9787121135187.json ; https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "description_book",
+    "class": "error",
+    "severity": "high",
+    "claim": "Description of a construction engineering law textbook",
+    "evidence": "It is the Open Library blurb of \"Jian zhu gong cheng fa gui yuan li yu shi wu\" (Chen Zheng, Liu Guohua; Beijing 2011), a different book.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9787121135187.json ; https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "isbn13",
+    "class": "error",
+    "severity": "high",
+    "claim": "9787121135187 (and the cover from the same OL edition)",
+    "evidence": "ISBN and cover id 9327544 belong to the construction-law textbook, 2nd ed., Publishing House of Electronics Industry.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9787121135187.json ; https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "high",
+    "claim": "2011",
+    "evidence": "2011 is the textbook's publication year, not that of the banned work.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9787121135187.json ; https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "political (presented as stated, not inferred)",
+    "evidence": "The cited Wikipedia table has no reason column. Press reports tie the removal to illustrator Zunzi being a political cartoonist, not to the content.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "description_ban",
+    "class": "error",
+    "severity": "low",
+    "claim": "Banned \"at the government level ... due to its political content\" (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "Removal was from public libraries, targeted at Zunzi as a person; no content ground is recorded.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "censorship_context",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned for themes of identity and political change, as challenging the government narrative or inciting dissent (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "No source says this of this children's title.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "prelude-in-prague-a-story-of-the-war-of-1938",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "low",
+    "claim": "1937",
+    "evidence": "First published 1935 by George Newnes (Wikipedia bibliography says 1934). 1937 is the Robert Hale edition named on the Nazi list.",
+    "evidence_url_or_file": "https://airminded.org/?p=171 ; /Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   },
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "low",
+    "claim": "Sidney Fowler-Wright",
+    "evidence": "The author is (Sydney) S. Fowler Wright; no hyphen. The list's form was copied.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/S._Fowler_Wright"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "challenge",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "isbn13",
+    "class": "error",
+    "severity": "high",
+    "claim": "9780602264246",
+    "evidence": "This ISBN is \"Challenge Science\" (Ginn & Company, 1995), a school science book. The banned item was gazetted in 1951 with no author, publisher or language.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780602264246.json ; /Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json"
+   },
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "Genres young-adult, coming-of-age",
+    "evidence": "The KDN row holds only the title \"CHALLENGE\" among 1951 political periodicals (Communist International, Free Press, Die Welt ...). Nothing supports a YA novel; it may well be a periodical.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-holocaust-a-primary-source-history",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "Genre historical-fiction",
+    "evidence": "It is a 48-page juvenile non-fiction book (In Their Own Words series).",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780836859799.json"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned for political content and themes of race and colonialism, decided by local school boards (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "PEN row gives only Monroe County Schools, Feb 2025, Banned; no reason or deciding body.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "bartholomaeus-traheron-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "institutionum-historiae-christianae-compendium",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "high",
+    "claim": "Johann Lorenz von Mosheim",
+    "evidence": "The Index line reads \"Institutionum historiae christianae compendium. Auctore Joan. Petro Millero. Decr. 14. Apr. 1755\". The compendium is by Johann Peter Miller; it sits under Mosheim because it abridges Mosheim.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/index-1877/index-1877-djvu.txt line 17584"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "teds-here",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "1969",
+    "evidence": "The source gives no date; the year is an estimate from the list number (the ban note discloses this).",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/south-africa-jacobsen-2026-12-14.json"
+   }
+  ],
+  "not_verifiable": [
+   "title/author/bans: checked against the local OCR extraction only; no external trace of the book, Jacobsen scan not consulted",
+   "first_published_year: null, nothing found"
+  ]
+ },
+ {
+  "slug": "burned",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Challenged for explicit depictions of sexual abuse (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "The abuse in Burned is physical violence by an alcoholic father; the sexual content is a consensual relationship.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Burned_(Hopkins_novel)"
+   },
+   {
+    "field": "bans[Jim Hogg County ISD].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "2025",
+    "evidence": "The tracker row has no date and no PEN status; only \"Removed from Collection\".",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   }
+  ],
+  "not_verifiable": [
+   "McAllen ISD ban: cited district page is JS-rendered and showed no title list",
+   "Jackson-Madison County Library ban: archive.ph source not fetched (Magnusson row matches)"
+  ]
+ },
+ {
+  "slug": "carta-ao-partido-operario-polaco",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "original_language es",
+    "evidence": "The open letter was written in Polish (List otwarty do partii, 1965).",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Open_Letter_to_the_Party"
+   },
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "low",
+    "claim": "1969",
+    "evidence": "Written and circulated in March 1965, published in Polish in exile in 1966. 1969 is at most the Portuguese edition (and Brandão's mixed edition-or-ban year).",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Open_Letter_to_the_Party"
+   },
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "1969",
+    "evidence": "Source field means \"edition or prohibition year\"; the ban note says so itself.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/portugal-estado-novo-2026-06-28.json"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-murder-of-king-tut-the-plot-to-kill-the-child-king-a-nonfiction-thriller",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "class": "missing",
+    "severity": "low",
+    "claim": "Only James Patterson",
+    "evidence": "Co-author Martin Dugard is missing, though PEN lists Dugard and the book description names Dugard.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv ; https://openlibrary.org"
+   },
+   {
+    "field": "censorship_context",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "District restricted the book \"citing political content and violence\" (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "PEN records only \"Banned pending investigation\", initiated by Administration; no reason was cited. Those reasons are the site's inferred tags.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Restricted \"due to concerns over political content and violence\" (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "Same: no reason in the source.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "girl-in-the-shadows",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "bruderlichkeit",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "low",
+    "claim": "1927",
+    "evidence": "First published 1922 (Grethlein); 1927 is the Fikentscher edition cited on the list. DNB has 1922.",
+    "evidence_url_or_file": "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3DBr%C3%BCderlichkeit%20and%20atr%3DBloem&recordSchema=oai_dc"
+   }
+  ],
+  "not_verifiable": [
+   "isbn13 9780270413328: not found in Open Library or web search"
+  ]
+ },
+ {
+  "slug": "die-entstehung-der-raterepublik-ungarn",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "lustful-maids",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "title/author beyond the KDN row (no external trace); reasons are inferred from the title only and labelled as such"
+  ]
+ },
+ {
+  "slug": "house-of-sand-and-fog",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Restricted over concerns about violence, race and colonialism, and immorality (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "PEN gives no reason; only \"Banned by restriction\", Administration, June 2024.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-pericles-commission",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-knockout-queen",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "we-now-return-to-regular-life",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned in 2025 \"due to its LGBTQ+ content\" (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "PEN gives no reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "party",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_book",
+    "class": "thin",
+    "severity": "low",
+    "claim": "Blurb ends with \"From the Hardcover edition.\"",
+    "evidence": "Scraping residue in the displayed description.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780375863936"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Restricted for LGBTQ+ and sexual content, as determined by the administration (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "PEN gives the initiator but no reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "henricus-ertzberg-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "we-will-not-cease",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_book",
+    "class": "error",
+    "severity": "low",
+    "claim": "\"In 1915, when he was 33, Baxter was arrested, sent to prison, then shipped under guard to Europe\"",
+    "evidence": "NZ conscription dates from 1916; Baxter was arrested in March 1917 (aged 35) and shipped on the Waitemata in July 1917.",
+    "evidence_url_or_file": "https://teara.govt.nz/en/biographies/3b19/baxter-archibald-mccoll-learmond ; https://en.wikipedia.org/wiki/Archibald_Baxter"
+   },
+   {
+    "field": "description_ban",
+    "class": "error",
+    "severity": "low",
+    "claim": "Ban reflected concerns over political implications \"during World War I\" (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "The 1941 ban was a Second World War censorship measure.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/List_of_books_banned_in_New_Zealand"
+   }
+  ],
+  "not_verifiable": [
+   "the 1941 ban beyond the cited Wikipedia table (its sources Taylor 1986 and Simpson 1992 not consulted)"
+  ]
+ },
+ {
+  "slug": "playboy",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_book",
+    "class": "thin",
+    "severity": "low",
+    "claim": "\"No verified description of this work exists ... A previous AI-generated plot summary ... has been removed\"",
+    "evidence": "Displayed as About this book; editorial process note, says nothing about the work.",
+    "evidence_url_or_file": "src/app/books/[slug]/page.tsx"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "never-so-green",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_book",
+    "class": "error",
+    "severity": "low",
+    "claim": "Description starts \"Counter School's out in Big River\"",
+    "evidence": "Stray word \"Counter\" (scrape artifact) in the displayed text.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780374355098"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned \"due to concerns over immorality\" (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "PEN gives no reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "strep-tease",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "title",
+    "class": "error",
+    "severity": "low",
+    "claim": "Strep-tease",
+    "evidence": "The novel is \"Strip-tease\" (Corregidor, 1976); the Córdoba catalogue's typo was copied.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=strip-tease&author=Enrique+Medina ; /Users/ludoraedts/projects/banned-books-org/data/apm-biblioteca-batch1.json"
+   },
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "low",
+    "claim": "\"Medina, Enrique\"",
+    "evidence": "Name stored inverted as display name.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/apm-biblioteca-batch1.json"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "1976.",
+    "evidence_url_or_file": "https://es.wikipedia.org/wiki/Enrique_Medina"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-fixer",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[Beaufort County School District 2022-23]",
+    "class": "error",
+    "severity": "high",
+    "claim": "Malamud's The Fixer restricted by Beaufort County School District",
+    "evidence": "The PEN 2022-23 row (October 2022) is \"The Fixer\" by Jennifer Lynn Barnes (series The Fixer), a different book. No Malamud row exists for this district.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2022-23.csv"
+   },
+   {
+    "field": "bans[Martin County Schools 2022-23]",
+    "class": "error",
+    "severity": "high",
+    "claim": "Malamud's The Fixer banned by Martin County Schools",
+    "evidence": "The PEN 2022-23 row (March 2023) is \"The Fixer\" by Jennifer Lynn Barnes (series The Fixer), a different book. No Malamud row exists for this district.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2022-23.csv"
+   },
+   {
+    "field": "description_book",
+    "class": "error",
+    "severity": "low",
+    "claim": "\"...arrest, imprisonment, and the subsequent show trial\"",
+    "evidence": "The novel ends as Bok is being taken to trial; no trial is narrated.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/The_Fixer_(Malamud_novel)"
+   },
+   {
+    "field": "isbn13",
+    "class": "error",
+    "severity": "low",
+    "claim": "9780394299549",
+    "evidence": "ISBN of a Random House Audio edition (1987), not the book.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780394299549.json"
+   },
+   {
+    "field": "record",
+    "class": "missing",
+    "severity": "low",
+    "claim": "Ban text cites New York removal and Board of Education v. Pico (Text is not rendered: only human_curated ban texts / vetted histories are shown.)",
+    "evidence": "No New York (Island Trees, 1976) ban event among the bans.",
+    "evidence_url_or_file": "Board of Education v. Pico, 457 U.S. 853"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "verschworung-gegen-die-sowjetunion-und-den-weltfrieden",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "severity": "low",
+    "claim": "1938",
+    "evidence": "Year is the edition date of the list (Stand 31.12.1938), not a known prohibition date; the import seed says so itself, and the record carries no note saying this.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": [
+   "live source page (berlin.de returned 403; checked against the local seed with ocr_line)"
+  ]
+ },
+ {
+  "slug": "desperta-inglaterra",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "severity": "low",
+    "claim": "Gimenez Caballero",
+    "evidence": "Author is Ernesto Giménez Caballero; first name and accent missing (source column has surname only).",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/portugal-estado-novo-2026-06-28.json (and the Brandão PDF, rows 133 and 251)",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year (no record of this Portuguese edition found)",
+   "bans[0].reasons (source gives no per-title reason; political is plausible)"
+  ]
+ },
+ {
+  "slug": "the-other-family-doctor-a-veterinarian-explores-what-animals-can-teach-us-about-love-life-and-mortality",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Published 14 March 2023.",
+    "evidence_url_or_file": "https://www.kirkusreviews.com/book-reviews/karen-fine/the-other-family-doctor-veterinarian/print",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "cong-bolin-wei-qiang-dao-tianan-men-cong-deguo-kan-zhongguo-de-xian-dai-hua-zhi-lu",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "severity": "low",
+    "claim": "2023",
+    "evidence": "The table column is 'Disclosure date' (2023-05-28), not the date of removal.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong#List_of_banned_books",
+    "class": "unsupported"
+   },
+   {
+    "field": "description_ban",
+    "severity": "low",
+    "claim": "banned at the government level (not rendered: status auto_rejected_low_quality)",
+    "evidence": "The source ticks only 'Banned by Public Libraries'; the ban row itself says public_library. The closing sentence is generic filler.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong#List_of_banned_books",
+    "class": "error"
+   },
+   {
+    "field": "record",
+    "severity": "low",
+    "claim": "genre 'historical-fiction'",
+    "evidence": "The work is a non-fiction political/travel book comparing Germany and China ('from Germany, looking at China's road to modernisation'), not a novel.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9789867178909.json",
+    "class": "error"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "volunteers-growing-up-in-the-forever-war",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Algonquin, 9 November 2021.",
+    "evidence_url_or_file": "https://www.hachettebookgroup.com/titles/jerad-w-alexander/volunteers/9781643752181/",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "clodia",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "bans[0].year_started (estimated from list number, as the record says; Gazette not checked)"
+  ]
+ },
+ {
+  "slug": "du-er-den-forste-kvinne",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "severity": "high",
+    "claim": "political (shown as a source-stated reason)",
+    "evidence": "The PM annex gives no reason for any title. Berg's 1935 novel was controversial for its treatment of sexuality (author nicknamed 'rikspornograf'), so 'political' is unsupported and probably wrong.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/source-research/norway-beslaglagte-1944-ocr.txt (line 853 and preamble) ; https://en.wikipedia.org/wiki/Lars_Berg",
+    "class": "unsupported"
+   },
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Tiden, 1935 (National Library of Norway catalogue lists 1935 and 1959 editions).",
+    "evidence_url_or_file": "https://api.nb.no/catalog/v1/items?q=%22Du%20er%20den%20f%C3%B8rste%20kvinne%22",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "croix-gammees-sur-leurope-centrale",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "severity": "high",
+    "claim": "1940",
+    "evidence": "The only cited source is the 3rd edition of May 1943; it shows the entry 'OUDARD. Croix gammées sur l'Europe Centrale. Éditions de France' but no 1940 listing. Presence on the 1940 Liste Otto was not established.",
+    "evidence_url_or_file": "https://fr.wikisource.org/wiki/Ouvrages_litt%C3%A9raires_non_d%C3%A9sirables_en_France/Liste_Kl-Z",
+    "class": "unsupported"
+   },
+   {
+    "field": "author",
+    "severity": "low",
+    "claim": "Oudard",
+    "evidence": "Georges Oudard.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=Croix+gamm%C3%A9es+sur+l%27Europe+centrale",
+    "class": "missing"
+   },
+   {
+    "field": "description_ban",
+    "severity": "low",
+    "claim": "banned in 1940; \"literary work\"; reason determined by the Propaganda-Abteilung (not rendered: auto_rejected_low_quality)",
+    "evidence": "Source shows a 1943 list entry without any reason.",
+    "evidence_url_or_file": "https://fr.wikisource.org/wiki/Ouvrages_litt%C3%A9raires_non_d%C3%A9sirables_en_France/Liste_Kl-Z",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "geralds-game",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_book",
+    "severity": "low",
+    "claim": "ends with '([source][1]) [1]: https://www.stephenking.com/...'",
+    "evidence": "Raw Markdown link residue; the page prints description_book as plain text.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/src/app/books/[slug]/page.tsx:1967",
+    "class": "error"
+   },
+   {
+    "field": "isbn13",
+    "severity": "low",
+    "claim": "9780453008006",
+    "evidence": "This is the HighBridge audio CD edition (ISBN-10 0453008003), not the book.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780453008006.json",
+    "class": "error"
+   },
+   {
+    "field": "description_ban",
+    "severity": "low",
+    "claim": "banned during 2024-2025 due to explicit sexual content and graphic violence (not rendered: status null, only human_curated is shown)",
+    "evidence": "PEN Index rows give no reason (all reasons on the ban rows are inferred), and the bans run 2023-2026, not one school year.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv ; data/pen-2024-25.csv",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "sex-cults",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year",
+   "bans[0].year_started (estimated from list number; Gazette not checked)"
+  ]
+ },
+ {
+  "slug": "sowjetarmee-und-weltrevolution",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Th. (Theodor) Adamheit; a 1942 Nibelungen-Verlag edition is catalogued. Whether an earlier edition under this title exists was not established.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?q=Sowjetarmee+und+Weltrevolution",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "unfit-for-command",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "severity": "low",
+    "claim": "John E O'Neill only",
+    "evidence": "Co-author Jerome R. Corsi is omitted.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=Unfit+for+command",
+    "class": "missing"
+   },
+   {
+    "field": "description_book",
+    "severity": "low",
+    "claim": "jacket copy: 'all three of John Kerry's Purple Hearts were for minor injuries', 'the true John Kerry', 'prepare to be shocked'",
+    "evidence": "Publisher marketing that presents disputed campaign allegations in promotional voice (ends with \"- Jacket.\"), not a description of the book.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9781596981102.json",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "weibstolle-manner-mannstolle-weiber",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "severity": "low",
+    "claim": "1938",
+    "evidence": "Year is the edition date of the list (Stand 31.12.1938), not a known prohibition date; the import seed says so itself, and the record carries no note saying this.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "unsupported"
+   },
+   {
+    "field": "bans[0].reasons",
+    "severity": "high",
+    "claim": "political (shown as a source-stated reason)",
+    "evidence": "The list gives no per-title reason; 'political' is a batch default in the seed. The 1921 Orania title ('man-crazy women, woman-crazy men') reads as a sex-themed book, so 'political' is very probably wrong.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": [
+   "live source page (berlin.de returned 403; checked against the local seed with ocr_line)"
+  ]
+ },
+ {
+  "slug": "nagra-tankar-nedskrifna-under-roda-barbaricts-dagar",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "title",
+    "severity": "low",
+    "claim": "'barbaricts'",
+    "evidence": "'barbaricts' is not a Swedish word; it should be 'barbariets' (days of the red barbarism). The typo is in Ekholm's appendix and was copied. No library record found to confirm the printed title.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/source-research/finland-ekholm-raw.txt:13061",
+    "class": "error"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year (Finna blocked by bot check)"
+  ]
+ },
+ {
+  "slug": "ist-die-nsdap",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "severity": "low",
+    "claim": "1938",
+    "evidence": "Year is the edition date of the list (Stand 31.12.1938), not a known prohibition date; the import seed says so itself, and the record carries no note saying this.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "unsupported"
+   },
+   {
+    "field": "title",
+    "severity": "high",
+    "claim": "Ist die NSDAP",
+    "evidence": "Truncated at the abbreviation full stop. Source line: 'David, F.: Ist die NSDAP. eine sozialistische Partei? Berlin: Internat. Arbeiter-Verl. 1933.' Full title: 'Ist die NSDAP eine sozialistische Partei?'. The rest of the title was parsed into publication_place.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "error"
+   }
+  ],
+  "not_verifiable": [
+   "live source page (berlin.de returned 403; checked against the local seed with ocr_line)"
+  ]
+ },
+ {
+  "slug": "democracy-in-black-how-race-still-enslaves-the-american-soul",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Crown, 2016.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=Democracy+in+Black&author=Glaude",
+    "class": "missing"
+   },
+   {
+    "field": "bans[0].status",
+    "severity": "low",
+    "claim": "rescinded (2025)",
+    "evidence": "The cited AP story says most books went back; about 20 stayed out and no source checked names this title as returned. Very likely but not shown for this book.",
+    "evidence_url_or_file": "https://www.goodmorningamerica.com/amp/news/story/navy-reverses-dei-book-ban-after-pentagon-review-122081512",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": [
+   "title-level return to the shelves; AP/news4jax and Navy list pages blocked automated fetch"
+  ]
+ },
+ {
+  "slug": "apa-apa-pakaian-berwarna-kuning-dan-yang-mengandungi-perkataan-bersih-4-dan-apa-apa-bahan-bercetak-lain-dan-risalah-yang-mendorong-kepada-perhimpunan-bersih-4",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].status",
+    "severity": "high",
+    "claim": "active",
+    "evidence": "The Court of Appeal quashed the Bersih 4 ban order on 29 August 2016. No later reversal found.",
+    "evidence_url_or_file": "https://www.malaymail.com/news/malaysia/2016/08/29/court-of-appeal-allows-bersih-2.0s-appeal-quashes-t-shirt-ban/1194137",
+    "class": "error"
+   },
+   {
+    "field": "record",
+    "severity": "high",
+    "claim": "listed as a book (genres non-fiction / political non-fiction, author Anonymous)",
+    "evidence": "Not a book: the gazette order prohibits yellow clothing bearing 'Bersih 4' and other printed material and leaflets promoting the rally. The 'title' is the text of the order.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json (bil 3005) ; https://www.malaymail.com/news/malaysia/2016/08/29/court-of-appeal-allows-bersih-2.0s-appeal-quashes-t-shirt-ban/1194137",
+    "class": "error"
+   }
+  ],
+  "not_verifiable": [
+   "KDN e-PQ register (timed out; checked against local seed)"
+  ]
+ },
+ {
+  "slug": "socialism-and-communism",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "KDN e-PQ register (timed out; matches local seed: L.N.329, 1952-06-12)",
+   "first_published_year",
+   "bans[0].status"
+  ]
+ },
+ {
+  "slug": "theses-theologicae-de-gratia-libero-arbitrio-praedestinatione-etc-in-quibus",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Theses condemned by decree of 1 August 1641 and answering Jansen's Augustinus (1640), so published 1640-41.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/index-1877/index-1877-djvu.txt:13656",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": [
+   "author spelling (OCR reads \"Jonsue\"; \"Jonghe\" is a reconstruction not checked on the page scan)"
+  ]
+ },
+ {
+  "slug": "gaspare-morardo-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "es-bitzeli-walt",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "severity": "low",
+    "claim": "1938",
+    "evidence": "Year is the edition date of the list (Stand 31.12.1938), not a known prohibition date; the import seed says so itself, and the record carries no note saying this.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "unsupported"
+   },
+   {
+    "field": "bans[0].reasons",
+    "severity": "low",
+    "claim": "political",
+    "evidence": "Source gives only author, title, place, publisher and year; reason is a batch default in the seed.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json",
+    "class": "unsupported"
+   }
+  ],
+  "not_verifiable": [
+   "live source page (berlin.de returned 403; checked against the local seed with ocr_line)"
+  ]
+ },
+ {
+  "slug": "case-of-the-village-tramp",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "bans[0].year_started (estimated from list number; Gazette not checked)"
+  ]
+ },
+ {
+  "slug": "casais-trocados",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "severity": "high",
+    "claim": "political (shown as a source-stated reason)",
+    "evidence": "Brandão's table has only title, author, publisher and year, no reason. 'Casais trocados' is the Portuguese edition of Updike's sex-centred novel Couples, so 'political' is very probably wrong.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/portugal-estado-novo-2026-06-28.json (and the Brandão PDF, rows 133 and 251)",
+    "class": "unsupported"
+   },
+   {
+    "field": "first_published_year",
+    "severity": "low",
+    "claim": "null",
+    "evidence": "Couples was first published in 1968; the record does not identify the work as Couples.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=Couples&author=Updike",
+    "class": "missing"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "under-the-banner-of-heaven-a-story-of-violent-faith",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "severity": "high",
+    "claim": "2023",
+    "evidence": "First published 2003 (Doubleday). 2023 is the year of the Spanish edition whose ISBN the record carries.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=Under+the+Banner+of+Heaven&author=Krakauer",
+    "class": "error"
+   },
+   {
+    "field": "isbn13",
+    "severity": "low",
+    "claim": "9786075693965",
+    "evidence": "ISBN of the Spanish translation 'Obedeceré a Dios' (Planeta, 2023), on an English-title record.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9786075693965.json",
+    "class": "error"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "inuyasha-ani-manga-vol-28",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "step-up",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "Restricted 'due to concerns over sexual content and themes related to race and colonialism'",
+    "evidence": "PEN row gives only 'Banned pending investigation', initiating action 'Administration'; no reason at all. 'Colonialism' appears nowhere.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "racial and sexual (inferred)",
+    "evidence": "Source gives no reason. The book is a YA romance about a Black teen couple and college; nothing supports a 'race' rationale.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   }
+  ],
+  "not_verifiable": [
+   "bans[0].status (whether the 2023 'pending investigation' removal is still in force)"
+  ]
+ },
+ {
+  "slug": "the-beginners-guide-to-cruising",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "bans[0].year_started (estimated from list number CL.418; disclosed as estimate)",
+   "first_published_year",
+   "author (only the Jacobsen OCR line)"
+  ]
+ },
+ {
+  "slug": "miles-morales-spider-man-6-straight-out-of-brook",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "title",
+    "class": "error",
+    "severity": "low",
+    "claim": "'Straight out of Brook'",
+    "evidence": "Truncated catalogue string; the story arc is 'Straight Out of Brooklyn' (the same source also lists 'Miles Morales. Vol. 1, Straight out of Brooklyn').",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/stage0-2026-11-03.json"
+   },
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "Single comic issue (#6) listed as a book",
+    "evidence": "Catalogue scope is books only; this is one periodical issue, with sibling records for issues #2-#5.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "violence, moral (inferred)",
+    "evidence": "Tracker records 'Removed from Intermediate Collection (6th and below)', SB 13; no content reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "No year",
+    "evidence": "Miles Morales: Spider-Man #6 is a 2019 issue (general bibliographic knowledge, not re-fetched).",
+    "evidence_url_or_file": ""
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "grausamkeit-und-liebe",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban reason 'political' (not marked as inferred)",
+    "evidence": "The cited list (Liste des schädlichen und unerwünschten Schrifttums) gives only author, title, publisher, year; no per-title reason. The tag is an importer default.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   },
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban started 1938",
+    "evidence": "1938 is the cut-off date of the consolidated list (Stand 31.12.1938); the source gives no date for the individual prohibition, which may be earlier.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year (only the list's imprint year 1932)",
+   "nature of the book (no catalogue record found, so 'political' could not be tested further)"
+  ]
+ },
+ {
+  "slug": "didactica-general",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "low",
+    "claim": "'Tomaeschewski, E.'",
+    "evidence": "The author of Didáctica general is Karlheinz Tomaschewski (K. Tomaschewsky; Grijalbo, Mexico 1966). The record copies the APM catalogue's misspelling and initial, in inverted form.",
+    "evidence_url_or_file": "https://catalogosiidca.csuca.org/Record/UNANL.7557/Description?lng=en"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "No year",
+    "evidence": "Spanish edition 1966; German original year not established.",
+    "evidence_url_or_file": "https://catalogosiidca.csuca.org/Record/UNANL.7557/Description?lng=en"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "menschen-der-sowjetunion",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban reason 'political' (not marked as inferred)",
+    "evidence": "The cited list (Liste des schädlichen und unerwünschten Schrifttums) gives only author, title, publisher, year; no per-title reason. The tag is an importer default.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   },
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban started 1938",
+    "evidence": "1938 is the cut-off date of the consolidated list (Stand 31.12.1938); the source gives no date for the individual prohibition, which may be earlier.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   }
+  ],
+  "not_verifiable": [
+   "whether 1936 Prague German edition is the first publication"
+  ]
+ },
+ {
+  "slug": "actiones-et-monumenta-martyrum-eorum-qui-a-wiclefo-et-huss-ad-nostram-hanc",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "high",
+    "claim": "Anonymous",
+    "evidence": "This is Jean Crespin's Protestant martyrology, printed by Crespin in Geneva, 1560. The Index lists it under its title, which does not make the author unknown.",
+    "evidence_url_or_file": "https://catalog.folger.edu/record/90149"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "No year",
+    "evidence": "Latin edition 'Actiones et monimenta martyrum', Geneva 1560.",
+    "evidence_url_or_file": "https://openlibrary.org/books/OL25643899M"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "bai-nian-zhui-qiu-juan-san-min-zhu-de-lang-chao-tai-wan-min-zhu-yun-dong-de-gu-shi",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "'banned by the Hong Kong government due to its political content'",
+    "evidence": "Source table only ticks removal from public libraries (disclosed 2023-05-14); it gives no reason and no general ban.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "description_ban",
+    "class": "thin",
+    "severity": "low",
+    "claim": "'reflects ongoing tensions surrounding freedom of expression...'",
+    "evidence": "Generic filler.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/Book_censorship_in_Hong_Kong"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "No year",
+    "evidence": "Published 2013 (Goodreads: 1 October 2013).",
+    "evidence_url_or_file": "https://www.goodreads.com/book/show/26880928"
+   }
+  ],
+  "not_verifiable": [
+   "bans[0].status (whether still withdrawn)"
+  ]
+ },
+ {
+  "slug": "how-the-khilafah-was-destroyed",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year (empty; Arabic original usually dated 1962, not verified here)",
+   "the 'import/publication/distribution' wording (register heading not re-read in full)"
+  ]
+ },
+ {
+  "slug": "memorial-al-rey-nuestro-senor-carlos-ii-en-defensa-de-sus-reales-decretos-en-el",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year",
+   "bans[0].reasons (Index gives none)"
+  ]
+ },
+ {
+  "slug": "johnny-purple",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "bans[0].year_started (estimated from list no. 30; disclosed as estimate)",
+   "isbn13 (9780436583001 is a later Secker & Warburg reissue ISBN, not the 1955 edition)"
+  ]
+ },
+ {
+  "slug": "la-science-populaire-de-cladius-simples-discours-sur-toutes-choses",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "title",
+    "class": "error",
+    "severity": "high",
+    "claim": "'La science populaire de Cladius'",
+    "evidence": "The work is 'La science populaire de Claudius'. The 1877 Index text (OCR) reads 'Cladius' and was copied uncorrected.",
+    "evidence_url_or_file": "https://catalogue.bnf.fr (SRU search 'science populaire de claudius')"
+   },
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "low",
+    "claim": "Anonymous",
+    "evidence": "Published under the pseudonym 'Claudius'; BnF/Open Library link it to Ch. Ruelle.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?q=science+populaire+de+claudius"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "No year",
+    "evidence": "BnF dates the series 1836-1841.",
+    "evidence_url_or_file": "https://catalogue.bnf.fr"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-class-struggles-in-france-1848-1850",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "high",
+    "claim": "1934",
+    "evidence": "Marx wrote and published it in 1850 in the Neue Rheinische Zeitung. Politisch-ökonomische Revue; Engels issued it as a book in 1895. 1934 is a reprint.",
+    "evidence_url_or_file": "https://www.marxists.org/archive/marx/works/1850/class-struggles-france/"
+   },
+   {
+    "field": "description_book",
+    "class": "error",
+    "severity": "high",
+    "claim": "Text about the Communist Manifesto (with Manifesto links and CC licence boilerplate)",
+    "evidence": "Describes a different book.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/south-africa-jacobsen-2026-12-14.json"
+   }
+  ],
+  "not_verifiable": [
+   "bans[0].year_started (estimated from CL.447; disclosed)"
+  ]
+ },
+ {
+  "slug": "the-astonishing-adventures-of-fanboy-and-goth-girl",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "Restricted 'due to concerns over LGBTQ+ content, sexual content, and offensive language'",
+    "evidence": "PEN row: 'Banned pending investigation', 'Administration'; no reasons.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "lgbtq, sexual, language (inferred)",
+    "evidence": "Source gives no reason; nothing in the book's description or known plot supports an LGBTQ rationale.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   }
+  ],
+  "not_verifiable": [
+   "bans[0].status (Escambia 2023 review outcome)"
+  ]
+ },
+ {
+  "slug": "valentinus-winschemius-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year (not applicable to an all-works record)"
+  ]
+ },
+ {
+  "slug": "passion-of-fire-vol-ii",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "sexual, obscenity (inferred)",
+    "evidence": "KDN register gives title, publisher and gazette only; inference rests on the title.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json"
+   }
+  ],
+  "not_verifiable": [
+   "author",
+   "first_published_year"
+  ]
+ },
+ {
+  "slug": "the-psychoanalysis-of-race",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "low",
+    "claim": "Christopher Lane as author",
+    "evidence": "The Psychoanalysis of Race (Columbia UP, 1998) is a multi-author volume edited by Lane (general bibliographic knowledge; Open Library lists him without role).",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780231109475"
+   },
+   {
+    "field": "bans[0].status",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "rescinded (2025)",
+    "evidence": "The AP report says all but a few books returned, about 20 still set aside, and does not name this title.",
+    "evidence_url_or_file": "https://www.news4jax.com/news/politics/2025/05/21/most-books-pulled-from-naval-academy-library-are-back-on-the-shelves-in-latest-dei-turn/"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "origines-sive-antiquitates-ecclesiasticae",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "No year",
+    "evidence": "English original 1708-1722; this Latin translation Halle 1724-1729.",
+    "evidence_url_or_file": "https://onlinebooks.library.upenn.edu/webbin/who/Bingham%2c%20Joseph%2c%201668%2d1723"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "peppermint-coach-crushes",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "title",
+    "class": "error",
+    "severity": "high",
+    "claim": "'Peppermint Coach Crushes'",
+    "evidence": "The book is 'Peppermint Cocoa Crushes' (Laney Nielson, Sky Pony, Swirl #2). 'Coach' is a typo carried from the PEN/district list; the record's own blurb says 'cocoa'.",
+    "evidence_url_or_file": "https://www.hoopladigital.com/ebook/peppermint-cocoa-crushes-laney-nielson/12353088"
+   },
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "high",
+    "claim": "2024",
+    "evidence": "Published 24 October 2017.",
+    "evidence_url_or_file": "https://www.hoopladigital.com/ebook/peppermint-cocoa-crushes-laney-nielson/12353088"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "'restricted ... due to its LGBTQ+ content ... The official reason given was the presence of LGBTQ+ themes'",
+    "evidence": "No official reason of that kind exists in the source; PEN records only 'Banned pending investigation'. The removals were made to comply with SF 496.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "lgbtq (inferred)",
+    "evidence": "Middle-grade story about friendship and a girl's crush on a boy; no source for LGBTQ content.",
+    "evidence_url_or_file": "https://www.hoopladigital.com/ebook/peppermint-cocoa-crushes-laney-nielson/12353088"
+   },
+   {
+    "field": "censorship_context",
+    "class": "error",
+    "severity": "high",
+    "claim": "'The specific titles removed were not disclosed'",
+    "evidence": "The district shared the list and the Des Moines Register published it; this book is on the middle-school list. PEN also lists 73 titles for this district, including it.",
+    "evidence_url_or_file": "https://www.yahoo.com/news/illustrated-anatomy-book-among-73-120328113.html"
+   },
+   {
+    "field": "bans[0].year_started",
+    "class": "error",
+    "severity": "low",
+    "claim": "2024",
+    "evidence": "Removal list was shared 27 November 2023; June 2024 is PEN's recording date.",
+    "evidence_url_or_file": "https://www.yahoo.com/news/illustrated-anatomy-book-among-73-120328113.html"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "unleashed",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "violence, moral (inferred)",
+    "evidence": "Tracker records only 'Restricted: Aged Up from Junior High' (SB 13).",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "conrad-clauser-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year (not applicable)"
+  ]
+ },
+ {
+  "slug": "recueil-de-plusieurs-pieces-curieuses",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year",
+   "author"
+  ]
+ },
+ {
+  "slug": "101-ways-to-dance",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "restricted 'due to an informal challenge from the administration'",
+    "evidence": "'Informal Challenge, Administration' is PEN's initiator field, not a reason; text also omits the 2026 Seguin ISD removal.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2023-24.csv"
+   },
+   {
+    "field": "bans[1].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "lgbtq, sexual, moral (inferred)",
+    "evidence": "Tracker gives no content reason ('Removed from Collection'). lgbtq/sexual are plausible from the blurb; 'moral' has no basis.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "naked-as-the-day",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "sexual (inferred)",
+    "evidence": "KDN register gives no reason; inference rests on the title.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json"
+   }
+  ],
+  "not_verifiable": [
+   "author/title beyond the KDN register",
+   "isbn13",
+   "first_published_year"
+  ]
+ },
+ {
+  "slug": "die-uberfahrt",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban reason 'political' (not marked as inferred)",
+    "evidence": "The cited list (Liste des schädlichen und unerwünschten Schrifttums) gives only author, title, publisher, year; no per-title reason. The tag is an importer default.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   },
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban started 1938",
+    "evidence": "1938 is the cut-off date of the consolidated list (Stand 31.12.1938); the source gives no date for the individual prohibition, which may be earlier.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year and original_language (record says German; Egart wrote in Russian, so this is likely a translation, but the Russian original was not found)"
+  ]
+ },
+ {
+  "slug": "catechismus-sive-explicatio-symboli-apostolici",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year"
+  ]
+ },
+ {
+  "slug": "der-pfad-der-samurai",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "original_language = de",
+    "evidence": "DNB catalogue: German edition \"Übertr. aus d. Russ. v. A. Tschornaja\" (author Rubinštejn, Lev V.); the work is a translation from Russian.",
+    "evidence_url_or_file": "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3D%22Pfad+der+Samurai%22&recordSchema=oai_dc"
+   },
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned 1938",
+    "evidence": "The list only shows the book as listed on 31.12.1938; the import file says 1938 is the list-edition date, not necessarily the ban date. The ban row has no note saying so.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/berlin-verbannte-1938-2026-06-17.json"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year: 1934 is the German edition (DNB); date of the Russian original not established",
+   "bans[0] on berlin.de itself: checked against local extract only",
+   "bans[0].reasons: the list gives no per-title reason; \"political\" is a batch default"
+  ]
+ },
+ {
+  "slug": "sebastian-sperber-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "cours-moyen-alsace-et-lorraine",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].year_started",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "Banned in 1940",
+    "evidence": "The cited source is the 3rd edition of the Liste Otto (1943). The entry \"TOUTEY. Cours moyen : Alsace et Lorraine. Hachette\" is there, but nothing shows it was on the 1940 list.",
+    "evidence_url_or_file": "https://fr.wikisource.org/wiki/Ouvrages_litt%C3%A9raires_non_d%C3%A9sirables_en_France/Liste_Kl-Z"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned in 1940; official reason political; remained banned until 1944 (Not displayed: only human_curated ban texts are published, src/app/books/[slug]/page.tsx:217.)",
+    "evidence": "Source is a bare 1943 list entry with no date of first listing and no stated reason.",
+    "evidence_url_or_file": "https://fr.wikisource.org/wiki/Ouvrages_litt%C3%A9raires_non_d%C3%A9sirables_en_France/Liste_Kl-Z"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year",
+   "author first name"
+  ]
+ },
+ {
+  "slug": "people-in-history",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "record",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Genres include historical-fiction",
+    "evidence": "Register gives a Mitchell Beazley (Artists Division) illustrated title; nothing indicates fiction. Also contradicts the non-fiction genre on the same record.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json"
+   }
+  ],
+  "not_verifiable": [
+   "KDN site unreachable: ban checked against local register extract only",
+   "first_published_year",
+   "bans[0].status"
+  ]
+ },
+ {
+  "slug": "high-school-hotbed",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "record",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Genres young-adult, romance",
+    "evidence": "Only the title is known (1972 KDN entry, Jan Cheux); it reads as an adult pulp paperback and nothing supports young-adult.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/kdn-epq-batch1.json"
+   }
+  ],
+  "not_verifiable": [
+   "KDN site unreachable: local extract only",
+   "first_published_year"
+  ]
+ },
+ {
+  "slug": "anicent-incas",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "title",
+    "class": "error",
+    "severity": "high",
+    "claim": "Anicent Incas",
+    "evidence": "Typo copied from the PEN CSV; the book is \"Ancient Incas\".",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=ancient+incas&author=burgan"
+   },
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "high",
+    "claim": "Michael Murgan",
+    "evidence": "PEN typo; the author of Ancient Incas is Michael Burgan.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=ancient+incas&author=burgan"
+   },
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "low",
+    "claim": "2025",
+    "evidence": "Ancient Incas by Michael Burgan was first published 2012; 2025 is the ban year.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=ancient+incas&author=burgan"
+   },
+   {
+    "field": "isbn13",
+    "class": "error",
+    "severity": "high",
+    "claim": "9780681460119",
+    "evidence": "That ISBN is David M. Jones, \"The Lost History of the Incas\" (Hermes House, 2007). Burgan's book is 9780531251799 / 9780531259795.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9780681460119.json"
+   },
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "Genre literary-fiction",
+    "evidence": "Children's non-fiction.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?title=ancient+incas&author=burgan"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "political, racial (inferred; shown as dashed)",
+    "evidence": "PEN gives no reason; nothing about this history title supports them.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Banned by various school districts over race and colonialism; \"official reason\" given (Not displayed: only human_curated ban texts are published, src/app/books/[slug]/page.tsx:217.)",
+    "evidence": "PEN lists one district (Monroe County, February 2025) and no reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "the-great-american-dust-bowl-a-graphic-novel",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "isbn13",
+    "class": "error",
+    "severity": "high",
+    "claim": "9788937461750",
+    "evidence": "That ISBN is the Korean Minumsa edition of Steinbeck's The Grapes of Wrath, vol. 2.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9788937461750.json"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "racial, political (inferred, on all three bans)",
+    "evidence": "No source gives a reason; TX rows say only \"Aged Up from Elementary\"; the book is about a 1930s environmental disaster.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Ban attributed to concerns over race, colonialism and political content (Not displayed: only human_curated ban texts are published, src/app/books/[slug]/page.tsx:217.)",
+    "evidence": "PEN row records no reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "lettres-cabalistiques-ou-correspondance-philosophique-historique-et-critique",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "low",
+    "claim": "1741",
+    "evidence": "First published in instalments by P. Paupie, The Hague, 1737-1738; 1741 is the augmented \"nouvelle edition\" (the one the Vienna catalogue lists).",
+    "evidence_url_or_file": "https://data.bnf.fr/32806145/lettres_cabalistiques/fr.pdf"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "go-forward-brethren-of-malaya",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "KDN site unreachable: local register extract only",
+   "first_published_year"
+  ]
+ },
+ {
+  "slug": "crushing-it-becker",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "missing",
+    "severity": "low",
+    "claim": "other",
+    "evidence": "The Magnusson row notes the book was flagged \"for the term LGBT\".",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/magnusson/kelly-2026-10-13.json"
+   },
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "empty",
+    "evidence": "Published 2024 (Penguin Workshop).",
+    "evidence_url_or_file": "https://penguinrandomhouse.com/books/714164/crushing-it-by-erin-becker/9780593754030"
+   }
+  ],
+  "not_verifiable": [
+   "bans[0] news article on archive.ph could not be fetched; checked against local Magnusson export"
+  ]
+ },
+ {
+  "slug": "doctrine-de-lecriture-sainte-sur-ladoration-de-marie",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year",
+   "author"
+  ]
+ },
+ {
+  "slug": "det-moderne-menneske",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year",
+   "cover not checked",
+   "bans[0]: local parse of the 1944 list, not the scan"
+  ]
+ },
+ {
+  "slug": "click-vol-6",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "error",
+    "severity": "low",
+    "claim": "2025",
+    "evidence": "Netcomics English vol. 6 (ISBN 9781600092060) appeared in 2008, after the Korean original; 2025 is the ban year.",
+    "evidence_url_or_file": "https://openlibrary.org/works/OL9003798W"
+   },
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "original_language = en",
+    "evidence": "Korean manhwa by Lee Youngran, translated by Netcomics.",
+    "evidence_url_or_file": "https://animenewsnetwork.com/encyclopedia/manga.php?id=6399"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Removed for LGBTQ+ content; portrayal of same-sex relationships \"cited as reasons\" (Not displayed: only human_curated ban texts are published, src/app/books/[slug]/page.tsx:217.)",
+    "evidence": "PEN row records no reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "johann-dolsch-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "parthenius-litigiosus-sive-discursus-politico-iuridicus-de-litigiosis-nostri",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "author",
+    "class": "error",
+    "severity": "low",
+    "claim": "Ventura de Valentinis",
+    "evidence": "The cited Index prints \"VALENTIIS (de) VENTURA\" (p. 332).",
+    "evidence_url_or_file": "https://archive.org/details/index-librorum-prohibitorum-catholic/page/332/mode/1up"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year (a 1613 Verona edition is catalogued; not confirmed as first)",
+   "author identity outside the Index"
+  ]
+ },
+ {
+  "slug": "andreas-lang-all-works",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": []
+ },
+ {
+  "slug": "mothers-are-part-of-a-family",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "Reason badges moral, sexual, obscenity (inferred, both bans) on a board-level photo book about mothers",
+    "evidence": "PEN gives no reason and the book's own description shows nothing sexual or obscene.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2024-25.csv"
+   },
+   {
+    "field": "description_ban",
+    "class": "error",
+    "severity": "low",
+    "claim": "Removed from Lake County Schools under Florida Statute 847.012 for explicit sexual content, 2022 (Not displayed: only human_curated ban texts are published, src/app/books/[slug]/page.tsx:217.)",
+    "evidence": "The record's sources show Manatee (June 2023) and Hillsborough (June 2025), no Lake County and no such reason.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/pen-2022-23.csv"
+   },
+   {
+    "field": "record",
+    "class": "error",
+    "severity": "low",
+    "claim": "Genre literary-fiction",
+    "evidence": "Early-reader non-fiction.",
+    "evidence_url_or_file": "https://openlibrary.org/search.json?q=isbn:9781496659880"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "ragioni-a-pro-della-fedelissima-citta-e-regno-di-napoli-contr-al-procedimento",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0].description",
+    "class": "error",
+    "severity": "low",
+    "claim": "Prohibited by a decree of 1710",
+    "evidence": "The entry says \"Brevi Clem. XI. 17. Febr. 1710\": a papal brief of Clement XI, not a Congregation decree.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/index-1877/index-1877-djvu.txt"
+   }
+  ],
+  "not_verifiable": [
+   "first_published_year",
+   "author (anonymous in source)"
+  ]
+ },
+ {
+  "slug": "the-big-sleep",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "description_book",
+    "class": "error",
+    "severity": "low",
+    "claim": "Marlowe \"takes on his first case\"",
+    "evidence": "The Big Sleep is the first Marlowe novel, but Marlowe is already an established investigator in it (formerly with the DA's office); it is not the character's first case.",
+    "evidence_url_or_file": "Novel text, chapter 2 (general knowledge; not fetched)"
+   },
+   {
+    "field": "bans[1].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "New Braunfels ban dated 2025",
+    "evidence": "The tracker's date cell for this row reads \"#REF!\"; no date is recorded.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "karjalan-talviteilla",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "bans[0]: checked against the local parse of Ekholm Liite 5, not the PDF itself"
+  ]
+ },
+ {
+  "slug": "obsession-to-kill",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "first_published_year",
+   "author",
+   "bans[0]: local OCR parse of Jacobsens only; year is a disclosed estimate"
+  ]
+ },
+ {
+  "slug": "the-alchemist",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "bans[0]",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "Challenged in US schools in 2001",
+    "evidence": "The cited Wikipedia article contains nothing about any ban or challenge, US or 2001; a web search found no such challenge.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/The_Alchemist_(novel)"
+   },
+   {
+    "field": "bans[0].reasons",
+    "class": "unsupported",
+    "severity": "high",
+    "claim": "political, religious (shown as stated, not inferred)",
+    "evidence": "The cited article states no reasons.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/The_Alchemist_(novel)"
+   },
+   {
+    "field": "description_ban",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "Reportedly restricted or banned in some countries over its spiritual themes (Not displayed: only human_curated ban texts are published, src/app/books/[slug]/page.tsx:217.) Vague filler naming no country.",
+    "evidence": "None of the record's sources support it.",
+    "evidence_url_or_file": "https://en.wikipedia.org/wiki/The_Alchemist_(novel)"
+   },
+   {
+    "field": "isbn13",
+    "class": "error",
+    "severity": "low",
+    "claim": "9788422662556",
+    "evidence": "Spanish edition \"El alquimista\" (Circulo de Lectores, 1996) on an English-titled record.",
+    "evidence_url_or_file": "https://openlibrary.org/isbn/9788422662556.json"
+   },
+   {
+    "field": "bans[2]",
+    "class": "missing",
+    "severity": "low",
+    "claim": "Pilot Point removed The Alchemist",
+    "evidence": "The tracker row is \"El alquimista\" (the Spanish translation); the page does not say so.",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   },
+   {
+    "field": "bans[1].year_started",
+    "class": "unsupported",
+    "severity": "low",
+    "claim": "New Braunfels restriction dated 2025",
+    "evidence": "The tracker's date cell reads \"#REF!\".",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/txftrp/txftrp-2026-11-03.csv"
+   }
+  ],
+  "not_verifiable": []
+ },
+ {
+  "slug": "to-beg-i-am-ashamed",
+  "checked_sources": true,
+  "findings": [],
+  "not_verifiable": [
+   "bans[0]: local OCR parse of Jacobsens only; year is a disclosed estimate"
+  ]
+ },
+ {
+  "slug": "biblioteca-della-liberta-italiana-liberta-religiosa-liberta-civile-liberta",
+  "checked_sources": true,
+  "findings": [
+   {
+    "field": "first_published_year",
+    "class": "missing",
+    "severity": "low",
+    "claim": "empty",
+    "evidence": "The cited Index entry itself says \"Milano 1860\".",
+    "evidence_url_or_file": "/Users/ludoraedts/projects/banned-books-org/data/index-1877/index-1877-djvu.txt"
+   }
+  ],
+  "not_verifiable": []
+ }
+]
