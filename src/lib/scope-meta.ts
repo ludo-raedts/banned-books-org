@@ -12,19 +12,19 @@ import { reasonPhrase } from '@/lib/reason-phrases'
 // Slugs match the `scopes` table (with underscores, not dashes).
 export const SCOPE_INTROS: Readonly<Record<string, string>> = {
   school:
-    'School book bans dominate the modern censorship landscape in the United States. PEN America has tracked a sharp escalation since 2021, when organised parent groups and state legislation transformed isolated challenges into systematic district-by-district removals. Most events documented here are restrictions on classroom or library access in public K–12 schools, not criminal bans — but the practical effect is the same: students lose access. The vast majority of records come from PEN America\'s Index of School Book Bans, supplemented with American Library Association challenge reports for earlier years.',
+    'School book bans make up a large part of current censorship in the United States. PEN America has tracked a sharp escalation since 2021, when organised parent groups and state legislation transformed isolated challenges into systematic district-by-district removals. Most events documented here are restrictions on classroom or library access in public K–12 schools, not criminal bans — but the practical effect is the same: students lose access. Most records come from PEN America\'s Index of School Book Bans; a large share of the rest comes from a Texas removal tracker, with other records from sources such as the Magnusson database, state reporting and news coverage.',
   public_library:
-    'Public library bans cover books removed, restricted, or relocated from general-circulation public library collections — distinct from school library decisions. The pretexts mirror the school-ban wave (sexual content, LGBTQ+ themes, "age-inappropriate" material), but the legal and political dynamics are different: public libraries serve adults as well as minors, and the First Amendment standards established in Board of Education v. Pico (1982) apply differently outside the school setting.',
+    'Public library bans cover books removed, restricted, or relocated from general-circulation public library collections — distinct from school library decisions. Most records in this catalogue are not recent American challenges but Finnish library removals of 1944–1946, so the figures on this page mainly describe that episode. Public libraries serve adults as well as minors, and in the United States Board of Education v. Pico (1982), a school-library case decided without a majority opinion, does not settle how the First Amendment applies to them.',
   prison:
-    'Prison book bans are among the least visible forms of censorship. U.S. state and federal prisons routinely reject books for vague "security" reasons, and the list of banned titles in some states runs into the tens of thousands. The Marshall Project and PEN America have documented the practice; the records here are partial because most prison systems don\'t publish their banned-book lists.',
+    'Prison book bans are among the least visible forms of censorship. U.S. state and federal prisons routinely reject books, often citing security or sexual content. PEN America\'s 2023 report Reading Between the Bars found more than 22,000 titles on Florida\'s list and more than 10,000 on Texas\'s; The Marshall Project has also documented the practice. This catalogue holds only a handful of prison records, from Israel and the United States, so it is not a picture of the practice as a whole.',
   government:
-    'Government bans are top-down censorship — national bans, court rulings, customs seizures, and executive orders. These are the historical headline cases: Lady Chatterley\'s Lover in the UK, Tropic of Cancer in the US, The Satanic Verses in dozens of countries. The category captures both the obscenity prosecutions of the 19th and 20th centuries and the contemporary national bans imposed by authoritarian regimes.',
+    'Government bans are top-down censorship — national bans, court rulings, customs seizures, and executive orders. These are the historical headline cases: Lady Chatterley\'s Lover in the UK, Tropic of Cancer in the US, The Satanic Verses in a number of countries. The category captures both the obscenity prosecutions of the 19th and 20th centuries and the contemporary national bans imposed by authoritarian regimes.',
   retail:
     'Retail bans cover books pulled from commercial sale — by booksellers under public pressure, by distributors, or under retail-distribution restrictions imposed by governments. The category is small but historically important: many of the 20th century\'s most famous obscenity cases began with a bookseller being prosecuted for stocking a title.',
   customs:
     'Customs and border seizures intercept books at the point of entry — a censorship method that allows a government to suppress foreign-published titles without formally banning domestic publication. Australia and Canada both maintained extensive customs ban-lists into the 20th century; many regimes still operate them in practice.',
   church:
-    'Church bans are religious-authority prohibitions — most prominently the Catholic Church\'s Index Librorum Prohibitorum, maintained from 1559 to 1966. The Index included Galileo, Copernicus, Descartes, Locke, Voltaire, Hume, and most of the philosophical foundations of the modern world. The records here document Church bans both inside and outside the Index.',
+    'Church bans are religious-authority prohibitions — most prominently the Catholic Church\'s Index Librorum Prohibitorum, maintained from 1559 to 1966. The Index included Galileo, Copernicus, Descartes, Locke, Voltaire and Hume. The records here document Church bans both inside and outside the Index.',
 }
 
 // ── Top-list label helpers ────────────────────────────────────────────────
@@ -72,7 +72,7 @@ export function buildScopeLead(input: ScopeLeadInput): string | null {
   let why = ''
   if (input.topReasonSlugs.length >= 1) {
     const phrases = input.topReasonSlugs.slice(0, 3).map(reasonPhrase)
-    why = `, with most events citing ${phrases.join(', ')}`
+    why = `; the most common reason tags on these records are ${phrases.join(', ')}`
   }
 
   // Time anchor — only show the year span when it's actually informative.
@@ -131,11 +131,11 @@ const SCOPE_FAQ_EDITORIAL: Readonly<Record<string, FaqItem[]>> = {
     },
     {
       q: 'What is the difference between banned, restricted, and challenged?',
-      a: 'A **banned** book is removed from the school collection entirely. A **restricted** book is moved behind a librarian\'s desk, limited to specific grade levels, or made available only with parental permission. A **challenged** book has been formally objected to but the review may not yet have concluded. The records here use the original source\'s designation.',
+      a: 'A **banned** book is removed from the school collection; some sources, including PEN America, also count temporary removals pending review. A **restricted** book is moved behind a librarian\'s desk, limited to specific grade levels, or made available only with parental permission. A **challenged** book has been formally objected to but the review may not yet have concluded. The records here map each source\'s designation onto these terms or close equivalents.',
     },
     {
       q: 'Where does this data come from?',
-      a: 'The bulk of records come from [PEN America\'s Index of School Book Bans](https://pen.org/banned-books) (2021–present) and the [American Library Association\'s Office for Intellectual Freedom](https://www.ala.org/advocacy/bbooks) annual challenge reports. Each entry retains its district and state metadata when available.',
+      a: 'The bulk of records come from [PEN America\'s Index of School Book Bans](https://pen.org/banned-books) (2021–present) and a Texas school-district removal tracker; smaller numbers come from the Magnusson database, state reporting, news coverage and the [American Library Association](https://www.ala.org/advocacy/bbooks). Each entry retains its district and state metadata when available.',
     },
   ],
   public_library: [
@@ -159,7 +159,7 @@ export function buildScopeFaq(input: ScopeFaqInput): FaqItem[] {
 
   // 1. Headline count
   const topReasonClause = input.topReasonSlugs[0]
-    ? ` The most frequently cited reason is ${reasonPhrase(input.topReasonSlugs[0])}.`
+    ? ` The most common reason tag on these records is ${reasonPhrase(input.topReasonSlugs[0])}.`
     : ''
   items.push({
     q: `How many books are banned in ${noun}?`,
@@ -175,15 +175,15 @@ export function buildScopeFaq(input: ScopeFaqInput): FaqItem[] {
   if (input.scopeSlug === 'school' && input.topStateNames.length >= 3) {
     items.push({
       q: 'Which U.S. states ban the most books in schools?',
-      a: `The states with the most documented school book bans are ${input.topStateNames.slice(0, 5).join(', ')}. These five account for the majority of all records in PEN America's Index.`,
+      a: `The states with the most documented school book bans are ${input.topStateNames.slice(0, 5).join(', ')}. These five account for most school records in this catalogue.`,
     })
   }
 
   // 4. Year span
   if (input.earliestYear && input.latestYear) {
     items.push({
-      q: `When did book banning begin in ${noun}?`,
-      a: `The earliest documented event in this category dates to ${input.earliestYear}; the most recent to ${input.latestYear}.`,
+      q: `What period do the records on ${noun} cover?`,
+      a: `The documented events in this category run from ${input.earliestYear} to ${input.latestYear}. These are the limits of the records held here, not the date the practice began.`,
     })
   }
 
@@ -191,7 +191,7 @@ export function buildScopeFaq(input: ScopeFaqInput): FaqItem[] {
   if (input.activeBans > 0 && input.historicalBans > 0) {
     items.push({
       q: 'Are these bans still in effect?',
-      a: `${input.activeBans.toLocaleString('en')} events are currently active; ${input.historicalBans.toLocaleString('en')} have been lifted or rescinded over the course of the dataset.`,
+      a: `${input.activeBans.toLocaleString('en')} events are marked active, meaning no end is recorded; this does not confirm that each is still enforced. ${input.historicalBans.toLocaleString('en')} are marked historical.`,
     })
   }
 
@@ -200,7 +200,7 @@ export function buildScopeFaq(input: ScopeFaqInput): FaqItem[] {
     const phrases = input.topReasonSlugs.slice(0, 3).map(reasonPhrase)
     items.push({
       q: `What are the most common reasons for book bans in ${noun}?`,
-      a: `The most frequently cited reasons are ${phrases.join(', ')}. See [the reasons taxonomy](/reasons) for full definitions of each category.`,
+      a: `The most common reason tags are ${phrases.join(', ')}. Many tags are inferred from a book's content rather than stated by the authority concerned. See [the reasons taxonomy](/reasons) for full definitions of each category.`,
     })
   }
 
@@ -208,7 +208,7 @@ export function buildScopeFaq(input: ScopeFaqInput): FaqItem[] {
   if (input.topBookTitles.length >= 3) {
     items.push({
       q: `What are the most-banned books in ${noun}?`,
-      a: `The titles most frequently affected include ${input.topBookTitles.slice(0, 5).join(', ')}. Each book's page lists every documented event with date, district, and source citation.`,
+      a: `The titles most frequently affected include ${input.topBookTitles.slice(0, 5).join(', ')}. Each book's page lists the documented events with their sources, and the year and district where recorded.`,
     })
   }
 

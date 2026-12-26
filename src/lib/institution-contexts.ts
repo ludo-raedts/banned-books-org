@@ -100,7 +100,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Nation',
     years: [2025, 2026],
     text:
-      "In 2025 the Department of Defense Education Activity, which runs schools for U.S. military families, removed or “quarantined” hundreds of library books for review following presidential executive orders 14168, 14185 and 14190 (“Ending Radical Indoctrination in K-12 Schooling”). In E.K. v. DoDEA, a federal judge in October 2025 ordered books removed under those orders restored at the plaintiffs' five schools.",
+      "In 2025 the Department of Defense Education Activity, which runs schools for U.S. military families, removed or “quarantined” hundreds of library books for review following presidential executive orders 14168, 14185 and 14190 (“Ending Radical Indoctrination in K-12 Schooling”). In E.K. v. DoDEA, a federal judge in October 2025 issued a preliminary injunction ordering books removed under those orders restored at the plaintiffs' five schools; an appeal was argued in December 2026.",
     sources: [
       { name: 'Publishers Weekly', url: 'https://www.publishersweekly.com/pw/print/20251027/98912-virginia-district-judge-orders-dodea-to-restore-school-books.html' },
       { name: 'ACLU – E.K. v. DoDEA', url: 'https://www.aclu.org/cases/e-k-v-department-of-defense-education-activity' },
@@ -122,7 +122,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Tennessee',
     years: [2024, 2025],
     text:
-      "In fall 2024, after Tennessee expanded its 2022 Age-Appropriate Materials Act to bar school library materials containing nudity or sexual or violent content, Wilson County Schools administrators directed librarians to pull roughly 400 titles, most from high school libraries. The district called the review ongoing; its removal list was later circulated among other Tennessee districts.",
+      "In fall 2024, after Tennessee expanded its 2022 Age-Appropriate Materials Act to bar school library materials containing nudity, sexual content or excess violence, Wilson County Schools administrators directed librarians to pull roughly 400 titles, most from high school libraries. The district called the review ongoing; its removal list was later circulated among other Tennessee districts.",
     sources: [
       { name: 'Chalkbeat Tennessee', url: 'https://chalkbeat.org/tennessee/2024/11/16/tennessee-school-districts-share-wilson-county-library-book-ban-list' },
       { name: 'The Tennessean', url: 'https://www.aol.com/wilson-county-schools-removes-425-203702562.html' },
@@ -133,7 +133,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Florida',
     years: [2023, 2024],
     text:
-      "Collier County Public Schools removed or restricted more than 300 library titles in 2023, citing compliance with Florida's HB 1069, which made content that “depicts or describes sexual conduct” grounds for objection. The free-speech group FIRE argued the district relied on state guidance that mischaracterized the law. In August 2025 a federal judge ruled parts of HB 1069 overbroad and unconstitutional.",
+      "Collier County Public Schools removed or restricted more than 300 library titles in 2023, citing compliance with Florida's HB 1069, which made content that “depicts or describes sexual conduct” grounds for objection. The free-speech group FIRE argued the district relied on state guidance that mischaracterized the law. In August 2025 a federal judge ruled parts of HB 1069 overbroad and unconstitutional; the state has appealed.",
     sources: [
       { name: 'PEN America', url: 'https://pen.org/more-than-300-titles-banned-in-collier-county-florida/' },
       { name: 'FIRE', url: 'https://www.fire.org/news/hundreds-books-removed-florida-public-school-libraries-based-constitutionally-suspect-guidance' },
@@ -188,7 +188,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Wisconsin',
     years: [2023, 2024],
     text:
-      "In late November 2023 a single parent challenged 444 titles held by Elkhorn's middle and high school libraries. Under district policy, challenged books were pulled from circulation while principals reviewed them, using age ratings from sources such as Common Sense Media. The superintendent said many would be reviewed and returned, possibly with parental-permission requirements.",
+      "In late November 2023 a single parent challenged 444 titles held by Elkhorn's middle and high school libraries. Under district policy, challenged books were pulled from circulation while principals reviewed them, using age ratings from sources such as Common Sense Media. In December 2023 the superintendent said many had already been reviewed and returned, and that he did not expect any to be removed from circulation, although some might require parental permission.",
     sources: [
       { name: 'Wisconsin Public Radio', url: 'https://www.wpr.org/diversity-and-inclusion/elkhorn-area-school-district-considering-changing-book-policy-after-parent-challenges-more-400' },
     ],
@@ -220,7 +220,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Texas',
     years: [2024, 2025],
     text:
-      'Since January 2024 Lamar Consolidated ISD has removed more than 280 library books through an internal review of its collections, according to records obtained by the Texas Freedom to Read Project, with hundreds more placed under review. The district said it had received no formal challenges and was reviewing collections for compliance with its local library policy and Texas House Bill 900 (2023).',
+      'Between January 2024 and September 2025, Lamar Consolidated ISD removed more than 280 library books through an internal review of its collections, according to records obtained by the Texas Freedom to Read Project, with hundreds more placed under review. The district said it had received no formal challenges and was reviewing collections for compliance with its local library policy and Texas House Bill 900 (2023).',
     sources: [
       { name: 'Houston Chronicle', url: 'https://www.houstonchronicle.com/news/houston-texas/education/article/lamar-cisd-book-ban-removal-21057386.php' },
       { name: 'Community Impact', url: 'https://communityimpact.com/houston/katy-south-fulshear/education/2024/11/21/lamar-cisd-restricts-removes-books-about-gender-fluidity-from-libraries/' },
@@ -253,7 +253,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Iowa',
     years: [2023, 2024],
     text:
-      "Clear Creek-Amana Community School District pulled about 230 titles to comply with Iowa's Senate File 496 (2023), which requires removal of books containing descriptions or visual depictions of a sex act — one of the highest totals in the state, according to a Des Moines Register survey. After a federal judge enjoined the law in December 2023, the district returned nearly all of the books to its shelves.",
+      "Clear Creek-Amana Community School District pulled about 230 titles to comply with Iowa's Senate File 496 (2023), which requires removal of books containing descriptions or visual depictions of a sex act — one of the highest totals in the state, according to a Des Moines Register survey. After a federal judge enjoined the law in December 2023, the district returned nearly all of the books to its shelves; an appeals court lifted that injunction in August 2024.",
     sources: [
       { name: 'Des Moines Register', url: 'https://www.usatoday.com/story/news/education/2024/06/06/captain-underpants-among-banned-books-under-iowa-law/73996406007/' },
       { name: 'Little Village', url: 'https://littlevillagemag.com/every-book-removed-from-iowa-schools-so-far-in-response-to-sf-496/' },
@@ -290,7 +290,7 @@ export const INSTITUTION_CONTEXTS: InstitutionContext[] = [
     region: 'Texas',
     years: [2025, 2026],
     text:
-      'Between August 2025 and January 2026, Cypress-Fairbanks ISD removed these titles from school libraries through internal review under its local selection criteria, according to district records compiled by the Texas Freedom to Read Project. In August 2025 the board revised its library policy to comply with new state law, adding "indecent" and "profane" content to prohibited material. PEN America counted 573 book bans in the district in 2025–26.',
+      'Between August 2025 and January 2026, Cypress-Fairbanks ISD removed hundreds of titles from school libraries through internal review under its local selection criteria, according to district records compiled by the Texas Freedom to Read Project. In August 2025 the board revised its library policy to comply with new state law, adding "indecent" and "profane" content to prohibited material. PEN America counted 573 book bans in the district in 2025–26.',
     sources: [
       { name: 'Community Impact', url: 'https://communityimpact.com/cy-fair-jersey-village/education/cy-fair-isd-revises-pronoun-library-policies-following-direction-from-texas-legislature/' },
       { name: 'Houston Chronicle', url: 'https://www.houstonchronicle.com/news/houston-texas/education/article/texas-records-8-000-school-book-bans-u-s-22464811.php' },

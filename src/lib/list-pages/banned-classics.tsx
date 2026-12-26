@@ -18,7 +18,7 @@ import Eyebrow from '@/components/section/Eyebrow'
 
 export const metadata: Metadata = {
   title: 'Banned Classic Literature — Works Published Before 1970',
-  description: 'Classic books that are still banned or challenged today. Orwell, Nabokov, Lawrence, Flaubert — enduring literature that governments still find threatening.',
+  description: 'Books first published before 1970 with documented bans, historical and recent, including works by Orwell, Nabokov, Lawrence and Flaubert.',
   alternates: { canonical: '/banned-classics' },
 }
 
@@ -153,7 +153,7 @@ export default async function BannedClassicsPage() {
           </h1>
 
           <p className="mt-6 max-w-[720px] text-sm md:text-base leading-relaxed text-gray-700">
-            A common assumption is that book banning is a relic of less enlightened times. The titles below prove otherwise. Every work on this page was first published before 1970 — and every one has been formally banned, challenged, or removed from shelves within living memory. Orwell wrote <em>1984</em> in 1948; it is still removed from school curricula today. Nabokov&apos;s <em>Lolita</em> was prosecuted in multiple countries in the 1950s; it still appears on challenge lists. The books that threaten power tend to keep threatening it. For how we define a ban, see our{' '}
+            A common assumption is that book banning is a relic of less enlightened times. The titles below prove otherwise. Every work on this page was first published before 1970 and has at least two documented ban records. Some of those records are centuries old; others are recent. Orwell wrote <em>1984</em> in 1948; it has been removed or restricted in some US school libraries since 2023. Nabokov&apos;s <em>Lolita</em> was banned in several countries in the 1950s; it has also been removed from some US school libraries in recent years. For how we define a ban, see our{' '}
             <Link href="/methodology" className="text-oxblood hover:underline">methodology</Link>.
           </p>
 
@@ -246,7 +246,7 @@ export default async function BannedClassicsPage() {
       {/* ── Footer note ───────────────────────────────────────────────── */}
       <SectionShell tone={erasInOrder.length % 2 === 0 ? 'cream' : 'white'}>
         <p className="text-xs text-neutral-500 leading-relaxed max-w-2xl">
-          Includes only works with at least one documented ban in our catalogue. Coverage skews toward English-language sources.{' '}
+          Includes only works with at least two documented ban records in our catalogue. Coverage skews toward English-language sources.{' '}
           <Link href="/methodology" className="text-oxblood hover:underline">Read the methodology →</Link>
         </p>
       </SectionShell>

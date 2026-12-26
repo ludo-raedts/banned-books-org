@@ -157,7 +157,7 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
               <div>
                 <div className="font-serif text-3xl md:text-4xl font-semibold tracking-tight text-oxblood tabular-nums">{stat.pct}%</div>
                 <div className="mt-1 text-[11px] uppercase tracking-wider text-neutral-600">
-                  of US school bans {stat.year} (PEN America)
+                  of titles banned in US schools, {stat.year} (PEN America)
                 </div>
               </div>
               <div>

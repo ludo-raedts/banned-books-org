@@ -22,7 +22,7 @@ import Eyebrow from '@/components/section/Eyebrow'
 export const metadata: Metadata = {
   title: 'Banned books not written in English',
   description:
-    'A ranked list of the most-censored books originally written in languages other than English — French, German, Russian, Arabic, Chinese, Persian, and beyond. The international half of the censorship catalogue.',
+    'A ranked list of the books with the most recorded bans in this catalogue that were originally written in languages other than English — French, German, Russian, Arabic, Chinese, Persian, and beyond. The international half of the censorship catalogue.',
   alternates: { canonical: '/non-english-banned-books' },
 }
 
@@ -146,7 +146,7 @@ export default async function NonEnglishBannedBooksPage() {
           </h1>
 
           <p className="mt-6 max-w-[720px] text-sm md:text-base leading-relaxed text-gray-700">
-            The {books.length} most-banned books originally written in languages other than English — French, German, Russian, Arabic, Chinese, Persian, and beyond. Most English-language &ldquo;banned books&rdquo; lists stop at the US school-board frontier. This one keeps going: Solzhenitsyn smuggled out of the USSR, El Saadawi imprisoned in Egypt, Li Hongzhi outlawed in China.
+            The {books.length} books with the most recorded bans in this catalogue that were originally written in languages other than English — French, German, Russian, Arabic, Chinese, Persian, and beyond. The catalogue includes works by Solzhenitsyn, expelled from the USSR in 1974; El Saadawi, imprisoned in Egypt in 1981; and Li Hongzhi, whose Falun Gong movement China outlawed in 1999.
           </p>
         </div>
       </section>

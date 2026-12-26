@@ -548,7 +548,7 @@ export default async function ScopePage({
                 )}
                 {topReasons.length >= 1 && (
                   <>
-                    , with most events citing{' '}
+                    ; the most common reason tags on these records are{' '}
                     {topReasons.slice(0, 3).map((r, i, arr) => (
                       <span key={r.slug}>
                         <Link
@@ -763,7 +763,7 @@ export default async function ScopePage({
                 ? 'Why books are banned in schools'
                 : 'Why books are banned'
             }
-            subtitle="Reasons cited across the recorded events, with the action-type breakdown."
+            subtitle="Reason tags on the recorded events, many inferred from content rather than stated, with the action-type breakdown."
             accent="black"
           />
           <div className="flex flex-wrap gap-3 mb-8">

@@ -41,9 +41,9 @@ const ALL_TAGS = [...PICTURE_TAGS, ...MIDDLE_GRADE_TAGS, ...YA_TAGS] as const
 export const metadata: Metadata = {
   // Bing (28d): 462 impr at pos 6, 3.9% CTR — list-intent query ("banned
   // children's books"); lead with the question and the age groups.
-  title: "Banned children's books – the full list by age group",
+  title: "Banned children's books – the list by age group",
   description:
-    "Which children's books are banned? Picture books, middle-grade and YA titles pulled from schools and libraries, ranked by recorded bans, with reason and source.",
+    "Which children's books are banned? Picture books, middle-grade and YA titles pulled from schools and libraries, ranked by recorded bans, with sources and, where recorded, reasons.",
   alternates: { canonical: '/banned-childrens-books' },
 }
 
@@ -200,11 +200,11 @@ export default async function BannedChildrensBooksPage() {
           </h1>
 
           <p className="mt-6 max-w-[720px] text-sm md:text-base leading-relaxed text-gray-700">
-            Every book on this page was published for readers under 18 and has at least one documented ban or challenge in
+            Every book on this page is tagged in our catalogue as written for readers under 18 and has at least one documented ban or challenge in
             our catalogue. {total} books across picture books ({picture.length}), middle grade ({middle.length}), and
-            young adult ({ya.length}). The audience categories come from publishers and library catalogs; we don&rsquo;t
-            assign age recommendations. We document who tried to keep these books from young readers, where, and on what
-            grounds.
+            young adult ({ya.length}). The audience categories come from publisher metadata and an automated classifier; they are not
+            age recommendations. We document who tried to keep these books from young readers, where, and, where a
+            source records them, on what grounds.
           </p>
 
           <div className="mt-6 inline-flex items-center gap-3 px-4 py-2.5 border border-oxblood/30 rounded-sm bg-cream/40">
@@ -292,7 +292,7 @@ export default async function BannedChildrensBooksPage() {
           <Link href="/banned-classics" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
             <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">Directory · Historical</p>
             <p className="font-serif text-base font-semibold text-gray-900 group-hover:text-oxblood transition-colors">Banned classics →</p>
-            <p className="text-xs text-neutral-600 mt-1.5">Works published before 1970 with documented bans within living memory.</p>
+            <p className="text-xs text-neutral-600 mt-1.5">Works published before 1970 with documented bans, historical and recent.</p>
           </Link>
           <Link href="/methodology" className="group block px-5 py-4 border border-neutral-200 hover:border-oxblood transition-colors rounded-sm">
             <p className="text-[10px] uppercase tracking-wider text-neutral-500 mb-1">How we work</p>

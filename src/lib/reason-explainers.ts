@@ -57,8 +57,8 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
       'rival religion or the occult. The Catholic Church maintained a formal register ' +
       'of forbidden books, the Index Librorum Prohibitorum, from 1559 until it was ' +
       'discontinued in 1966; today many states retain blasphemy laws, and in the ' +
-      'United States the American Library Association records “religious viewpoint” ' +
-      'among the reasons books are challenged each year.',
+      'United States the American Library Association has recorded “religious viewpoint” ' +
+      'among the reasons books are challenged.',
     source: ALA_OIF,
     relatedContextSlug: 'index-librorum-prohibitorum',
     relatedContextLabel: 'the Index Librorum Prohibitorum',
@@ -68,13 +68,13 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
     slug: 'lgbtq',
     heading: 'About LGBTQ+ content challenges',
     body:
-      'Books with LGBTQ+ characters or themes have been the single most frequently ' +
-      'challenged category in the United States in recent years; the American Library ' +
-      'Association reports that titles representing LGBTQIA+ lives have dominated its ' +
+      'Books with LGBTQ+ characters or themes are among the most frequently ' +
+      'challenged in the United States in recent years; the American Library ' +
+      'Association reports that titles representing LGBTQIA+ lives have featured prominently on its ' +
       'most-challenged lists since 2021. Objections range from age-appropriateness to ' +
       'the claim that such content is inherently sexual. The pattern is neither new nor ' +
-      'only American: the United Kingdom’s Section 28 (1988–2003) barred schools from ' +
-      '“promoting” homosexuality, and Russia’s 2013 “gay propaganda” law — extended to ' +
+      'only American: the United Kingdom’s Section 28 (1988–2003) barred local authorities from ' +
+      '“promoting” homosexuality, including in their schools, and Russia’s 2013 “gay propaganda” law — extended to ' +
       'all ages in 2022 — has been used to remove LGBTQ+ books from sale.',
     source: ALA_OIF,
   },
@@ -89,7 +89,7 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
       'May 1933 targeted “un-German” and leftist writing, and the Soviet Union’s ' +
       'censorship agency Glavlit screened printed matter from 1922 until 1991. In ' +
       'democracies the same reason appears in milder form — the American Library ' +
-      'Association records “political viewpoint” among the grounds cited in library ' +
+      'Association has recorded “political viewpoint” among the grounds cited in library ' +
       'and school challenges.',
     source: ALA_OIF,
   },
@@ -99,8 +99,8 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
     heading: 'About challenges over sexual content',
     body:
       'Sexual content is one of the oldest and most common grounds for restricting ' +
-      'books. In the United States the distribution of material deemed “obscene” was ' +
-      'criminalised by the Comstock Act of 1873, and for decades whole works were ' +
+      'books. In the United States the mailing of material deemed “obscene” was ' +
+      'made a federal crime by the Comstock Act of 1873, and for decades whole works were ' +
       'judged by isolated passages — until rulings such as the 1933 decision on James ' +
       'Joyce’s Ulysses established that a book must be judged as a whole. Today the ' +
       'American Library Association consistently finds “sexually explicit” among the ' +
@@ -117,8 +117,8 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
       'alongside concerns about whether a book suits a particular age group rather than ' +
       'a claim that the work is unlawful. Titles ranging from war novels to ' +
       'young-adult fiction depicting abuse have been removed on this ground. The ' +
-      'American Library Association lists violence among the reasons reported for ' +
-      'challenges each year.',
+      'American Library Association has counted violence among the reasons reported for ' +
+      'challenges.',
     source: ALA_OIF,
   },
 
@@ -132,7 +132,7 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
       'Others, especially since 2021, seek to remove books precisely because they teach ' +
       'about racism or centre Black and other marginalised experiences, often under ' +
       'state laws restricting so-called “divisive concepts.” The American Library ' +
-      'Association reports both kinds under race, racism, and social-justice themes.',
+      'Association names race, racism, equity and social justice among the topics most often targeted today.',
     source: ALA_OIF,
   },
 
@@ -172,8 +172,8 @@ export const REASON_EXPLAINERS: Readonly<Record<string, ReasonExplainer>> = {
       'perceived effect on children rather than to any specific legal violation. ' +
       'Because the standard is subjective, the same title can be uncontroversial in one ' +
       'community and challenged in another. Such challenges often arrive framed as ' +
-      'protecting age-appropriateness; the American Library Association records ' +
-      'material judged “unsuited to age group” among the most common reasons reported.',
+      'protecting age-appropriateness; in the American Library Association’s figures for 2000–2009, ' +
+      '“unsuited to age group” was the third most common reason reported.',
     source: ALA_OIF,
   },
 

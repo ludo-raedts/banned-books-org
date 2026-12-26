@@ -284,12 +284,11 @@ export default async function StatsPage() {
         <p className="text-xs font-medium uppercase tracking-widest text-brand/70 mb-3">Data</p>
         <h1 className="text-3xl font-bold tracking-tight mb-2">Censorship by the numbers</h1>
         <p className="text-gray-700 max-w-2xl leading-relaxed text-sm">
-          Books have been banned, burned, and suppressed by governments, churches, and school boards for
-          as long as they have been written. This catalogue documents{' '}
+          Governments, churches and school boards have banned, burned and suppressed books. This catalogue documents{' '}
           <span className="font-semibold text-gray-900">{totalBooks.toLocaleString('en')} books</span> across{' '}
           <span className="font-semibold text-gray-900">{stats.countryCount} countries</span>, with{' '}
           <span className="font-semibold text-gray-900">{totalBanEvents.toLocaleString('en')} documented ban events</span> — from
-          Ancient Rome&apos;s book burnings to today&apos;s school board removals in the American South.
+          a case in ancient Rome to recent removals in US schools.
         </p>
         <p className="text-gray-600 max-w-2xl leading-relaxed text-xs mt-3">
           Want to run your own analysis? The full catalogue is available as a{' '}
@@ -306,7 +305,7 @@ export default async function StatsPage() {
           { label: 'Books catalogued',        value: totalBooks.toLocaleString('en') },
           { label: 'Ban events documented',   value: totalBanEvents.toLocaleString('en') },
           { label: 'Countries & territories', value: stats.countryCount.toString() },
-          { label: 'Currently banned',        value: activelyBannedBooks.toLocaleString('en'), sub: `${liftedOnlyBooks.toLocaleString('en')} fully lifted` },
+          { label: 'With a ban marked active', value: activelyBannedBooks.toLocaleString('en'), sub: `${liftedOnlyBooks.toLocaleString('en')} with none marked active` },
         ].map(stat => (
           <div key={stat.label} className="border border-gray-200 rounded-xl p-4">
             <div className="text-3xl font-bold tabular-nums text-brand">{stat.value}</div>
@@ -391,7 +390,7 @@ export default async function StatsPage() {
           See all countries →
         </Link>
         <p className="mt-3 text-xs text-gray-400">
-          The US dominates this chart because its bans are systematically tracked by PEN America and the ALA.{' '}
+          The US leads this chart partly because its school bans are tracked in unusual detail, for instance by PEN America.{' '}
           <Link href="/methodology" className="underline hover:text-gray-600">
             Why the data looks this way →
           </Link>
@@ -443,7 +442,7 @@ export default async function StatsPage() {
           <Link href="/reasons" className="text-sm text-gray-500 hover:underline">All reasons →</Link>
         </div>
         <p className="text-sm text-gray-500 mb-6">
-          The stated reasons for banning a book reveal as much about the censor as the censored.
+          Reason tags on the recorded bans. Some come from sources; many are inferred from a book’s content.
         </p>
         <div className="space-y-3">
           {topReasons.map(r => (
@@ -496,7 +495,7 @@ export default async function StatsPage() {
         <h2 className="text-xl font-semibold tracking-tight mb-2">Run your own analysis</h2>
         <p className="text-sm text-gray-700 leading-relaxed mb-5 max-w-3xl">
           These charts only scratch the surface. The complete catalogue — every banned, challenged, and
-          restricted book, with country, year, reason, and source citation — is available as a structured
+          restricted book in it, with country, source citation and, where recorded, year and reason — is available as a structured
           dataset in CSV, JSON, and SQLite. Use it to answer questions this page does not.
         </p>
         <ul className="text-sm text-gray-700 leading-relaxed flex flex-col gap-2 mb-5">
