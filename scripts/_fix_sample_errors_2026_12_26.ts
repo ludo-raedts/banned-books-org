@@ -59,23 +59,22 @@ async function main() {
     console.log('Not books')
     await dropBook(12452, 'mingguan-pop-features', 'Malay weekly')
     await dropBook(12827, 'arena', "Emap's men's magazine")
-    await dropBook(28361, 'eadem-publicata-ann-1756', 'Index continuation line for a periodical')
 
     console.log('Wrong blurb or edition data')
-    const noBlurb = 'description_book=null, description_source_type=null, description_source_url=null'
+    const noBlurb = 'description_book=null, description_source_type=null, description_source_url=null, data_quality_status=\'flagged\''
     await book(2036, noBlurb, [], `description_source_type='wikipedia_translated'`, 'Brave New World graphic novel: German blurb cleared')
     await book(10610, noBlurb, [], `description_book like 'October Revolution Island%'`, 'October Revolution: island blurb cleared')
     await book(14201, `${noBlurb}, first_published_year=1973, original_language='de'`, [], `first_published_year=1976`, 'Lenz: motorcycle blurb cleared, 1973, de')
-    await book(23861, `${noBlurb}, isbn13=null, isbn_status='not_found', cover_url=null, cover_status='rejected_placeholder', first_published_year=null`, [], `isbn13='9781421539928'`, 'Bleach 9: omnibus ISBN, cover, blurb, year cleared')
-    await book(6948, `isbn13=null, isbn_status='not_found', first_published_year=null`, [], `isbn13='9787811067705'`, 'Xianggang wu de jiu: foreign ISBN and its year cleared')
+    await book(23861, `${noBlurb}, isbn13=null, isbn_status='not_found', cover_url=null, cover_status='rejected_placeholder', first_published_year=null, openlibrary_work_id=null`, [], `isbn13='9781421539928'`, 'Bleach 9: omnibus ISBN, work id, cover, blurb, year cleared')
+    await book(6948, `isbn13='9789628612291', first_published_year=2011, openlibrary_work_id=null`, [], `isbn13='9787811067705'`, 'Xianggang wu de jiu: own ISBN and year (Google Books m9NktwAACAAJ), foreign work id removed')
     await book(9550, `first_published_year=2008, original_language='fr'`, [], 'first_published_year=2010', 'Nothing But Your Skin: 2008, fr')
 
     console.log('Authors')
     await relink(40537, await authorOf(40537), await author('Abu Bakr Atiq Surabadi', 'abu-bakr-atiq-surabadi'))
     const anonymous = (await pg.query(`select id from authors where slug='anonymous'`)).rows[0].id
     await relink(22630, 16869, anonymous)
-    await relink(17417, anonymous, await author('Мухаммад Юсуф Кандехлави', 'mukhammad-yusuf-kandekhlavi'))
-    await one('Izbrannye Khadisy: second author', 'insert into book_authors (book_id, author_id) values (17417, $1)', [await author('Мухаммад Саад Кандехлави', 'mukhammad-saad-kandekhlavi')])
+    await relink(17417, anonymous, 12123)
+    await one('Izbrannye Khadisy: second author', 'insert into book_authors (book_id, author_id) values (17417, $1)', [35070])
     await keep('authors', 'select * from authors where id=$1', [10423])
     await one('C. Rodert-Dumas → Charles Robert-Dumas', `update authors set display_name='Charles Robert-Dumas', slug='charles-robert-dumas' where id=10423 and slug='c-rodert-dumas'`)
     await one('old author slug redirects', `insert into author_slug_aliases (slug, author_id, source) values ('c-rodert-dumas', 10423, 'sample-fix-2026-12-26')`)
@@ -83,9 +82,7 @@ async function main() {
     console.log('Ban data')
     await ban(5407, `scope_id=${publicLibrary}`, `scope_id=${government}`, "Tian'anmen: public library, not government")
     await ban(5494, `scope_id=${publicLibrary}`, `scope_id=${government}`, 'Xianggang wu de jiu: public library, not government')
-    await ban(42350, `year_started=2025, action_type='restricted', status='rescinded'`, `year_started=2026 and action_type='banned'`, 'Scythe, Windsor: 2025, classroom refusal, reversed')
-    await ban(33827, 'year_started=2020', 'year_started=2021', 'New Kid, Central York: 2020')
-    await ban(60718, 'year_started=1962', 'year_started=1961', 'Marxism (ZA): 1962')
+    await ban(42350, `year_started=2025, year_ended=2026, action_type='restricted', status='rescinded'`, `year_started=2026 and action_type='banned'`, 'Scythe, Windsor: 2025, classroom refusal, reversed')
     await ban(62462, `status='historical'`, `status='active'`, 'Tafsir: historical (published 2002)')
 
     console.log('Reasons')
@@ -97,7 +94,23 @@ async function main() {
     await one('Bhasin: political → religious', 'update ban_reason_links set reason_id=$1 where ban_id=4806 and reason_id=$2', [await reasonId('religious'), await reasonId('political')])
 
     console.log('Title')
-    await book(34793, `title='TK-rintamakirjeenvaihtajat etulinjoilla II'`, [], `title='II'`, 'Finland "II": full series title (slug unchanged)')
+    await book(28361, `title='Nova acta eruditorum Lipsiae (1756)'`, [], `title='Eadem publicata ann. 1756'`, 'Index continuation line retitled (decree of 13 Aug 1764)')
+
+    console.log('Notes and sources')
+    const note = async (banId: number, text: string) => {
+      await keep('bans', 'select * from bans where id=$1', [banId])
+      await one(`ban ${banId}: note extended`, `update bans set description = concat_ws(' ', description, $2::text) where id=$1`, [banId, text])
+    }
+    await note(62462, 'The permit was requested for the edition of this 11th-century commentary edited by Ali-Akbar Saidi-Sirjani.')
+    await note(39751, 'Brandão lists Mário Sacramento, who wrote the preface; the book is a collection of letters.')
+    const source = async (banId: number, name: string, url: string, type: string) => {
+      const found = await pg.query('select id from ban_sources where source_url=$1', [url])
+      const id = found.rows[0]?.id ?? (await pg.query('insert into ban_sources (source_name, source_url, source_type) values ($1,$2,$3) returning id', [name, url, type])).rows[0].id
+      await one(`ban ${banId}: source ${name}`, 'insert into ban_source_links (ban_id, source_id) values ($1,$2)', [banId, id])
+    }
+    await source(42350, 'KRCB — After book ban reversal, young adult author speaks with Windsor High students', 'https://krcb.org/20260529101127/news-feed/after-book-ban-reversal-young-adult-author-speaks-with-windsor-high-students', 'news')
+    await source(62462, 'Ensani.ir — article on the Saidi-Sirjani edition of Tafsir-e Surabadi', 'https://ensani.ir/fa/article/595616/', 'academic')
+    await source(4806, "DNA India — Advocate's book about Muslims remains banned", 'https://dnaindia.com/mumbai/report-advocate-s-book-about-muslims-remains-banned-1331796/amp', 'news')
 
     if (isApply()) {
       writeFileSync('data/quality-sample-fix-backup-2026-12-26.json', JSON.stringify(backup, null, 1))
