@@ -1,0 +1,677 @@
+{
+ "bans": [
+  {
+   "id": "4",
+   "book_id": "6",
+   "country_code": "IR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": "Iranian government / Ayatollah Ruhollah Khomeini",
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No Iranian ban instrument has been found. Ayatollah Khomeini's fatwa of 14 February 1989 called for the killing of the author and publishers; it was not a ban on the text.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T11:42:56.794Z"
+  },
+  {
+   "id": "21",
+   "book_id": "14",
+   "country_code": "US",
+   "scope_id": "1",
+   "action_type": "banned",
+   "status": "active",
+   "region": "Tulsa, Oklahoma",
+   "institution": null,
+   "year_started": 1961,
+   "year_ended": null,
+   "actor": "teacher",
+   "description": "Unconfirmed: we could not establish this as a ban on the book. This row repeats the Tulsa 1960 case (Wikipedia only). The teacher resigned in 1960 when officials gave her no backing; she was not fired.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T14:46:07.101Z"
+  },
+  {
+   "id": "80",
+   "book_id": "72",
+   "country_code": "US",
+   "scope_id": "2",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1997,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The 1997 US case found concerned the film adaptation, not the novel.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T15:12:31.174Z"
+  },
+  {
+   "id": "830",
+   "book_id": "762",
+   "country_code": "US",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The sources describe reluctance by the publisher Doubleday to promote the novel, not any action by US authorities.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:16.965Z"
+  },
+  {
+   "id": "835",
+   "book_id": "766",
+   "country_code": "ES",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The novel passed Francoist censorship and became popular after being cleared.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:20.478Z"
+  },
+  {
+   "id": "844",
+   "book_id": "775",
+   "country_code": "PH",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. Evidence of a Philippine ban. The book was published in 1989, so it cannot have been banned in 1972.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:31.240Z"
+  },
+  {
+   "id": "849",
+   "book_id": "780",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No ban on the book was found; the documented Kenyan ban is of Matigari (1986).",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:37.031Z"
+  },
+  {
+   "id": "850",
+   "book_id": "781",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No ban on the book was found; the documented Kenyan ban is of Matigari (1986).",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:37.778Z"
+  },
+  {
+   "id": "853",
+   "book_id": "784",
+   "country_code": "ET",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No ban found; search results attribute Ye Burka Zimita to Tesfaye Gebreab rather than Daniachew Worku, so check the author.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:40.279Z"
+  },
+  {
+   "id": "895",
+   "book_id": "822",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. Milan magistrates prosecuted the novel as pornographic in 1955 and it was acquitted; no ban or seizure was found.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:27:38.571Z"
+  },
+  {
+   "id": "932",
+   "book_id": "858",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The District Commissioner withdrew the licence to perform the play; no ban on the book was found.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:31:39.676Z"
+  },
+  {
+   "id": "963",
+   "book_id": "879",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No ban found; a biography says it was Serote's later collection Tsetlo that was banned.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:41:51.806Z"
+  },
+  {
+   "id": "1018",
+   "book_id": "11",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2006,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Russia has been found; church or political calls for a ban and film actions are not book bans.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T06:47:41.454Z"
+  },
+  {
+   "id": "1019",
+   "book_id": "11",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2004,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Saudi Arabia has been found; church or political calls for a ban and film actions are not book bans.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T06:47:41.644Z"
+  },
+  {
+   "id": "1094",
+   "book_id": "31",
+   "country_code": "AF",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The source records a ban on the film only, not on the book.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:40.038Z"
+  },
+  {
+   "id": "1134",
+   "book_id": "11",
+   "country_code": "QA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2004,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Qatar has been found; church or political calls for a ban and film actions are not book bans.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:33.309Z"
+  },
+  {
+   "id": "1135",
+   "book_id": "11",
+   "country_code": "PK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2006,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. Pakistan's June 2006 ban concerned the film; no ban on the novel has been found.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:33.554Z"
+  },
+  {
+   "id": "4721",
+   "book_id": "64",
+   "country_code": "NZ",
+   "scope_id": "6",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": "Comptroller of Customs",
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The 1930 New Zealand ban found so far concerns the film, not the book.",
+   "confidence": "unverified",
+   "created_at": "2026-05-04T05:21:57.698Z"
+  },
+  {
+   "id": "5854",
+   "book_id": "6499",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2003,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The Chinese ban found under this title concerns Mian Mian's novel Candy, a different book from Terry Southern and Mason Hoffenberg's.",
+   "confidence": "unverified",
+   "created_at": "2026-05-15T11:45:21.641Z"
+  },
+  {
+   "id": "5990",
+   "book_id": "7420",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. A Saudi order banning this book, with a date. Press accounts say it is banned but give neither; 1920 is not a ban date.",
+   "confidence": "unverified",
+   "created_at": "2026-05-19T09:01:53.901Z"
+  },
+  {
+   "id": "12929",
+   "book_id": "7662",
+   "country_code": "NZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The New Zealand list entry named \"The Pearl\" is attributed to \"Anonymous\" and may be a different work from Steinbeck's novel.",
+   "confidence": "unverified",
+   "created_at": "2026-05-20T11:15:18.064Z"
+  },
+  {
+   "id": "13127",
+   "book_id": "11",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": "Nagaland",
+   "institution": null,
+   "year_started": 2006,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. The 2006 Indian state bans (Nagaland and others) concerned the film; no state ban on the novel has been found.",
+   "confidence": "unverified",
+   "created_at": "2026-05-22T05:23:47.472Z"
+  }
+ ],
+ "ban_source_links": [
+  {
+   "ban_id": "4",
+   "source_id": "3",
+   "locator": null
+  },
+  {
+   "ban_id": "4",
+   "source_id": "2076",
+   "locator": null
+  },
+  {
+   "ban_id": "4",
+   "source_id": "29317",
+   "locator": null
+  },
+  {
+   "ban_id": "21",
+   "source_id": "11",
+   "locator": null
+  },
+  {
+   "ban_id": "80",
+   "source_id": "70",
+   "locator": null
+  },
+  {
+   "ban_id": "830",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "835",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "844",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "849",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "850",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "853",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "895",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "932",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "963",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1018",
+   "source_id": "7",
+   "locator": null
+  },
+  {
+   "ban_id": "1019",
+   "source_id": "7",
+   "locator": null
+  },
+  {
+   "ban_id": "1094",
+   "source_id": "28",
+   "locator": "Film adaptation section"
+  },
+  {
+   "ban_id": "1094",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1134",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1135",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1135",
+   "source_id": "21219",
+   "locator": "article text"
+  },
+  {
+   "ban_id": "1135",
+   "source_id": "29334",
+   "locator": null
+  },
+  {
+   "ban_id": "4721",
+   "source_id": "62",
+   "locator": null
+  },
+  {
+   "ban_id": "5854",
+   "source_id": "819",
+   "locator": null
+  },
+  {
+   "ban_id": "5990",
+   "source_id": "1930",
+   "locator": null
+  },
+  {
+   "ban_id": "12929",
+   "source_id": "685",
+   "locator": "The Pearl entry"
+  },
+  {
+   "ban_id": "12929",
+   "source_id": "923",
+   "locator": null
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "7",
+   "locator": null
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "710",
+   "locator": "Nagaland, 2006 (list entry cites Telegraph India, 24 May 2006)"
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "29333",
+   "locator": null
+  }
+ ],
+ "ban_reason_links": [
+  {
+   "ban_id": "4",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "21",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "21",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "80",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "830",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "830",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "835",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "835",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "844",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "849",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "850",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "853",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "895",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "895",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "932",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "963",
+   "reason_id": "6",
+   "basis": null
+  },
+  {
+   "ban_id": "963",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1018",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1019",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1094",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1134",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1135",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "4721",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "5854",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "5990",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "12929",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "13127",
+   "reason_id": "3",
+   "basis": null
+  }
+ ],
+ "books": [
+  {
+   "id": "775",
+   "slug": "in-our-image",
+   "description_ban": "Banned in the Philippines during martial law under Ferdinand Marcos because it critically examined U.S. colonial influence and Philippine political history.",
+   "censorship_context": null
+  },
+  {
+   "id": "766",
+   "slug": "nada-carmen-laforet",
+   "description_ban": "Suppressed under Franco's regime despite initial approval, as its bleak portrayal of postwar Spain conflicted with official narratives.",
+   "censorship_context": null
+  },
+  {
+   "id": "11",
+   "slug": "the-da-vinci-code",
+   "description_ban": "Banned in Lebanon (2004), Egypt (2006) and Iran (2006, further printing barred) after Christian leaders complained about the thriller's account of Church history; Jordan confiscated copies in 2005.",
+   "censorship_context": "Dan Brown's 2003 thriller about a secret history of the Church has been restricted in a small number of countries, mostly after complaints from Christian leaders. In Lebanon, General Security had the book taken off sale in September 2004 after the Catholic Information Centre said it harmed Christian beliefs. Bookshops were told to remove the Arabic, English and French editions, and an international library survey reported in 2007 that the book was still unavailable. In Jordan, authorities confiscated copies from a publishing house in May 2005, and the head of the Publications Department called the book harmful to Christianity. In Egypt, the culture minister told parliament on 13 June 2006 that copies would be confiscated, and the US State Department later reported that the Ministry of Culture's censorship department had banned the English and Arabic editions, which had been on sale since 2003. We found no report of copies actually being seized. In Iran, the Ministry of Culture ruled in July 2006 that the Persian translation could not be printed again, after three Christian clerics asked for this. Copies already in shops stayed on sale.\n\nThese actions concern the novel. The 2006 film was banned separately in Pakistan, Egypt and some Indian states; those film bans are not book bans. We have found no evidence of a state ban on the book in India, Russia or the Gulf states."
+  },
+  {
+   "id": "7662",
+   "slug": "the-pearl",
+   "description_ban": "In 1969, \"The Pearl\" by John Steinbeck was banned at the national level in New Zealand due to its classification as obscene. The ruling deemed the book indecent except for individuals over the age of 18 engaged in relevant research, a decision upheld in subsequent reviews in 1976.",
+   "censorship_context": null
+  },
+  {
+   "id": "72",
+   "slug": "the-tin-drum",
+   "description_ban": "Banned in Poland in 1959 for its perceived political subversion and controversial portrayal of society; later removed from a U.S. public library in Oklahoma in 1997 following objections to explicit sexual content involving minors.",
+   "censorship_context": "State District Court Judge Richard Freeman in Oklahoma County, Oklahoma, declared the 1979 film adaptation of The Tin Drum obscene under state law in June 1997, prompting police to confiscate copies from video stores, a public library, and a private residence; a federal judge, Ralph G. Thompson, ruled in December 1997 that the seizures were unconstitutional and by May 2001 all cases were settled and the film reinstated to public access. A literary award given in Bremen, West Germany in 1959 was revoked by the city council due to objections to the novel’s perceived immorality. In Poland, The Tin Drum was translated in 1968–69, but did not receive an official edition until 1983, with underground publication preceding that."
+  }
+ ]
+}
