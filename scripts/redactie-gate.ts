@@ -10,12 +10,14 @@ const PAD = ['it is worth noting', 'broader trend', 'sparked debate', 'sparked c
 const SKIP = new Set(['In', 'On', 'The', 'A', 'An', 'It', 'Its', 'He', 'She', 'They', 'After', 'Before', 'When', 'While', 'By', 'For', 'Of', 'At', 'To', 'As', 'From', 'That', 'This', 'These', 'Those', 'Copies', 'Some', 'Both', 'Later', 'Then', 'There', 'Despite', 'Since', 'Under', 'During', 'Also', 'Although', 'However', 'Today', 'Reported', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'])
 async function main() {
   const slugs = arg('slugs')?.split(',').filter(Boolean) ?? (await fs.readdir('data/redactie/drafts')).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5))
-  const drafts: Record<string, any> = {}; const grams = new Map<string, Set<string>>()
-  for (const s of slugs) { try { drafts[s] = JSON.parse(await fs.readFile(`data/redactie/drafts/${s}.json`, 'utf8')) } catch { console.log('FAIL', s, 'no draft'); continue }
-    const w = norm(drafts[s].text).replace(/[^a-z0-9' ]+/g, ' ').split(' ').filter(Boolean); const g = new Set<string>(); for (let i = 0; i + 5 <= w.length; i++) g.add(w.slice(i, i + 5).join(' ')); grams.set(s, g) }
   let fail = 0
+  const drafts: Record<string, any> = {}; const packs: Record<string, any> = {}; const grams = new Map<string, Set<string>>()
+  for (const s of slugs) {
+    // A missing or unreadable draft/pack fails that slug and the run, never skips it.
+    try { drafts[s] = JSON.parse(await fs.readFile(`data/redactie/drafts/${s}.json`, 'utf8')); packs[s] = JSON.parse(await fs.readFile(`data/redactie/packs/${s}.json`, 'utf8')) } catch { console.log('FAIL', s, 'no readable draft or pack'); fail++; delete drafts[s]; continue }
+    const w = norm(drafts[s].text).replace(/[^a-z0-9' ]+/g, ' ').split(' ').filter(Boolean); const g = new Set<string>(); for (let i = 0; i + 5 <= w.length; i++) g.add(w.slice(i, i + 5).join(' ')); grams.set(s, g) }
   for (const s of Object.keys(drafts)) {
-    const d = drafts[s]; const pack = JSON.parse(await fs.readFile(`data/redactie/packs/${s}.json`, 'utf8'))
+    const d = drafts[s]; const pack = packs[s]
     const facts = norm([pack.title, pack.author, pack.first_published_year, pack.current_text, ...(pack.sources ?? []).map((x: any) => x.quote), ...pack.ban_rows.map((r: any) => [r.country, r.year, r.end, r.note].join(' '))].join(' ')).replace(/(\d),(?=\d{3}\b)/g, '$1')
     const issues: string[] = []; const warns: string[] = []
     const t = String(d.text ?? ''); const wc = t.split(/\s+/).filter(Boolean).length

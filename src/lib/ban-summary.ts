@@ -79,7 +79,7 @@ export function buildBanRowSummary(title: string, bans: SummaryBan[]): BanSummar
   const groups = new Map<string, SummaryBan[]>()
   for (const b of bans) {
     const key = b.institution
-      ? `i:${b.institution}|${b.region ?? ''}`
+      ? `i:${b.country_code}|${b.institution}|${b.region ?? ''}`
       : `p:${b.country_code}|${b.region ?? ''}|${b.scopes?.label_en ?? ''}`
     const g = groups.get(key)
     if (g) g.push(b)
@@ -94,9 +94,13 @@ export function buildBanRowSummary(title: string, bans: SummaryBan[]): BanSummar
     const first = group[0]
     const action = group.reduce((best, b) =>
       (ACTION_RANK[b.action_type] ?? 0) > (ACTION_RANK[best] ?? 0) ? b.action_type : best, first.action_type)
-    // Years belong to the action named in the sentence: a 2021 challenge must not read as a 2021 removal.
-    const years = formatYears(group.filter(b => b.action_type === action).map(b => b.year_started).filter((y): y is number => y != null))
-    const actor = actorClause(group.find(b => b.actor)?.actor)
+    // Years and actor belong to the action named in the sentence: a 2021 challenge
+    // must not read as a 2021 removal, nor lend the removal its origin.
+    const acted = group.filter(b => b.action_type === action)
+    const years = formatYears(acted.map(b => b.year_started).filter((y): y is number => y != null))
+    // Name an actor only when every row of that action gives the same one.
+    const clauses = new Set(acted.map(b => actorClause(b.actor)))
+    const actor = clauses.size === 1 ? [...clauses][0] : ''
     const place = placeLabel(first)
     // Every ban in the group reversed (status 'rescinded') → say so.
     const ended = group.map(b => b.year_ended).filter((y): y is number => y != null)
