@@ -218,7 +218,7 @@ const FOLD_THRESHOLD = 4
 // Audit notes written by the source-verification pass. They are honest
 // statements about the record, but they are not ban accounts.
 function isWeakDescription(d: string | null): boolean {
-  return !!d && /^\s*(source needed|not a ban)\b/i.test(d)
+  return !!d && /^\s*(unconfirmed:|source needed\b|not a ban\b)/i.test(d)
 }
 
 function plural(n: number, one: string, many: string): string {
@@ -390,7 +390,7 @@ function joinList(items: string[]): string {
 }
 
 // Human-readable one-paragraph summary of the ban context. Only records
-// that hold up count: rows that carry an audit note ("Source needed", "Not a
+// that hold up count: rows that carry an audit note ("Unconfirmed:", "Not a
 // ban") are listed below the summary but never added to its numbers.
 function buildBanSummary(book: ReadingClubDetail['book'], bans: ReadingClubBanRow[]): string | null {
   if (bans.length === 0) return null
