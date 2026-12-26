@@ -1,0 +1,513 @@
+[
+ {
+  "id": "10734",
+  "slug": "action-news-service",
+  "title": "Action News Service",
+  "verdict": "unsure",
+  "evidence": "'News Service' title suggests a bulletin, but no author, publisher or language in the gazette row and no web record."
+ },
+ {
+  "id": "10569",
+  "slug": "akhbar-pembebasan",
+  "title": "Akhbar Pembebasan",
+  "verdict": "periodical",
+  "evidence": "'Akhbar' = newspaper; issued by a North Kalimantan liberation organisation."
+ },
+ {
+  "id": "12909",
+  "slug": "artikel-bertajuk-media-eropah-siarkan-semula-karikatur-meningkatkan-kontroversi-akhbar-denmark-hina-agama-islam-mohom-maaf-yang-disiarkan-dalam-akhbar-guan-ming-daily-edisi-petang-pada-3-februari-2",
+  "title": "Artikel bertajuk \"Media Eropah siarkan semula karikatur meningkatkan kontroversi Akhbar Denmark hina agama Islam, mohom maaf\" Yang disiarkan dalam akhbar Guan Ming Daily Edisi Petang pada 3 Februari 2",
+  "verdict": "periodical",
+  "evidence": "A single newspaper article in the Guang Ming daily (evening edition), publisher is the newspaper company; newspaper content, not a book."
+ },
+ {
+  "id": "11654",
+  "slug": "asian-student-news-termasuk-keluaran-keluaran-yang-lalu-dan-yang-akan-datang",
+  "title": "Asian Student News (Termasuk Keluaran-Keluaran yang Lalu dan yang Akan Datang)",
+  "verdict": "periodical",
+  "evidence": "Title covers past and future issues; Asian Student Association."
+ },
+ {
+  "id": "11281",
+  "slug": "battle-news",
+  "title": "Battle News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher BATTLE NEWS PRESS."
+ },
+ {
+  "id": "11289",
+  "slug": "beacon-news",
+  "title": "Beacon News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher BEACON PUBLISHING SOCIETY."
+ },
+ {
+  "id": "11359",
+  "slug": "bulanan-pembangunan",
+  "title": "Bulanan Pembangunan",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher BADAN PENYUNTING BULANAN RIAM."
+ },
+ {
+  "id": "11357",
+  "slug": "bulanan-riam",
+  "title": "Bulanan Riam",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher BADAN PENYUNTING BULANAN RIAM."
+ },
+ {
+  "id": "11358",
+  "slug": "bulanan-seni-sastera",
+  "title": "Bulanan Seni Sastera",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher BADAN PENYUNTING BULANAN RIAM."
+ },
+ {
+  "id": "10821",
+  "slug": "china-news",
+  "title": "China News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher CONSULATE, OFFICE OF CHARGE DE AFFAIRS IN ENGLAND, THE PEOPLE'S REPUBLIC OF CHINA."
+ },
+ {
+  "id": "10362",
+  "slug": "chinese-workers-pictorial",
+  "title": "Chinese Workers Pictorial",
+  "verdict": "unsure",
+  "evidence": "Source names an author (All China Federation of Labour), publisher Liberation Society. Could be a recurring pictorial or a one-off picture album; web search found no record."
+ },
+ {
+  "id": "10723",
+  "slug": "daily-worker",
+  "title": "Daily Worker",
+  "verdict": "periodical",
+  "evidence": "Daily Worker, British communist daily newspaper."
+ },
+ {
+  "id": "10707",
+  "slug": "eastern-china-pictorial",
+  "title": "Eastern China Pictorial",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher EASTERN CHINA PICTORIAL SOCIETY."
+ },
+ {
+  "id": "10501",
+  "slug": "freedom-news",
+  "title": "Freedom News",
+  "verdict": "periodical",
+  "evidence": "Freedom News was the Malayan Communist Party's clandestine newspaper (RSIS)."
+ },
+ {
+  "id": "12982",
+  "slug": "glad-news-god-loves-you-my-muslim-friend",
+  "title": "Glad News! God Loves You MY Muslim Friend",
+  "verdict": "book",
+  "evidence": "Named author Samy Tanagho; Christian book."
+ },
+ {
+  "id": "10950",
+  "slug": "global-digest",
+  "title": "Global Digest",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher GLOBAL DIGEST PRESS."
+ },
+ {
+  "id": "12912",
+  "slug": "high-times",
+  "title": "High Times",
+  "verdict": "periodical",
+  "evidence": "High Times, US monthly magazine by Trans-High Corporation."
+ },
+ {
+  "id": "10628",
+  "slug": "humanity-news",
+  "title": "Humanity News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher HUMANITY NEWS PRESS."
+ },
+ {
+  "id": "10789",
+  "slug": "knowledge-on-soviet-russia-monthly",
+  "title": "Knowledge on Soviet Russia Monthly",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher SINO SOVIET FRIENDSHIP SOCIETY."
+ },
+ {
+  "id": "10805",
+  "slug": "labour-monthly",
+  "title": "Labour Monthly",
+  "verdict": "periodical",
+  "evidence": "Labour Monthly, British monthly magazine."
+ },
+ {
+  "id": "10711",
+  "slug": "learners-weekly",
+  "title": "Learner's Weekly..",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher EDITORIAL CTTEE OF SND SECT. 12TH PLATOON."
+ },
+ {
+  "id": "10724",
+  "slug": "lenin-news",
+  "title": "Lenin News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher LENIN NEWS PRESS."
+ },
+ {
+  "id": "10732",
+  "slug": "liberation-news",
+  "title": "Liberation News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher LIBERATION COMMITTEE."
+ },
+ {
+  "id": "10771",
+  "slug": "lightening-news",
+  "title": "Lightening News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher LIGHTENING PUBLISHING SOCIETY."
+ },
+ {
+  "id": "10688",
+  "slug": "liliput-series-of-times-encyclopedia",
+  "title": "Liliput Series of Times Encyclopedia",
+  "verdict": "book",
+  "evidence": "Volume(s) of a small-format encyclopedia series from Shanghai Times Book Co; 'Times' is the publisher name."
+ },
+ {
+  "id": "10779",
+  "slug": "literary-news",
+  "title": "Literary News",
+  "verdict": "unsure",
+  "evidence": "'Literary News' published by Sin Hwa Bookstore (a bookshop, not a news press). Serial-sounding title only."
+ },
+ {
+  "id": "10809",
+  "slug": "malacca-news-sheet",
+  "title": "Malacca News Sheet",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher CORRESPONDENTS SOCIETY."
+ },
+ {
+  "id": "11621",
+  "slug": "malaya-news-service",
+  "title": "Malaya News Service",
+  "verdict": "unsure",
+  "evidence": "'News Service' published by an individual (Neil Mc Lein), 1975; likely a bulletin but no confirmation found."
+ },
+ {
+  "id": "12515",
+  "slug": "mingguan-dunia-world-weekly",
+  "title": "Mingguan Dunia (world Weekly)",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; no publisher recorded."
+ },
+ {
+  "id": "12492",
+  "slug": "mingguan-kekasih-lovers-weekly",
+  "title": "Mingguan Kekasih (Lovers' Weekly)",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher Freeman Holdings Ltd."
+ },
+ {
+  "id": "10813",
+  "slug": "moscow-news",
+  "title": "Moscow News...",
+  "verdict": "periodical",
+  "evidence": "Moscow News, Soviet newspaper."
+ },
+ {
+  "id": "10730",
+  "slug": "new-china-monthly",
+  "title": "New China Monthly",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher SIN HUA BOOKSHOP."
+ },
+ {
+  "id": "10940",
+  "slug": "new-times",
+  "title": "New Times",
+  "verdict": "periodical",
+  "evidence": "New Times Publishing House, 1952, English edition of the Soviet weekly New Times (author 'Various')."
+ },
+ {
+  "id": "11068",
+  "slug": "new-times-novoye-vremya",
+  "title": "New Times Novoye Vremya",
+  "verdict": "periodical",
+  "evidence": "Novoye Vremya (New Times), Soviet weekly magazine."
+ },
+ {
+  "id": "11064",
+  "slug": "news-kzvestiya",
+  "title": "News Kzvestiya",
+  "verdict": "periodical",
+  "evidence": "Russian-language 'News Izvestiya': Soviet newspaper."
+ },
+ {
+  "id": "10704",
+  "slug": "night-travellers-weekly",
+  "title": "Night Travellers Weekly",
+  "verdict": "unsure",
+  "evidence": "'Weekly' in title, but publisher is an individual (Liu Wei-min) and web search found nothing; could be a serial or a book title."
+ },
+ {
+  "id": "10829",
+  "slug": "north-russia-weekly",
+  "title": "North Russia Weekly",
+  "verdict": "unsure",
+  "evidence": "'Weekly' title, publisher Sin Hua Bookshop, no web record; title may be mistranslated."
+ },
+ {
+  "id": "10767",
+  "slug": "north-east-pictorial",
+  "title": "North-east Pictorial",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher NORTH-EAST PICTORIAL SOCIETY."
+ },
+ {
+  "id": "10975",
+  "slug": "novel-monthly",
+  "title": "Novel Monthly",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher NOVEL MONTHLY PUB. CO."
+ },
+ {
+  "id": "11073",
+  "slug": "peoples-awakening-news",
+  "title": "People's Awakening News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher PEOPLE'S AWAKENING NEWS PRESS."
+ },
+ {
+  "id": "11084",
+  "slug": "peoples-news-johore",
+  "title": "People's News (johore)",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher PEOPLE'S NEWS PRESS."
+ },
+ {
+  "id": "11088",
+  "slug": "peoples-news-n-perak",
+  "title": "People's News (n. Perak)",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher PEOPLE'S NEWS AGENCY."
+ },
+ {
+  "id": "10506",
+  "slug": "pictorial-autography-of-gorky",
+  "title": "Pictorial Autography of Gorky",
+  "verdict": "book",
+  "evidence": "Pictorial biography of Gorky ('Autography'), art publishing house: one-off book."
+ },
+ {
+  "id": "11114",
+  "slug": "pictorial-life-history-of-stalin",
+  "title": "Pictorial Life History of Stalin",
+  "verdict": "book",
+  "evidence": "Pictorial life history of Stalin: one-off biography."
+ },
+ {
+  "id": "11118",
+  "slug": "pictorial-life-of-to-hang-chi",
+  "title": "Pictorial Life of to Hang Chi",
+  "verdict": "book",
+  "evidence": "Pictorial life of To Hang Chi (Tao Xingzhi): one-off biography."
+ },
+ {
+  "id": "10448",
+  "slug": "picture-books-an-account-of-the-redress-of-grievances-of-a-blind-monthly-paid-worker",
+  "title": "Picture Books an Account of the Redress of Grievances of a Blind Monthly Paid Worker",
+  "verdict": "book",
+  "evidence": "Picture-story book about one worker's grievances; 'Monthly Paid' describes the worker, not a frequency."
+ },
+ {
+  "id": "11008",
+  "slug": "poetry-magazine",
+  "title": "Poetry Magazine",
+  "verdict": "unsure",
+  "evidence": "Author Tzang Ke Chia (Zang Kejia), People's Literature Press, 1965. Zang was chief editor of the poetry journal Shikan, so it may be that serial, but could be a collection; reviewed 2026-07-01 and deliberately kept."
+ },
+ {
+  "id": "11183",
+  "slug": "red-star-news",
+  "title": "Red Star News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher PROPAGANDA COMMITTEE, M.C.P."
+ },
+ {
+  "id": "11831",
+  "slug": "richman-bi-weekly",
+  "title": "Richman Bi-weekly",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher Jing Man Di Publishing Organisation."
+ },
+ {
+  "id": "12433",
+  "slug": "siri-5-tamrin-ghafar-mp-kenyataan-akhbar",
+  "title": "Siri 5 Tamrin Ghafar MP Kenyataan Akhbar",
+  "verdict": "book",
+  "evidence": "No. 5 in a series of an MP's press statements (Tamrin Ghafar): political pamphlet, not a newspaper or magazine."
+ },
+ {
+  "id": "11001",
+  "slug": "soviet-literature-monthly",
+  "title": "Soviet Literature Monthly",
+  "verdict": "periodical",
+  "evidence": "Soviet Literature, monthly magazine."
+ },
+ {
+  "id": "11078",
+  "slug": "soviet-pictorial",
+  "title": "Soviet Pictorial",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher SINO SOVIET FRIENDSHIP SOCIETY."
+ },
+ {
+  "id": "10560",
+  "slug": "soviet-weekly",
+  "title": "Soviet Weekly",
+  "verdict": "periodical",
+  "evidence": "Soviet Weekly, newspaper published under its own name; its ban is noted in Hansard 1953."
+ },
+ {
+  "id": "11227",
+  "slug": "student-news-singapore",
+  "title": "Student News (singapore)",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher STUDENT NEWS PRESS."
+ },
+ {
+  "id": "11242",
+  "slug": "students-news",
+  "title": "Student's News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher THE STUDENT'S NEWS SOCIETY."
+ },
+ {
+  "id": "10329",
+  "slug": "suprise-attack-news",
+  "title": "Suprise Attack News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher TU CHIK (SURP. ATTACK) PUB.SOCIETY."
+ },
+ {
+  "id": "11626",
+  "slug": "swiss-press-review-and-news-report-vol-xvi-no-43-bertarikh-27hb-oktober-1975",
+  "title": "Swiss Press Review and News Report Vol. XVI No. 43 bertarikh 27hb Oktober, 1975",
+  "verdict": "periodical",
+  "evidence": "Dated issue (Vol. XVI No. 43) from a weekly press service."
+ },
+ {
+  "id": "10493",
+  "slug": "tambahan-khas-merayakan-ulang-tahun-ketujuh-sarawak-united-peoples-party-bahagian-miri-bagi-see-hua-daily-news-bertarikh-10hb-november-1967",
+  "title": "Tambahan Khas Merayakan Ulang Tahun Ketujuh Sarawak United Peoples Party,bahagian Miri Bagi See Hua Daily News Bertarikh 10Hb November 1967",
+  "verdict": "periodical",
+  "evidence": "Special supplement to See Hua Daily News, 10 Nov 1967, published by the newspaper company."
+ },
+ {
+  "id": "11586",
+  "slug": "the-china-monthly",
+  "title": "The China Monthly",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher THE CHINA MONTHLY."
+ },
+ {
+  "id": "12313",
+  "slug": "the-journal-of-erotica",
+  "title": "The Journal of Erotica",
+  "verdict": "unsure",
+  "evidence": "Midsummer Books (London) volumes titled The Journal of Erotica; a bookseller listing shows Volume Four, 1993, ed. Julia Thompson, 128pp illustrated: apparently an anthology book series, but the gazette does not say which volume."
+ },
+ {
+  "id": "12989",
+  "slug": "the-life-and-times-of-muhammad",
+  "title": "The Life and Times of Muhammad",
+  "verdict": "book",
+  "evidence": "Named author Sir John Glubb, Stein & Day: known biography."
+ },
+ {
+  "id": "10433",
+  "slug": "times-forward",
+  "title": "Times Forward",
+  "verdict": "book",
+  "evidence": "Author Valentin Kataev: the novel Time, Forward!."
+ },
+ {
+  "id": "10441",
+  "slug": "times-of-rising",
+  "title": "Times of Rising",
+  "verdict": "book",
+  "evidence": "Named author Chow Yew Fuk, bookshop publisher."
+ },
+ {
+  "id": "12180",
+  "slug": "tree-of-knowledge-part-7-weekly-encyclopedia",
+  "title": "Tree of Knowledge Part 7 (Weekly Encyclopedia)",
+  "verdict": "unsure",
+  "evidence": "Part 7 of a Marshall Cavendish partwork (weekly encyclopedia). A serial by format, a reference work by content; policy call."
+ },
+ {
+  "id": "10488",
+  "slug": "true-news",
+  "title": "True News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher TRUE NEWS PRESS."
+ },
+ {
+  "id": "10888",
+  "slug": "union-weekly",
+  "title": "Union Weekly",
+  "verdict": "unsure",
+  "evidence": "'Weekly' title only: no author, publisher or language; no web record."
+ },
+ {
+  "id": "10916",
+  "slug": "vanguard-news",
+  "title": "Vanguard News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher VANGUARD NEW PRESS,SELANGOR."
+ },
+ {
+  "id": "10924",
+  "slug": "victory-news",
+  "title": "Victory News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher TSIT PO VICTORY PRESS SINTOK MILITARY ZONE."
+ },
+ {
+  "id": "10961",
+  "slug": "week-end-news",
+  "title": "Week End News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher WEEK END PRESS, HONG KONG."
+ },
+ {
+  "id": "11007",
+  "slug": "workers-and-farmers-news",
+  "title": "Workers and Farmers News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher WORKERS AND PEASANT NEWS PRESS,JOHORE."
+ },
+ {
+  "id": "11015",
+  "slug": "workers-news",
+  "title": "Workers News",
+  "verdict": "periodical",
+  "evidence": "Serial title (news/weekly/monthly/bi-weekly/pictorial/digest), no author; publisher WORKERS PRESS M.C.P,SINGAPORE."
+ },
+ {
+  "id": "10872",
+  "slug": "world-news-and-views",
+  "title": "World News and Views",
+  "verdict": "periodical",
+  "evidence": "World News and Views, British communist weekly."
+ },
+ {
+  "id": "10646",
+  "slug": "world-student-news-all-past-present-and-future-issues",
+  "title": "World Student News (all Past,present and Future Issues)",
+  "verdict": "periodical",
+  "evidence": "Title covers all past, present and future issues; International Union of Students."
+ }
+]
