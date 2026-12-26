@@ -1,0 +1,920 @@
+[
+ {
+  "ban_id": 58442,
+  "book_id": "18698",
+  "old_pub": 2022,
+  "old_year": 2019
+ },
+ {
+  "ban_id": 4912,
+  "book_id": "6391",
+  "old_pub": 1993,
+  "old_year": 1989
+ },
+ {
+  "ban_id": 23218,
+  "book_id": "10151",
+  "old_pub": 2005,
+  "old_year": 2003
+ },
+ {
+  "ban_id": 6003,
+  "book_id": "7434",
+  "old_pub": 2007,
+  "old_year": 2003
+ },
+ {
+  "ban_id": 5856,
+  "book_id": "7310",
+  "old_pub": 2011,
+  "old_year": 2006
+ },
+ {
+  "ban_id": 5858,
+  "book_id": "3384",
+  "old_pub": 2012,
+  "old_year": 2009
+ },
+ {
+  "ban_id": 806,
+  "book_id": "740",
+  "old_pub": 2022,
+  "old_year": 2014
+ },
+ {
+  "ban_id": 730,
+  "book_id": "666",
+  "old_pub": 1942,
+  "old_year": 1933
+ },
+ {
+  "ban_id": 728,
+  "book_id": "664",
+  "old_pub": 1936,
+  "old_year": 1933
+ },
+ {
+  "ban_id": 198,
+  "book_id": "190",
+  "old_pub": 1941,
+  "old_year": 1933
+ },
+ {
+  "ban_id": 29261,
+  "book_id": "16538",
+  "old_pub": 2017,
+  "old_year": 2015
+ },
+ {
+  "ban_id": 56343,
+  "book_id": "34699",
+  "old_pub": 1949,
+  "old_year": 1944
+ },
+ {
+  "ban_id": 56099,
+  "book_id": "34455",
+  "old_pub": 1946,
+  "old_year": 1944
+ },
+ {
+  "ban_id": 55394,
+  "book_id": "33750",
+  "old_pub": 1951,
+  "old_year": 1944
+ },
+ {
+  "ban_id": 55534,
+  "book_id": "33890",
+  "old_pub": 1950,
+  "old_year": 1944
+ },
+ {
+  "ban_id": 28816,
+  "book_id": "15215",
+  "old_pub": 1949,
+  "old_year": 1940
+ },
+ {
+  "ban_id": 28258,
+  "book_id": "14615",
+  "old_pub": 1948,
+  "old_year": 1940
+ },
+ {
+  "ban_id": 28711,
+  "book_id": "15105",
+  "old_pub": 1943,
+  "old_year": 1940
+ },
+ {
+  "ban_id": 28606,
+  "book_id": "14991",
+  "old_pub": 1946,
+  "old_year": 1940
+ },
+ {
+  "ban_id": 6078,
+  "book_id": "7510",
+  "old_pub": 2013,
+  "old_year": 2005
+ },
+ {
+  "ban_id": 813,
+  "book_id": "746",
+  "old_pub": 1973,
+  "old_year": 1967
+ },
+ {
+  "ban_id": 29657,
+  "book_id": "16899",
+  "old_pub": 1952,
+  "old_year": 1950
+ },
+ {
+  "ban_id": 55111,
+  "book_id": "7274",
+  "old_pub": 1988,
+  "old_year": 1983
+ },
+ {
+  "ban_id": 1089,
+  "book_id": "956",
+  "old_pub": 1956,
+  "old_year": 1953
+ },
+ {
+  "ban_id": 57575,
+  "book_id": "35919",
+  "old_pub": 1926,
+  "old_year": 1923
+ },
+ {
+  "ban_id": 56723,
+  "book_id": "35074",
+  "old_pub": 1928,
+  "old_year": 1925
+ },
+ {
+  "ban_id": 56659,
+  "book_id": "35011",
+  "old_pub": 1933,
+  "old_year": 1929
+ },
+ {
+  "ban_id": 57290,
+  "book_id": "35636",
+  "old_pub": 1938,
+  "old_year": 1936
+ },
+ {
+  "ban_id": 57329,
+  "book_id": "35674",
+  "old_pub": 1944,
+  "old_year": 1939
+ },
+ {
+  "ban_id": 57467,
+  "book_id": "35812",
+  "old_pub": 1942,
+  "old_year": 1940
+ },
+ {
+  "ban_id": 1292,
+  "book_id": "1083",
+  "old_pub": 2016,
+  "old_year": 2008
+ },
+ {
+  "ban_id": 26140,
+  "book_id": "10994",
+  "old_pub": 1960,
+  "old_year": 1952
+ },
+ {
+  "ban_id": 26271,
+  "book_id": "11312",
+  "old_pub": 1973,
+  "old_year": 1970
+ },
+ {
+  "ban_id": 24188,
+  "book_id": "11602",
+  "old_pub": 1978,
+  "old_year": 1975
+ },
+ {
+  "ban_id": 24412,
+  "book_id": "12021",
+  "old_pub": 1995,
+  "old_year": 1990
+ },
+ {
+  "ban_id": 24427,
+  "book_id": "12035",
+  "old_pub": 1994,
+  "old_year": 1991
+ },
+ {
+  "ban_id": 24458,
+  "book_id": "12066",
+  "old_pub": 1993,
+  "old_year": 1991
+ },
+ {
+  "ban_id": 24545,
+  "book_id": "12149",
+  "old_pub": 1995,
+  "old_year": 1992
+ },
+ {
+  "ban_id": 24574,
+  "book_id": "12177",
+  "old_pub": 1999,
+  "old_year": 1992
+ },
+ {
+  "ban_id": 24753,
+  "book_id": "12351",
+  "old_pub": 2001,
+  "old_year": 1994
+ },
+ {
+  "ban_id": 26861,
+  "book_id": "12573",
+  "old_pub": 2001,
+  "old_year": 1998
+ },
+ {
+  "ban_id": 25232,
+  "book_id": "12887",
+  "old_pub": 2012,
+  "old_year": 2005
+ },
+ {
+  "ban_id": 698,
+  "book_id": "636",
+  "old_pub": 1995,
+  "old_year": 1993
+ },
+ {
+  "ban_id": 58244,
+  "book_id": "36557",
+  "old_pub": 1950,
+  "old_year": 1944
+ },
+ {
+  "ban_id": 58017,
+  "book_id": "36349",
+  "old_pub": 1946,
+  "old_year": 1944
+ },
+ {
+  "ban_id": 5791,
+  "book_id": "7252",
+  "old_pub": 1925,
+  "old_year": 1920
+ },
+ {
+  "ban_id": 1230,
+  "book_id": "1021",
+  "old_pub": 1932,
+  "old_year": 1929
+ },
+ {
+  "ban_id": 5819,
+  "book_id": "7281",
+  "old_pub": 1970,
+  "old_year": 1968
+ },
+ {
+  "ban_id": 5813,
+  "book_id": "7275",
+  "old_pub": 1976,
+  "old_year": 1972
+ },
+ {
+  "ban_id": 5812,
+  "book_id": "7274",
+  "old_pub": 1988,
+  "old_year": 1979
+ },
+ {
+  "ban_id": 1250,
+  "book_id": "1041",
+  "old_pub": 2002,
+  "old_year": 2000
+ },
+ {
+  "ban_id": 5035,
+  "book_id": "6515",
+  "old_pub": 2023,
+  "old_year": 2019
+ },
+ {
+  "ban_id": 29320,
+  "book_id": "16594",
+  "old_pub": 1985,
+  "old_year": 1980
+ },
+ {
+  "ban_id": 40524,
+  "book_id": "23388",
+  "old_pub": 1975,
+  "old_year": 1967
+ },
+ {
+  "ban_id": 40064,
+  "book_id": "22938",
+  "old_pub": 1974,
+  "old_year": 1969
+ },
+ {
+  "ban_id": 39929,
+  "book_id": "22807",
+  "old_pub": 1977,
+  "old_year": 1970
+ },
+ {
+  "ban_id": 40380,
+  "book_id": "23247",
+  "old_pub": 1976,
+  "old_year": 1971
+ },
+ {
+  "ban_id": 40140,
+  "book_id": "23011",
+  "old_pub": 1978,
+  "old_year": 1971
+ },
+ {
+  "ban_id": 40265,
+  "book_id": "23134",
+  "old_pub": 1974,
+  "old_year": 1972
+ },
+ {
+  "ban_id": 757,
+  "book_id": "691",
+  "old_pub": 1989,
+  "old_year": 1980
+ },
+ {
+  "ban_id": 29175,
+  "book_id": "16467",
+  "old_pub": 2016,
+  "old_year": 2007
+ },
+ {
+  "ban_id": 30121,
+  "book_id": "14330",
+  "old_pub": 2015,
+  "old_year": 2009
+ },
+ {
+  "ban_id": 986,
+  "book_id": "896",
+  "old_pub": 1939,
+  "old_year": 1934
+ },
+ {
+  "ban_id": 58950,
+  "book_id": "37139",
+  "old_pub": 1955,
+  "old_year": 1950
+ },
+ {
+  "ban_id": 984,
+  "book_id": "894",
+  "old_pub": 1970,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 29788,
+  "book_id": "9493",
+  "old_pub": 2013,
+  "old_year": 2004
+ },
+ {
+  "ban_id": 996,
+  "book_id": "903",
+  "old_pub": 1955,
+  "old_year": 1950
+ },
+ {
+  "ban_id": 29318,
+  "book_id": "2892",
+  "old_pub": 2025,
+  "old_year": 2023
+ },
+ {
+  "ban_id": 13101,
+  "book_id": "6225",
+  "old_pub": 1944,
+  "old_year": 1940
+ },
+ {
+  "ban_id": 49906,
+  "book_id": "28443",
+  "old_pub": 1724,
+  "old_year": 1721
+ },
+ {
+  "ban_id": 54946,
+  "book_id": "33315",
+  "old_pub": 1887,
+  "old_year": 1880
+ },
+ {
+  "ban_id": 60843,
+  "book_id": "38987",
+  "old_pub": 1959,
+  "old_year": 1956
+ },
+ {
+  "ban_id": 59359,
+  "book_id": "37536",
+  "old_pub": 1960,
+  "old_year": 1956
+ },
+ {
+  "ban_id": 60894,
+  "book_id": "39038",
+  "old_pub": 1965,
+  "old_year": 1956
+ },
+ {
+  "ban_id": 60918,
+  "book_id": "39061",
+  "old_pub": 1959,
+  "old_year": 1956
+ },
+ {
+  "ban_id": 61620,
+  "book_id": "39753",
+  "old_pub": 1960,
+  "old_year": 1957
+ },
+ {
+  "ban_id": 61373,
+  "book_id": "39508",
+  "old_pub": 1959,
+  "old_year": 1957
+ },
+ {
+  "ban_id": 61636,
+  "book_id": "39769",
+  "old_pub": 1965,
+  "old_year": 1957
+ },
+ {
+  "ban_id": 61699,
+  "book_id": "7276",
+  "old_pub": 1965,
+  "old_year": 1957
+ },
+ {
+  "ban_id": 60920,
+  "book_id": "39063",
+  "old_pub": 1961,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 60994,
+  "book_id": "39137",
+  "old_pub": 1960,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 62096,
+  "book_id": "40220",
+  "old_pub": 1963,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 61891,
+  "book_id": "40020",
+  "old_pub": 1962,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 61827,
+  "book_id": "39956",
+  "old_pub": 1960,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 61630,
+  "book_id": "39763",
+  "old_pub": 1962,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 60549,
+  "book_id": "38696",
+  "old_pub": 1961,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 60579,
+  "book_id": "38725",
+  "old_pub": 1961,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 60784,
+  "book_id": "38928",
+  "old_pub": 1967,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 59535,
+  "book_id": "37711",
+  "old_pub": 1965,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 59889,
+  "book_id": "38059",
+  "old_pub": 1966,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 59127,
+  "book_id": "37307",
+  "old_pub": 1960,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 59225,
+  "book_id": "37404",
+  "old_pub": 1967,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 60098,
+  "book_id": "38262",
+  "old_pub": 1965,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 61460,
+  "book_id": "39593",
+  "old_pub": 1962,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 61322,
+  "book_id": "39458",
+  "old_pub": 1961,
+  "old_year": 1958
+ },
+ {
+  "ban_id": 60793,
+  "book_id": "38937",
+  "old_pub": 1964,
+  "old_year": 1959
+ },
+ {
+  "ban_id": 60591,
+  "book_id": "38737",
+  "old_pub": 1963,
+  "old_year": 1959
+ },
+ {
+  "ban_id": 60463,
+  "book_id": "38613",
+  "old_pub": 1961,
+  "old_year": 1959
+ },
+ {
+  "ban_id": 61472,
+  "book_id": "39605",
+  "old_pub": 1965,
+  "old_year": 1960
+ },
+ {
+  "ban_id": 60076,
+  "book_id": "38240",
+  "old_pub": 1968,
+  "old_year": 1960
+ },
+ {
+  "ban_id": 61353,
+  "book_id": "39488",
+  "old_pub": 1965,
+  "old_year": 1960
+ },
+ {
+  "ban_id": 60988,
+  "book_id": "39131",
+  "old_pub": 1962,
+  "old_year": 1960
+ },
+ {
+  "ban_id": 59008,
+  "book_id": "37191",
+  "old_pub": 1970,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 59078,
+  "book_id": "37261",
+  "old_pub": 1967,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 61380,
+  "book_id": "39515",
+  "old_pub": 1964,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 59203,
+  "book_id": "37382",
+  "old_pub": 1969,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 60766,
+  "book_id": "38910",
+  "old_pub": 1964,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 59970,
+  "book_id": "38137",
+  "old_pub": 1968,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 60161,
+  "book_id": "7279",
+  "old_pub": 1963,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 59181,
+  "book_id": "37360",
+  "old_pub": 1966,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 59684,
+  "book_id": "37856",
+  "old_pub": 1968,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 60078,
+  "book_id": "38242",
+  "old_pub": 1970,
+  "old_year": 1961
+ },
+ {
+  "ban_id": 59419,
+  "book_id": "37595",
+  "old_pub": 1968,
+  "old_year": 1962
+ },
+ {
+  "ban_id": 59445,
+  "book_id": "37621",
+  "old_pub": 1969,
+  "old_year": 1962
+ },
+ {
+  "ban_id": 61541,
+  "book_id": "39674",
+  "old_pub": 1965,
+  "old_year": 1962
+ },
+ {
+  "ban_id": 59826,
+  "book_id": "37997",
+  "old_pub": 1965,
+  "old_year": 1962
+ },
+ {
+  "ban_id": 60472,
+  "book_id": "38622",
+  "old_pub": 1970,
+  "old_year": 1963
+ },
+ {
+  "ban_id": 60283,
+  "book_id": "38440",
+  "old_pub": 1972,
+  "old_year": 1963
+ },
+ {
+  "ban_id": 60615,
+  "book_id": "38761",
+  "old_pub": 1969,
+  "old_year": 1963
+ },
+ {
+  "ban_id": 61791,
+  "book_id": "39921",
+  "old_pub": 1969,
+  "old_year": 1963
+ },
+ {
+  "ban_id": 62160,
+  "book_id": "40282",
+  "old_pub": 1966,
+  "old_year": 1963
+ },
+ {
+  "ban_id": 60134,
+  "book_id": "38297",
+  "old_pub": 1967,
+  "old_year": 1963
+ },
+ {
+  "ban_id": 60386,
+  "book_id": "38539",
+  "old_pub": 1967,
+  "old_year": 1964
+ },
+ {
+  "ban_id": 61916,
+  "book_id": "40044",
+  "old_pub": 1966,
+  "old_year": 1964
+ },
+ {
+  "ban_id": 61115,
+  "book_id": "39255",
+  "old_pub": 1966,
+  "old_year": 1964
+ },
+ {
+  "ban_id": 59281,
+  "book_id": "37460",
+  "old_pub": 1973,
+  "old_year": 1964
+ },
+ {
+  "ban_id": 59898,
+  "book_id": "38067",
+  "old_pub": 1966,
+  "old_year": 1964
+ },
+ {
+  "ban_id": 60288,
+  "book_id": "38445",
+  "old_pub": 1966,
+  "old_year": 1964
+ },
+ {
+  "ban_id": 59037,
+  "book_id": "37220",
+  "old_pub": 1971,
+  "old_year": 1965
+ },
+ {
+  "ban_id": 61069,
+  "book_id": "39211",
+  "old_pub": 1967,
+  "old_year": 1965
+ },
+ {
+  "ban_id": 61045,
+  "book_id": "39187",
+  "old_pub": 1968,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 59569,
+  "book_id": "37745",
+  "old_pub": 1970,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 60200,
+  "book_id": "38360",
+  "old_pub": 1974,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 61843,
+  "book_id": "39972",
+  "old_pub": 1972,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 29382,
+  "book_id": "16651",
+  "old_pub": 1972,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 61017,
+  "book_id": "39159",
+  "old_pub": 1968,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 59247,
+  "book_id": "37426",
+  "old_pub": 1970,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 60699,
+  "book_id": "38843",
+  "old_pub": 1971,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 59521,
+  "book_id": "37697",
+  "old_pub": 1969,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 59310,
+  "book_id": "37489",
+  "old_pub": 1968,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 60022,
+  "book_id": "38186",
+  "old_pub": 1968,
+  "old_year": 1966
+ },
+ {
+  "ban_id": 58995,
+  "book_id": "37178",
+  "old_pub": 1971,
+  "old_year": 1967
+ },
+ {
+  "ban_id": 61386,
+  "book_id": "39521",
+  "old_pub": 1973,
+  "old_year": 1967
+ },
+ {
+  "ban_id": 59240,
+  "book_id": "37419",
+  "old_pub": 1970,
+  "old_year": 1968
+ },
+ {
+  "ban_id": 61537,
+  "book_id": "39670",
+  "old_pub": 1971,
+  "old_year": 1968
+ },
+ {
+  "ban_id": 61001,
+  "book_id": "39144",
+  "old_pub": 1976,
+  "old_year": 1969
+ },
+ {
+  "ban_id": 60966,
+  "book_id": "39109",
+  "old_pub": 1973,
+  "old_year": 1969
+ },
+ {
+  "ban_id": 59698,
+  "book_id": "37870",
+  "old_pub": 1971,
+  "old_year": 1969
+ },
+ {
+  "ban_id": 61236,
+  "book_id": "39372",
+  "old_pub": 1972,
+  "old_year": 1969
+ },
+ {
+  "ban_id": 59700,
+  "book_id": "37872",
+  "old_pub": 1972,
+  "old_year": 1970
+ },
+ {
+  "ban_id": 60917,
+  "book_id": "39060",
+  "old_pub": 1974,
+  "old_year": 1970
+ },
+ {
+  "ban_id": 61120,
+  "book_id": "39260",
+  "old_pub": 1972,
+  "old_year": 1970
+ },
+ {
+  "ban_id": 61110,
+  "book_id": "39250",
+  "old_pub": 1972,
+  "old_year": 1970
+ }
+]

@@ -11,6 +11,12 @@
 // Used by enrich-ol-harvest (never writes a year above the ceiling) and by
 // fix-provably-wrong-pub-years (nulls stored years above it).
 import type { Client } from 'pg'
+import locked from './pub-year-locked.json'
+
+// Books whose publication year was deliberately cleared by hand (the stored year
+// was a reprint and the true one is unknown). No automatic filler may set one
+// again; a sourced year goes in through the admin portal, and the id stays here.
+export const PUB_YEAR_LOCKED: ReadonlySet<number> = new Set(locked)
 
 export const PUB_YEAR_CEILING_SQL = `
   select n.book_id, min(n.year_started) + 1 as ceiling
@@ -50,6 +56,7 @@ export async function loadPubYearCeilings(pg: Client): Promise<Map<number, numbe
       ceilings.set(id, Math.min(ceilings.get(id) ?? c, c))
     }
   }
+  for (const id of PUB_YEAR_LOCKED) ceilings.set(id, 0)
   return ceilings
 }
 

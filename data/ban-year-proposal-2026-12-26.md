@@ -209,3 +209,7 @@ Toepassen: `pnpm tsx --env-file=.env.local scripts/_fix_ban_years_2026_12_26.ts 
 | [we-zamyatin](https://www.banned-books.org/books/we-zamyatin) | SU | 1924 | 1921 | klopt: verbod of weigering vóór verschijnen |
 | [ventsenosny-skitalets](https://www.banned-books.org/books/ventsenosny-skitalets) | TM | 2003 | 1997 | klopt: verbod of weigering vóór verschijnen |
 | [the-railway](https://www.banned-books.org/books/the-railway) | UZ | 1997 | 1992 | klopt: verbod of weigering vóór verschijnen |
+
+---
+
+Toegepast op 2026-12-26: 139 publicatiejaren (waarvan 90 leeggemaakt en vergrendeld in `src/lib/enrich/pub-year-locked.json`), 18 verbodsjaren. Oude waarden: `ban-year-backup-2026-12-26.json`. De 7 keuzerijen staan nog open.

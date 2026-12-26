@@ -14,6 +14,7 @@
 // Writes a CSV backup before changing anything. Re-runnable (only touches NULL years).
 //
 // Usage: npx tsx --env-file=.env.local scripts/apply-za-index-pub-years-cce.ts [--file=data/za-index-pub-year-cce-<date>.json] [--apply]
+import { PUB_YEAR_LOCKED } from '../src/lib/enrich/pub-year-guard'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { newPgClient } from '../src/lib/wikipedia/importer'
 import { isApply, flagValue } from './lib/cli'
@@ -71,7 +72,7 @@ async function main() {
   if (APPLY && ok.length) {
     writeFileSync(`data/za-index-pub-year-cce-backup-${stamp}.csv`, ['id,slug,old_first_published_year,new', ...ok.map((o) => `${o.id},${o.slug},,${o.proposed}`)].join('\n') + '\n')
     let n = 0
-    for (const o of ok) n += (await pg.query(`update books set first_published_year = $2 where id = $1 and first_published_year is null`, [o.id, o.proposed])).rowCount ?? 0
+    for (const o of ok.filter((o) => !PUB_YEAR_LOCKED.has(Number(o.id)))) n += (await pg.query(`update books set first_published_year = $2 where id = $1 and first_published_year is null`, [o.id, o.proposed])).rowCount ?? 0
     console.log(`wrote ${n} years`)
   }
   writeFileSync(`data/za-index-pub-year-cce-skipped-${stamp}.md`, [`# CCE proposals NOT applied (${stamp})`, '', '| id | title | authors | status | proposed | reason |', '|---|---|---|---|---|---|',
