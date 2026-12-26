@@ -113,7 +113,7 @@ async function load() {
     paginate<Author>('authors', 'id, slug, display_name, birth_year, death_year, bio, photo_url', 'id'),
     paginate<{ book_id: number; author_id: number }>('book_authors', 'book_id, author_id', 'book_id'),
     paginate<{ id: number; book_id: number; year_started: number | null; country_code: string | null }>('bans', 'id, book_id, year_started, country_code', 'id'),
-    paginate<{ ban_id: number }>('ban_source_links', 'ban_id', 'ban_id'),
+    paginate<{ ban_id: number; source_id: number }>('ban_source_links', 'ban_id, source_id', 'ban_id', (q) => q.order('source_id')),
   ])
   return { books, authors, bookAuthors, banBookIds: bans, bans, banSourceLinks }
 }
@@ -233,6 +233,24 @@ async function runChecks(): Promise<Finding[]> {
     id: 'ban-no-source', label: 'ban with zero source citations (breaks "every ban links to a source")',
     severity: 'invariant', count: bansNoSource.length,
     samples: bansNoSource.slice(0, SAMPLE_CAP).map((b) => `ban #${b.id} (book ${b.book_id})`),
+  })
+
+  // 4c. The Malaysian gazette lists title, publisher and date, never a reason. A
+  //     reason on a KDN-only ban must be 'other' or basis='inferred'.
+  const [sources, reasons, statedLinks] = await Promise.all([
+    paginate<{ id: number; source_name: string }>('ban_sources', 'id, source_name', 'id'),
+    paginate<{ id: number; slug: string }>('reasons', 'id, slug', 'id'),
+    paginate<{ ban_id: number; reason_id: number }>('ban_reason_links', 'ban_id, reason_id', 'ban_id', (q) => q.is('basis', null).order('reason_id')),
+  ])
+  const kdnSources = new Set(sources.filter((x) => x.source_name.startsWith('Malaysia Ministry of Home Affairs (KDN)')).map((x) => x.id))
+  const kdnOnly = new Set(banSourceLinks.filter((l) => kdnSources.has(l.source_id)).map((l) => l.ban_id))
+  for (const l of banSourceLinks) if (!kdnSources.has(l.source_id)) kdnOnly.delete(l.ban_id)
+  const otherId = reasons.find((r) => r.slug === 'other')?.id
+  const kdnStated = statedLinks.filter((l) => l.reason_id !== otherId && kdnOnly.has(l.ban_id))
+  findings.push({
+    id: 'kdn-stated-reason', label: 'Malaysian-gazette ban with a reason shown as source-stated',
+    severity: 'invariant', count: kdnStated.length,
+    samples: kdnStated.slice(0, SAMPLE_CAP).map((l) => `ban #${l.ban_id}`),
   })
 
   // 5. chronologically impossible years (HARD subset only — soft cases are a deep audit)
