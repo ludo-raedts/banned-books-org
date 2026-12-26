@@ -32,3 +32,5 @@ enrichment skips them (unless run with `--process-flagged`; a re-scoring run may
 - Selected Hadith (#16839, Kazakhstan) may be the same work as Избранные Хадисы.
 - Hidden `description_ban` texts keep their old claims; they do not render.
 - Bhasin status, The Cape permanent removal, the Hong Kong import's government scope (613 of 614 rows).
+
+Toegepast op 2026-12-26 (met `fix-art14`-correctie voor Frankrijk: 137 rijen). Backups: `quality-sample-fix-backup-2026-12-26.json`, `fr-art14-backup-2026-12-26.json`.
