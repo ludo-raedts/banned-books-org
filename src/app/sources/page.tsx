@@ -336,7 +336,7 @@ const CATEGORIES: readonly Category[] = [
         name: 'French Wikipedia — Liste de livres censurés en France',
         url: 'https://fr.wikipedia.org/wiki/Liste_de_livres_censurés_en_France',
         description:
-          'French Wikipedia\'s catalogue of books censored in France, including the Bibliothèque rose age-restriction decisions, Loi 1949 arrêtés against publications for minors, and the Liste Otto Nazi-occupation entries. Used alongside Légifrance for per-arrêté metadata.',
+          'French Wikipedia\'s catalogue of books censored in France, including the Bibliothèque rose age-restriction decisions, Loi 1949 arrêtés against publications for minors, the arrêtés against foreign publications under Article 14 of the 1881 press law (repealed in 2004), and the Liste Otto Nazi-occupation entries. Used alongside Légifrance for per-arrêté metadata.',
         match: ['fr.wikipedia.org/wiki/liste_de_livres'],
       },
     ],
@@ -515,7 +515,7 @@ const CATEGORIES: readonly Category[] = [
         name: 'French Senate — Compte rendu de séance',
         url: 'https://www.senat.fr',
         description:
-          'Sénat de la République française parliamentary records. Cited for the legal-history paper trail behind the Loi n° 49-956 du 16 juillet 1949 sur les publications destinées à la jeunesse — the statutory basis for French Interior Ministry book-ban arrêtés.',
+          'Sénat de la République française parliamentary records. Cited for the legal-history paper trail behind the Loi n° 49-956 du 16 juillet 1949 sur les publications destinées à la jeunesse — the statutory basis for French Interior Ministry arrêtés on publications for young people.',
         match: ['senat.fr'],
       },
       {
