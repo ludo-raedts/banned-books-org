@@ -1,0 +1,1442 @@
+[
+ {
+  "ban_id": "4",
+  "country": "Iran",
+  "title": "The Satanic Verses",
+  "slug": "the-satanic-verses",
+  "group": "D",
+  "old": "Source needed: no Iranian ban instrument has been found. Ayatollah Khomeini's fatwa of 14 February 1989 called for the killing of the author and publishers; it was not a ban on the text.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No Iranian ban instrument has been found. Ayatollah Khomeini's fatwa of 14 February 1989 called for the killing of the author and publishers; it was not a ban on the text."
+ },
+ {
+  "ban_id": "21",
+  "country": "United States",
+  "title": "The Catcher in the Rye",
+  "slug": "the-catcher-in-the-rye",
+  "group": "D",
+  "old": "Source needed: this row repeats the Tulsa 1960 case (Wikipedia only). The teacher resigned in 1960 when officials gave her no backing; she was not fired.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. This row repeats the Tulsa 1960 case (Wikipedia only). The teacher resigned in 1960 when officials gave her no backing; she was not fired."
+ },
+ {
+  "ban_id": "54",
+  "country": "United States",
+  "title": "Uncle Tom's Cabin",
+  "slug": "uncle-toms-cabin",
+  "group": "C",
+  "old": "Source needed: the novel is reported as banned in the Southern states from 1852, but only Wikipedia says so. The best-documented case is Samuel Green in Maryland, 1857.",
+  "new": "Unconfirmed: this entry cites Wikipedia. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "80",
+  "country": "United States",
+  "title": "The Tin Drum",
+  "slug": "the-tin-drum",
+  "group": "D",
+  "old": "Source needed: the 1997 US case found concerned the film adaptation, not the novel.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The 1997 US case found concerned the film adaptation, not the novel."
+ },
+ {
+  "ban_id": "597",
+  "country": "Portugal",
+  "title": "Das Kapital",
+  "slug": "das-kapital",
+  "group": "B",
+  "old": "Source needed: no source names Das Kapital in a Portuguese prohibition. The year 1933 is that of the decree introducing prior censorship of books (Decree 22 469), and Brandão's list of banned Portuguese editions does not contain it.",
+  "new": "Unconfirmed: this entry cites the Wikipedia article on Das Kapital, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "607",
+  "country": "Australia",
+  "title": "The Lord of the Flies",
+  "slug": "the-lord-of-the-flies",
+  "group": "B",
+  "old": "Source needed: no education-department, customs or school record for an Australian ban in 1980 was found in the December 2026 check.",
+  "new": "Unconfirmed: this entry cites ALA Office for Intellectual Freedom — Frequently Challenged Books, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "612",
+  "country": "Russia",
+  "title": "Germinal",
+  "slug": "germinal",
+  "group": "B",
+  "old": "Source needed: No source seen showing that Russian authorities banned or restricted the novel itself; only general cuts to Zola translations are mentioned.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "613",
+  "country": "Australia",
+  "title": "Sons and Lovers",
+  "slug": "sons-and-lovers",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "614",
+  "country": "United States",
+  "title": "Sons and Lovers",
+  "slug": "sons-and-lovers",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "620",
+  "country": "Australia",
+  "title": "The Story of O",
+  "slug": "the-story-of-o",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "638",
+  "country": "South Africa",
+  "title": "I Write What I Like",
+  "slug": "i-write-what-i-like",
+  "group": "C",
+  "old": "Source needed: A University of Pretoria library page reportedly says it was banned in 1978, but it refused the fetch (403) and no other source was read.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "642",
+  "country": "Iran",
+  "title": "Lajja",
+  "slug": "lajja",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "661",
+  "country": "Austria",
+  "title": "The Sorrows of Young Werther",
+  "slug": "the-sorrows-of-young-werther",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "667",
+  "country": "Turkey",
+  "title": "My Name Is Red",
+  "slug": "my-name-is-red",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "668",
+  "country": "Turkey",
+  "title": "Endgame",
+  "slug": "endgame-ahmet-altan",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "669",
+  "country": "Turkey",
+  "title": "The Bastard of Istanbul",
+  "slug": "the-bastard-of-istanbul",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "670",
+  "country": "Turkey",
+  "title": "We Are Arrested",
+  "slug": "we-are-arrested",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "672",
+  "country": "Turkey",
+  "title": "A Shameful Act: The Armenian Genocide and the Question of Turkish Responsibility",
+  "slug": "a-shameful-act",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "674",
+  "country": "Pakistan",
+  "title": "In the Name of Honor",
+  "slug": "in-the-name-of-honor",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "675",
+  "country": "Pakistan",
+  "title": "Taseer of Lahore",
+  "slug": "taseer-of-lahore",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "676",
+  "country": "Saudi Arabia",
+  "title": "Princess: A True Story of Life Behind the Veil in Saudi Arabia",
+  "slug": "princess-jean-sasson",
+  "group": "B",
+  "old": "Source needed: No source for a Saudi ban was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "677",
+  "country": "Saudi Arabia",
+  "title": "Daring to Drive",
+  "slug": "daring-to-drive",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "678",
+  "country": "Saudi Arabia",
+  "title": "Fractured Destinies",
+  "slug": "fractured-destinies",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "679",
+  "country": "United Arab Emirates",
+  "title": "Fractured Destinies",
+  "slug": "fractured-destinies",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "682",
+  "country": "United Arab Emirates",
+  "title": "Cities of Salt",
+  "slug": "cities-of-salt",
+  "group": "C",
+  "old": "Source needed: Sources say banned in several Gulf states but none read names the United Arab Emirates.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "683",
+  "country": "Saudi Arabia",
+  "title": "Woman at Point Zero",
+  "slug": "woman-at-point-zero",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "684",
+  "country": "United Arab Emirates",
+  "title": "Woman at Point Zero",
+  "slug": "woman-at-point-zero",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "685",
+  "country": "Saudi Arabia",
+  "title": "The Hidden Face of Eve",
+  "slug": "the-hidden-face-of-eve",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "686",
+  "country": "Egypt",
+  "title": "The Hidden Face of Eve",
+  "slug": "the-hidden-face-of-eve",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "687",
+  "country": "Myanmar",
+  "title": "Freedom from Fear",
+  "slug": "freedom-from-fear",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "688",
+  "country": "Myanmar",
+  "title": "The Voice of Hope",
+  "slug": "the-voice-of-hope",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "689",
+  "country": "Myanmar",
+  "title": "Prisoner of Conscience",
+  "slug": "prisoner-of-conscience-ma-thida",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "690",
+  "country": "Myanmar",
+  "title": "Not Out of Hate",
+  "slug": "not-out-of-hate",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "694",
+  "country": "Singapore",
+  "title": "Lee Kuan Yew: The Beliefs Behind the Man",
+  "slug": "lee-kuan-yew-beliefs",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "695",
+  "country": "Singapore",
+  "title": "My Side of History",
+  "slug": "my-side-of-history",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "696",
+  "country": "Singapore",
+  "title": "The Best of J. B. Jeyaretnam",
+  "slug": "the-best-of-jb-jeyaretnam",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "698",
+  "country": "Nigeria",
+  "title": "A Month and a Day: A Detention Diary",
+  "slug": "a-month-and-a-day",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "699",
+  "country": "Nigeria",
+  "title": "There Was a Country",
+  "slug": "there-was-a-country",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "703",
+  "country": "Russia",
+  "title": "The Ukrainian Night",
+  "slug": "the-ukrainian-night",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "705",
+  "country": "Russia",
+  "title": "The Islamic State: A Brief Introduction",
+  "slug": "the-islamic-state-brief-intro",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "706",
+  "country": "Russia",
+  "title": "Riot Days",
+  "slug": "riot-days",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "743",
+  "country": "Turkey",
+  "title": "The Forty Rules of Love",
+  "slug": "the-forty-rules-of-love",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "745",
+  "country": "Nigeria",
+  "title": "The Open Sore of a Continent",
+  "slug": "the-open-sore-of-a-continent",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "746",
+  "country": "Egypt",
+  "title": "God Dies by the Nile",
+  "slug": "god-dies-by-the-nile",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "747",
+  "country": "Saudi Arabia",
+  "title": "God Dies by the Nile",
+  "slug": "god-dies-by-the-nile",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "748",
+  "country": "Bahrain",
+  "title": "The Yacoubian Building",
+  "slug": "the-yacoubian-building",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "749",
+  "country": "Saudi Arabia",
+  "title": "The Yacoubian Building",
+  "slug": "the-yacoubian-building",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "751",
+  "country": "Poland",
+  "title": "Bells in Winter",
+  "slug": "bells-in-winter",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "753",
+  "country": "Poland",
+  "title": "My Century",
+  "slug": "my-century-aleksander-wat",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "754",
+  "country": "Poland",
+  "title": "The Canary and Other Tales of Martial Law",
+  "slug": "the-canary-and-other-tales-of-martial-law",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "756",
+  "country": "Romania",
+  "title": "The Passive Organ",
+  "slug": "the-passive-organ-paul-goma",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "757",
+  "country": "Romania",
+  "title": "Nostalgia",
+  "slug": "nostalgia-mircea-cartarescu",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "758",
+  "country": "Romania",
+  "title": "The Land of Green Plums",
+  "slug": "the-land-of-green-plums",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "759",
+  "country": "Romania",
+  "title": "On Clowns: The Dictator and the Artist",
+  "slug": "on-clowns-norman-manea",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "764",
+  "country": "Czechoslovakia",
+  "title": "I Served the King of England",
+  "slug": "i-served-the-king-of-england",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "765",
+  "country": "Czechoslovakia",
+  "title": "The Guinea Pigs",
+  "slug": "the-guinea-pigs-vaculik",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "767",
+  "country": "East Germany (DDR)",
+  "title": "Dialektik ohne Dogma",
+  "slug": "dialektik-ohne-dogma",
+  "group": "B",
+  "old": "Source needed: Havemann was barred from publishing in 1964, but no fetched page shows the GDR banning this book.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "771",
+  "country": "Bulgaria",
+  "title": "Sumatoha",
+  "slug": "sumatoha-radichkov",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "774",
+  "country": "Yugoslavia",
+  "title": "A Tomb for Boris Davidovich",
+  "slug": "a-tomb-for-boris-davidovich",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "776",
+  "country": "Cuba",
+  "title": "Before Night Falls",
+  "slug": "before-night-falls",
+  "group": "C",
+  "old": "Source needed: Arenas's earlier books are reported banned in Cuba, but no fetched page states that this memoir was banned there.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "777",
+  "country": "Cuba",
+  "title": "The Palace of the White Skunks",
+  "slug": "the-palace-of-the-white-skunks",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "778",
+  "country": "Cuba",
+  "title": "El Monte",
+  "slug": "el-monte-lydia-cabrera",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "779",
+  "country": "Cuba",
+  "title": "Las palabras perdidas",
+  "slug": "las-palabras-perdidas",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "784",
+  "country": "Portugal",
+  "title": "Livro Sexto",
+  "slug": "livro-sexto-sophia",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "785",
+  "country": "Portugal",
+  "title": "O Delfim",
+  "slug": "o-delfim",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "786",
+  "country": "Portugal",
+  "title": "Até amanhã, camaradas",
+  "slug": "ate-amanha-camaradas",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "787",
+  "country": "Japan",
+  "title": "Imperialism: The Spectre of the Twentieth Century",
+  "slug": "imperialism-kotoku-shusui",
+  "group": "B",
+  "old": "Source needed: No source seen showing that the Japanese authorities banned this book.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "789",
+  "country": "Japan",
+  "title": "A Handful of Sand",
+  "slug": "a-handful-of-sand-takuboku",
+  "group": "B",
+  "old": "Source needed: No source seen showing any ban on this poetry collection.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "796",
+  "country": "Iran",
+  "title": "On Islam",
+  "slug": "on-islam-kasravi",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "812",
+  "country": "Greece",
+  "title": "Axion Esti",
+  "slug": "axion-esti",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "813",
+  "country": "Greece",
+  "title": "Journals of Resistance",
+  "slug": "journals-of-resistance-theodorakis",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "827",
+  "country": "Yugoslavia",
+  "title": "On the Origin of Species",
+  "slug": "the-origin-of-species",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "830",
+  "country": "United States",
+  "title": "Sister Carrie",
+  "slug": "sister-carrie",
+  "group": "D",
+  "old": "Source needed: The sources describe reluctance by the publisher Doubleday to promote the novel, not any action by US authorities.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The sources describe reluctance by the publisher Doubleday to promote the novel, not any action by US authorities."
+ },
+ {
+  "ban_id": "835",
+  "country": "Spain",
+  "title": "Nada",
+  "slug": "nada-carmen-laforet",
+  "group": "D",
+  "old": "Source needed: The novel passed Francoist censorship and became popular after being cleared.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The novel passed Francoist censorship and became popular after being cleared."
+ },
+ {
+  "ban_id": "838",
+  "country": "Italy",
+  "title": "Christ Stopped at Eboli",
+  "slug": "christ-stopped-at-eboli",
+  "group": "B",
+  "old": "Source needed: No source seen showing an Italian ban on this book.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "839",
+  "country": "Italy",
+  "title": "The Moon and the Bonfires",
+  "slug": "the-moon-and-the-bonfires",
+  "group": "B",
+  "old": "Source needed: No source seen showing an Italian ban on this book.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "844",
+  "country": "Philippines",
+  "title": "In Our Image: America's Empire in the Philippines",
+  "slug": "in-our-image",
+  "group": "D",
+  "old": "Source needed: evidence of a Philippine ban. The book was published in 1989, so it cannot have been banned in 1972.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. Evidence of a Philippine ban. The book was published in 1989, so it cannot have been banned in 1972."
+ },
+ {
+  "ban_id": "849",
+  "country": "Kenya",
+  "title": "Petals of Blood",
+  "slug": "petals-of-blood",
+  "group": "D",
+  "old": "Source needed: No ban on the book was found; the documented Kenyan ban is of Matigari (1986).",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No ban on the book was found; the documented Kenyan ban is of Matigari (1986)."
+ },
+ {
+  "ban_id": "850",
+  "country": "Kenya",
+  "title": "Devil on the Cross",
+  "slug": "devil-on-the-cross",
+  "group": "D",
+  "old": "Source needed: No ban on the book was found; the documented Kenyan ban is of Matigari (1986).",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No ban on the book was found; the documented Kenyan ban is of Matigari (1986)."
+ },
+ {
+  "ban_id": "851",
+  "country": "Uganda",
+  "title": "Abyssinian Chronicles",
+  "slug": "abyssinian-chronicles",
+  "group": "B",
+  "old": "Source needed: No source for a Ugandan ban was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "853",
+  "country": "Ethiopia",
+  "title": "Ye Burka Zemita",
+  "slug": "ye-burka-zemita",
+  "group": "D",
+  "old": "Source needed: No ban found; search results attribute Ye Burka Zimita to Tesfaye Gebreab rather than Daniachew Worku, so check the author.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No ban found; search results attribute Ye Burka Zimita to Tesfaye Gebreab rather than Daniachew Worku, so check the author."
+ },
+ {
+  "ban_id": "856",
+  "country": "Mexico",
+  "title": "The Death of Artemio Cruz",
+  "slug": "the-death-of-artemio-cruz",
+  "group": "B",
+  "old": "Source needed: No source seen showing a Mexican ban on the novel.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "870",
+  "country": "India",
+  "title": "The Argumentative Indian",
+  "slug": "the-argumentative-indian",
+  "group": "B",
+  "old": "Source needed: No source for an Indian ban was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "874",
+  "country": "Soviet Union",
+  "title": "The Tintin series",
+  "slug": "tintin-in-the-land-of-soviets",
+  "group": "B",
+  "old": "Source needed: Sources say the comics were not published in the USSR because Hergé was seen as anti-Soviet; none records an official ban.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "892",
+  "country": "Italy",
+  "title": "Conversations in Sicily",
+  "slug": "conversations-in-sicily",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "893",
+  "country": "Italy",
+  "title": "Agostino",
+  "slug": "agostino-moravia",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "895",
+  "country": "Italy",
+  "title": "Ragazzi di vita",
+  "slug": "ragazzi-di-vita",
+  "group": "D",
+  "old": "Source needed: Milan magistrates prosecuted the novel as pornographic in 1955 and it was acquitted; no ban or seizure was found.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. Milan magistrates prosecuted the novel as pornographic in 1955 and it was acquitted; no ban or seizure was found."
+ },
+ {
+  "ban_id": "900",
+  "country": "Spain",
+  "title": "Marks of Identity",
+  "slug": "marks-of-identity",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "901",
+  "country": "Spain",
+  "title": "The Forging of a Rebel",
+  "slug": "the-forging-of-a-rebel",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "903",
+  "country": "Spain",
+  "title": "Campo cerrado",
+  "slug": "campo-cerrado-max-aub",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "904",
+  "country": "Spain",
+  "title": "Time of Silence",
+  "slug": "time-of-silence-martin-santos",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "905",
+  "country": "Spain",
+  "title": "Autobiografía de Federico Sánchez",
+  "slug": "autobiografia-de-federico-sanchez",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "907",
+  "country": "Albania",
+  "title": "The General of the Dead Army",
+  "slug": "the-general-of-the-dead-army",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban. The year and the nature of the measure are uncertain.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban. The year and the kind of measure are uncertain."
+ },
+ {
+  "ban_id": "909",
+  "country": "Hungary",
+  "title": "My Happy Days in Hell",
+  "slug": "my-happy-days-in-hell",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "910",
+  "country": "Hungary",
+  "title": "Niki: The Story of a Dog",
+  "slug": "niki-story-of-a-dog",
+  "group": "A",
+  "old": "Source needed: the only source cited is the Index on Censorship homepage, which does not record this ban.",
+  "new": "Unconfirmed: this entry is attributed to Index on Censorship. We have not yet traced the record of this ban."
+ },
+ {
+  "ban_id": "922",
+  "country": "Singapore",
+  "title": "Watchmen",
+  "slug": "watchmen",
+  "group": "B",
+  "old": "Source needed: the page cited for this ban does not record it.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "932",
+  "country": "Kenya",
+  "title": "I Will Marry When I Want",
+  "slug": "i-will-marry-when-i-want",
+  "group": "D",
+  "old": "Source needed: The District Commissioner withdrew the licence to perform the play; no ban on the book was found.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The District Commissioner withdrew the licence to perform the play; no ban on the book was found."
+ },
+ {
+  "ban_id": "962",
+  "country": "South Africa",
+  "title": "The True Confessions of an Albino Terrorist",
+  "slug": "confessions-of-an-albino-terrorist",
+  "group": "B",
+  "old": "Source needed: No source for a ban on this book was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "963",
+  "country": "South Africa",
+  "title": "Yakhal'inkomo",
+  "slug": "yakhalinkomo",
+  "group": "D",
+  "old": "Source needed: No ban found; a biography says it was Serote's later collection Tsetlo that was banned.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No ban found; a biography says it was Serote's later collection Tsetlo that was banned."
+ },
+ {
+  "ban_id": "971",
+  "country": "Cuba",
+  "title": "1984",
+  "slug": "1984",
+  "group": "C",
+  "old": "Source needed: reported as unavailable in Cuba for decades, but no formal ban order, list or start date (1959 is unsourced) has been found, and a Cuban edition was reportedly published around 2016 (to be verified).",
+  "new": "Unconfirmed: this entry cites Wikipedia. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "972",
+  "country": "Cuba",
+  "title": "Animal Farm",
+  "slug": "animal-farm",
+  "group": "B",
+  "old": "Source needed: added from a general Wikipedia attribution that does not state a Cuban ban; nothing found in the December 2026 check.",
+  "new": "Unconfirmed: this entry cites Wikipedia, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "979",
+  "country": "Iraq",
+  "title": "Republic of Fear",
+  "slug": "republic-of-fear",
+  "group": "B",
+  "old": "Source needed: No source for an Iraqi ban was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "983",
+  "country": "Mexico",
+  "title": "The Power and the Glory",
+  "slug": "the-power-and-the-glory",
+  "group": "B",
+  "old": "Source needed: No source seen showing a Mexican ban on the novel.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "989",
+  "country": "Poland",
+  "title": "The Tin Drum",
+  "slug": "the-tin-drum",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1006",
+  "country": "Guatemala",
+  "title": "I, Rigoberta Menchú",
+  "slug": "i-rigoberta-menchu",
+  "group": "B",
+  "old": "Source needed: No source seen showing a Guatemalan ban on the book.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1018",
+  "country": "Russia",
+  "title": "The Da Vinci Code",
+  "slug": "the-da-vinci-code",
+  "group": "D",
+  "old": "Source needed: no state action against the novel in Russia has been found; church or political calls for a ban and film actions are not book bans.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Russia has been found; church or political calls for a ban and film actions are not book bans."
+ },
+ {
+  "ban_id": "1019",
+  "country": "Saudi Arabia",
+  "title": "The Da Vinci Code",
+  "slug": "the-da-vinci-code",
+  "group": "D",
+  "old": "Source needed: no state action against the novel in Saudi Arabia has been found; church or political calls for a ban and film actions are not book bans.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Saudi Arabia has been found; church or political calls for a ban and film actions are not book bans."
+ },
+ {
+  "ban_id": "1076",
+  "country": "Malaysia",
+  "title": "Animal Farm",
+  "slug": "animal-farm",
+  "group": "B",
+  "old": "Source needed: added from a general Wikipedia attribution that does not state a Malaysian ban; no gazette entry found in the December 2026 check.",
+  "new": "Unconfirmed: this entry cites Wikipedia, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1079",
+  "country": "Lebanon",
+  "title": "The Story of Zahra",
+  "slug": "the-story-of-zahra",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1081",
+  "country": "Egypt",
+  "title": "The Story of Zahra",
+  "slug": "the-story-of-zahra",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1082",
+  "country": "Italy",
+  "title": "Bread and Wine",
+  "slug": "bread-and-wine-silone",
+  "group": "C",
+  "old": "Source needed: Only a general statement that Silone could not be published in Fascist Italy, chiefly about Fontamara, was seen.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "1086",
+  "country": "Paraguay",
+  "title": "I, the Supreme",
+  "slug": "i-the-supreme",
+  "group": "B",
+  "old": "Source needed: Sources show the author was barred from returning to Paraguay, but none shows a Paraguayan ban on the book.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1088",
+  "country": "Paraguay",
+  "title": "Son of Man",
+  "slug": "son-of-man-roa-bastos",
+  "group": "B",
+  "old": "Source needed: No source seen showing a Paraguayan ban on the novel.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1090",
+  "country": "Turkey",
+  "title": "They Burn the Thistles",
+  "slug": "they-burn-the-thistles",
+  "group": "B",
+  "old": "Source needed: No source seen showing a Turkish ban on the novel.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1094",
+  "country": "Afghanistan",
+  "title": "The Kite Runner",
+  "slug": "the-kite-runner",
+  "group": "D",
+  "old": "Source needed: the source records a ban on the film only, not on the book.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The source records a ban on the film only, not on the book."
+ },
+ {
+  "ban_id": "1095",
+  "country": "Norway",
+  "title": "Lady Chatterley's Lover",
+  "slug": "lady-chatterleys-lover",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1098",
+  "country": "Norway",
+  "title": "Lolita",
+  "slug": "lolita",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1099",
+  "country": "Denmark",
+  "title": "Lolita",
+  "slug": "lolita",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1100",
+  "country": "Norway",
+  "title": "Tropic of Cancer",
+  "slug": "tropic-of-cancer",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1101",
+  "country": "Denmark",
+  "title": "Tropic of Cancer",
+  "slug": "tropic-of-cancer",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1102",
+  "country": "Czechoslovakia",
+  "title": "The Painted Bird",
+  "slug": "the-painted-bird",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1103",
+  "country": "Soviet Union",
+  "title": "The Painted Bird",
+  "slug": "the-painted-bird",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1105",
+  "country": "Libya",
+  "title": "Animal Farm",
+  "slug": "animal-farm",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1106",
+  "country": "Canada",
+  "title": "Brave New World",
+  "slug": "brave-new-world",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1109",
+  "country": "Nigeria",
+  "title": "Things Fall Apart",
+  "slug": "things-fall-apart",
+  "group": "B",
+  "old": "Source needed: No reliable source for a Nigerian government ban was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1110",
+  "country": "Lebanon",
+  "title": "The God of Small Things",
+  "slug": "the-god-of-small-things",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1127",
+  "country": "Saudi Arabia",
+  "title": "The Jewel of Medina",
+  "slug": "the-jewel-of-medina",
+  "group": "B",
+  "old": "Source needed: the cited list does not record this ban.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1128",
+  "country": "Qatar",
+  "title": "The Jewel of Medina",
+  "slug": "the-jewel-of-medina",
+  "group": "B",
+  "old": "Source needed: the cited list does not record this ban.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1134",
+  "country": "Qatar",
+  "title": "The Da Vinci Code",
+  "slug": "the-da-vinci-code",
+  "group": "D",
+  "old": "Source needed: no state action against the novel in Qatar has been found; church or political calls for a ban and film actions are not book bans.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Qatar has been found; church or political calls for a ban and film actions are not book bans."
+ },
+ {
+  "ban_id": "1135",
+  "country": "Pakistan",
+  "title": "The Da Vinci Code",
+  "slug": "the-da-vinci-code",
+  "group": "D",
+  "old": "Source needed: Pakistan's June 2006 ban concerned the film; no ban on the novel has been found.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. Pakistan's June 2006 ban concerned the film; no ban on the novel has been found."
+ },
+ {
+  "ban_id": "1137",
+  "country": "China",
+  "title": "And Tango Makes Three",
+  "slug": "and-tango-makes-three",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1138",
+  "country": "South Africa",
+  "title": "Beloved",
+  "slug": "beloved",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1142",
+  "country": "Malaysia",
+  "title": "The Diary of a Young Girl",
+  "slug": "the-diary-of-a-young-girl",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1144",
+  "country": "Albania",
+  "title": "1984",
+  "slug": "1984",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1145",
+  "country": "Romania",
+  "title": "Animal Farm",
+  "slug": "animal-farm",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1146",
+  "country": "Bulgaria",
+  "title": "Animal Farm",
+  "slug": "animal-farm",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1163",
+  "country": "Denmark",
+  "title": "The Story of O",
+  "slug": "the-story-of-o",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1164",
+  "country": "Norway",
+  "title": "The Story of O",
+  "slug": "the-story-of-o",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1787",
+  "country": "Germany",
+  "title": "Ulysses",
+  "slug": "ulysses",
+  "group": "B",
+  "old": "Source needed: Joyce appears only as a bare author name in lists derived from the 1938 Nazi list; no source names Ulysses.",
+  "new": "Unconfirmed: this entry cites Wikipedia – Book burning in Nazi Germany, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1788",
+  "country": "Germany",
+  "title": "The Tin Drum",
+  "slug": "the-tin-drum",
+  "group": "B",
+  "old": "Source needed: no source found that records this ban in this country.",
+  "new": "Unconfirmed: this entry cites Wikipedia – Book burning in Nazi Germany, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "1822",
+  "country": "Argentina",
+  "title": "1984",
+  "slug": "1984",
+  "group": "B",
+  "old": "Source needed: reported as banned under Argentina's military junta (1976), but no decree, list or seizure record naming this book has been found.",
+  "new": "Unconfirmed: this entry cites Memoria Abierta – Argentina, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "4721",
+  "country": "New Zealand",
+  "title": "All Quiet on the Western Front",
+  "slug": "all-quiet-on-the-western-front",
+  "group": "D",
+  "old": "Source needed: the 1930 New Zealand ban found so far concerns the film, not the book.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The 1930 New Zealand ban found so far concerns the film, not the book."
+ },
+ {
+  "ban_id": "4876",
+  "country": "Eritrea",
+  "title": "I Didn't Do It for You: How the World Betrayed a Small African Nation",
+  "slug": "i-didnt-do-it-for-you-how-the-world-betrayed-a-small-african-nation-2005",
+  "group": "C",
+  "old": "Source needed: only the Wikipedia list says it was banned, with a citation marked as failing verification.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s List of books banned by governments. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "4877",
+  "country": "Eritrea",
+  "title": "Scouting for the Reaper",
+  "slug": "scouting-for-the-reaper-2014",
+  "group": "C",
+  "old": "Source needed: Only the Wikipedia list says it was banned, with a citation marked as failing verification.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s List of books banned by governments. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "5041",
+  "country": "Kuwait",
+  "title": "The Satanic Verses",
+  "slug": "the-satanic-verses",
+  "group": "B",
+  "old": "Source needed: no reliable source naming Kuwait has been found; earlier exact dates came from a general list and are not supported.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s List of books banned by governments, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "5194",
+  "country": "Indonesia",
+  "title": "The Fugitive",
+  "slug": "the-fugitive-pramoedya",
+  "group": "C",
+  "old": "Source needed: Only text copied from the Wikipedia list (citing Karolides, unread) says it was banned in 1950.",
+  "new": "Unconfirmed: this entry cites the Wikipedia article on List of books banned by governments (Indonesia section). We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "5854",
+  "country": "China",
+  "title": "Candy",
+  "slug": "candy",
+  "group": "D",
+  "old": "Source needed: the Chinese ban found under this title concerns Mian Mian's novel Candy, a different book from Terry Southern and Mason Hoffenberg's.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The Chinese ban found under this title concerns Mian Mian's novel Candy, a different book from Terry Southern and Mason Hoffenberg's."
+ },
+ {
+  "ban_id": "5884",
+  "country": "Vietnam",
+  "title": "1984",
+  "slug": "1984",
+  "group": "C",
+  "old": "Source needed: a single list entry says the book could not obtain certification for publication in Vietnam; no further source or date has been found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s List of books banned by governments. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "5957",
+  "country": "Uganda",
+  "title": "From Third World to First",
+  "slug": "from-third-world-to-first",
+  "group": "B",
+  "old": "Source needed: No source for a Ugandan ban was found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s List of books banned by governments, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "5990",
+  "country": "Saudi Arabia",
+  "title": "Fazail-e-Amaal",
+  "slug": "fazail-e-amaal",
+  "group": "D",
+  "old": "Source needed: a Saudi order banning this book, with a date. Press accounts say it is banned but give neither; 1920 is not a ban date.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. A Saudi order banning this book, with a date. Press accounts say it is banned but give neither; 1920 is not a ban date."
+ },
+ {
+  "ban_id": "12929",
+  "country": "New Zealand",
+  "title": "The Pearl",
+  "slug": "the-pearl",
+  "group": "D",
+  "old": "Source needed: the New Zealand list entry named \"The Pearl\" is attributed to \"Anonymous\" and may be a different work from Steinbeck's novel.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The New Zealand list entry named \"The Pearl\" is attributed to \"Anonymous\" and may be a different work from Steinbeck's novel."
+ },
+ {
+  "ban_id": "12932",
+  "country": "Saudi Arabia",
+  "title": "Queen of Sheba and Biblical Scholarship",
+  "slug": "queen-of-sheba-and-biblical-scholarship",
+  "group": "C",
+  "old": "Source needed: Only the author's own warning, seen in a search summary, and the Wikipedia list suggest a ban.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s List of books banned by governments. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "13127",
+  "country": "India",
+  "title": "The Da Vinci Code",
+  "slug": "the-da-vinci-code",
+  "group": "D",
+  "old": "Source needed: the 2006 Indian state bans (Nagaland and others) concerned the film; no state ban on the novel has been found.",
+  "new": "Unconfirmed: we could not establish this as a ban on the book. The 2006 Indian state bans (Nagaland and others) concerned the film; no state ban on the novel has been found."
+ },
+ {
+  "ban_id": "13143",
+  "country": "Canada",
+  "title": "The Anarchist Cookbook",
+  "slug": "the-anarchist-cookbook",
+  "group": "B",
+  "old": "Source needed: no source shows a Canadian customs ban; a lifting in 2002 is mentioned only by a Wikipedia citation to an Edmonton Journal item (15 Dec 2002) that could not be opened.",
+  "new": "Unconfirmed: this entry cites the Wikipedia article on The Anarchist Cookbook, but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "29242",
+  "country": "Singapore",
+  "title": "Madonna Erotica",
+  "slug": "madonna-erotica",
+  "group": "B",
+  "old": "Source needed: No source for a Singapore ban of this title was found.",
+  "new": "Unconfirmed: this entry cites the Wikipedia article on List of books banned by governments (Singapore section), but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "29390",
+  "country": "South Africa",
+  "title": "The First Book of Africa",
+  "slug": "the-first-book-of-africa",
+  "group": "C",
+  "old": "Source needed: Only list-derived claims (Wikipedia, citing an unread encyclopaedia) say it was banned; nothing independent was read.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "29392",
+  "country": "South Africa",
+  "title": "Black Power: The Politics of Liberation",
+  "slug": "black-power-the-politics-of-liberation",
+  "group": "C",
+  "old": "Source needed: Only the Wikipedia list says it was banned, citing an unread encyclopaedia.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source."
+ },
+ {
+  "ban_id": "29583",
+  "country": "Bangladesh",
+  "title": "Rangila Rasul",
+  "slug": "rangila-rasul",
+  "group": "B",
+  "old": "Source needed: a Bangladeshi order or legal basis naming this pamphlet. The 1924 action was in British India, before Bangladesh existed.",
+  "new": "Unconfirmed: this entry cites List of books banned by governments (Wikipedia), but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "29585",
+  "country": "Iran",
+  "title": "The Social Contract",
+  "slug": "the-social-contract",
+  "group": "B",
+  "old": "Source needed: the Wikipedia article cited does not list this book as banned in Iran.",
+  "new": "Unconfirmed: this entry cites Book censorship in Iran (Wikipedia), but we have not found a record that supports this ban."
+ },
+ {
+  "ban_id": "29684",
+  "country": "Poland",
+  "title": "The Gulag Archipelago",
+  "slug": "the-gulag-archipelago",
+  "group": "C",
+  "old": "Source needed: a Polish ban on The Gulag Archipelago is reported on Wikipedia, but no Polish source, censorship decision or date has been found.",
+  "new": "Unconfirmed: this entry cites Wikipedia’s “The Gulag Archipelago”. We have not been able to confirm the ban from a second source."
+ }
+]
