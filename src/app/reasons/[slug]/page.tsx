@@ -96,16 +96,16 @@ import { getReadingClubThemeForReason } from '@/lib/reading-club-data'
 // CollectionPage JSON-LD description. Slugs match the `reasons` table.
 // *Titles* are marked with asterisks and rendered in italics.
 const REASON_INTROS: Record<string, string> = {
-  lgbtq: "This page lists books tagged for LGBTQ+ content. The American Library Association names LGBTQIA+ content among the most common grounds in current challenges to books in the United States. Elsewhere the measures differ: in 2014 Singapore's National Library Board removed *And Tango Makes Three* from its children's section; after protests it was moved to the adult section. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
-  political: "This page lists books restricted for political reasons, such as criticism of a government or a dissenting ideology. In the Soviet Union, for example, Boris Pasternak's *Doctor Zhivago* was not published until 1988, and in 1974 the censor ordered foreign editions of Aleksandr Solzhenitsyn's works seized. Outside the United States the tag often describes a whole list, such as a wartime index, rather than a reason stated for each title. On United States school records the tags are almost all inferred from a book's content.",
-  religious: "This page lists books restricted for religious reasons, including blasphemy. The Catholic Church's Index of Prohibited Books, maintained from 1559 to 1966, named works by Galileo, Descartes, Locke, Voltaire and Hume, among many others. Salman Rushdie's *The Satanic Verses* was banned in several countries from 1988, and in 1989 Ayatollah Khomeini issued a fatwa against its author. Tags on United States school records are almost all inferred from a book's content.",
-  sexual: "This page lists books restricted for sexual content. Some cases went to court: Gustave Flaubert was acquitted in 1857 over *Madame Bovary*, and Penguin Books was acquitted in 1960 for publishing *Lady Chatterley's Lover*. Others were import or sales bans, such as those on *Lolita* in France and Australia in the 1950s. Most records on this page are removals or restrictions in United States schools. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
-  violence: "This page lists books tagged for violent content. Nearly all of these records concern United States schools. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them. The tag therefore describes what is in a book more often than the reason anyone gave for removing it.",
-  racial: "This page lists books tagged for how they deal with race, and books restricted for racist content. These are different cases: *Adventures of Huckleberry Finn* has been challenged over its use of a slur, while Brazil banned Hitler's *Mein Kampf* in 1971 as inciting hatred against Jews. Most records concern United States schools. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
-  drugs: "This page lists books tagged for drug use. William S. Burroughs's *Naked Lunch*, for instance, was prosecuted for obscenity in the United States, and New Zealand's Indecent Publications Tribunal declared it indecent in 1967. Most records concern United States schools. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
-  obscenity: "This page lists books restricted as obscene, a legal test whose meaning has changed over time and differs between countries. Laws such as Britain's Obscene Publications Act of 1857 and the United States Comstock Act of 1873 reached literature as well as pornography. Penguin's acquittal over *Lady Chatterley's Lover* in 1960 was a turning point in Britain, though prosecutions of books continued. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
-  moral: "This page lists books restricted on broad moral grounds, such as being indecent or harmful to the young. The wording differs by country and period. Ireland's Censorship of Publications Act of 1929, for example, allowed books to be prohibited as indecent or obscene, or for advocating contraception or abortion. Most records on this page are removals or restrictions in United States schools. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
-  language: "This page lists books tagged for offensive language, such as profanity or slurs. John Steinbeck's *Of Mice and Men*, J. D. Salinger's *The Catcher in the Rye* and Sherman Alexie's *The Absolutely True Diary of a Part-Time Indian* have all been challenged over their language. Nearly all records concern United States schools. Almost all of these tags on United States school records are inferred from a book's content; the source did not state them.",
+  lgbtq: "This page lists books tagged for LGBTQ+ content. The American Library Association names LGBTQIA+ content among the most common grounds in current challenges to books in the United States. Elsewhere the measures differ: in 2014 Singapore's National Library Board removed *And Tango Makes Three* from its children's section; after protests it was moved to the adult section.",
+  political: "This page lists books restricted for political reasons, such as criticism of a government or a dissenting ideology. In the Soviet Union, for example, Boris Pasternak's *Doctor Zhivago* was not published until 1988, and in 1974 the censor ordered foreign editions of Aleksandr Solzhenitsyn's works seized. Outside the United States the tag often describes a whole list, such as a wartime index, rather than a reason stated for each title.",
+  religious: "This page lists books restricted for religious reasons, including blasphemy. The Catholic Church's Index of Prohibited Books, maintained from 1559 to 1966, named works by Galileo, Descartes, Locke, Voltaire and Hume, among many others. Salman Rushdie's *The Satanic Verses* was banned in several countries from 1988, and in 1989 Ayatollah Khomeini issued a fatwa against its author.",
+  sexual: "This page lists books restricted for sexual content. Some cases went to court: Gustave Flaubert was acquitted in 1857 over *Madame Bovary*, and Penguin Books was acquitted in 1960 for publishing *Lady Chatterley's Lover*. Others were import or sales bans, such as those on *Lolita* in France and Australia in the 1950s. Most records on this page are removals or restrictions in United States schools.",
+  violence: "This page lists books tagged for violent content. Nearly all of these records concern United States schools. The tag usually describes what is in a book rather than a reason anyone gave for removing or restricting it.",
+  racial: "This page lists books tagged for how they deal with race, and books restricted for racist content. These are different cases: *Adventures of Huckleberry Finn* has been challenged over its use of a slur, while Brazil banned Hitler's *Mein Kampf* in 1971 as inciting hatred against Jews. Most records concern United States schools.",
+  drugs: "This page lists books tagged for drug use. William S. Burroughs's *Naked Lunch*, for instance, was prosecuted for obscenity in the United States, and New Zealand's Indecent Publications Tribunal declared it indecent in 1967. Most records concern United States schools.",
+  obscenity: "This page lists books restricted as obscene, a legal test whose meaning has changed over time and differs between countries. Laws such as Britain's Obscene Publications Act of 1857 and the United States Comstock Act of 1873 reached literature as well as pornography. Penguin's acquittal over *Lady Chatterley's Lover* in 1960 was a turning point in Britain, though prosecutions of books continued.",
+  moral: "This page lists books restricted on broad moral grounds, such as being indecent or harmful to the young. The wording differs by country and period. Ireland's Censorship of Publications Act of 1929, for example, allowed books to be prohibited as indecent or obscene, or for advocating contraception or abortion. Most records on this page are removals or restrictions in United States schools.",
+  language: "This page lists books tagged for offensive language, such as profanity or slurs. John Steinbeck's *Of Mice and Men*, J. D. Salinger's *The Catcher in the Rye* and Sherman Alexie's *The Absolutely True Diary of a Part-Time Indian* have all been challenged over their language. Nearly all records concern United States schools.",
   other: "This page lists books for which no reason is recorded, or whose recorded reason fits none of the other categories. A large part comes from South African prohibition records and from United States school records. A book's presence here does not mean that it was banned for an unusual reason.",
 }
 
@@ -192,7 +192,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   // source records the reason; the school removals count as theme, not reason.
   const themeCount = bookCount - statedCount
   if (themeCount > 0 && statedCount > 0) {
-    description = `${statedCount.toLocaleString('en')} ${statedCount === 1 ? 'book' : 'books'} banned with ${reasonPhrase(slug)} as the recorded reason, plus ${themeCount.toLocaleString('en')} US school and library removals featuring it.`
+    description = `${statedCount.toLocaleString('en')} ${statedCount === 1 ? 'book' : 'books'} banned with ${reasonPhrase(slug)} as the reason recorded by the source or list, plus ${themeCount.toLocaleString('en')} US school and library removals or restrictions featuring it.`
   }
   if (description.length > 160) description = description.slice(0, 157) + '…'
 
@@ -300,11 +300,11 @@ export default async function ReasonPage({
   const themeLink = THEMES.find(t => t.reasonSlug === slug) ?? null
   // Shown on hubs where part of the count is theme-classified, not a recorded reason.
   const themeNote = themeCount > 0
-    ? `${themeCount.toLocaleString('en')} further ${themeCount === 1 ? 'book was' : 'books were'} removed from US schools and libraries and ${themeCount === 1 ? 'features' : 'feature'} ${phrase}. Their sources (PEN America's Index of School Book Bans, the Magnusson database) record where, when and how a book was removed — not the reason given — so for these the theme is classified from the book's content, not from the ban.`
+    ? `${themeCount.toLocaleString('en')} further ${themeCount === 1 ? 'book was' : 'books were'} removed or restricted in US schools and libraries and ${themeCount === 1 ? 'features' : 'feature'} ${phrase}. Their sources (PEN America's Index of School Book Bans, the Magnusson database) record where, when and how a book was removed or restricted — not the reason given — so for these the theme is classified from the book's content, not from the ban.`
     : null
   if (bookCount > 0) {
     const head = themeCount > 0
-      ? `${statedCount} ${statedCount === 1 ? 'book has' : 'books have'} been banned or challenged with ${phrase} recorded as the reason`
+      ? `${statedCount} ${statedCount === 1 ? 'book has' : 'books have'} been banned or challenged with ${phrase} recorded as the reason by the source or list`
       : `${bookCount} ${bookCount === 1 ? 'book has' : 'books have'} been banned or challenged for ${phrase} worldwide`
     const tail = earliestBanYear && themeCount === 0 ? ` since ${earliestBanYear}` : ''
     reasonLead = `${head}${tail}.`
@@ -319,8 +319,8 @@ export default async function ReasonPage({
   type Stat = { value: string; label: string }
   const heroStats: Stat[] = []
   if (themeCount > 0) {
-    heroStats.push({ value: statedCount.toLocaleString('en'), label: 'Reason on record' })
-    heroStats.push({ value: themeCount.toLocaleString('en'), label: 'US removals by theme' })
+    heroStats.push({ value: statedCount.toLocaleString('en'), label: 'From source or list' })
+    heroStats.push({ value: themeCount.toLocaleString('en'), label: 'US school cases by theme' })
   } else {
     heroStats.push({ value: bookCount.toLocaleString('en'), label: bookCount === 1 ? 'Book' : 'Books' })
   }
@@ -358,7 +358,7 @@ export default async function ReasonPage({
   faqItems.push({
     q: `How many books have been banned for ${phrase}?`,
     a: `${themeCount > 0
-      ? `${statedCount.toLocaleString('en')} ${statedCount === 1 ? 'book is' : 'books are'} documented as banned or challenged with ${phrase} as the recorded reason, and ${themeCount.toLocaleString('en')} more removed from US schools and libraries feature ${phrase} (their sources record no reason for those removals).`
+      ? `${statedCount.toLocaleString('en')} ${statedCount === 1 ? 'book is' : 'books are'} documented as banned or challenged with ${phrase} as the reason recorded by the source or list, and ${themeCount.toLocaleString('en')} more removed or restricted in US schools and libraries feature ${phrase} (their sources record no reason for those cases).`
       : `${bookCount.toLocaleString('en')} ${bookCount === 1 ? 'book is' : 'books are'} documented as banned or challenged for ${phrase} in this catalogue.`}${
       topCountries.length >= 1 ? ` ${topCountries[0].name_en} has the most documented cases.` : ''
     }`,
@@ -437,7 +437,7 @@ export default async function ReasonPage({
                     /countries/[code] and /books/[slug] internal-linking
                     pattern (2026-07-06). */}
                 {themeCount > 0 ? (
-                  <>{statedCount.toLocaleString('en')} {statedCount === 1 ? 'book has' : 'books have'} been banned or challenged with {phrase} recorded as the reason.</>
+                  <>{statedCount.toLocaleString('en')} {statedCount === 1 ? 'book has' : 'books have'} been banned or challenged with {phrase} recorded as the reason by the source or list.</>
                 ) : (
                   <>
                     {bookCount} {bookCount === 1 ? 'book has' : 'books have'} been banned or challenged for {phrase} worldwide
