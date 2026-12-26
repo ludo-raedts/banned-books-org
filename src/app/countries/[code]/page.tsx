@@ -5,6 +5,7 @@ export const revalidate = 86400
 
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import CountryDescription from '@/components/country-description'
 import BookCoverPlaceholder from '@/components/book-cover-placeholder'
 import Link from '@/components/link'
 import { notFound, permanentRedirect } from 'next/navigation'
@@ -613,9 +614,7 @@ export default async function CountryPage({
             <YearStrip yearCounts={yearCounts} filter={{ country: country.code }} className="mt-6" />
 
             {country.description && (
-              <p className="mt-5 text-sm md:text-base leading-relaxed text-gray-700">
-                {country.description}
-              </p>
+              <CountryDescription text={country.description} />
             )}
           </div>
         </div>

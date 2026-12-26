@@ -1,0 +1,890 @@
+{
+ "countries": [
+  {
+   "code": "ER",
+   "description": "Since independence in 1993 and particularly since the 2001 government crackdown, all independent media has been shut down. No private newspapers, independent publishers, or foreign media are permitted to operate. Writers, journalists, and intellectuals who criticised the government of President Isaias Afwerki were arrested without charge in 2001 and held in undisclosed locations; many are presumed dead. Virtually all literary and cultural expression is state-controlled."
+  },
+  {
+   "code": "LB",
+   "description": "Lebanon operates a censorship system overseen by the General Security directorate, which reviews books, films, and other media for content deemed offensive to religion, morality, or national security. Despite this, Lebanon is generally considered to have a more open publishing environment than many of its neighbours in the Arab world. Books have been banned for offending religious communities or touching on sensitive political topics, though enforcement has been inconsistent."
+  },
+  {
+   "code": "PE",
+   "description": "Peru's censorship history includes periods of military dictatorship — notably under Juan Velasco Alvarado (1968–1975) and Alberto Fujimori (1990–2000) — during which independent media faced closures and critical publications were suppressed. Fujimori's government bought media outlets, intimidated journalists, and used intelligence services to intercept and suppress reporting on corruption. Peru's Truth and Reconciliation Commission (2001–2003) documented censorship of coverage of the conflict with Sendero Luminoso and the MRTA. Today Peru has constitutional free expression protections and a more open press environment, though defamation suits against journalists remain a concern."
+  },
+  {
+   "code": "SO",
+   "description": "Somalia has had no functioning national publishing regulator for most of its post-1991 history, but censorship operates through other means. The Transitional Federal Charter and the 2012 Provisional Constitution both establish Islam as the state religion and prohibit the propagation of any other faith; apostasy and blasphemy are treated as serious crimes under Sharia, which is applied alongside customary and civil law. In areas controlled by al-Shabaab, the militant group enforces an absolute ban on works it deems un-Islamic, has burned libraries and Bibles, and has executed people accused of apostasy. Federal authorities and the autonomous administrations of Somaliland and Puntland have all suspended newspapers, raided printing houses, and detained journalists; the Committee to Protect Journalists consistently lists Somalia as one of the deadliest countries in the world for the press. The Satanic Verses was banned in November 1988, joining the wave of prohibitions that swept Muslim-majority states within days of the book's UK release."
+  },
+  {
+   "code": "SA",
+   "description": "Saudi Arabia bans books under criteria that include anything contrary to Islamic values, critical of the royal family or government, sexually explicit, or promoting non-Muslim religions. The kingdom's annual Riyadh International Book Fair routinely sees hundreds of titles prohibited from display. Works addressing women's rights, LGBTQ+ topics, religious doubt, or political dissent are systematically excluded. The murder of journalist Jamal Khashoggi in 2018 drew renewed global attention to Saudi Arabia's suppression of free expression, which extends far beyond book banning to imprisonment of poets and writers."
+  },
+  {
+   "code": "CS",
+   "description": "Czechoslovakia under Communist rule (1948–1989) maintained comprehensive censorship through the Central Publications Board. The Prague Spring of 1968 briefly opened cultural expression before the Warsaw Pact invasion restored repression through \"normalisation,\" which lasted until 1989. Dissident writers whose books were banned domestically circulated their work through samizdat networks; Milan Kundera, Václav Havel, and Bohumil Hrabal all had works banned for extended periods. The Velvet Revolution of 1989 ended censorship, and Václav Havel — once a banned playwright — became the country's first post-communist president."
+  },
+  {
+   "code": "BY",
+   "description": "Belarus under Alexander Lukashenko (since 1994, and particularly after the fraudulent 2020 election) has suppressed independent publishing and journalism. Books by opposition figures, literature addressing political dissent, and works by Belarusian Nobel laureate Svetlana Alexievich have been restricted or removed from libraries. Alexievich, internationally celebrated for works like Voices from Chernobyl, was forced into exile in 2020 after the crackdown on the protest movement."
+  },
+  {
+   "code": "AF",
+   "description": "Afghanistan has experienced cycles of extreme censorship under successive regimes. The Soviet-backed Democratic Republic (1978–1992) suppressed anti-communist and Islamic content. The Taliban's first rule (1996–2001) banned music, film, and virtually all secular and non-Islamic literature; women's education — including access to books — was completely prohibited. Following the 2001 US-led intervention, press freedom expanded dramatically, with independent media flourishing. The Taliban's return to power in August 2021 has resulted in renewed suppression: women's education has been banned, girls' schoolbooks and women's publications eliminated, and independent media has been largely shut down. Publishers and journalists have fled the country."
+  },
+  {
+   "code": "CU",
+   "description": "Cuba under Fidel Castro's revolution (1959 onwards) established state control over all publishing. Works deemed insufficiently revolutionary or critical of the government were banned. The Padilla Affair of 1971 — in which poet Heberto Padilla was imprisoned, forced into a public confession, and then freed under international pressure — was a turning point in the relationship between the Cuban revolution and the international literary left. Books by exiled Cuban writers remain largely unavailable in Cuba. The state controls what may be published, distributed, and imported."
+  },
+  {
+   "code": "PL",
+   "description": "Poland under Communist rule (1944–1989) maintained state censorship through the Główny Urząd Kontroli Prasy, Publikacji i Widowisk (Central Office for the Control of the Press, Publications, and Public Performances). The underground Solidarność movement developed an extensive samizdat publishing network. The end of communism in 1989 brought full press freedom. Poland's post-communist governments have generally respected free expression, though the period of PiS rule (2015–2023) raised concerns about cultural pressures on public institutions."
+  },
+  {
+   "code": "UA",
+   "description": "Ukraine's literary suppression has been driven primarily by external powers. The Russian Empire's Ems Decree of 1876 banned Ukrainian-language publications and education. Soviet rule brought the Executed Renaissance — the mass arrest and killing of Ukrainian intellectuals in the 1930s — and continued restrictions on Ukrainian cultural expression. Since Russia's 2022 full-scale invasion, Ukrainian books and authors have been targeted for confiscation in occupied territories, and Russia has banned Ukrainian-language literature across occupied regions as part of systematic cultural erasure."
+  },
+  {
+   "code": "SY",
+   "description": "Syria under Hafez al-Assad and his son Bashar has maintained comprehensive censorship of books and media. The country's state of emergency (in force 1963–2011) gave authorities broad powers to suppress publications. Works critical of the Assad government, challenging official narratives about the Ba'ath Party's history, or touching on sensitive sectarian topics have been banned. Authors have faced imprisonment and exile. The civil war that began in 2011 further disrupted the publishing and literary environment."
+  },
+  {
+   "code": "BN",
+   "description": "Brunei is an absolute monarchy under Sultan Hassanal Bolkiah, ruling since 1967 under a state of emergency in continuous force since 1962. The national philosophy of Melayu Islam Beraja (\"Malay Islamic Monarchy\") elevates Shafi'i Sunni Islam to the constitutional foundation of the state, and the Internal Security Act allows detention without trial of anyone publishing material deemed prejudicial to public order. A full Sharia Penal Code — phased in between 2014 and 2019 — introduced corporal and capital punishments for apostasy, blasphemy, contempt of the Prophet Muhammad, and \"wrongful\" propagation of religions other than Islam, with stoning and amputation as available sentences. The Ministry of Religious Affairs and the Internal Security Department vet imported publications; books promoting Christianity, Judaism, or non-Sunni Islamic traditions, as well as works deemed critical of the Sultan or the royal family, are routinely seized at customs. Brunei banned The Satanic Verses in 1989 and has maintained the prohibition without interruption."
+  },
+  {
+   "code": "LK",
+   "description": "Sri Lanka restricted press freedom significantly during its civil war (1983–2009) against the Tamil Tigers. Journalists covering military operations or documenting human rights abuses faced violence, disappearances, and prosecutions for sedition. The Prevention of Terrorism Act has been used to imprison critics of the government. After the war's end, press freedom did not fully recover: journalists and writers critical of the Rajapaksa government faced intimidation and prosecution. Investigations into the murders of journalists have been largely inconclusive."
+  },
+  {
+   "code": "IQ",
+   "description": "Iraq under Saddam Hussein's Ba'athist government (1968–2003) maintained strict censorship of books and media, with works critical of the regime or Saddam personally facing severe consequences. The regime also suppressed Kurdish literature and cultural expression as part of the Arabisation campaign. Post-2003 Iraq has had a more open publishing environment, though security conditions and political instability have hampered the literary sector."
+  },
+  {
+   "code": "AO",
+   "description": "Angola experienced two waves of book censorship. Portuguese colonial censorship under the PIDE secret police seized works such as Luandino Vieira's short-story collection Luuanda (1972) as 'incitement to revolt', while after independence the ruling MPLA restricted writing critical of the party. In 2015 a Luanda court convicted the investigative journalist Rafael Marques de Morais over his exposé Diamantes de Sangue (Blood Diamonds) and ordered him to withdraw it from sale and not republish it. Contemporary censorship is exercised mainly through criminal-defamation prosecutions and pressure on independent media."
+  },
+  {
+   "code": "CH",
+   "description": "Switzerland's book-censorship record is largely historical and rooted in Reformation-era Geneva and Zürich. In 1553 Geneva's Calvinist authorities burned Michael Servetus together with his anti-Trinitarian Christianismi Restitutio; the 1542 Basel (Oporinus) Latin edition of the Qur'an was nearly suppressed by the city council before Luther intervened to allow it; and in 1762 Geneva banned and publicly burned Rousseau's Émile, ou de l'éducation. In the modern era Switzerland has restricted antisemitic Nazi propaganda such as The Protocols of the Elders of Zion. Today the country has strong free-expression protections and rarely bans books."
+  },
+  {
+   "code": "PT",
+   "description": "Portugal under António de Oliveira Salazar's Estado Novo dictatorship (1933–1974) maintained a comprehensive censorship regime. The PIDE secret police reviewed and suppressed books critical of the regime, colonial policy, or the Catholic Church. Authors including Aquilino Ribeiro and José Saramago published works that were censored or faced legal action. The Carnation Revolution of 1974 ended dictatorship and censorship."
+  },
+  {
+   "code": "PY",
+   "description": "Paraguay under General Alfredo Stroessner's dictatorship (1954–1989) maintained comprehensive censorship of books, press, and media. Works by the writer Augusto Roa Bastos were banned; Roa Bastos spent most of his adult life in exile. Opposition literature, works on social justice, and books by exiled Paraguayan writers were suppressed. The end of the dictatorship in 1989 restored press freedom."
+  },
+  {
+   "code": "MU",
+   "description": "Mauritius has constitutional protections for free expression and a pluralistic media environment. No formal book censorship regime exists. The country's legal framework does include provisions against defamation and incitement, which have occasionally been used against journalists."
+  },
+  {
+   "code": "KZ",
+   "description": "Kazakhstan's courts regularly declare specific religious books 'extremist' and ban their import and distribution under broad anti-extremism legislation — a pattern documented in detail by the Norwegian rights watchdog Forum 18, which has recorded bans on individual Muslim and Protestant titles even where expert analysis found no incitement. Possession of court-banned titles can bring administrative or criminal penalties. Secular political censorship operates mainly through prosecutions of activists and pressure on media rather than named book bans."
+  },
+  {
+   "code": "UZ",
+   "description": "Uzbekistan censored books heavily under Islam Karimov (1991–2016) and continues to restrict religious 'extremist' material and regime-critical writing. Courts have ordered specific titles destroyed as unauthorised religious propaganda, and exiled writers such as Hamid Ismailov are blacklisted, their works effectively banned. The 2017 detention of returning émigré author Nurullo Otakhonov over his book Bu Kunlar ('These Days') illustrated how a single critical title can trigger an extremism charge."
+  },
+  {
+   "code": "TJ",
+   "description": "Tajikistan bans books mainly through its campaign against 'Salafism': a 2009 Supreme Court ruling outlawed the Salafiyya movement, and in 2015 the Interior Ministry published a list of specific Salafi titles prohibited from import and distribution. The government has also seized politically sensitive titles — the 2023 memoir Events of My Life by businessman Abdukhalil Kholiqzoda was pulled from bookshops nationwide and its author imprisoned. Broader censorship targets independent media and opposition voices."
+  },
+  {
+   "code": "CY",
+   "description": "Cyprus has a generally free publishing environment; documented title-level censorship is rare and tends to involve politically sensitive material, such as the 2021 Ministry of Education withdrawal of an English-language school textbook over a page praising Atatürk."
+  },
+  {
+   "code": "LV",
+   "description": "Latvia's title-level book bans span three regimes. Under the interwar authoritarian government D.H. Lawrence's Lady Chatterley's Lover was banned (1934); during the Latvian SSR the Soviet GLAVLIT censorship apparatus removed the works of émigré and 'dangerous' authors from libraries and circulation; and since the restoration of independence the public display and sale of Nazi material such as Mein Kampf has been restricted alongside Soviet symbols."
+  },
+  {
+   "code": "NO",
+   "description": "Norway has historically restricted publications on grounds of obscenity, with Lady Chatterley's Lover, Lolita, and works by Henry Miller banned for varying periods in the 20th century. The first edition of *Lady Chatterley's Lover* was banned from 1928; Nabokov's *Lolita* was banned briefly in the 1950s before being lifted. Norway today has no formal book censorship regime. The country has maintained strong protections for literary freedom and has been a refuge for writers facing censorship elsewhere, including significant support for Salman Rushdie following the 1989 fatwa."
+  },
+  {
+   "code": "HT",
+   "description": "Haiti has experienced severe restrictions on press freedom under various dictatorships, including the Duvalier regimes (Papa Doc 1957–1971, Baby Doc 1971–1986), which suppressed all critical publications and exiled or imprisoned dissenting writers and intellectuals. Since democratisation, press freedom has improved but remains constrained by poverty, gang violence, and political instability. Journalists covering gang territories or political corruption face extreme physical danger."
+  },
+  {
+   "code": "OM",
+   "description": "Oman restricts freedom of expression under laws prohibiting criticism of Sultan Qaboos (now Sultan Haitham) and the government, as well as content deemed contrary to Islam or public morality. The Press and Publications Law requires media registration and prohibits a broad range of sensitive topics. Writers and bloggers have been imprisoned for social media posts. Books on political reform, human rights criticism, or LGBT topics are banned."
+  },
+  {
+   "code": "AZ",
+   "description": "Azerbaijan suppresses literature seen as politically subversive or ethnically sensitive. The most prominent case is Akram Aylisli's novella Stone Dreams (2013), sympathetic to Armenians, after which copies were publicly burned, the book was dropped from school curricula and the author was stripped of his state honours and pension by presidential decree. Religious 'extremist' material (including works associated with Said Nursi) is also restricted. Broader censorship is exercised through control of publishing, defamation law and pressure on independent media."
+  },
+  {
+   "code": "EC",
+   "description": "Ecuador has a generally open publishing scene, but the Rafael Correa presidency (2007–2017) produced notable book-censorship episodes: defamation suits against authors of investigative books and, most concretely, a 2013 court order seizing the entire 10,000-copy print run of Óscar Caranqui's prison memoir 'La Roca' for 'insulting expressions' against the president and officials."
+  },
+  {
+   "code": "RS",
+   "description": "Documented book censorship in post-Yugoslav Serbia is rare. The clearest case is Sherry Jones's novel The Jewel of Medina, whose Serbian edition was withdrawn from sale in 2008 by its publisher after protests from Serbia's Islamic community over the book's fictionalised portrayal of Aisha, a wife of the Prophet Muhammad. (Tito-era Yugoslav bans are tracked separately under Yugoslavia.)"
+  },
+  {
+   "code": "KH",
+   "description": "The catalogue holds one documented Cambodian case so far: Kim Thy Uoy's Who Is Angkar?, banned in 2004 by the Ministry of Information, as reported by the Cambodia Daily. We have found no public register of banned books for Cambodia, so this entry reflects what the press has recorded rather than the scale of censorship."
+  },
+  {
+   "code": "AU",
+   "description": "Australia operated a book censorship regime for most of the twentieth century. The Customs Act 1901 empowered customs officers to seize \"blasphemous, indecent or obscene\" material and, from 1933, a confidential Banned Books List was maintained; at its peak in the 1950s more than 5,000 titles were prohibited from import, including Lady Chatterley's Lover, Lolita, Catcher in the Rye, Brave New World, Ulysses, Norman Lindsay's Redheap (1930, written by an Australian), and Philip Roth's Portnoy's Complaint. Public outcry over the 1970 prosecution of Penguin Books for distributing Portnoy's Complaint effectively ended large-scale literary censorship. The Classification (Publications, Films and Computer Games) Act 1995 today empowers the Classification Board to refuse classification (\"RC\") to a publication, which is the legal equivalent of a ban; American Psycho was sold shrink-wrapped and restricted to over-18 sales for decades, and Bret Easton Ellis's novel was banned in Queensland from 1991 to 2011. Books glorifying terrorism, child abuse or drug use can be refused classification; The Peaceful Pill Handbook (euthanasia) and several Islamist titles have been banned in the 2000s."
+  },
+  {
+   "code": "ES",
+   "description": "Spain's longest period of literary censorship came under Francisco Franco's dictatorship (1939–1975). The Press Law of 22 April 1938, drafted by Ramón Serrano Suñer, imposed prior censorship of every printed text and was replaced by the 1966 Press Law (Ley Fraga), which substituted self-censorship under sweeping vaguely worded offences for the prior-permission regime but retained heavy penalties. The Catholic Church's Index of Prohibited Books continued to apply within Spain until 1966. The regime banned thousands of titles by Republican exiles — Rafael Alberti, Luis Cernuda, Jorge Guillén, Pedro Salinas, Max Aub, Francisco Ayala, Ramón J. Sender — and tightly restricted works in Catalan, Basque and Galician as part of Franco's policy of imposing a single Castilian Spanish national culture. Federico García Lorca had been executed by Nationalist forces in August 1936; his Romancero gitano remained partially censored. Camilo José Cela's La familia de Pascual Duarte (1942) was banned by Falangists shortly after publication; Miguel Delibes, Carmen Martín Gaite, Luis Martín-Santos (Tiempo de silencio) and the early novels of Juan Goytisolo all faced cuts or import bans. Censorship was formally abolished by Decree-Law 24/1977 in the months after Franco's death, and the 1978 Constitution entrenched freedom of expression in Article 20."
+  },
+  {
+   "code": "PK",
+   "description": "Pakistan's censorship is shaped by its blasphemy laws, which impose penalties including life imprisonment for defiling the Quran and death for defaming the Prophet Muhammad. The government blocks hundreds of thousands of internet URLs and restricts publications deemed blasphemous, obscene, or anti-state; by 2019 some 900,000 URLs had been blocked. Foreign books require government approval before reprinting. Journalists and writers who criticise the military face intimidation, criminal prosecution, and violence. Human rights organisations consistently document the use of blasphemy charges to suppress dissent and minority religious voices."
+  },
+  {
+   "code": "CN",
+   "description": "In mainland China, publishing is controlled by the state and the Communist Party. Under a 2018 reorganisation, the Party's Publicity Department took over administration of the press and publishing sector. The 2001 Regulations on the Administration of Publishing prohibit, among other things, content that opposes the basic principles of the constitution, endangers national unity, sovereignty or territorial integrity, incites ethnic hatred, propagates \"evil cults\" or superstition, or disturbs public order, and the same restrictions apply to imported publications. Customs rules issued in 1991 also bar individuals from carrying or posting into the country material that attacks the constitution, defames Party or national leaders or advocates Taiwan independence. Charter 08, the 2008 manifesto of which Nobel Peace Prize laureate Liu Xiaobo was a principal author, remains banned, and the government continues to censor Liu's writings. In Hong Kong, police arrested five people at two bookshops in July 2026 on suspicion of selling seditious publications."
+  },
+  {
+   "code": "TM",
+   "description": "Turkmenistan is a closed and tightly censored states. Under Saparmurat Niyazov rural libraries were shut and his own Ruhnama was made compulsory reading, while regime-critical works were suppressed — the historical novelist Rakhim Esenov saw his book Ventsenosny Skitalets ('The Crowned Wanderer') banned in 1997 and was arrested in 2004 for smuggling in copies. Independent publishing is effectively impossible and almost all media are state-controlled."
+  },
+  {
+   "code": "LY",
+   "description": "Libya under Muammar Gaddafi's 42-year dictatorship (1969–2011) banned books critical of the regime, works by opposition writers, and literature challenging Gaddafi's own ideological treatise, The Green Book. Libyan author Hisham Matar's family was persecuted by the regime; Matar's father, a prominent dissident, was abducted by Gaddafi agents and disappeared into Libyan prisons. Post-Gaddafi Libya has faced profound instability that has made a regular publishing environment difficult to establish."
+  },
+  {
+   "code": "IL",
+   "description": "Israel's censorship operates primarily through military censors who require journalists to submit defence-related reporting for pre-publication review. During the Israeli military occupation of the West Bank and Gaza, Israeli authorities banned approximately 10,000 books by 1991, including Palestinian cultural, political, and educational works, alongside restrictions on fax machines and other communication technologies. The Oslo Accords significantly relaxed these restrictions in the occupied territories. Within Israel proper, the country has strong constitutional free expression protections, though a small number of works dealing with the Israeli–Arab conflict, Palestinian perspectives, or sensitive historical events have faced legal challenges. Arab-language publications have historically faced additional scrutiny."
+  },
+  {
+   "code": "CA",
+   "description": "Canada has historically restricted publication less through explicit state bans than through customs seizures and obscenity law. During World War I, the War Measures Act enabled banning of approximately 250 publications, particularly Bolshevik and socialist materials. Quebec's 1937 Padlock Law suppressed Communist publications until the Supreme Court struck it down in 1957 as unconstitutional. The 1949 Fulton Bill criminalised the distribution of crime comics. Canada Customs retained broad border-seizure authority through much of the 20th century; a celebrated 1997 Supreme Court case involving Little Sisters Book and Art Emporium confirmed that Customs had systematically targeted LGBT bookstores with discriminatory seizures. Today Canada has strong constitutional free expression protections, though Holocaust denial was criminalised in 2022 and child sexual abuse material in text form was prohibited by statute in 2005."
+  },
+  {
+   "code": "JP",
+   "description": "Japan's prewar and wartime governments (1930s–1945) imposed strict censorship on publications deemed subversive, pacifist, or contrary to militarist ideology; the 1941 National Mobilization Law revision eliminated press freedom entirely. Under Allied occupation (1945–1952), the Civil Censorship Detachment monitored and suppressed material critical of the occupation itself. Postwar Japan established strong free expression protections under the 1947 Constitution, but Article 175 of the Criminal Code — prohibiting distribution of obscene materials — has been used to restrict literary works, most famously in the 1957 Chatterley Case, in which translator Sei Itō and editor Kyujiro Koyama were convicted by the Supreme Court for publishing a Japanese translation of D. H. Lawrence's *Lady Chatterley's Lover*. The tension between Article 21 (freedom of expression) and Article 175 continues to shape Japanese publishing, particularly regarding manga and graphic content."
+  },
+  {
+   "code": "NG",
+   "description": "Nigeria's censorship history is shaped by decades of military rule (1966–1979, 1983–1999), during which publications critical of the government were banned and journalists imprisoned. Wole Soyinka — the first African Nobel laureate in Literature — was detained without charge for two years (1967–1969) during the Biafran Civil War. Under Sani Abacha's dictatorship (1993–1998), independent newspapers were shut down and journalists prosecuted. Writer and activist Ken Saro-Wiwa, who had campaigned against oil pollution in Ogoniland, was executed by the regime in 1995 following a widely condemned trial; nine other activists were killed alongside him. Post-democratisation Nigeria has strengthened press freedom protections, though laws criminalising criticism of the military remain."
+  },
+  {
+   "code": "HU",
+   "description": "Hungary under Communist rule (1949–1989) maintained comprehensive censorship through the party's Agitprop committee. The 1956 Revolution briefly opened cultural expression before Soviet military intervention restored repression. Writers such as György Konrád and Miklós Haraszti circulated work through underground samizdat networks; Haraszti's study of factory life, *A Worker in a Worker's State*, was banned and he was prosecuted. The peaceful democratic transition of 1989 brought full press freedom. Under Viktor Orbán's government (2010–present), however, media ownership has concentrated significantly in government-allied hands, academic institutions have been pressured, gender studies programmes have been eliminated from universities, and independent newsrooms have been systematically bought out or forced to close."
+  },
+  {
+   "code": "MM",
+   "description": "Burma (Myanmar) had one of Asia's freest presses in the 1950s, with 30 daily newspapers, before the 1962 military coup imposed strict censorship. The Press Scrutiny and Registration Division required pre-publication approval of all printed materials for fifty years until it was finally abolished in 2012. The democratic transition of 2010–2021 expanded press freedom significantly. The February 2021 military coup reversed these gains: all independent newspapers were shut down, broadcasting licences revoked, and journalists faced imprisonment under laws targeting \"spreading false news.\" Reporters face prison sentences measured in years for covering military activities or abuses."
+  },
+  {
+   "code": "DK",
+   "description": "Denmark maintained obscenity restrictions through much of the 20th century, with works such as Story of O and Lolita banned for periods. Denmark fully liberalised its obscenity laws, abolishing restrictions on written material in 1967."
+  },
+  {
+   "code": "IN",
+   "description": "India's constitutional right to free speech is qualified by provisions allowing restrictions on grounds of sovereignty, security, public order, morality, and community harmony — clauses that have been invoked repeatedly to ban books. State governments and courts have ordered bans on works deemed offensive to religious communities, with Hindu nationalist groups frequently petitioning for restrictions on academic histories and literary works. India banned the import of Salman Rushdie's The Satanic Verses in 1988. Several books dealing with caste, religious minorities, or historical revisionism have been banned or withdrawn under legal pressure."
+  },
+  {
+   "code": "BA",
+   "description": "Bosnia and Herzegovina's media environment was shaped profoundly by the 1992–1995 war and the systematic use of ethnic nationalist propaganda by Serb, Croat, and Bosniak forces. During the war, all sides suppressed opposing narratives. Post-war Bosnia has constitutional press freedom protections under the Dayton Agreement framework, but ethnic divisions are reflected in largely segregated media markets. Defamation remains a criminal offence and has been used to silence critical journalism."
+  },
+  {
+   "code": "YE",
+   "description": "Yemen's censorship has been shaped by decades of authoritarian rule and, since 2015, by civil war and the fragmentation of state authority. Under President Ali Abdullah Saleh, publications critical of the government were banned and journalists prosecuted. The Houthi movement and the Saudi-led coalition have both engaged in censorship of hostile reporting in areas under their control. Journalists face extreme danger in Yemen."
+  },
+  {
+   "code": "YU",
+   "description": "Socialist Yugoslavia under Josip Broz Tito maintained state censorship while maintaining greater cultural openness than Soviet bloc countries due to its non-aligned stance. After the Tito–Stalin split in 1948, Stalinist-aligned writers and intellectuals were suppressed; later, nationalist and liberal voices faced periodic crackdowns. Milovan Đilas — once one of Tito's closest associates — was imprisoned for political writings and his book *The New Class* (1957), a critique of communist bureaucracy, was banned domestically. The \"praxis school\" philosophers were suppressed in the 1970s. After Yugoslavia's dissolution in the 1990s, successor regimes, particularly Serbia under Slobodan Milošević, engaged in wartime propaganda and censorship of opposition media."
+  },
+  {
+   "code": "DD",
+   "description": "East Germany's censorship apparatus required all published works to receive approval from the Main Administration for Publishing and Book Trade, which rejected approximately 250 manuscripts per year from around 600 submissions. Beginning in 1946, the regime published lists of books to be removed from libraries (*Liste der auszusondernden Literatur*). Topics systematically excluded included criticism of communism, discussion of the Berlin Wall or escape attempts, Western political ideas, and LGBT content. Writers who published abroad without permission faced prosecution. Singer-songwriter Wolf Biermann's citizenship was revoked after a 1976 West German concert tour, prompting a mass protest by East German intellectuals. Novelist Reiner Kunze was forced to publish his collection *Die wunderbaren Jahre* in West Germany before emigrating. Underground samizdat circulated among trusted readers."
+  },
+  {
+   "code": "IR",
+   "description": "In Iran, publishers need print and distribution permits from the Ministry of Culture and Islamic Guidance for each book. The rules are set by the Supreme Council of the Cultural Revolution, first in 1988 and revised in 2010. Manuscripts are examined before a permit is granted, and a book can still be prohibited after publication. Prohibited content includes insults to the sanctities of Islam, material seen as promoting immorality, propaganda against the constitution or the Islamic Republic, and the promotion of the monarchy. Separately from this licensing system, Ayatollah Khomeini issued a fatwa on 14 February 1989 calling for the death of Salman Rushdie and those involved in publishing The Satanic Verses. The Japanese translator, Hitoshi Igarashi, was stabbed to death in 1991, and Rushdie was attacked and stabbed in August 2022."
+  },
+  {
+   "code": "ZW",
+   "description": "Zimbabwe under Robert Mugabe's ZANU-PF government (1980–2017) increasingly restricted press freedom, particularly after 2000 when opposition to land redistribution policies intensified. The Access to Information and Protection of Privacy Act 2002 (AIPPA) required media registration and empowered authorities to close independent publications. *The Daily News* — the country's largest independent newspaper — was shut down. Journalists faced arrest under laws targeting \"publishing false news.\" Works by critical journalists and writers were suppressed, and coverage of electoral fraud, land violence, and human rights abuses was systemically restricted. Post-Mugabe Zimbabwe has seen some improvement in press freedom, though independent journalism remains constrained by legal and economic pressures."
+  },
+  {
+   "code": "BD",
+   "description": "Bangladesh restricts freedom of expression under the Digital Security Act 2018, which criminalises online content deemed defamatory, \"tarnishing the image of the nation,\" or contrary to religious sensibilities, with sentences up to 14 years imprisonment. Secular and atheist bloggers have been murdered by Islamist extremists, and the government has arrested bloggers under blasphemy-adjacent provisions rather than prosecuting the perpetrators. Novelist and activist Taslima Nasrin was forced into exile in 1994 after her novel *Lajja* — addressing communal violence against Hindus — was banned and death threats issued by religious groups; she has been unable to return. Bangladesh's book fairs exclude titles deemed offensive to Islam, and publishers practise significant self-censorship."
+  },
+  {
+   "code": "PH",
+   "description": "Under Spanish colonial rule, Philippine authorities banned Noli Me Tángere and El filibusterismo by José Rizal — novels critical of the colonial government and the Catholic Church — helping spark the Philippine Revolution of 1896. During the American colonial period, publications advocating independence were prosecuted under the Sedition Act and Criminal Libel Act introduced in 1901. During Ferdinand Marcos's martial law (1972–1986), all publications required approval from the Department of Public Information; books including Primitivo Mijares's *The Conjugal Dictatorship of Ferdinand and Imelda Marcos* and Carmen Navarro Pedrosa's *The Untold Story of Imelda Marcos* were banned. The Philippines today has a constitutionally protected free press, though journalists and authors face ongoing pressure from political libel suits and, in some regions, violence from political actors and organised crime."
+  },
+  {
+   "code": "SD",
+   "description": "Sudan under Omar al-Bashir's Islamist government (1989–2019) maintained strict censorship of books and media under National Security laws and Islamic moral codes. Publications critical of the government or deemed contrary to Islamic values were banned; pre-publication censorship of newspapers was enforced through the National Press and Publication Council. Authors and journalists faced imprisonment or exile. Nobel Peace Prize laureate Ahmed al-Daghir was persecuted for his activism. The 2019 revolution that ousted al-Bashir opened a brief democratic transition, but subsequent military coups have reversed most press freedom gains."
+  },
+  {
+   "code": "TW",
+   "description": "Taiwan under Kuomintang (KMT) authoritarian rule (1949–1987) maintained comprehensive censorship during the period of martial law. Publications deemed pro-communist, sympathetic to the People's Republic of China, or challenging KMT legitimacy were banned. The lifting of martial law in 1987 and democratisation transformed Taiwan into an open society."
+  },
+  {
+   "code": "MA",
+   "description": "Morocco restricts freedom of expression under laws that prohibit criticism of the king, the monarchy, Islam, and Morocco's sovereignty over Western Sahara — the last considered a particularly sensitive subject. Books and publications on these topics are banned from import or distribution. The government has prosecuted journalists and bloggers under press codes and anti-terrorism laws. Writers and poets have been imprisoned for works deemed insulting to religion or the state."
+  },
+  {
+   "code": "SV",
+   "description": "El Salvador's press faced extreme censorship and violence during its civil war (1979–1992), when death squads murdered journalists and writers critical of the government. The US-backed military government and associated paramilitaries were responsible for many killings, including the assassination of Archbishop Óscar Romero in 1980. The post-war constitution provides free expression protections. Under President Nayib Bukele (2019–present), journalists and critical outlets have faced harassment, surveillance under Pegasus spyware, and legal pressure, leading to renewed press freedom concerns."
+  },
+  {
+   "code": "GB",
+   "description": "The United Kingdom prosecuted authors and publishers under the Obscene Publications Acts of 1857 and 1959, with notable cases including The Well of Loneliness (1928, banned for portraying lesbianism), Boy by James Hanley (1934) and the seminal R v Penguin Books Ltd trial of 1960 in which Penguin was acquitted for publishing the unexpurgated Lady Chatterley's Lover by D. H. Lawrence — the verdict effectively ending literary obscenity prosecutions. Spycatcher by ex-MI5 officer Peter Wright was banned in the UK from 1985 to 1988 under interim injunctions for breach of confidence, even as it was openly sold in Australia and the United States. The Race Relations Act 1965 and later the Public Order Act 1986 introduced limits on incitement to racial hatred; the Terrorism Act 2006 criminalised the \"encouragement of terrorism\", which has been used against publishers of jihadi material. Northern Ireland imposed broadcast bans on Sinn Féin (1988–1994). Holocaust denial is not a crime in the UK, distinguishing it from much of continental Europe. The UK has strong press freedom in formal terms but its libel laws (until the Defamation Act 2013) and Official Secrets Act 1989 remain frequently cited concerns."
+  },
+  {
+   "code": "TN",
+   "description": "Tunisia under Zine El Abidine Ben Ali (1987–2011) maintained comprehensive censorship of the press and publications, particularly works critical of the government or politically sensitive topics. The 2011 Jasmine Revolution, which triggered the Arab Spring, briefly created significant press freedom. However, President Kais Saied's 2021 consolidation of power has reversed many gains: a new constitution removes judicial independence, and Decree 54/2022 criminalises online \"false information,\" used to prosecute journalists and activists."
+  },
+  {
+   "code": "PS",
+   "description": "The entries on this page come from different authorities in different periods. Under the British Mandate, the censor in Palestine could ban imports: in June 1946 the censor prohibited a number of books and pamphlets published in the United States. In August 1996, Palestinian security forces seized books by Edward Said, a critic of the Oslo Accords, from bookshops. In 2007 the Hamas-led Palestinian Authority ordered a collection of folk tales, Speak, Bird, Speak Again, pulled from school libraries, and reversed the decision shortly afterwards. In January 2011 Hamas police in Gaza confiscated copies of Haidar Haidar's A Banquet for Seaweed and Alaa Al Aswany's Chicago from bookshops. In February 2017 the Palestinian Authority's attorney general banned Abbad Yahya's novel Crime in Ramallah on grounds of public morals and decency. Israeli restrictions on books are recorded separately under Israel."
+  },
+  {
+   "code": "MX",
+   "description": "Mexico's censorship history stretches from the Spanish colonial Inquisition (established in New Spain in 1569) through post-revolutionary press controls and the authoritarian one-party rule of the PRI (1929–2000). Colonial authorities burned Maya codices and seized over 1,500 books from private libraries for the Holy Office. Under 20th-century authoritarian rule, the Tlatelolco massacre of 1968 was heavily censored, and the PRI managed press coverage through financial dependence on state advertising. Today Mexico faces a severe press freedom crisis driven not by formal state banning but by cartel violence and government intimidation."
+  },
+  {
+   "code": "TH",
+   "description": "Thailand's censorship is shaped by its lèse-majesté laws (Criminal Code Section 112), which criminalise criticism of the monarchy with penalties of up to 15 years imprisonment per count. These laws have been used to prosecute books, articles, and social media posts deemed insulting to the king. Following the 2014 military coup, the National Council for Peace and Order banned hundreds of books and academic texts. Thailand periodically bans books on sensitive political topics, particularly those touching on the monarchy, recent coups, or the southern insurgency."
+  },
+  {
+   "code": "IE",
+   "description": "The Censorship of Publications Act 1929 created the Censorship of Publications Board, a small committee that for four decades reviewed books referred to it by customs officers or members of the public and banned anything deemed \"indecent or obscene\" or advocating contraception or abortion. By the late 1950s more than 1,700 titles had been prohibited each year on average, including James Joyce's Stephen Hero, Edna O'Brien's The Country Girls trilogy, Samuel Beckett's More Pricks than Kicks, Brendan Behan's Borstal Boy, John McGahern's The Dark, Frank O'Connor, Sean O'Casey, Kate O'Brien, Liam O'Flaherty and Brian Moore — effectively the entire generation of mid-century Irish literature. McGahern was dismissed from his teaching post in 1965 after his novel was banned. The Censorship of Publications Act 1967 introduced a twelve-year limit on bans, releasing thousands of titles at a stroke. Contraceptive information was decriminalised in 1979–1985 and abortion information in 1995; the Censorship Board still technically exists but has banned only a handful of books since the 1990s. Defamation, blasphemy (formally repealed in 2018) and incitement laws have replaced morality-based censorship as the active legal constraints on publishing."
+  },
+  {
+   "code": "KG",
+   "description": "Kyrgyzstan controls religious literature through its State Commission for Religious Affairs (SCRA), which must approve any religious title for import or distribution. Forum 18 has documented the SCRA repeatedly refusing import permission for specific Jehovah's Witness publications. A 2021 attempt by the Prosecutor-General to have 13 Jehovah's Witness publications declared 'extremist' was rejected by a Bishkek court."
+  },
+  {
+   "code": "EG",
+   "description": "Egypt's Al-Azhar University has historically played a role in Egyptian censorship by issuing fatwas against books deemed blasphemous or offensive to Islam. The Egyptian government has also restricted works on political grounds, particularly since the military-backed government came to power in 2013. Nobel laureate Naguib Mahfouz was stabbed in 1994 by an Islamist motivated by a fatwa against one of his novels, and his book Sons of Gebelawi remains banned in Egypt. The country periodically restricts works addressing LGBTQ+ topics, religious dissent, or political opposition."
+  },
+  {
+   "code": "GR",
+   "description": "Greece banned books under the military junta (1967–1974), during which literature by left-wing writers and poetry with political themes were suppressed. The junta burned books and imprisoned writers and artists, including composer Mikis Theodorakis. The Orthodox Church has on occasion sought to restrict blasphemous content, and post-junta governments have prosecuted a small number of writers for religiously offensive works. Greece today has strong press freedom protections."
+  },
+  {
+   "code": "MZ",
+   "description": "Mozambique's press freedom has improved since the end of its civil war (1977–1992) and the introduction of multiparty democracy. The country has constitutional free expression protections, and independent media exists. However, journalists covering corruption and organised crime have faced violence and intimidation. The 2015 kidnapping and murder of journalist Paulo Machava illustrated ongoing risks."
+  },
+  {
+   "code": "BR",
+   "description": "Brazil has experienced several periods of literary censorship, including under the Estado Novo dictatorship of Getúlio Vargas (1937–1945), which included public book burnings in 1937, and during the military dictatorship (1964–1985). Under the military regime, the AI-5 decree of 1968 gave censors sweeping powers; books, films, and music were all targeted. Brazil today is a democracy with constitutional press freedom protections, though violence against journalists remains a serious concern."
+  },
+  {
+   "code": "CL",
+   "description": "Chile under Augusto Pinochet's dictatorship (1973–1990) banned thousands of books and burned collections in public squares in the weeks after the September 1973 coup. Left-wing literature, works by exiled authors, and political writings were systematically suppressed. Pablo Neruda — the poet and committed communist — died eleven days after the coup; his home was ransacked. The return of democracy restored press freedom."
+  },
+  {
+   "code": "MV",
+   "description": "The Maldives is a strict Islamic state whose Religious Unity Act and import regulations prohibit material deemed contrary to Islam; customs routinely seize non-Islamic religious literature, and the government has banned books that treat Islam irreverently, such as Xavier Romero-Frías's ethnographic Folk Tales of the Maldives."
+  },
+  {
+   "code": "AR",
+   "description": "During the military dictatorship of 1976–1983, books were banned by decrees, by ministerial and provincial resolutions, and through circulars and blacklists. In October 1978 an Education Ministry resolution prohibited Paulo Freire's Pedagogy of the Oppressed. In May 1979 the province of Santa Fe banned Laura Devetach's children's book La torre de cubos from primary schools, citing among other things its \"unlimited fantasy\". In June 1980, about 24 tonnes of books from the publisher Centro Editor de América Latina were burned in Sarandí on a judge's order. Some 30,000 people were killed or \"disappeared\" under the regime, according to the figure commonly cited. The writer and journalist Rodolfo Walsh was killed on 25 March 1977, a day after writing his Open Letter to the Military Junta. The dictatorship ended in December 1983."
+  },
+  {
+   "code": "CM",
+   "description": "Cameroon's colonial and post-independence authorities both suppressed dissident literature. Under French colonial rule the administration banned Mongo Beti's anticlerical satire Le pauvre Christ de Bomba (1956) under pressure from the Catholic hierarchy, and after independence the Ahidjo and Biya regimes controlled publishing and barred works critical of the government — Beti's anticolonial essay Main basse sur le Cameroun (1972) was seized in both France and Cameroon. Censorship today operates through administrative authorisation requirements and prosecutions for content deemed to insult the president or the state."
+  },
+  {
+   "code": "HN",
+   "description": "A Honduran book ban targeted Ramón Amaya Amador's social-realist novel 'Prisión Verde' (1950), an exposé of labour conditions on the banana plantations that was long prohibited under the Tiburcio Carías Andino dictatorship and described as 'the most persecuted book in the country' — possession was used as evidence for imprisonment. Beyond that case, Honduran censorship has operated mainly against the press, intensifying after the 2009 coup, rather than through named book bans."
+  },
+  {
+   "code": "MT",
+   "description": "Malta operated a Catholic-influenced censorship regime for much of the 20th century, with the Postmaster General empowered to seize and destroy 'obscene' or blasphemous imports, including the 1968 confiscation and burning of dozens of titles from novelist Anthony Burgess's personal library. Censorship was progressively liberalised, pornography decriminalised in 2012, and the crime of blasphemy/vilification of religion abolished in 2016."
+  },
+  {
+   "code": "NI",
+   "description": "Nicaragua under the Ortega-Murillo government (2007–present, and particularly since the 2018 crackdown on protest) has dramatically restricted press freedom. Independent newspapers have been shut down, printing companies raided, and journalists exiled or imprisoned. The Nobel Peace Prize–nominated Mothers of April — documenting state violence — was effectively suppressed. Writer Sergio Ramírez, once vice president of Nicaragua, was stripped of his citizenship in 2021 and his books effectively banned domestically after he criticised the Ortega government."
+  },
+  {
+   "code": "ZA",
+   "description": "Under apartheid (1948–1994), South Africa censored books through a series of laws. The Publications and Entertainments Act 1963 established a Publications Control Board that could rule publications \"undesirable\", and the Publications Act 1974 replaced it with a new system in which appeals went to a Publications Appeal Board. The University of Cape Town puts the number of books banned between 1950 and 1990 at 26,000. André Brink's Kennis van die aand, banned in 1974, was the first Afrikaans literary work to be banned. Nadine Gordimer's Burger's Daughter was banned in July 1979 and unbanned by the Appeal Board in October that year. The 1996 Constitution protects freedom of expression, and the Films and Publications Act 1996 moved the system to classification. The law still allows a publication to be refused classification, for example for child pornography, propaganda for war, incitement of imminent violence or certain forms of hate speech."
+  },
+  {
+   "code": "FR",
+   "description": "France's documented record of book censorship spans three centuries and three regimes worth singling out. Under the Ancien Régime the Catholic Index banned Voltaire, Rousseau, Diderot, and Stendhal; Gustave Flaubert was prosecuted (and acquitted) for Madame Bovary in 1857, and Charles Baudelaire was convicted in the same year for Les Fleurs du Mal, with six poems ordered struck from the collection (the verdict was formally quashed only in 1949). A large body of French bans comes from the German occupation (1940–1944): the Liste Otto, compiled by the Syndicat des éditeurs under direction of the Propaganda-Abteilung, ran to three editions and over a thousand titles — works by Jewish authors, communists, anti-Nazis (Heinrich Mann, Stefan Zweig, Louis Aragon, André Malraux), or material the regime simply found undesirable; major French publishers Gallimard, Fayard, Albin Michel, and Flammarion saw dozens of titles withdrawn. The earlier Liste Bernhard (143 political titles, August 1940) was folded into Otto by September. Postwar France enacted the loi du 16 juillet 1949 sur les publications destinées à la jeunesse, whose Article 14 gave the Interior Ministry power to ban any publication deemed dangerous to minors; it was applied for decades to Boris Vian's J'irai cracher sur vos tombes, Henry Miller's Tropic of Cancer and Sexus, Pauline Réage's Story of O, John Cleland's Fanny Hill, and an entire batch of English-language Olympia Press titles in a single decree of 20 December 1956 under minister Jean Gilbert-Jules. The 29 July 1881 Press Law (still in force) and the Loi Pleven of 1972 criminalise incitement to racial, religious and ethnic hatred; the Gayssot Act of 1990 makes Holocaust denial a criminal offence and has since been used to ban works by Vincent Reynouard, Jürgen Graf, and Alfred Rosenberg. A more recent banning concerned Le Grand Secret (1996), former presidential physician Claude Gubler's account of François Mitterrand's hidden cancer — banned for breach of medical confidentiality, then released for sale in 2005 after a European Court of Human Rights ruling against France."
+  },
+  {
+   "code": "DO",
+   "description": "The Dominican Republic censored books under the dictatorship of Rafael Trujillo (1930–1961), whose regime suppressed anti-Trujillo writing and persecuted its authors. The Basque scholar Jesús de Galíndez was kidnapped from New York and murdered in 1956 over his study 'La era de Trujillo', and the novelist Andrés Requena was assassinated in 1952 after his anti-Trujillo novel 'Cementerio sin cruces'; such works could not circulate on the island and were largely published in exile. Trujillo-era censorship operated by targeting authors and whole categories rather than publishing title-by-title decrees."
+  },
+  {
+   "code": "KR",
+   "description": "South Korea censored books heavily under successive military and authoritarian governments — Syngman Rhee (1948–1960), Park Chung-hee (1961–1979) and Chun Doo-hwan (1980–1987) — using the National Security Law (NSL, 국가보안법, 1948 and amendments) and Anti-Communist Law (1961) to prohibit any work deemed sympathetic to North Korea or the socialist bloc. Marx, Lenin, the works of the dissident poet Kim Chi-ha, novelist Hwang Sok-yong (imprisoned 1993–1998 for visiting Pyongyang), and the philosopher Ri Yong-hi all had titles banned. The Park government's 1975 Emergency Decree No. 9 made any criticism of the constitution itself an imprisonable offence. The 1987 democratic transition restored press freedom and the Constitutional Court has progressively narrowed the NSL, but the law remains in force: the Defence Ministry's 2008 \"unfit-for-troops\" list of 23 books — including Noam Chomsky's writings and Naomi Klein's The Shock Doctrine — was upheld by the Constitutional Court in 2010, and prosecutions for \"praising the enemy\" continue to be brought against book sellers and online commentators."
+  },
+  {
+   "code": "NZ",
+   "description": "Under the Indecent Publications Act 1910 and customs law, books deemed indecent could be seized, and the Customs Department controlled imports. The Indecent Publications Act 1963 created a five-member Indecent Publications Tribunal, which began work in 1964 and could take literary merit into account. Customs banned Vladimir Nabokov's Lolita, and the courts held it indecent; in 1964 the Tribunal, by majority, classified it as not indecent. Since the Films, Videos, and Publications Classification Act 1993, the Classification Office has classified publications. In 2015 an interim restriction order stopped the sale and supply of Ted Dawe's young adult novel Into the River, the first such order on a book in 22 years; it was lifted in October 2015. In March 2019 the Chief Censor classified the manifesto of the Christchurch mosque attacker as objectionable."
+  },
+  {
+   "code": "MY",
+   "description": "Books in Malaysia are banned mainly under section 7 of the Printing Presses and Publications Act 1984, which lets the Home Minister prohibit, by order published in the Gazette, publications considered prejudicial to public order, morality, security, or the public or national interest. Newspapers also need a permit under the same Act; a licence or permit stays valid unless it is revoked. A Penang Institute study counted 1,695 books officially banned by the Home Ministry between 1971 and 2017, the largest group of them in Malay or Indonesian. Salman Rushdie's The Satanic Verses is among the banned books. During Operation Lalang in 1987, police detained more than 100 people and the publishing licences of The Star, Sunday Star, Sin Chew Jit Poh and Watan were revoked. State laws also prohibit non-Muslims from using certain words considered Islamic."
+  },
+  {
+   "code": "VN",
+   "description": "Vietnam's press and publishing are tightly controlled by the Communist Party of Vietnam, which owns and directs all major media. Following the 1975 reunification, a \"cultural purification\" campaign destroyed vast quantities of books from the southern republic. In 2002, Ho Chi Minh City authorities incinerated 7.6 tonnes of books labelled \"culturally poisonous.\" Writers who challenge official narratives face harassment, arrest, and exile: novelist Dương Thu Hương was expelled from the Communist Party in 1990 and arrested in 1991, and most of her works remain banned. Bảo Ninh's acclaimed *The Sorrow of War* won the Vietnam Writers' Association Prize in 1991 before being suppressed as \"reactionary\"; publications were restricted from 1993 to 2005."
+  },
+  {
+   "code": "VA",
+   "description": "The Catholic Church's Index Librorum Prohibitorum — the Index of Prohibited Books — was in force from 1559 until 1966, listing titles forbidden to faithful Catholics on pain of excommunication. The Index included works by Galileo, Copernicus, Descartes, Locke, Voltaire, and Hume. Books were condemned for heresy, moral unsuitability, or challenges to Church authority. The Index was formally abolished in 1966 by Pope Paul VI, though the Church retained the right to caution the faithful about dangerous works."
+  },
+  {
+   "code": "FI",
+   "description": "Finland's documented book bans are few and concentrated in mid-20th-century obscenity and blasphemy cases. Henry Miller's Tropic of Cancer was barred from import, and in 1966 a Helsinki court convicted the writer Hannu Salama of blasphemy over his novel Juhannustanssit (Midsummer Dances) for a sermon-parody scene; censored editions circulated until the uncut text was finally published in the 1990s, and President Kekkonen pardoned Salama in 1968."
+  },
+  {
+   "code": "SG",
+   "description": "In Singapore, publications can be banned under the Undesirable Publications Act 1967, which covers obscene and objectionable material, including material that stirs up hostility between races or religions. In November 2015 the government lifted bans on 240 publications, leaving 17 banned by name. Later additions had taken that list to 35 entries by June 2021; it includes adult magazines, religious books and all publications of two Jehovah's Witness publishers. In 2021 the Infocomm Media Development Authority ruled that Red Lines, a book on political cartoons and censorship by Cherian George and Sonny Liew, was objectionable because it contained images that denigrate religions."
+  },
+  {
+   "code": "RO",
+   "description": "Romania's censorship was extensive during the Communist era (1947–1989). Under Nicolae Ceaușescu's increasingly authoritarian rule, the Censorship Directorate reviewed all publications for ideological compliance. Western literature, dissident writing, works touching on the Hungarian minority, and honest accounts of the Holocaust on Romanian territory were systematically suppressed. Writers faced imprisonment or internal exile for works deemed subversive. After the 1989 Revolution, Romania's post-communist Constitution explicitly prohibits censorship. The country has since developed a largely free press, though political pressure on public media, ownership concentration, and self-censorship remain concerns highlighted by press freedom organisations."
+  },
+  {
+   "code": "QA",
+   "description": "Qatar restricts freedom of expression under laws that prohibit criticism of the government, the ruling Al Thani family, and Islam. The government controls the majority of domestic media and bans content deemed indecent, blasphemous, or politically sensitive. Poet Muhammad ibn al-Dheeb al-Ajami (also known as Ibn Dheeb) was sentenced to fifteen years in prison in 2012 for poems deemed insulting to the emir and inciting to overthrow the government before being pardoned in 2016. Books and publications on LGBT themes, political dissent, or content contrary to Islamic values are systematically excluded from Qatar's market."
+  },
+  {
+   "code": "IT",
+   "description": "Italy censored literature under Mussolini's Fascist dictatorship (1925–1943). The Ministry of Popular Culture (MinCulPop) exercised comprehensive control over the press, literature, radio, theatre, and cinema; the Italian press self-censored extensively under its direct pressure. A 1930 decree formally banned the distribution of Marxist, Socialist, and Anarchist books, and by 1938 fascist militias were staging public bonfires of forbidden titles while libraries purged works on Jewish culture, freemasonry, and political opposition. Anti-war novels such as *All Quiet on the Western Front* were banned alongside their film adaptations. The Catholic Church's Index of Prohibited Books (enforced until 1966) further shaped what publishers would risk printing. Post-war Italy's 1948 Constitution (Article 21) guarantees press freedom, though a morality clause was added under Catholic pressure. Film censorship was only formally abolished in April 2021. The Berlusconi era (1994–2011) raised international concern over media concentration and political influence at the state broadcaster RAI."
+  },
+  {
+   "code": "DE",
+   "description": "On 10 May 1933, pro-Nazi university students burned books in Berlin and in other German towns and cities, and Nazi officials took part; about 20,000 volumes were burned on Berlin's Opernplatz. Targets included works by Sigmund Freud, Erich Maria Remarque, Karl Marx, Bertolt Brecht and Kurt Tucholsky, and material confiscated from Magnus Hirschfeld's Institute for Sexual Science. In East Germany, books needed a print permit from the Main Administration for Publishing and Book Trade in the Ministry of Culture. Outright book bans were the exception; more often a publisher withdrew a problematic manuscript after receiving hints from officials. Today Article 5 of the Basic Law states that there shall be no censorship, while the Criminal Code prohibits certain propaganda and symbols of unconstitutional organisations, incitement to hatred and some forms of Holocaust denial (sections 86, 86a and 130)."
+  },
+  {
+   "code": "AE",
+   "description": "The United Arab Emirates restricts freedom of expression under cybercrime laws, national security legislation, and blasphemy provisions that prohibit criticism of the government, royal families, or Islam. Internet content is heavily filtered, with hundreds of thousands of websites blocked. Books and publications touching on LGBT themes, political criticism, or content inconsistent with Islamic values are routinely banned from the country's market. Annual book fairs exclude such titles. Poet Ahmad Mansoor al-Rashid, who advocated for democratic reform, was sentenced to fifteen years in prison in 2017; academic Matthew Hedges was sentenced to life for espionage in 2018 before a diplomatic pardon."
+  },
+  {
+   "code": "AL",
+   "description": "Albania under Enver Hoxha's communist regime (1944–1985) operated a censorship system. After successive breaks with Yugoslavia (1948), the Soviet Union (1961), and China (1978), the country was almost entirely cut off from all foreign cultural influence. Religious texts were destroyed when Albania declared itself the world's first officially atheist state in 1967. Entire categories of literature — pre-communist Albanian writing, Western modernism, religious works — were banned, and their possession could mean imprisonment or death. Authors who deviated from socialist realism faced persecution. The writer Ismail Kadare navigated these dangers through carefully coded allegorical fiction and eventually defected to France in 1990. The fall of communism in 1991 ended formal censorship."
+  },
+  {
+   "code": "NL",
+   "description": "The Netherlands has historically been a liberal publishing environment, serving since the 17th century as a refuge for books banned elsewhere — works by Descartes, Locke, Spinoza, and Bayle were first published in Amsterdam or other Dutch cities. Censorship was most active during the Nazi occupation (1940–1945) and briefly during post-war de-Nazification. The post-war constitutional framework strongly protects freedom of expression. Some prosecutions for Holocaust denial and incitement to racial hatred (*groepsbelediging*) have occurred under Dutch law. The 2004 murder of filmmaker Theo van Gogh and related controversies about *Submission*, a film about violence against women in Islam, provoked national debate about the limits of free expression."
+  },
+  {
+   "code": "HK",
+   "description": "Hong Kong long served as a publishing hub in the Chinese-speaking world, distributing Chinese-language editions of titles banned across the mainland — particularly histories of the Cultural Revolution, the Great Leap Forward famine, the Tiananmen Square massacre, and biographies of Communist Party leaders. The 2015 abduction of five staff from Causeway Bay Books, a small publisher of gossipy political titles about Beijing's elite, signalled a sharp turn. After Beijing imposed the National Security Law (NSL) on 30 June 2020, the Hong Kong Public Libraries (HKPL) system pulled hundreds of titles for \"review\", including works by activists Joshua Wong, Tanya Chan and Chin Wan, while school authorities removed textbooks discussing civil disobedience and the separation of powers. The June 4th Museum, dedicated to Tiananmen, was forced to close in 2021. The 2024 Article 23 ordinance added new offences for sedition and \"external interference\", further compressing the space for political publishing; multiple independent bookshops and the pro-democracy newspapers Apple Daily and Stand News have been shut down since 2021."
+  },
+  {
+   "code": "SU",
+   "description": "The Soviet Union operated an extensive state censorship apparatus. The Main Administration for Literary and Publishing Affairs (Главлит / Glavlit), founded in 1922, pre-cleared every book, newspaper, film script, theatre programme and even matchbox label produced in the USSR; the Writers' Union (founded 1932) enforced Socialist Realism and could strip dissenting writers of the right to publish or work. Works deemed politically subversive, religious, \"formalist\" or insufficiently optimistic were systematically suppressed. Boris Pasternak was forced to refuse the 1958 Nobel Prize in Literature after Doctor Zhivago was smuggled to Italy for publication; Aleksandr Solzhenitsyn was expelled in 1974 after One Day in the Life of Ivan Denisovich and The Gulag Archipelago broke the silence around the labour camps; Vasily Grossman was told his novel Life and Fate would not be published for \"two or three hundred years\". Joseph Brodsky was tried for \"social parasitism\" in 1964 and exiled; Andrei Sinyavsky and Yuli Daniel were sentenced to hard labour in 1966 for publishing abroad under pseudonyms. An entire underground publishing system, samizdat, emerged to circulate banned works typed on carbon paper. Glavlit was formally abolished in 1991 alongside the Soviet state itself."
+  },
+  {
+   "code": "LT",
+   "description": "Lithuania's censorship history is dominated by the Tsarist Lithuanian press ban of 1864–1904, when the Russian Empire prohibited printing the Lithuanian language in the Latin alphabet; books were smuggled in by knygnešiai (book-carriers). Under Soviet occupation (1940–41, 1944–90) publishing was controlled by Glavlit and dissident works circulated as samizdat. Since independence in 1990 Lithuania has had broad free-expression guarantees, though the 2010 Law on the Protection of Minors against Detrimental Effect of Public Information was used to restrict LGBT-inclusive material — most notably Neringa Dangvydė's fairy-tale book 'Amber Heart' (2013), a restriction the European Court of Human Rights ruled unlawful in Macatė v. Lithuania (2023)."
+  },
+  {
+   "code": "AT",
+   "description": "Austria's post-war framework prohibits Nazi symbols, Holocaust denial, and incitement under the Verbotsgesetz 1945, which has been used to restrict publications glorifying the Nazi era or denying the genocide. Holocaust denier David Irving was convicted and sentenced to three years in prison in Austria in 2006. Austria's literary tradition is rich, and the country prosecuted playwright and novelist Peter Handke's early works for obscenity in the 1960s. The country generally maintains strong press freedom protections, though defamation suits against journalists and critics of far-right political figures have raised concerns."
+  },
+  {
+   "code": "US",
+   "description": "The First Amendment bars Congress from abridging freedom of speech or of the press, but books have still been restricted through customs, the post office, obscenity law, schools and libraries. The Comstock Act of 1873 restricted the sending of obscene material through the mail. James Joyce's Ulysses was kept out of the country until a federal court ruled in 1933 that it was not obscene. In Roth v. United States (1957) the Supreme Court held that obscenity is not protected speech and upheld a conviction; in Miller v. California (1973) it set a new test for what counts as obscene. In public schools, PEN America recorded 11,982 instances of book bans in the 2025–26 school year. Books have also been removed from federally run schools: in October 2025 a federal judge ordered the Department of Defense's schools to restore books they had pulled, and the case went to appeal. The American Library Association's list of the most challenged books of 2025 was led by Patricia McCormick's Sold, Stephen Chbosky's The Perks of Being a Wallflower and Maia Kobabe's Gender Queer."
+  },
+  {
+   "code": "ID",
+   "description": "Under Suharto's New Order government (1966–1998), Indonesia's Attorney General's Office maintained an extensive list of banned books — at least 2,000 titles by 1998 — covering anything deemed communist, leftist, atheistic or threatening to national unity. The 1966 MPRS Decree XXV outlawed Marxism-Leninism and the Indonesian Communist Party (PKI); its provisions remain on the statute book. The novelist Pramoedya Ananta Toer was imprisoned without trial on Buru Island from 1969 to 1979 and dictated the Buru Quartet (This Earth of Mankind, Child of All Nations, Footsteps, House of Glass) to fellow prisoners; the books were banned in Indonesia from 1981 until the post-Suharto Reformasi era. Books examining the 1965–66 anti-communist massacres in which 500,000–1,000,000 people were killed were also prohibited, including translations of John Roosa's Pretext for Mass Murder. The Attorney General's banning power was struck down by the Constitutional Court in 2010, but blasphemy convictions (under Article 156a of the Criminal Code) and the 2008 Information and Electronic Transactions (ITE) Law have since become the primary censorship instruments; Salman Rushdie's The Satanic Verses, books on Ahmadiyya theology, and works deemed to promote LGBT identity remain effectively unavailable."
+  },
+  {
+   "code": "EE",
+   "description": "Estonia's book-censorship record is concentrated in its occupations. Under Soviet rule (1940–41 and 1944–91) the Glavlit apparatus controlled all publishing, mass-confiscated and pulped 'bourgeois' Estonian-language and émigré literature, and forced dissident writing into samizdat and exile presses. The brief Nazi occupation (1941–44) added its own purges. Since restoring independence in 1991, a rare controversy was the 2016 child-pornography prosecution of Kaur Kender over the online prose work 'Untitled 12', which ended in acquittal on the grounds that it was literature."
+  },
+  {
+   "code": "KE",
+   "description": "Kenya's censorship history spans colonial-era restrictions on African nationalist literature through the authoritarian single-party rule of Jomo Kenyatta and Daniel arap Moi (1978–2002). The Kenya Films and Stage Plays Act 1962 and the Books and Newspapers Act gave authorities broad powers to suppress critical publications. The novelist Ngũgĩ wa Thiong'o was detained without trial for a year (1977–1978) after his Gĩkũyũ-language play *Ngaahika Ndeenda* was deemed subversive; he later went into exile and wrote *Detained: A Writer's Prison Diary*. Under Moi, opposition literature circulated clandestinely. Post-2002 Kenya has substantially liberalised, though some political and religious speech remains restricted and defamation laws have been used against journalists."
+  },
+  {
+   "code": "BG",
+   "description": "Bulgaria under communist rule (1946–1989) maintained state control over all publications through the Committee on Printing and Publishing. Works were required to conform to socialist realism, and the regime suppressed religious authors, nationalist writers, and critics of the party. Writers who published abroad or produced samizdat faced imprisonment or exile. The most famous case is Georgi Markov, a dissident Bulgarian writer working for the BBC World Service in London; in 1978 he was assassinated on Waterloo Bridge when an agent used a specially engineered umbrella to inject a ricin pellet into his leg. The 1989 transition ended formal censorship, and Bulgaria today has a substantially free press, though media independence remains a concern."
+  },
+  {
+   "code": "SE",
+   "description": "Sweden has one of the world's oldest legal protections for press freedom: the Freedom of the Press Act of 1766 codified the right to publish and prohibited government censorship, and is still in force today as part of Sweden's constitutional law. Sweden abolished blasphemy laws in 1970 and rarely bans books, though prosecutions for incitement to racial hatred (*hets mot folkgrupp*) have occurred under the Swedish Penal Code. The publication of Salman Rushdie's *The Satanic Verses* was defended vigorously in Sweden during the 1989 fatwa crisis. Recent controversies around Quran burnings and their diplomatic consequences have raised questions about the boundaries of permitted expression."
+  },
+  {
+   "code": "GT",
+   "description": "Guatemala saw censorship during its 36-year civil war (1960–1996), during which military governments suppressed all forms of dissent. The US-backed coup against elected president Jacobo Árbenz in 1954 initiated decades of authoritarian rule that drove writers and intellectuals into exile or silence. Works addressing indigenous rights, land reform, US intervention, or the documented atrocities of state violence were banned or self-censored. Nobel laureate Rigoberta Menchú's autobiography, *I, Rigoberta Menchú* (1983), documented the experiences of Maya people during the civil war and was initially suppressed in Guatemala. The 1996 peace accords brought significant press freedoms, though journalists covering organised crime and corruption continue to face violence."
+  },
+  {
+   "code": "ET",
+   "description": "Ethiopia under the Derg military junta (1974–1991) and subsequently under the EPRDF government (1991–2018) maintained significant press restrictions. The Anti-Terrorism Proclamation 2009 was used extensively to imprison journalists and bloggers. Authors writing on sensitive ethnic, political, or religious topics faced censorship or prosecution. Prime Minister Abiy Ahmed's 2018 reforms initially expanded press freedom substantially, but the civil war in Tigray (2020–2022) led to severe information suppression, the blocking of internet access in conflict regions, and renewed media restrictions. Ethiopian journalists and international correspondents have been detained or expelled for reporting on the conflict."
+  },
+  {
+   "code": "JO",
+   "description": "Jordan restricts publications through the Press and Publications Law, which requires media registration and prohibits content deemed offensive to the king or royal family, Islam, or national unity. Books and publications are subject to review by the General Intelligence Directorate. Works on political dissent, LGBT topics, religious criticism, or content perceived as destabilising are banned or not distributed. The country's 1952 constitution guarantees freedom of opinion and expression, but these protections are qualified by laws on public order and official dignity."
+  },
+  {
+   "code": "CO",
+   "description": "Colombia's censorship threat has come not from formal state banning but from the violence directed at journalists and writers by guerrilla groups, paramilitaries, and drug cartels during decades of armed conflict. Journalists covering the FARC, ELN, or paramilitary groups faced assassination, exile, or self-censorship. Under successive governments, some publications on narcotrafficking or government corruption faced legal pressure, but formal book banning has been rare. The 2016 peace agreement with the FARC improved security conditions for journalists in some regions, though violence against reporters in conflict zones has continued."
+  },
+  {
+   "code": "VE",
+   "description": "Venezuela under Hugo Chávez (1999–2013) and Nicolás Maduro (2013–present) has progressively restricted press freedom. While formal book banning has been limited, the government has used defamation laws, broadcast licence revocations, and economic pressure to silence critical voices. Independent publishers and bookshops have struggled under economic controls and paper shortages deliberately affecting critical publications. Writers and journalists critical of the government have faced prosecution under laws against \"disrespecting authorities.\""
+  },
+  {
+   "code": "CZ",
+   "description": "The Czech Republic is the successor to Communist Czechoslovakia (the code CS in this database covers Czechoslovakia's unified period). After the Velvet Revolution of 1989, Czechoslovakia and then the independent Czech Republic quickly established strong free expression protections. The Czech Republic today has a robust and free press. Historical censorship from the communist period (1948–1989) is covered under Czechoslovakia. Modern Czech law prohibits Holocaust denial and incitement to racial hatred, which has led to occasional prosecutions."
+  },
+  {
+   "code": "BE",
+   "description": "Belgium has constitutional protection for press freedom, rooted in the freedom of the press clause in its 1831 constitution. Political censorship has been effectively absent since the country's founding. During the Nazi occupation (1940–1944), Belgian publishers and writers were subject to German censorship and repression. Modern Belgian law prohibits Holocaust denial (since 1995) and incitement to racial hatred, which has led to prosecutions of far-right publications."
+  },
+  {
+   "code": "UY",
+   "description": "Uruguay under the civic-military dictatorship (1973–1985) banned thousands of books and records. Over 1,000 authors, musicians, and artists were blacklisted, and their works removed from public libraries and destroyed. Writers and intellectuals were imprisoned, forced into exile, or disappeared. The return of democracy in 1985 ended formal censorship."
+  },
+  {
+   "code": "UG",
+   "description": "Uganda restricts press freedom under laws that criminalise \"false news,\" sedition, and publications deemed harmful to national security or offensive to the dignity of public officers. Under Yoweri Museveni (president since 1986), the government has closed independent newspapers, revoked broadcast licences, and detained journalists. The Anti-Homosexuality Act and related laws have led to banning of publications related to LGBT rights."
+  },
+  {
+   "code": "TZ",
+   "description": "Tanzania restricts media under the Newspaper Act 1976, which allows the government to ban publications it deems contrary to the public interest. The government of John Magufuli (2015–2021) significantly tightened media restrictions, banning several newspapers and arresting journalists. Publications critical of the government or touching on sensitive topics such as corruption or election fraud have been suppressed."
+  },
+  {
+   "code": "BH",
+   "description": "Bahrain restricts freedom of expression under laws that prohibit criticism of the government, the ruling Al Khalifa family, and Islam. Following the 2011 Arab Spring protests and the government's violent crackdown, dozens of journalists, bloggers, and activists — including prominent writer and activist Nabeel Rajab — were imprisoned for social media posts and books. Publications and websites critical of the government are banned."
+  },
+  {
+   "code": "TR",
+   "description": "Turkey has banned thousands of books under successive laws criminalising \"insulting Turkishness\" (Article 301 of the Penal Code, 2005, formerly Article 159), incitement to hatred (Article 216), separatist propaganda (Anti-Terror Law / Law 3713 of 1991) and insulting the President (Article 299). Works on the Armenian Genocide of 1915, Kurdish history and identity, Kemalism, and political Islam have been frequent targets. Nobel laureate Orhan Pamuk was prosecuted under Article 301 in 2005 for telling a Swiss newspaper that \"thirty thousand Kurds and a million Armenians were killed in this country\"; charges were dropped under EU pressure but private prosecutions continued. Elif Şafak was prosecuted in 2006 for The Bastard of Istanbul; Yaşar Kemal was repeatedly tried for his novels and journalism on the Kurdish question; the Armenian-Turkish editor Hrant Dink was prosecuted under Article 301 in 2005 and assassinated outside his Istanbul office in January 2007. After the July 2016 coup attempt, the post-coup state of emergency decrees closed 29 publishing houses and shut down or seized more than 150 media outlets; tens of thousands of books were pulped from public libraries, including titles by Fethullah Gülen's network, and journalists and writers were jailed in record numbers."
+  },
+  {
+   "code": "KP",
+   "description": "In North Korea, literature is expected to extol the country's leaders, and only members of the official writers' union may have their work published. After a 1967 political purge, people were made to burn many of their books or hand them to library collections; works by Tolstoy, Gorky and Dostoevsky were among those destroyed. The law on rejecting reactionary ideology and culture, adopted in December 2020 and amended in August 2022, punishes South Korean and other foreign material, including books. According to Daily NK, which obtained the amended text, possessing or viewing South Korean content carries five to ten years of reform through labour, more in serious cases, and distributing it, including books, carries life imprisonment; death penalty provisions remain for some offences. The Accusation, a collection of stories written between 1989 and 1995 by a writer using the pseudonym Bandi, was smuggled out and published in South Korea in 2014."
+  },
+  {
+   "code": "DZ",
+   "description": "Algeria restricts freedom of expression under press codes that require newspapers to register and prohibit content deemed insulting to the state, the president, or the military. Books and publications on sensitive political topics — the Black Decade civil war (1991–2002), the military's role in politics, or the independence movement — have been suppressed or required self-censorship. The 2019 Hirak protest movement and its subsequent crackdown included prosecutions of writers and journalists under broad anti-terrorism laws."
+  },
+  {
+   "code": "RU",
+   "description": "Books in the Russian Empire were subject to state and church censorship; publication of Leo Tolstoy's The Kreutzer Sonata was at first prohibited. For the Soviet period, see Soviet Union. In today's Russian Federation, the Justice Ministry keeps a Federal List of Extremist Materials, to which items are added after court rulings; its numbering passed 5,500 in 2026. In December 2022 parliament extended the 2013 \"gay propaganda\" ban to all ages, and in 2023 the Supreme Court declared the \"international LGBT movement\" extremist. Bookshops and libraries have since removed titles, and in April 2026 investigators searched the offices of Eksmo, the country's largest publisher, and detained its chief executive for questioning. Since March 2022, spreading \"false information\" about the armed forces can carry up to 15 years in prison, and repeatedly \"discrediting\" the army is also a crime. A 2025 law placed further restrictions on people designated as \"foreign agents\", and booksellers pulled books by authors such as Boris Akunin."
+  },
+  {
+   "code": "MW",
+   "description": "Malawi maintained a censorship regime under President Hastings Kamuzu Banda (1964–1994). The Censorship and Control of Entertainments Act of 1968 created a Censorship Board that banned thousands of books, periodicals and films deemed politically critical, immoral or obscene; Human Rights Watch's 1990 report 'Where Silence Rules' documented prohibited titles ranging from Simone de Beauvoir's The Second Sex to the Kama Sutra, alongside works by James Baldwin, Wole Soyinka, Ernest Hemingway and Graham Greene. Censorship extended to detention: the poet Jack Mapanje, whose collection Of Chameleons and Gods (1981) was banned from schools and universities in 1985, was imprisoned without charge from 1987 to 1991. The 1994 multiparty constitution introduced freedom-of-expression protections and the overt political censorship of the Banda era receded, though a Censorship Board continues to classify publications and other media on the basis of public morality and community values. Consensual same-sex relations remain criminalised under the Penal Code, a position upheld by the Constitutional Court in 2024."
+  },
+  {
+   "code": "KW",
+   "description": "Kuwait restricts freedom of expression under laws that prohibit criticism of the emir, the government, religion, or content deemed contrary to public morals. The Ministry of Information reviews imported books and publications at the border, and many works on LGBT themes, political dissent, or content critical of Islam are prohibited. In May 2024 the emir dissolved the National Assembly and suspended parts of the constitution. Press freedom is constrained by self-censorship and legal risks. Between roughly 2014 and 2018 the Ministry of Information's censorship committee barred some 4,000 titles — including world classics such as Victor Hugo's The Hunchback of Notre-Dame, Dostoevsky's The Brothers Karamazov, Dante's Divine Comedy and a children's adaptation of The Little Mermaid — many pulled from the annual Kuwait International Book Fair, before the National Assembly curbed the committee's powers in 2020."
+  }
+ ],
+ "books": [
+  {
+   "id": "867",
+   "slug": "feliz-ano-novo",
+   "title": "Feliz Ano Novo",
+   "original_language": "pt",
+   "first_published_year": 1975,
+   "isbn13": "9788571640696",
+   "openlibrary_work_id": "OL1002081W",
+   "cover_url": "https://covers.openlibrary.org/b/id/10484082-L.jpg",
+   "ai_drafted": true,
+   "created_at": "2026-04-24T21:31:47.672Z",
+   "genres": [
+    "literary-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "Feliz Ano Novo is a collection of short stories by Brazilian author Rubem Fonseca, published in 1975. The book quickly became a bestseller but faced censorship due to its themes of sex, violence, and class conflict, leading to its prohibition by the military regime in Brazil. It was eventually released again in 1985 after the end of the dictatorship and reissued in 1989.",
+   "description_ban": "Banned in Brazil during the military dictatorship due to graphic violence and perceived moral corruption.",
+   "censorship_context": "Rubem Fonseca's Feliz Ano Novo was censored in Brazil under the military regime. A letter of 6 December to the minister of Justice said the book contained material offensive to morality and good customs. It remained censored until 1985. After the dictatorship ended in 1985, the author waited four more years of court battle; after he won in court in 1989, the book was republished that year.",
+   "cover_status": "valid",
+   "cover_checked_at": null,
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in Brazil during the military dictatorship in 1976 for its graphic violence and perceived immorality, reflecting the government's suppression of honest accounts of poverty and crime.",
+   "extended_context": null,
+   "bookshop_status": "not_found",
+   "bookshop_checked_at": "2026-06-22T10:17:20.768Z",
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-11-16T12:07:29.255Z",
+   "data_quality_status": "confident",
+   "data_quality_evaluated_at": "2026-09-01T13:06:22.221Z",
+   "archive_org_id": "felizanonovo0000rube",
+   "archive_org_status": "valid",
+   "archive_org_checked_at": "2026-05-19T19:11:39.866Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-19T19:30:41.552Z",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-05-20T08:07:57.617Z",
+   "description_source_url": "https://pt.wikipedia.org/wiki/Feliz_Ano_Novo",
+   "description_source_type": "llm_grounded_single",
+   "censorship_context_status": "narrative_curated",
+   "description_ban_status": null,
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T12:01:04.597Z",
+   "native_title_checked_at": "2026-10-10T22:24:11.532Z",
+   "censorship_context_sources": [
+    {
+     "url": "https://www.trf3.jus.br/documentos/dage-memoria/LIVRO_COMPLETO_35_ANOS_TRFS.pdf",
+     "quote": "Instalação do Tribunal Regional Federal da 2ª Região (TRF2), no Rio de Janeiro, em concorrida solenidade. Com quase todo o prédio em obras, somente a sala do Plenário, no 3º andar, estava pronta. Mesmo assim, já no final do seu primeiro ano de funcionamento, contava com mais de 12 mil processos em seu acervo, incluindo ações emblemáticas, como o pedido de indenização ao escritor Rubem Fonseca, por censura ao livro “Feliz Ano Novo”, no regime militar.",
+     "title": null
+    },
+    {
+     "url": "https://piaui.uol.com.br/revista/166/feliz-ano-velho-rubem-fonseca/",
+     "quote": "Em 6 de dezembro, escreveu o ofício nº 850/76 ao ministro da Justiça: “Submeto à elevada consideração de Vossa Excelência um exemplar do livro intitulado Feliz Ano Novo, que, por conter matéria ofensiva à moral e aos bons costumes, conforme ressalta o parecer anexo, está sujeito à medida prevista no artigo 3º do decreto-lei nº 1077, de 1970.”",
+     "title": "Feliz ano velho - revista piauí"
+    },
+    {
+     "url": "https://piaui.uol.com.br/revista/166/feliz-ano-velho-rubem-fonseca/",
+     "quote": "O livro de Rubem Fonseca permaneceria censurado até 1985. Enquanto a obra era publicada na França e na Espanha, os leitores no Brasil sem acesso ao livro tornaram-se reféns de amigos que possuíam exemplares comprados antes da censura.",
+     "title": "Feliz ano velho - revista piauí"
+    },
+    {
+     "url": "https://piaui.uol.com.br/revista/166/feliz-ano-velho-rubem-fonseca/",
+     "quote": "Quando a ditadura acabou em 1985, o escritor teve que esperar ainda quatro anos de batalha judicial para ver Feliz Ano Novo outra vez nas livrarias. Depois da vitória do autor na Justiça em 1989, a obra foi republicada no mesmo ano.",
+     "title": "Feliz ano velho - revista piauí"
+    }
+   ],
+   "censorship_context_checked_at": "2026-11-16T12:07:29.216Z",
+   "censorship_context_check_note": "redactie rewrite of the source-verified text; sources kept; Chronology made explicit using source quotes; 1985 and 1989 kept.",
+   "censorship_context_unsourced": "Feliz Ano Novo was censored in Brazil under the military regime; a letter to the minister of Justice said it contained material offensive to morality and good customs. After Rubem Fonseca won a court case in 1989, Feliz Ano Novo was republished that year."
+  },
+  {
+   "id": "7335",
+   "slug": "happy-new-year",
+   "title": "Happy New Year",
+   "original_language": "en",
+   "first_published_year": 2007,
+   "isbn13": "9781593692919",
+   "openlibrary_work_id": "OL104335W",
+   "cover_url": "https://covers.openlibrary.org/b/id/1986682-L.jpg",
+   "ai_drafted": true,
+   "created_at": "2026-05-15T11:45:39.352Z",
+   "genres": [
+    "literary-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "\"Happy New Year\" is a collection of short stories by Brazilian author Rubem Fonseca, first published in 1975. The title story depicts a group of criminals invading a wealthy family's home on New Year's Eve. The collection examines themes of violence, crime, and urban decay, reflecting the complexities of life in contemporary society.",
+   "description_ban": "In 1975, \"Happy New Year\" by Rubem Fonseca was banned in Brazil at the national level by the Minister of Justice, Armando Falcão, who accused the novella of \"attacking morality and good habits.\" Fonseca filed a lawsuit against the Brazilian government, and in 1980, the ban was upheld by a judge who claimed the work incited violence. The ban was lifted in 1985 following the end of the military dictatorship, but the book was not reissued until 1989 after Fonseca won his case in court.",
+   "censorship_context": "\"Happy New Year\" by Rubem Fonseca was banned in Brazil in 1975 during the military dictatorship, following an order from then Minister of Justice Armando Falcão, who accused the book of \"attacking morality and good habits.\" Fonseca filed a lawsuit against the government, and in 1980, a judge upheld the ban, citing that the work incited violence. The ban was lifted in 1985 with the end of the military regime, but it wasn't until 1989 that the book was reissued after Fonseca successfully appealed in court.",
+   "cover_status": "valid",
+   "cover_checked_at": "2026-05-15T13:44:27.564Z",
+   "warning_level": "none",
+   "inclusion_rationale": "Wikipedia bulk import: List_of_books_banned_by_governments rev 1351313131 (cleanup-script)",
+   "extended_context": null,
+   "bookshop_status": "not_found",
+   "bookshop_checked_at": "2026-06-22T11:50:06.396Z",
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-12-14T11:38:09.978Z",
+   "data_quality_status": "default",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698Z",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-05-19T19:19:34.134Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-19T19:41:13.650Z",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-05-20T08:07:57.617Z",
+   "description_source_url": null,
+   "description_source_type": "ai_consensus",
+   "censorship_context_status": "pending_review",
+   "description_ban_status": "auto_rejected_low_quality",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T16:06:01.523Z",
+   "native_title_checked_at": null,
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": "2026-11-16T10:59:04.883Z",
+   "censorship_context_check_note": "source_conflict: The quotes disagree about when censorship of Feliz Ano Novo ended: one says it remained censored until 1985, while others say it remained censored until 1989.",
+   "censorship_context_unsourced": null
+  },
+  {
+   "id": "16958",
+   "slug": "fascism",
+   "title": "Fascism",
+   "original_language": "bg",
+   "first_published_year": 1982,
+   "isbn13": null,
+   "openlibrary_work_id": null,
+   "cover_url": null,
+   "ai_drafted": false,
+   "created_at": "2026-06-01T05:50:41.765Z",
+   "genres": [
+    "political-non-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": null,
+   "description_ban": "In 1982, the Bulgarian government banned Zhelyu Zhelev's \"Fascism\" shortly after its release, pulling 10,000 copies from bookstores and libraries due to its political content, which was perceived as a critique of communism. This action marked a significant moment in the history of dissidence in Bulgaria. The ban was enforced at the national level, reflecting the regime's intolerance for dissenting views.",
+   "censorship_context": null,
+   "cover_status": null,
+   "cover_checked_at": null,
+   "warning_level": "none",
+   "inclusion_rationale": "Title-specific ban; documented via Wikipedia.",
+   "extended_context": null,
+   "bookshop_status": null,
+   "bookshop_checked_at": null,
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-10-10T22:24:17.436Z",
+   "data_quality_status": "default",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698Z",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-06-01T11:27:44.313Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-06-01T11:18:23.507Z",
+   "isbn_status": "not_found",
+   "isbn_checked_at": "2026-06-06T09:22:34.317Z",
+   "description_source_url": null,
+   "description_source_type": null,
+   "censorship_context_status": null,
+   "description_ban_status": "auto_accepted",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T22:54:14.689Z",
+   "native_title_checked_at": "2026-10-10T22:24:11.532Z",
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  },
+  {
+   "id": "16968",
+   "slug": "fashizmut",
+   "title": "Fashizmut",
+   "original_language": "bg",
+   "first_published_year": 1982,
+   "isbn13": null,
+   "openlibrary_work_id": null,
+   "cover_url": null,
+   "ai_drafted": false,
+   "created_at": "2026-06-01T07:24:36.944Z",
+   "genres": [
+    "satire",
+    "political-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": null,
+   "description_ban": "In 1982, the Bulgarian government banned \"Fashizmut\" by Zhelyu Zhelev shortly after its release, pulling all copies from bookstores and libraries due to its political content. The regime deemed the book's critique of totalitarianism as applicable to communism, leading to its circulation underground as a dissident touchstone. The ban was not lifted, and the book remained a significant work in the context of political dissent in Bulgaria.",
+   "censorship_context": null,
+   "cover_status": null,
+   "cover_checked_at": null,
+   "warning_level": "none",
+   "inclusion_rationale": "Title-specific communist-era ban; documented via Wikipedia citing the Encyclopedia of Political Communication.",
+   "extended_context": null,
+   "bookshop_status": null,
+   "bookshop_checked_at": null,
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-10-10T22:24:17.436Z",
+   "data_quality_status": "default",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698Z",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-06-01T11:27:45.607Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-06-01T11:18:32.597Z",
+   "isbn_status": "not_found",
+   "isbn_checked_at": "2026-06-06T09:22:41.486Z",
+   "description_source_url": null,
+   "description_source_type": null,
+   "censorship_context_status": null,
+   "description_ban_status": "auto_accepted",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T22:54:26.554Z",
+   "native_title_checked_at": "2026-10-10T22:24:11.532Z",
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  }
+ ],
+ "bans": [
+  {
+   "id": "942",
+   "book_id": "867",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1976,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:47.771Z"
+  },
+  {
+   "id": "29724",
+   "book_id": "16958",
+   "country_code": "BG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1982,
+   "year_ended": null,
+   "actor": null,
+   "description": "10,000 copies of Zhelev's study of fascist totalitarianism (Фашизмът) were pulled from bookstores and libraries about three weeks after release because its critique read as a critique of communism. A landmark dissident case.",
+   "confidence": "reported",
+   "created_at": "2026-06-01T05:50:41.765Z"
+  },
+  {
+   "id": "29736",
+   "book_id": "16968",
+   "country_code": "BG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1982,
+   "year_ended": null,
+   "actor": null,
+   "description": "Scholarly study of fascist regimes ('Фашизмът / Fascism'); about three weeks after release the regime pulled all copies from bookstores and libraries because its critique of totalitarianism read as applying to communism. It circulated underground and became a dissident touchstone.",
+   "confidence": "reported",
+   "created_at": "2026-06-01T07:24:36.944Z"
+  },
+  {
+   "id": "5887",
+   "book_id": "7335",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Brazil during the military dictatorship by order of the then Minister of Justice, Armando Falcão, under the accusation of \"attacking morality and good habits\". The author of the book, Rubem Fonseca, filed a lawsuit against the Brazilian government. In 1980, the case was tried for the first time and the judge upheld the ban, claiming that the work incited violence. The ban was lifted in 1985, with the end of the military dictatorship, but the book only received a new edition in 1989, when Fonseca appealed and won the case in court.",
+   "confidence": "reported",
+   "created_at": "2026-05-15T11:45:39.352Z"
+  },
+  {
+   "id": "1094",
+   "book_id": "31",
+   "country_code": "AF",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2008,
+   "year_ended": null,
+   "actor": null,
+   "description": "Afghanistan's Ministry of Culture banned the 2007 film from cinemas and DVD shops (NYT, 16 Jan 2008, via Wikipedia); the novel ban is not recorded.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:40.038Z"
+  }
+ ],
+ "book_authors": [
+  {
+   "book_id": "867",
+   "author_id": "627",
+   "role": "author"
+  },
+  {
+   "book_id": "7335",
+   "author_id": "627",
+   "role": "author"
+  },
+  {
+   "book_id": "16958",
+   "author_id": "12251",
+   "role": "author"
+  },
+  {
+   "book_id": "16968",
+   "author_id": "12251",
+   "role": "author"
+  }
+ ],
+ "links": [
+  {
+   "ban_id": "942",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "5887",
+   "source_id": "1802",
+   "locator": null
+  },
+  {
+   "ban_id": "29724",
+   "source_id": "3800",
+   "locator": null
+  },
+  {
+   "ban_id": "29736",
+   "source_id": "3800",
+   "locator": null
+  }
+ ],
+ "reasons": [
+  {
+   "ban_id": "942",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "942",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "5887",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "5887",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "29724",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "29736",
+   "reason_id": "2",
+   "basis": null
+  }
+ ]
+}
