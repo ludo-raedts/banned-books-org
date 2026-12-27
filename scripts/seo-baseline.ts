@@ -54,7 +54,15 @@ async function main() {
   if (error) throw error
   const visits = data!.reduce((s, d) => s + d.visitors, 0), views = data!.reduce((s, d) => s + d.pageviews, 0)
   const own = { days: data!.length, visitorDays: visits, pageviews: views, pagesPerVisit: visits ? +(views / visits).toFixed(2) : 0 }
-  const out = { measuredAt: new Date().toISOString(), start, end, searchConsoleSite: site, groups, perBook, ownTraffic: own }
+  const key = process.env.BING_WEBMASTER_API_KEY
+  if (!key) throw new Error('BING_WEBMASTER_API_KEY missing')
+  const res = await fetch(`https://ssl.bing.com/webmaster/api.svc/json/GetRankAndTrafficStats?siteUrl=${encodeURIComponent('https://banned-books.org/')}&apikey=${key}`)
+  if (!res.ok) throw new Error(`Bing API ${res.status}`)
+  const days = ((await res.json()).d as { Date: string; Clicks: number; Impressions: number }[])
+    .map(d => ({ ...d, day: new Date(Number(d.Date.match(/\d+/)![0])).toISOString().slice(0, 10) }))
+    .filter(d => d.day >= start && d.day <= end)
+  const bing = { days: days.length, clicks: days.reduce((s, d) => s + d.Clicks, 0), impressions: days.reduce((s, d) => s + d.Impressions, 0) }
+  const out = { measuredAt: new Date().toISOString(), start, end, searchConsoleSite: site, groups, perBook, ownTraffic: own, bing }
   const file = `data/gsc/seo-baseline-${start}_${end}.json`
   await fs.writeFile(file, JSON.stringify(out, null, 2))
   console.log(JSON.stringify(out, null, 1), '\n->', file)
