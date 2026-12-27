@@ -551,6 +551,19 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     related: { countryCode: 'by' },
     externalLink: 'https://penbelarus.org/en/',
   },
+  {
+    slug: 'mahmoud-v-taylor-2025',
+    year: 2025,
+    month: 6,
+    day: 27,
+    displayDate: '27 June 2025',
+    era: '21c',
+    title: 'US Supreme Court backs parental opt-outs in Mahmoud v. Taylor',
+    summary:
+      'By 6–3, the Court rules that parents in Montgomery County, Maryland are entitled, while their case continues, to have their children excused from lessons using LGBTQ+-inclusive storybooks, including Uncle Bobby\'s Wedding and Prince & Knight. The ruling concerns notice and opt-outs on religious grounds; it does not order any book removed.',
+    related: { bookSlug: 'uncle-bobbys-wedding', countryCode: 'us' },
+    externalLink: 'https://www.supremecourt.gov/opinions/24pdf/24-297_4f14.pdf',
+  },
 ]
 
 export function sortedTimelineEvents(): TimelineEvent[] {
