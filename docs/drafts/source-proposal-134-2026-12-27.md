@@ -1,6 +1,6 @@
 # Bronnen voor de 134 rijen zonder bron (27 december 2026)
 
-Voorstel. Er is niets aan de data gewijzigd.
+Toegepast op 27 december 2026: 38 bronnen gekoppeld, 37 rijen nieuw gemarkeerd (47 waren dat al), 3 verwijderd. De 9 twijfelgevallen zijn niet gewijzigd.
 
 | Groep | Rijen | Voorstel |
 |---|---|---|

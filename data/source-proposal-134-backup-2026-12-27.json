@@ -1,0 +1,3489 @@
+{
+ "bans": [
+  {
+   "id": "612",
+   "book_id": "570",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:31:20.299Z"
+  },
+  {
+   "id": "613",
+   "book_id": "571",
+   "country_code": "AU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1930,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:31:21.352Z"
+  },
+  {
+   "id": "614",
+   "book_id": "571",
+   "country_code": "US",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1930,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:31:21.527Z"
+  },
+  {
+   "id": "616",
+   "book_id": "573",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1921,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:24.218Z"
+  },
+  {
+   "id": "618",
+   "book_id": "575",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1960,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:26.444Z"
+  },
+  {
+   "id": "620",
+   "book_id": "576",
+   "country_code": "AU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1960,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:31:27.730Z"
+  },
+  {
+   "id": "623",
+   "book_id": "578",
+   "country_code": "US",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1833,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:30.118Z"
+  },
+  {
+   "id": "629",
+   "book_id": "582",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1966,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:33.874Z"
+  },
+  {
+   "id": "632",
+   "book_id": "584",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1925,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:30.381Z"
+  },
+  {
+   "id": "633",
+   "book_id": "585",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1929,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:31.988Z"
+  },
+  {
+   "id": "638",
+   "book_id": "590",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:38:37.094Z"
+  },
+  {
+   "id": "639",
+   "book_id": "591",
+   "country_code": "IR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:38.054Z"
+  },
+  {
+   "id": "640",
+   "book_id": "592",
+   "country_code": "IR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1992,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:39.187Z"
+  },
+  {
+   "id": "642",
+   "book_id": "593",
+   "country_code": "IR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1994,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:38:40.203Z"
+  },
+  {
+   "id": "644",
+   "book_id": "595",
+   "country_code": "IE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1953,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:42.610Z"
+  },
+  {
+   "id": "664",
+   "book_id": "606",
+   "country_code": "AU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1957,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:38:57.181Z"
+  },
+  {
+   "id": "676",
+   "book_id": "618",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:56:40.012Z"
+  },
+  {
+   "id": "682",
+   "book_id": "622",
+   "country_code": "AE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T18:56:43.940Z"
+  },
+  {
+   "id": "700",
+   "book_id": "638",
+   "country_code": "HU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1948,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:57:00.347Z"
+  },
+  {
+   "id": "744",
+   "book_id": "680",
+   "country_code": "NG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1977,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:57:52.312Z"
+  },
+  {
+   "id": "755",
+   "book_id": "689",
+   "country_code": "PL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1965,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:16.376Z"
+  },
+  {
+   "id": "767",
+   "book_id": "701",
+   "country_code": "DD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T19:55:27.501Z"
+  },
+  {
+   "id": "770",
+   "book_id": "704",
+   "country_code": "BG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:31.302Z"
+  },
+  {
+   "id": "775",
+   "book_id": "709",
+   "country_code": "CU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:37.462Z"
+  },
+  {
+   "id": "776",
+   "book_id": "710",
+   "country_code": "CU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T19:55:38.439Z"
+  },
+  {
+   "id": "782",
+   "book_id": "716",
+   "country_code": "PT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1933,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:43.858Z"
+  },
+  {
+   "id": "787",
+   "book_id": "721",
+   "country_code": "JP",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T19:55:52.779Z"
+  },
+  {
+   "id": "789",
+   "book_id": "723",
+   "country_code": "JP",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T19:55:59.656Z"
+  },
+  {
+   "id": "808",
+   "book_id": "742",
+   "country_code": "GR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:56:25.550Z"
+  },
+  {
+   "id": "809",
+   "book_id": "743",
+   "country_code": "GR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:56:26.411Z"
+  },
+  {
+   "id": "810",
+   "book_id": "743",
+   "country_code": "VA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1954,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:56:26.636Z"
+  },
+  {
+   "id": "825",
+   "book_id": "758",
+   "country_code": "GB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1971,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:56:40.962Z"
+  },
+  {
+   "id": "827",
+   "book_id": "760",
+   "country_code": "YU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1935,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:15.202Z"
+  },
+  {
+   "id": "830",
+   "book_id": "762",
+   "country_code": "US",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: the publisher held back the novel in 1900 after morality objections. In 1935 library trustees in Warsaw, Indiana ordered Dreiser's works burned; we could not establish that this novel was among them.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:16.965Z"
+  },
+  {
+   "id": "834",
+   "book_id": "765",
+   "country_code": "MM",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1963,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:19.700Z"
+  },
+  {
+   "id": "838",
+   "book_id": "769",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:23.297Z"
+  },
+  {
+   "id": "839",
+   "book_id": "770",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:24.516Z"
+  },
+  {
+   "id": "841",
+   "book_id": "772",
+   "country_code": "ID",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1981,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:28.186Z"
+  },
+  {
+   "id": "842",
+   "book_id": "773",
+   "country_code": "ID",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1981,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:29.119Z"
+  },
+  {
+   "id": "845",
+   "book_id": "776",
+   "country_code": "PH",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1972,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:32.138Z"
+  },
+  {
+   "id": "847",
+   "book_id": "778",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1969,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:35.151Z"
+  },
+  {
+   "id": "849",
+   "book_id": "780",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: some reference works say the Kenyan government banned the novel after it appeared in 1977; we have not found an official order. The author was detained without trial from December 1977.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:37.031Z"
+  },
+  {
+   "id": "850",
+   "book_id": "781",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: a ban in Kenya is mentioned, but we have not found an order, authority or date. The Gikuyu original was published in Kenya in 1980.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:37.778Z"
+  },
+  {
+   "id": "851",
+   "book_id": "782",
+   "country_code": "UG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:38.555Z"
+  },
+  {
+   "id": "852",
+   "book_id": "783",
+   "country_code": "SD",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1989,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:39.438Z"
+  },
+  {
+   "id": "854",
+   "book_id": "785",
+   "country_code": "AF",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2021,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:41.090Z"
+  },
+  {
+   "id": "856",
+   "book_id": "787",
+   "country_code": "MX",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:43.019Z"
+  },
+  {
+   "id": "861",
+   "book_id": "792",
+   "country_code": "AU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1936,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:47.167Z"
+  },
+  {
+   "id": "864",
+   "book_id": "794",
+   "country_code": "AU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1990,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:48.824Z"
+  },
+  {
+   "id": "865",
+   "book_id": "795",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2014,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:49.666Z"
+  },
+  {
+   "id": "866",
+   "book_id": "796",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2022,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:50.631Z"
+  },
+  {
+   "id": "867",
+   "book_id": "797",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2022,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:51.343Z"
+  },
+  {
+   "id": "870",
+   "book_id": "800",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:53.767Z"
+  },
+  {
+   "id": "871",
+   "book_id": "801",
+   "country_code": "VN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1962,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:54.596Z"
+  },
+  {
+   "id": "873",
+   "book_id": "805",
+   "country_code": "PK",
+   "scope_id": "1",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2010,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:21:57.331Z"
+  },
+  {
+   "id": "874",
+   "book_id": "806",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:58.217Z"
+  },
+  {
+   "id": "891",
+   "book_id": "819",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1801,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:34.664Z"
+  },
+  {
+   "id": "897",
+   "book_id": "824",
+   "country_code": "ES",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1939,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:40.766Z"
+  },
+  {
+   "id": "898",
+   "book_id": "825",
+   "country_code": "ES",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1939,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:42.096Z"
+  },
+  {
+   "id": "899",
+   "book_id": "826",
+   "country_code": "ES",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1939,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:48.294Z"
+  },
+  {
+   "id": "914",
+   "book_id": "840",
+   "country_code": "NL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1674,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:28:10.164Z"
+  },
+  {
+   "id": "920",
+   "book_id": "846",
+   "country_code": "JP",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2013,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:28:15.874Z"
+  },
+  {
+   "id": "921",
+   "book_id": "847",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:28:18.318Z"
+  },
+  {
+   "id": "922",
+   "book_id": "848",
+   "country_code": "SG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2009,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:28:19.253Z"
+  },
+  {
+   "id": "923",
+   "book_id": "849",
+   "country_code": "AU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2002,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:28:20.244Z"
+  },
+  {
+   "id": "933",
+   "book_id": "859",
+   "country_code": "KE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1987,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:40.411Z"
+  },
+  {
+   "id": "936",
+   "book_id": "862",
+   "country_code": "JO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2011,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:43.219Z"
+  },
+  {
+   "id": "937",
+   "book_id": "863",
+   "country_code": "KW",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2014,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:44.137Z"
+  },
+  {
+   "id": "939",
+   "book_id": "865",
+   "country_code": "DZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2000,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:45.915Z"
+  },
+  {
+   "id": "944",
+   "book_id": "869",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:31:49.553Z"
+  },
+  {
+   "id": "960",
+   "book_id": "876",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1974,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:41:47.783Z"
+  },
+  {
+   "id": "962",
+   "book_id": "878",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:41:50.404Z"
+  },
+  {
+   "id": "979",
+   "book_id": "889",
+   "country_code": "IQ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:44:27.204Z"
+  },
+  {
+   "id": "982",
+   "book_id": "892",
+   "country_code": "IR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:29.670Z"
+  },
+  {
+   "id": "983",
+   "book_id": "893",
+   "country_code": "MX",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:44:30.560Z"
+  },
+  {
+   "id": "984",
+   "book_id": "894",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:31.503Z"
+  },
+  {
+   "id": "986",
+   "book_id": "896",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:33.268Z"
+  },
+  {
+   "id": "994",
+   "book_id": "901",
+   "country_code": "TR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1938,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:44:54.191Z"
+  },
+  {
+   "id": "995",
+   "book_id": "902",
+   "country_code": "TR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1938,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:44:54.990Z"
+  },
+  {
+   "id": "996",
+   "book_id": "903",
+   "country_code": "TR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:44:55.781Z"
+  },
+  {
+   "id": "1006",
+   "book_id": "910",
+   "country_code": "GT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T06:47:33.395Z"
+  },
+  {
+   "id": "1010",
+   "book_id": "914",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1951,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:47:36.630Z"
+  },
+  {
+   "id": "1015",
+   "book_id": "919",
+   "country_code": "YU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1935,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:47:40.752Z"
+  },
+  {
+   "id": "1027",
+   "book_id": "923",
+   "country_code": "GB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1797,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:50:22.783Z"
+  },
+  {
+   "id": "1028",
+   "book_id": "924",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:50:24.238Z"
+  },
+  {
+   "id": "1030",
+   "book_id": "925",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1734,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:50:25.356Z"
+  },
+  {
+   "id": "1031",
+   "book_id": "926",
+   "country_code": "ES",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1195,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:50:26.373Z"
+  },
+  {
+   "id": "1032",
+   "book_id": "927",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2022,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:50:27.175Z"
+  },
+  {
+   "id": "1033",
+   "book_id": "928",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2022,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:50:28.059Z"
+  },
+  {
+   "id": "1044",
+   "book_id": "930",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1937,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:53:37.486Z"
+  },
+  {
+   "id": "1045",
+   "book_id": "931",
+   "country_code": "BR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1937,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:53:38.315Z"
+  },
+  {
+   "id": "1067",
+   "book_id": "946",
+   "country_code": "GB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1797,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:58:30.083Z"
+  },
+  {
+   "id": "1068",
+   "book_id": "946",
+   "country_code": "VA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1819,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:58:30.265Z"
+  },
+  {
+   "id": "1069",
+   "book_id": "947",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:58:31.095Z"
+  },
+  {
+   "id": "1077",
+   "book_id": "949",
+   "country_code": "UA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1847,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:30.510Z"
+  },
+  {
+   "id": "1079",
+   "book_id": "951",
+   "country_code": "LB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:32.211Z"
+  },
+  {
+   "id": "1081",
+   "book_id": "951",
+   "country_code": "EG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1982,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:32.596Z"
+  },
+  {
+   "id": "1082",
+   "book_id": "952",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”. We have not been able to confirm the ban from a second source.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:33.460Z"
+  },
+  {
+   "id": "1086",
+   "book_id": "954",
+   "country_code": "PY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:35.325Z"
+  },
+  {
+   "id": "1087",
+   "book_id": "954",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T07:12:35.468Z"
+  },
+  {
+   "id": "1088",
+   "book_id": "955",
+   "country_code": "PY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:36.316Z"
+  },
+  {
+   "id": "1090",
+   "book_id": "957",
+   "country_code": "TR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:38.120Z"
+  },
+  {
+   "id": "1095",
+   "book_id": "10",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:40.335Z"
+  },
+  {
+   "id": "1098",
+   "book_id": "51",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1956,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:41.225Z"
+  },
+  {
+   "id": "1099",
+   "book_id": "51",
+   "country_code": "DK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1956,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:41.458Z"
+  },
+  {
+   "id": "1100",
+   "book_id": "53",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:41.698Z"
+  },
+  {
+   "id": "1101",
+   "book_id": "53",
+   "country_code": "DK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:41.952Z"
+  },
+  {
+   "id": "1102",
+   "book_id": "191",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:42.180Z"
+  },
+  {
+   "id": "1103",
+   "book_id": "191",
+   "country_code": "SU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:42.447Z"
+  },
+  {
+   "id": "1105",
+   "book_id": "8",
+   "country_code": "LY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:42.983Z"
+  },
+  {
+   "id": "1106",
+   "book_id": "12",
+   "country_code": "CA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1980,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:43.225Z"
+  },
+  {
+   "id": "1109",
+   "book_id": "50",
+   "country_code": "NG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:44.427Z"
+  },
+  {
+   "id": "1110",
+   "book_id": "106",
+   "country_code": "LB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T07:12:44.750Z"
+  },
+  {
+   "id": "1127",
+   "book_id": "973",
+   "country_code": "SA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:29.199Z"
+  },
+  {
+   "id": "1128",
+   "book_id": "973",
+   "country_code": "QA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:29.379Z"
+  },
+  {
+   "id": "1130",
+   "book_id": "974",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2022,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T10:36:30.550Z"
+  },
+  {
+   "id": "1131",
+   "book_id": "975",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2024,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-25T10:36:31.387Z"
+  },
+  {
+   "id": "1134",
+   "book_id": "11",
+   "country_code": "QA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2004,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: we could not establish this as a ban on the book. No state action against the novel in Qatar has been found; church or political calls for a ban and film actions are not book bans.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:33.309Z"
+  },
+  {
+   "id": "1138",
+   "book_id": "19",
+   "country_code": "ZA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:34.311Z"
+  },
+  {
+   "id": "1142",
+   "book_id": "27",
+   "country_code": "MY",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2014,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:35.377Z"
+  },
+  {
+   "id": "1144",
+   "book_id": "4",
+   "country_code": "AL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:36.010Z"
+  },
+  {
+   "id": "1145",
+   "book_id": "8",
+   "country_code": "RO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1947,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:36.253Z"
+  },
+  {
+   "id": "1146",
+   "book_id": "8",
+   "country_code": "BG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1947,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:36.478Z"
+  },
+  {
+   "id": "1163",
+   "book_id": "576",
+   "country_code": "DK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T11:06:06.182Z"
+  },
+  {
+   "id": "1164",
+   "book_id": "576",
+   "country_code": "NO",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T11:06:06.349Z"
+  }
+ ],
+ "ban_source_links": [
+  {
+   "ban_id": "612",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "613",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "614",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "616",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "618",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "620",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "623",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "629",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "632",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "633",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "638",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "639",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "640",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "642",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "644",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "664",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "676",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "682",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "700",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "744",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "755",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "767",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "770",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "775",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "776",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "782",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "787",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "789",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "808",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "809",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "810",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "825",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "827",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "830",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "834",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "838",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "839",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "841",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "842",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "845",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "847",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "849",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "850",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "851",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "852",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "854",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "856",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "861",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "864",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "865",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "866",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "867",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "870",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "871",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "873",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "874",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "891",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "897",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "898",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "899",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "914",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "920",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "921",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "922",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "923",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "933",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "936",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "937",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "939",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "944",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "960",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "962",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "979",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "982",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "983",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "984",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "986",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "994",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "995",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "996",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1006",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1010",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1015",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1027",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1028",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1030",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1031",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1032",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1033",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1044",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1045",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1067",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1068",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1069",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1077",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1079",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1081",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1082",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1086",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1087",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1088",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1090",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1095",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1098",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1099",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1100",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1101",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1102",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1103",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1105",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1106",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1109",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1110",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1127",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1128",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1130",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1131",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1134",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1138",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1142",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1144",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1145",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1146",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1163",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1164",
+   "source_id": "554",
+   "locator": null
+  }
+ ],
+ "ban_reason_links": [
+  {
+   "ban_id": "612",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "613",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "613",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "614",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "614",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "616",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "618",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "620",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "620",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "623",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "623",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "629",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "632",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "633",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "638",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "638",
+   "reason_id": "6",
+   "basis": null
+  },
+  {
+   "ban_id": "639",
+   "reason_id": "4",
+   "basis": "inferred"
+  },
+  {
+   "ban_id": "639",
+   "reason_id": "11",
+   "basis": "inferred"
+  },
+  {
+   "ban_id": "640",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "640",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "642",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "644",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "644",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "664",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "664",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "676",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "676",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "682",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "700",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "744",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "755",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "767",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "770",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "775",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "775",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "776",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "776",
+   "reason_id": "1",
+   "basis": null
+  },
+  {
+   "ban_id": "782",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "782",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "787",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "789",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "808",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "808",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "809",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "809",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "810",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "825",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "825",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "827",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "830",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "830",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "834",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "838",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "839",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "839",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "841",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "842",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "845",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "847",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "849",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "850",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "851",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "851",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "852",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "852",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "854",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "854",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "856",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "861",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "861",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "864",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "864",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "865",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "866",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "867",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "870",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "871",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "873",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "873",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "874",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "891",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "891",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "897",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "898",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "898",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "899",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "914",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "914",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "920",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "921",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "922",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "922",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "923",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "933",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "936",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "937",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "939",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "944",
+   "reason_id": "1",
+   "basis": null
+  },
+  {
+   "ban_id": "944",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "960",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "960",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "962",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "979",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "982",
+   "reason_id": "11",
+   "basis": "inferred"
+  },
+  {
+   "ban_id": "982",
+   "reason_id": "2",
+   "basis": "inferred"
+  },
+  {
+   "ban_id": "983",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "983",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "984",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "986",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "994",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "995",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "996",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1006",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1010",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1015",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1027",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1028",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1028",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1030",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1030",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1031",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1032",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1033",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1044",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1045",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1067",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1067",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1068",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1068",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1069",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1077",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1079",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1079",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1081",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1081",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "1082",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1086",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1087",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1088",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1090",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1090",
+   "reason_id": "6",
+   "basis": null
+  },
+  {
+   "ban_id": "1095",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1098",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1099",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1100",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1101",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1102",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1103",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1105",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1106",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1109",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1110",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1127",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1128",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1130",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1131",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1134",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1138",
+   "reason_id": "6",
+   "basis": null
+  },
+  {
+   "ban_id": "1138",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "1142",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "1142",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1144",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1145",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1146",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1163",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "1164",
+   "reason_id": "4",
+   "basis": null
+  }
+ ],
+ "books": [
+  {
+   "id": "595",
+   "slug": "east-of-eden",
+   "description_ban": "Banned or restricted in Ireland in 1953 under obscenity or morality standards because of sexual content and perceived offense to public morals.",
+   "censorship_context": "John Steinbeck's East of Eden was removed from school libraries in Anniston, Alabama, in 1982 after being called “ungodly and obscene,” then reinstated on a restricted basis. In 1991 it was challenged in the Greenville, South Carolina, schools."
+  },
+  {
+   "id": "575",
+   "slug": "life-and-fate",
+   "description_ban": "Suppressed in the Soviet Union in 1960 after the KGB seized manuscripts, carbon copies, and even typewriter ribbons because the novel equated Stalinist and Nazi totalitarianism.",
+   "censorship_context": null
+  },
+  {
+   "id": "783",
+   "slug": "season-of-migration-to-the-north",
+   "description_ban": "Banned in Sudan in 1989 due to explicit sexual content and controversial portrayal of colonial relationships.",
+   "censorship_context": "In 1983, Sudan's Islamic government banned \"Season of Migration to the North\" by Tayeb Salih due to its explicit sexual content, deeming it immoral. The ban was lifted in 1989, and the novel is now readily available in Sudan."
+  },
+  {
+   "id": "869",
+   "slug": "tessa-a-gata",
+   "description_ban": "Banned in Brazil in 1968 under censorship laws targeting LGBTQ+ content and explicit sexuality.",
+   "censorship_context": null
+  }
+ ]
+}
