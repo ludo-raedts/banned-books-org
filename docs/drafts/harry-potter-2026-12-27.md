@@ -20,6 +20,6 @@ Bronnen: [Al Bawaba: UAE Bans Harry Potter](https://www.albawaba.net/news/uae-ba
 
 ## Auteurspagina J.K. Rowling (nieuwe alinea onder de biografie)
 
-Since 2019 Rowling has faced backlash for her views on transgender people. In a 2020 essay she wrote that she wants trans women to be safe, but does not want to make natal girls and women less safe. Some have responded with boycotts: in June 2025 the Booksmith, a San Francisco bookstore, said it would stop selling her titles, and in 2026 the actor Nicola Coughlan said she would boycott HBO's Harry Potter series. These are choices by a shop and by individuals, not bans.
+Since 2019 Rowling has faced backlash for her views on transgender people. In a 2020 blog post she wrote that she wants trans women to be safe, but does not want to make natal girls and women less safe. Some have responded with boycotts: in June 2025 the Booksmith, a San Francisco bookstore, said it would stop selling her titles, and in 2026 the actor Nicola Coughlan said she would boycott HBO's Harry Potter series. These are choices by a shop and by individuals, not bans.
 
 Bronnen: [NBC News](https://www.nbcnews.com/nbc-out/out-pop-culture/san-francisco-bookstore-stops-selling-jk-rowling-titles-due-harry-pott-rcna215255), [Deadline](https://deadline.com/2026/11/nicola-coughlan-boycott-harry-potter-jk-rowlings-trans-1237224887/)
