@@ -1,0 +1,207 @@
+{
+ "bans": [
+  {
+   "id": "565",
+   "book_id": "4",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "restricted",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1985,
+   "year_ended": 1988,
+   "actor": null,
+   "description": "Not a ban in the usual sense. A Chinese translation ran in a periodical for internal circulation in 1979, the first book edition (1985, Guangzhou) was a restricted-circulation publication, and an open edition was issued by Huacheng in 1988; the novel has been on open sale in state bookshops since. In 2018 the search terms \"1984\" and \"Animal Farm\" were blocked on Chinese social media, but the book itself stayed on sale.",
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:15:04.629Z"
+  },
+  {
+   "id": "628",
+   "book_id": "581",
+   "country_code": "DE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1945,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:31:32.971Z"
+  },
+  {
+   "id": "704",
+   "book_id": "642",
+   "country_code": "RU",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2002,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:57:03.925Z"
+  },
+  {
+   "id": "760",
+   "book_id": "694",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:20.892Z"
+  },
+  {
+   "id": "781",
+   "book_id": "715",
+   "country_code": "PT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1992,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T19:55:42.840Z"
+  },
+  {
+   "id": "911",
+   "book_id": "838",
+   "country_code": "IT",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 8,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:28:07.950Z"
+  },
+  {
+   "id": "976",
+   "book_id": "886",
+   "country_code": "CS",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1968,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:44:24.686Z"
+  },
+  {
+   "id": "990",
+   "book_id": "897",
+   "country_code": "SG",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Reported: in July 2010 the retailer pulled the book after the media authority's intervention, which said it was not formally banned; the author, Alan Shadrake, was convicted of contempt in November 2010. No formal prohibition order was found.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T06:44:50.769Z"
+  },
+  {
+   "id": "1137",
+   "book_id": "7",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2016,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T10:36:34.074Z"
+  }
+ ],
+ "ban_source_links": [
+  {
+   "ban_id": "565",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "628",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "704",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "760",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "781",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "911",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "976",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "990",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "1137",
+   "source_id": "554",
+   "locator": null
+  }
+ ],
+ "books": [
+  {
+   "id": "838",
+   "slug": "ars-amatoria",
+   "description_ban": "Suppressed in ancient Rome because its playful instructional treatment of seduction and adultery conflicted with Augustan moral reforms."
+  },
+  {
+   "id": "715",
+   "slug": "the-gospel-according-to-jesus-christ",
+   "description_ban": "Banned or restricted in Portugal in 1992 because authorities or religious groups considered its treatment of religion blasphemous or doctrinally unacceptable."
+  }
+ ]
+}
