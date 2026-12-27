@@ -80,41 +80,35 @@ export default function TheGreyZonePage() {
 
           <p>
             When I started banned-books.org, I assumed cases like this would
-            form the core of the database. They will not. And the reason why
-            says something important about the project itself.
+            form the core of the database. They will not, and the reason
+            says something about what this database is for.
           </p>
 
           <p>
-            At first glance, the Antwerp case looks exactly like a banned-book
-            story. A school. A book. A removal. A parent who asked, in
-            Dutch, whether the content was appropriate for a fourteen-year-old.
-            From there it is tempting to slot the case into the familiar
-            narrative of institutional censorship.
+            The Antwerp case looks like a banned-book story: a school removed
+            a book after a parent asked whether it was suitable for a
+            fourteen-year-old. The details are less simple.
           </p>
-
-          <p>But the details resist that narrative.</p>
 
           <h2>What the author said</h2>
 
           <p>
-            The most striking detail is what the author himself said. Sam
-            Peeters supports the school&apos;s decision. He calls it a great
-            honour that the book is on the list, but he would not put it in
-            front of readers under seventeen or eighteen without careful
-            guidance from someone who can explain the work. He teaches comic
-            design at ArtEZ in Zwolle, and even with his own students he
-            insists on context first. The protagonist, he explains, becomes
-            obsessed with a girl in his class, and his fantasies turn — in his
-            words — &ldquo;horribly toxic&rdquo; and violent.
-            Peeters rejects the idea that the drawings are pornographic. They
-            are deliberately extreme: a portrait of a sick mind, not an
-            invitation to arousal.
+            Sam Peeters supports the school&apos;s decision. He calls it a
+            great honour that the book is on the list, but he would not put
+            it in front of readers under seventeen or eighteen without
+            careful guidance from someone who can explain the work. He
+            teaches comic design at ArtEZ in Zwolle, and even with his own
+            students he insists on context first. The protagonist, he
+            explains, becomes obsessed with a girl in his class, and his
+            fantasies turn, in his words, &ldquo;horribly toxic&rdquo; and
+            violent. Peeters rejects the idea that the drawings are
+            pornographic. They are deliberately extreme: a portrait of a sick
+            mind, not an invitation to arousal.
           </p>
 
           <p>
-            That position complicates the censorship framing in a useful way.
-            The person whose work was removed agrees the work needs gatekeeping
-            at this age. He disagrees only with the idea that the book itself
+            So the person whose work was removed agrees that it needs
+            gatekeeping at this age. What he disputes is that the book itself
             is the problem.
           </p>
 
@@ -126,17 +120,16 @@ export default function TheGreyZonePage() {
             accompanying guide states explicitly that obsession and sexuality
             are central themes, and one of the discussion questions asks
             students how they recognise the moment when reality slides into
-            fantasy. Her objection is not that fourteen-year-olds must read
-            this book. Her objection is that the institution failed to do its
-            homework before adopting the list, and is now correcting that
-            failure by removing the book rather than by teaching it properly.
+            fantasy. She does not insist that fourteen-year-olds must read
+            this book. Her complaint is that the school failed to do its
+            homework before adopting the list, and is now correcting that by
+            removing the book instead of teaching it properly.
           </p>
 
           <p>
-            This is the actual debate. It is not censorship versus freedom. It
-            is a disagreement about institutional responsibility, pedagogical
-            preparation, and the difference between curating a reading list
-            and supervising what happens after a book is chosen.
+            Both of them are arguing about institutional responsibility: how
+            well a school prepares, how a reading list is curated, and who
+            supervises what happens after a book is chosen.
           </p>
 
           <h2>Why this case will not enter the database</h2>
@@ -155,42 +148,38 @@ export default function TheGreyZonePage() {
           </p>
 
           <p>
-            But excluding the case from the database is not the same as
-            ignoring it. The harder questions about cultural visibility rarely
-            arrive as dramatic confrontations. They arrive as quiet
-            institutional choices made by people who believe they are acting
-            responsibly — and who often are. Schools choose. Publishers choose.
-            Libraries choose. Prize juries choose. Most of these choices are
-            defensible. Some are not. The pattern only becomes visible when you
-            look across many of them at once.
+            Leaving the case out of the database does not mean ignoring it.
+            Questions about cultural visibility rarely arrive as dramatic
+            confrontations. They arrive as quiet institutional choices by
+            people who believe they are acting responsibly, and who often
+            are. Schools, publishers, libraries and prize juries make such
+            choices all the time. Most are defensible and some are not, and a
+            pattern shows only when you compare many of them.
           </p>
 
           <p>
             Historically, books that were later formally banned often
             disappeared first through smaller decisions of exactly this kind.
-            That is worth taking seriously. It is also worth resisting,
-            because the same logic — every removal is a step toward censorship
-            — collapses every editorial judgement into a moral panic. Both
-            failures are real. Treating them as the same failure is a mistake.
+            That is worth taking seriously. But treating every removal as a
+            step toward censorship turns each editorial judgement into a
+            moral panic, and that is a mistake too.
           </p>
 
           <h2>The grey zone</h2>
 
           <p>
-            What makes the Antwerp case worth writing about, then, is not that
-            it belongs in a censorship archive. It is that all four parties —
-            the parent, the school, the curator, the author — articulated
-            coherent and partly conflicting positions about what a
-            fourteen-year-old should encounter at school and under what
-            conditions. None of them reached for the language of free speech
-            or the language of protection-from-harm in its purest form. They
-            argued about preparation, context, age, and supervision.
+            What makes the Antwerp case worth writing about is that the
+            parent, the school, the curator and the author each took a
+            coherent position, partly at odds with the others, on what a
+            fourteen-year-old should read at school and under what
+            conditions. None of them argued purely in terms of free speech or
+            protection from harm. They argued about preparation, context, age
+            and supervision.
           </p>
 
           <p>
-            That is the grey zone. And the grey zone is where the harder
-            thinking has to happen, long before anything is officially
-            forbidden.
+            Those questions are worth working through long before anything is
+            officially forbidden.
           </p>
       </EssayLayout>
     </>
