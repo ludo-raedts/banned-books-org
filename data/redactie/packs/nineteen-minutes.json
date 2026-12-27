@@ -21,6 +21,7 @@
    "country": "United States",
    "year": 2012,
    "end": null,
+   "action": "challenged",
    "status": "active",
    "confidence": "reported",
    "scope": 1,

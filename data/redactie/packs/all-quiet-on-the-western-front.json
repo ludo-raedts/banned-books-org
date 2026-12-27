@@ -1,0 +1,117 @@
+{
+ "slug": "all-quiet-on-the-western-front",
+ "title": "All Quiet on the Western Front",
+ "author": "Erich Maria Remarque",
+ "first_published_year": 1929,
+ "current_text": "In 1933, the Nazis banned All Quiet on the Western Front in Nazi Germany, removed copies from libraries, prohibited its sale and publication, and burned copies. In 1929, Austrian soldiers were forbidden from reading All Quiet on the Western Front. Czechoslovakia banned All Quiet on the Western Front from its military libraries. Book of the Month Club officials suggested changes to All Quiet on the Western Front, and several passages were deleted and milder words substituted.",
+ "sources": [
+  {
+   "url": "https://www.theguardian.com/world/from-the-archive-blog/2019/mar/06/all-quiet-on-the-western-front-published-remarque-1929",
+   "quote": "When the Nazis came to power in 1933, the book was banned, along with the rest of Remarque’s works, and it became one of the most common books destroyed in the infamous Nazi book burnings.",
+   "title": "All Quiet on the Western Front becomes instant bestseller – archive, 1929 | First world war | The Guardian"
+  },
+  {
+   "url": "https://researchguides.gonzaga.edu/BannedBooksWeek/AllQuietOnTheWesternFront",
+   "quote": "An international bestseller, Erich Maria Remarque’s 'All Quiet on the Western Front' was banned and burned in Nazi Germany.",
+   "title": "All Quiet on the Western Front - Banned Books Week - LibGuides at Gonzaga University"
+  },
+  {
+   "url": "https://blog.lib.utah.edu/banned-all-quiet-on-the-western-front/",
+   "quote": "When the Nazis rose to power in 1933 — just five years after the publication of the novel — Remarque’s writing was declared “unpatriotic” by propaganda minister Joseph Goebbels. Any and all copies of Remarque’s writing were removed from libraries and prohibited from being sold or published anywhere in the country.",
+   "title": "J. Willard Marriott Library Blog | BANNED! — All Quiet on the Western Front"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front",
+   "quote": "The book was also banned in other European countries on the grounds that it was considered anti-war propaganda; Austrian soldiers were forbidden from reading the book in 1929, and Czechoslovakia banned it from its military libraries.",
+   "title": "All Quiet on the Western Front - Wikipedia"
+  },
+  {
+   "url": "https://www.theguardian.com/world/from-the-archive-blog/2019/mar/06/all-quiet-on-the-western-front-published-remarque-1929",
+   "quote": "The remarkable book, All Quiet on the Western Front, which is the June selection of the Book of the Month Club, has had several passages deleted and milder words substituted in some places at the suggestion of the Club officials.",
+   "title": "All Quiet on the Western Front becomes instant bestseller – archive, 1929 | First world war | The Guardian"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "United States",
+   "year": 1929,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Boston in 1929 on grounds of obscenity and copies seized in Chicago, despite prior expurgation."
+  },
+  {
+   "country": "New Zealand",
+   "year": 1929,
+   "end": null,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 2,
+   "note": "In 1929 several New Zealand libraries restricted the novel: Auckland Public Library decided not to stock it, and the Te Kuiti and Waihi library committees issued it to adults only. The 1930 government ban concerned the film."
+  },
+  {
+   "country": "Austria",
+   "year": 1929,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "verified",
+   "scope": 4,
+   "note": "In 1929 Austrian soldiers were forbidden to read the book."
+  },
+  {
+   "country": "Czech Republic",
+   "year": 1929,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "verified",
+   "scope": 4,
+   "note": "Banned in Czechoslovakia from its military libraries."
+  },
+  {
+   "country": "Austria",
+   "year": 1933,
+   "end": null,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Forbidden in Austrian military libraries in the 1930s (alongside Hašek's 'Good Soldier Schweik'). Year approximate."
+  },
+  {
+   "country": "Germany",
+   "year": 1933,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "Czech Republic",
+   "year": 1933,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Forbidden in the schools and military libraries of Czechoslovakia in the 1930s. Year approximate."
+  },
+  {
+   "country": "Finland",
+   "year": 1944,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 2,
+   "note": "Withdrawn from Finnish public libraries between 1944 and 1946, on the orders of the Allied Control Commission and at the initiative of the Ministry of Justice, as literature hostile to the Soviet Union. Ekholm records the title as withdrawn in 2 of 403 communities. Libraries received no official list, so the selection varied between communities. The ban year (1944) marks the start of the 1944–46 campaign; no per-title year is recorded."
+  }
+ ],
+ "institution_rows": 2
+}

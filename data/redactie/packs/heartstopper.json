@@ -1,0 +1,82 @@
+{
+ "slug": "heartstopper",
+ "title": "Heartstopper",
+ "author": "Alice Oseman",
+ "first_published_year": 2018,
+ "current_text": "A challenge to Heartstopper was filed with a White Oak committee in 2025; the committee later voted to remove the series from WOISD libraries, finding it “pervasively vulgar” and “harmful.” A parent challenged Heartstopper Volumes 3 and 4 in Keller Independent School District in 2023; after review, both were moved from middle school to high school.",
+ "sources": [
+  {
+   "url": "https://www.gladewatermirror.com/woisd-committee-considers-ban-on-1999-wallflower-novel",
+   "quote": "During their evening meeting in early January, a majority of the committee members voted to remove from White Oak’s collection the “Heartstopper” series (Volumes 1-5) by Alice Oseman. Per minutes published after the Jan. 6 meeting, the 4-1 vote banned the book after “a consensus of the committee found the material to be pervasively vulgar” and “harmful.”",
+   "title": "&raquo; WOISD committee considers ban on 1999 ‘Wallflower’ novel"
+  },
+  {
+   "url": "https://www.gladewatermirror.com/woisd-committee-considers-ban-on-1999-wallflower-novel",
+   "quote": "According to the committee’s paperwork, the challenge to the “Heartstopper” books was filed Oct. 8, 2025 and assigned to the group Oct. 16. Carr, Rejcek, Richardson and Deck voted to remove the books; Davis opposed the measure. The minutes do not contain any further explanation of the ban beyond echoing the ‘Required Considerations’ to ‘Remove from WOISD libraries.’",
+   "title": "&raquo; WOISD committee considers ban on 1999 ‘Wallflower’ novel"
+  },
+  {
+   "url": "https://www.kellerisd.net/departments/curriculum-instruction/instructional-resources/book-challenges/books-under-review",
+   "quote": "Heartstopper Volume 4\nAuthor: Alice Oseman\nChallenge Date: 2/27/2023\nChallenger Affiliation: Parent\nReviewed book based on EFB (Local) criteria. Moved from middle school to high school.",
+   "title": "Books Under Review - Keller Independent School District"
+  },
+  {
+   "url": "https://www.kellerisd.net/departments/curriculum-instruction/instructional-resources/book-challenges/books-under-review",
+   "quote": "Heartstopper Volume 3\nAuthor: Alice Oseman\nChallenge Date: 2/27/2023\nChallenger Affiliation: Parent\nReviewed book based on EFB (Local) criteria. Moved from middle school to high school.",
+   "title": "Books Under Review - Keller Independent School District"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "Turkey",
+   "year": 2021,
+   "end": null,
+   "action": "restricted",
+   "status": "active",
+   "confidence": "verified",
+   "scope": 5,
+   "note": "In September 2021, Turkey's Ministry of Family, Labor and Social Services labeled the publication 'harmful' and concluded that 'some elements in the books might have harmful effects on the morality of those aged below 18.'"
+  },
+  {
+   "country": "Canada",
+   "year": 2023,
+   "end": null,
+   "action": "challenged",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 2,
+   "note": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey year 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed."
+  },
+  {
+   "country": "Hungary",
+   "year": 2023,
+   "end": null,
+   "action": "restricted",
+   "status": "active",
+   "confidence": "verified",
+   "scope": 5,
+   "note": "In July 2023, a Hungarian bookstore was fined 12 million forints for displaying the book without packaging, following a law requiring books containing any homosexual or transgender content to be sold in closed packaging only."
+  },
+  {
+   "country": "Belarus",
+   "year": 2025,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Belarus by addition to the Official List of Publications Harmful to National Interests (Ministry of Information). Decision: 2025-01-24. Country of origin: UK. Documented by PEN Belarus."
+  },
+  {
+   "country": "Russia",
+   "year": 2025,
+   "end": null,
+   "action": "restricted",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Named by Amnesty International in May 2025 as one of the LGBTI-themed titles seized in a Russian criminal case against publishing professionals. Russian authorities questioned or detained at least ten publishers and editors over the alleged distribution of \"LGBT extremist\" books, with Heartstopper among the works confiscated."
+  }
+ ],
+ "institution_rows": 5
+}

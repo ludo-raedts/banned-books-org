@@ -1,0 +1,117 @@
+{
+ "slug": "tropic-of-cancer",
+ "title": "Tropic of Cancer",
+ "author": "Henry Miller",
+ "first_published_year": 1934,
+ "current_text": "Tropic of Cancer was intercepted at an American port of entry and subjected to forfeiture proceedings as obscene; a district court found it obscene and ordered it destroyed. On June 22, 1964, the U.S. Supreme Court reversed a Florida judgment against Tropic of Cancer in a brief unsigned ruling, Grove Press v. Gerstein.",
+ "sources": [
+  {
+   "url": "https://law.justia.com/cases/federal/district-courts/FSupp/99/760/1977689/",
+   "quote": "The question presented in this case is whether or not two books authored by one Henry Miller and entitled \"Tropic of Cancer\" and \"Tropic of Capricorn\" should be excluded from the United States pursuant to Section 305 of the Tariff Act of 1930, 19 U.S.C.A. § 1305, which prohibits the importation into the United States, inter alia, of obscene books.",
+   "title": "United States v. Two Obscene Books, 99 F. Supp. 760 (N.D. Cal. 1951) :: Justia"
+  },
+  {
+   "url": "https://law.justia.com/cases/federal/appellate-courts/F2/208/142/213931/",
+   "quote": "Two books entitled respectively \"Tropic of Cancer\" and \"Tropic of Capricon\", which were written by Henry Miller and were printed in Paris, were intercepted at an American port of entry and libeled under Section 1305(a) of Title 19 U.S. C.A. 1 as obscene. The district court found them to be obscene and ordered them destroyed.",
+   "title": "Besig v. United States, 208 F.2d 142 (9th Cir. 1953) :: Justia"
+  },
+  {
+   "url": "https://nmsu.libguides.com/blogs/asc/openstacks/posts/The-Banning-of-Henry-Millers-The-Tropic-of-Cancer",
+   "quote": "Finally on June 22, 1964, in a 5-4 decision, the U.S. Supreme Court ruled in Grove Press v. Gerstein, 378 U.S. 577 (1964) that Tropic of Cancer was not obscene due to its literary merits, thereby dismissing the lower court decisions and providing space for the work to be regarded as an important piece of 20th-century American literature.",
+   "title": "Posts - LibGuides at New Mexico State University"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "Australia",
+   "year": 1934,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "United States",
+   "year": 1934,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "United Kingdom",
+   "year": 1934,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "Canada",
+   "year": 1938,
+   "end": 1964,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "verified",
+   "scope": 4,
+   "note": "The book was on the list of books banned by customs as of 1938, with the Royal Canadian Mounted Police seizing copies from bookstores and public libraries in the early 1960s."
+  },
+  {
+   "country": "Malaysia",
+   "year": 1962,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Listed in the Malaysian Home Ministry (KDN) register of prohibition orders. Gazetted 1962-11-08 (L.N.283). Publisher: GROVE PRESS INC. NEW YORK. Language: INGGERIS."
+  },
+  {
+   "country": "Finland",
+   "year": 1962,
+   "end": 1970,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "verified",
+   "scope": 4,
+   "note": "All printed copies of the Finnish versions of the book were confiscated by the state before the books were to be published in 1962, and it was not published in Finnish until 1970."
+  },
+  {
+   "country": "New Zealand",
+   "year": 1962,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Customs banned Miller's novels between 1934 and 1964; the Indecent Publications Tribunal found the book not indecent in 1967 (Wikipedia list)."
+  },
+  {
+   "country": "Malaysia",
+   "year": 1965,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Listed in the Malaysian Home Ministry (KDN) register of prohibition orders. Gazetted 1965-06-24 (L.N.253). Publisher: GROVE PRESS INC,NEW YORK. Language: INGGERIS."
+  },
+  {
+   "country": "Portugal",
+   "year": 1973,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Portugal under the Estado Novo censorship regime. Listed in José Brandão's compilation of books prohibited between 1933 and 1974 (prior censorship of books instituted by Decreto n.º 22 469 of 11 April 1933). The year (1973) is Brandão's recorded \"data da edição ou da proibição\" (edition or prohibition year, not disambiguated) and is pending per-title verification against PORBASE/BNP."
+  }
+ ],
+ "institution_rows": 0
+}

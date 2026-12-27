@@ -1,0 +1,37 @@
+{
+ "slug": "the-picture-of-dorian-gray",
+ "title": "The Picture of Dorian Gray",
+ "author": "Oscar Wilde",
+ "first_published_year": 1890,
+ "current_text": "At the Wilde trials of 1895, opposing attorneys read aloud from The Picture of Dorian Gray and called it a “sodomitical book.” Russia’s Sber confirmed that its online marketplace Megamarket had stopped selling The Picture of Dorian Gray to avoid violating the country’s law against “LGBT propaganda.”",
+ "sources": [
+  {
+   "url": "https://www.newyorker.com/magazine/2011/08/08/deceptive-picture",
+   "quote": "At the Wilde trials of 1895, the opposing attorneys read aloud from “Dorian Gray,” calling it a “sodomitical book.” Wilde went to prison not because he loved young men but because he flaunted that love, and “Dorian Gray” became the chief exhibit of his shamelessness.",
+   "title": "How Oscar Wilde Painted Over “Dorian Gray” | The New Yorker"
+  },
+  {
+   "url": "https://meduza.io/en/news/2024/02/21/russia-s-sber-confirms-list-of-over-250-books-removed-from-online-marketplace-due-to-lgbt-propaganda-law-including-works-by-dostoevsky-and-stephen-king",
+   "quote": "Russia’s Sber has confirmed that its online marketplace Megamarket has stopped selling more than 250 books to avoid violating the country’s law against “LGBT propaganda.” The list of affected books was first published by journalist Alexander Plyushchev.",
+   "title": "Russia’s Sber confirms list of over 250 books removed from online marketplace due to ‘LGBT propaganda’ law, including works by Dostoevsky and Stephen King — Meduza"
+  },
+  {
+   "url": "https://meduza.io/en/news/2024/02/21/russia-s-sber-confirms-list-of-over-250-books-removed-from-online-marketplace-due-to-lgbt-propaganda-law-including-works-by-dostoevsky-and-stephen-king",
+   "quote": "The list published by Plyushchev is titled “Register of goods containing banned information (LGBT+)” and contains 252 books, including The Picture of Dorian Gray by Oscar Wilde; Norwegian Wood by Haruki Murakami; Netochka Nezvanova by Fyodor Dostoyevsky; It, Doctor Sleep, and Different Seasons by Stephen King; and Legacy by Vladimir Sorokin.",
+   "title": "Russia’s Sber confirms list of over 250 books removed from online marketplace due to ‘LGBT propaganda’ law, including works by Dostoevsky and Stephen King — Meduza"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "Russia",
+   "year": 2024,
+   "end": null,
+   "action": "restricted",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 5,
+   "note": "Removed from sale by major Russian online retailers in late 2024 as part of a list of roughly 252 titles flagged by the Sber/Megamarket platform as containing \"LGBT propaganda\" under Russia's 2023-expanded propaganda law. Wilde and his novel were named in independent reporting on the list."
+  }
+ ],
+ "institution_rows": 4
+}

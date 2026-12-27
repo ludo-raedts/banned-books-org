@@ -1,0 +1,112 @@
+{
+ "slug": "fanny-hill",
+ "title": "Fanny Hill",
+ "author": "John Cleland",
+ "first_published_year": 1748,
+ "current_text": "In November 1749, Cleland and Griffiths were prosecuted in Britain for obscenity over Fanny Hill, but avoided punishment. In 1966, the Supreme Court ruled in Memoirs v. Massachusetts that Fanny Hill was not obscene.",
+ "sources": [
+  {
+   "url": "https://firstamendment.mtsu.edu/article/fanny-hill/",
+   "quote": "Although Memoirs was published anonymously and with a pseudonymous imprint, Cleland and Griffiths were prosecuted in Britain for obscenity in November 1749; they managed, however, to avoid punishment.",
+   "title": "Fanny Hill | The First Amendment Encyclopedia"
+  },
+  {
+   "url": "https://firstamendment.mtsu.edu/article/memoirs-v-massachusetts/",
+   "quote": "In Memoirs v. Massachusetts, 383 U.S. 413 (1966), the Supreme Court held that the book John Cleland’s Memoirs of a Woman of Pleasure, also known as Fanny Hill (pictured here) was not obscene. Before reaching its decision, the Court revisited its obscenity test",
+   "title": "Memoirs v. Massachusetts (1966) | The First Amendment Encyclopedia"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "United Kingdom",
+   "year": 1749,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "United States",
+   "year": 1821,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "France",
+   "year": 1956,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned by French ministerial decree under Article 14 of the press law of 29 July 1881 (foreign publications; repealed in 2004). Decree par Jean Gilbert-Jules (gouvernement Guy Mollet - 1956-1957). Citation: JO du 20 décembre 1956, p.12292."
+  },
+  {
+   "country": "Denmark",
+   "year": 1963,
+   "end": null,
+   "action": "challenged",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "The Danish publisher of an unexpurgated edition was prosecuted in 1963; the case ended in a 1964 acquittal, a key step toward Denmark's 1967 decriminalisation of literary pornography."
+  },
+  {
+   "country": "New Zealand",
+   "year": 1965,
+   "end": null,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "In 1965 the NZ Indecent Publications Tribunal classified an expurgated paperback edition as indecent for persons under 18, restricting sale to adults 18 and over."
+  },
+  {
+   "country": "Singapore",
+   "year": 1966,
+   "end": 2015,
+   "action": "banned",
+   "status": "rescinded",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Added to Singapore's prohibited list in 1966; the ban was lifted with 240 other titles in an order released 25 November 2015 (Global Voices)."
+  },
+  {
+   "country": "Portugal",
+   "year": 1971,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Portugal under the Estado Novo censorship regime. Listed in José Brandão's compilation of books prohibited between 1933 and 1974 (prior censorship of books instituted by Decreto n.º 22 469 of 11 April 1933). The year (1971) is Brandão's recorded \"data da edição ou da proibição\" (edition or prohibition year, not disambiguated) and is pending per-title verification against PORBASE/BNP."
+  },
+  {
+   "country": "Malaysia",
+   "year": 1989,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Malaysia by the Ministry of Home Affairs (KDN) under the Printing Presses and Publications Act. Gazetted 1989-05-04 (P.U. (A) 149). Publisher: Oxford University Press. Printer: Hazell Watson & Viney Limited. Language: INGGERIS."
+  },
+  {
+   "country": "Austria",
+   "year": null,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Listed as prohibited in the Catalogus librorum a Commissione Caes. Reg. Aulica prohibitorum (Vienna, 1774), the printed catalogue of the Habsburg court censorship commission. The catalogue gives no date and no reason for the individual prohibition."
+  }
+ ],
+ "institution_rows": 1
+}

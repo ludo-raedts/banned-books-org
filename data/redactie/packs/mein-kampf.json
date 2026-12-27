@@ -1,0 +1,182 @@
+{
+ "slug": "mein-kampf",
+ "title": "Mein Kampf",
+ "author": "Adolf Hitler",
+ "first_published_year": 1925,
+ "current_text": "After 1945, the Bavarian state government used its copyright to prevent new printings of Mein Kampf. On December 31, 2015, the copyright for Mein Kampf expired, ending the Bavarian government's official control over the book.",
+ "sources": [
+  {
+   "url": "https://www.ifz-muenchen.de/aktuelles/themen/edition-mein-kampf/mein-kampf-english",
+   "quote": "After Hitler’s suicide and the collapse of the Nazi regime in 1945, the victorious Allied powers transferred the rights to Hitler’s book to the Free State of Bavaria. The Bavarian state government then repeatedly employed the copyright in its possession to prevent any new printing of the work.",
+   "title": "Institut für Zeitgeschichte: Edition Mein Kampf english version"
+  },
+  {
+   "url": "https://encyclopedia.ushmm.org/content/en/article/mein-kampf",
+   "quote": "On midnight of December 31, 2015, the copyright for Mein Kampf expired, ending the Bavarian government's official control over the book. In preparation for this deadline, Germany's respected Institute for Contemporary History in Munich has published a critical edition of the work, which contextualizes Hitler's ideas and details the tragic role Nazi racial ideology played in the Holocaust.",
+   "title": "Mein Kampf: Hitler's Manifesto | Holocaust Encyclopedia"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "Lithuania",
+   "year": 1934,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "On 5 March 1934 the acting director of the Lithuanian State Security Department, Augustinas Povilaitis, decided to prohibit Hitler's Mein Kampf from distribution in Lithuania (Lithuanian Central State Archives, f. 402, ap. 11, b. 355, l. 171). A contemporary JTA report of 22 March 1934 says the government had banned its sale the day before. The end of the prohibition was not established."
+  },
+  {
+   "country": "France",
+   "year": 1934,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "On 18 June 1934 the Commercial Court of the Seine ruled in favour of Hitler's publisher Franz Eher Verlag against the Paris publisher Fernand Sorlot over an unauthorised French translation (Mon Combat): the stock was to be destroyed and further publication was barred under penalty. This was a copyright ruling, not a content ban."
+  },
+  {
+   "country": "France",
+   "year": 1940,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in occupied France under the German occupation (1940-1944). Appeared in the 3rd edition (mai 1943) of the Liste Otto — \"Ouvrages littéraires non désirables en France\" — compiled by the Syndicat des éditeurs at the direction of the German Propaganda-Abteilung. Listed publisher: Savoir Mutuel."
+  },
+  {
+   "country": "Finland",
+   "year": 1944,
+   "end": 1946,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 2,
+   "note": "Withdrawn from Finnish public libraries between 1944 and 1946, on the orders of the Allied Control Commission and at the initiative of the Ministry of Justice, as literature hostile to the Soviet Union. Ekholm records the title as withdrawn in 9 of 403 communities. Libraries received no official list, so the selection varied between communities. The ban year (1944) marks the start of the 1944–46 campaign; no per-title year is recorded."
+  },
+  {
+   "country": "Germany",
+   "year": 1945,
+   "end": 2015,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "After 1945 the Allies transferred Hitler's rights to the Free State of Bavaria, which used the copyright to block any reprint of the unabridged work in Germany for 70 years. The copyright expired on 31 December 2015; in January 2016 the Institute for Contemporary History (Institut fur Zeitgeschichte, Munich) published a scholarly annotated critical edition. Distribution of the unannotated text remains restricted (incitement / youth-protection provisions, §130 StGB)."
+  },
+  {
+   "country": "Brazil",
+   "year": 1971,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "In July 1971 Brazilian Justice Minister Alfredo Buzaid banned the publication, circulation, distribution and sale of Mein Kampf as inciting hatred against the Jewish people, and copies were seized from bookshops and the publisher. The order cited a Brazilian law of October 1956 on genocide and incitement. The order's number and any later lifting were not found."
+  },
+  {
+   "country": "Netherlands",
+   "year": 1974,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Sale and printing of the unannotated text are reported as prohibited in the Netherlands (reported start 1974; some sources give the 1980s). The prohibition has been narrowed by case law rather than repealed: on 14 February 2017 the Supreme Court (ECLI:NL:HR:2017:220) finally acquitted an antiquarian seller, and an annotated edition ('Mijn Strijd', Prometheus) appeared in 2018."
+  },
+  {
+   "country": "Romania",
+   "year": 1993,
+   "end": 1993,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "In April 1993 distribution of the first Romanian-language edition was stopped by the Sibiu branch of the Prosecutor-General's office under the Penal Code provision against incitement. On appeal Prosecutor General Manea Dragulin ruled that publication did not infringe the law and lifted the stop; after a request from the President to review, he maintained that position in November 1993."
+  },
+  {
+   "country": "Latvia",
+   "year": 1995,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "In 1995, Latvian authorities confiscated approximately 2,000 copies of Mein Kampf that had been released by a small publishing house and charged the director with offences under anti-racism law."
+  },
+  {
+   "country": "Hungary",
+   "year": 1996,
+   "end": null,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "After the first Hungarian translation appeared in 1996 (publisher Áron Monus), Budapest prosecutors suspended its sale in late November 1996, about three weeks after a complaint by the Jewish community, citing the law against incitement to racial hatred. Hungarian courts then dealt with the publisher's free-speech challenge; the final outcome and the date the restriction ended were not established in the sources checked."
+  },
+  {
+   "country": "Czech Republic",
+   "year": 2000,
+   "end": 2005,
+   "action": "restricted",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "In March 2000 publisher Michal Zitko (Otakar II) issued a Czech edition and was prosecuted under the penal-code provision against promoting movements that suppress human rights. He was convicted (December 2000, upheld on appeal in 2001); the Supreme Court set the verdict aside for failing to specify the movement; he was convicted again (2003-early 2004, sources differ) and received a suspended sentence. On 10 March 2005 the Supreme Court acquitted him, finding he had not aimed to propagate racist ideas. No standing nationwide ban on the book was found."
+  },
+  {
+   "country": "Turkey",
+   "year": 2007,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "In August 2007, after a two-year suit brought by the Free State of Bavaria (holder of the German copyright), Turkish courts banned the publication and sale of Mein Kampf. By 2016 the book was back on sale in Turkey. The court and the exact end of the ban are not documented in the sources found."
+  },
+  {
+   "country": "Russia",
+   "year": 2010,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in the Russian Federation as extremist."
+  },
+  {
+   "country": "Kazakhstan",
+   "year": 2014,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Recognised as extremist by a Kazakh court (decision of 31.07.2014) and banned from import, publication and distribution in Kazakhstan; listed on the official register kept by the Prosecutor General's Office."
+  },
+  {
+   "country": "Canada",
+   "year": 2017,
+   "end": null,
+   "action": "challenged",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 2,
+   "note": "Reported as challenged in Canadian public libraries (a complaint asking for the title to be removed or restricted) in the CFLA-FCAB Intellectual Freedom Challenges Survey, survey years 2017, 2019, 2023. The survey lists are anonymous: they do not name the library, and a challenge does not mean the title was removed."
+  },
+  {
+   "country": "Germany",
+   "year": 2018,
+   "end": null,
+   "action": "restricted",
+   "status": "active",
+   "confidence": "verified",
+   "scope": 4,
+   "note": "On 5 February 2018 the Federal Review Board for Media Harmful to Minors (BPjM, now BzKJ) placed an unabridged, unaltered 1943-edition reprint of Mein Kampf published by Verlag Der Schelm on List B of the index (decision G 1/18; announced in the Bundesanzeiger on 26 February 2018), following the Forchheim district court judgment of 27 October 2016 (§130 StGB, incitement to hatred). The decision covers this one reprint, not the book in general (the annotated critical edition is not affected). The current index status was not re-checked."
+  }
+ ],
+ "institution_rows": 2
+}

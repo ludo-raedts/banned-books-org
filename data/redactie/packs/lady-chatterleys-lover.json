@@ -1,0 +1,152 @@
+{
+ "slug": "lady-chatterleys-lover",
+ "title": "Lady Chatterley's Lover",
+ "author": "D.H. Lawrence",
+ "first_published_year": 1928,
+ "current_text": "In England, the Director of Public Prosecutions instituted proceedings against Penguin Books Limited over its publication of Lady Chatterley’s Lover under the Obscene Publications Act, 1959; a jury returned a not-guilty verdict in October 1960. Importation of Lady Chatterley’s Lover was barred on grounds of obscenity in the United States and England. China, Japan, and Australia banned Lady Chatterley’s Lover.",
+ "sources": [
+  {
+   "url": "https://openyls.law.yale.edu/server/api/core/bitstreams/1aa2dd35-bcfe-4c2d-8418-4389a56bb4ae/content",
+   "quote": "In England, fifteen months later, in October, 1960, a jury returned a verdict of not\nguilty in a criminal prosecution which had been instituted under the Obscene\nPublications Act of 1959 4 against Penguin Books Limited who had published\nthe novel in Great Britain.",
+   "title": null
+  },
+  {
+   "url": "https://hansard.parliament.uk/commons/1960-11-08/debates/746c2d8a-5366-43a5-8914-912df4a52bbd/PenguinBooksLimited%28Prosecution%29",
+   "quote": "Proceedings were instituted by the Director of Public Prosecutions because in his opinion the evidence available disclosed a prima fade case of an offence against the Obscene Publications Act, 1959; the prosecution's costs amounted to £1,131 17s. 3d.",
+   "title": "Penguin Books Limited (Prosecution) - Hansard - UK Parliament"
+  },
+  {
+   "url": "https://openyls.law.yale.edu/server/api/core/bitstreams/1aa2dd35-bcfe-4c2d-8418-4389a56bb4ae/content",
+   "quote": "D.H. LAWRENCE finished writing Lady Chatterley's Lover in Florence,\nItaly, in 1928.1 Importation of the novel was barred on grounds of obscenity\nin both the United States and England, but there was a substantial underground\ncirculation in pirated editions and smuggled copies",
+   "title": null
+  },
+  {
+   "url": "https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/lady-chatterleys-lover",
+   "quote": "Other countries also banned Lady Chatterley's Lover, including China, Japan, and Australia. Countries such as Denmark and Portugal allowed the publication of abridged versions.",
+   "title": "Lady Chatterley's Lover | Encyclopedia.com"
+  }
+ ],
+ "ban_rows": [
+  {
+   "country": "United Kingdom",
+   "year": 1928,
+   "end": 1960,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "The unexpurgated novel could not be sold openly in the UK until Penguin Books was cleared under the Obscene Publications Act in 1960."
+  },
+  {
+   "country": "Australia",
+   "year": 1930,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": null
+  },
+  {
+   "country": "Ireland",
+   "year": 1932,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Lady Chatterley’s Lover was banned in Ireland in 1932."
+  },
+  {
+   "country": "Latvia",
+   "year": 1934,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Under Kārlis Ulmanis's authoritarian regime, Latvian post-censorship banned the sale of the novel on moral grounds."
+  },
+  {
+   "country": "Italy",
+   "year": 1947,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Rome police ordered all copies seized, and in April 1947 PM De Gasperi ordered Mondadori's Italian-edition stock withdrawn; acquitted of obscenity at a 1959 trial."
+  },
+  {
+   "country": "South Africa",
+   "year": 1955,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in South Africa for explicit sexual content."
+  },
+  {
+   "country": "United States",
+   "year": 1959,
+   "end": null,
+   "action": "banned",
+   "status": "rescinded",
+   "confidence": "verified",
+   "scope": 4,
+   "note": "In 1959 the US Post Office seized twenty-four cartons of Grove Press’s unexpurgated edition from the mail. After a one-day Post Office hearing, Postmaster General Arthur Summerfield ruled the book obscene. Grove Press won judicial review: Judge Frederick van Pelt Bryan held it not obscene under the Roth test, a court of appeals affirmed, and the Post Office did not appeal further."
+  },
+  {
+   "country": "Malta",
+   "year": 1968,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 6,
+   "note": "Confiscated and destroyed from Anthony Burgess's library in Malta in 1968 under anti-obscenity laws."
+  },
+  {
+   "country": "Portugal",
+   "year": 1970,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Portugal under the Estado Novo censorship regime. Listed in José Brandão's compilation of books prohibited between 1933 and 1974 (prior censorship of books instituted by Decreto n.º 22 469 of 11 April 1933). The year (1970) is Brandão's recorded \"data da edição ou da proibição\" (edition or prohibition year, not disambiguated) and is pending per-title verification against PORBASE/BNP."
+  },
+  {
+   "country": "Malaysia",
+   "year": 2000,
+   "end": null,
+   "action": "banned",
+   "status": "active",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Banned in Malaysia by the Ministry of Home Affairs (KDN) under the Printing Presses and Publications Act. Gazetted 2000-05-18 (P.U. (A) 173)."
+  },
+  {
+   "country": "Portugal",
+   "year": null,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "Listed among translated works banned in Portugal under the Estado Novo. Exact ban year not specified in the register."
+  },
+  {
+   "country": "New Zealand",
+   "year": null,
+   "end": null,
+   "action": "banned",
+   "status": "historical",
+   "confidence": "reported",
+   "scope": 4,
+   "note": "On the NZ Customs banned list; the Indecent Publications Tribunal found it not indecent in 1965 (Wikipedia list)."
+  }
+ ],
+ "institution_rows": 5
+}
