@@ -435,7 +435,7 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     era: '20c',
     title: 'US Supreme Court decides Island Trees v. Pico',
     summary:
-      'The Court rules that school boards cannot remove library books simply because they dislike the ideas in them. The decision still anchors most US school-ban litigation — including the wave of cases now filed under state laws written to work around it.',
+      'Without a majority opinion, the Court sides with the students. A plurality writes that school boards may not remove library books simply because they dislike the ideas in them. Later courts disagree on how much weight that carries: in 2025 the federal appeals court for Texas, Louisiana and Mississippi gives it none.',
     related: { countryCode: 'us' },
     externalLink: 'https://en.wikipedia.org/wiki/Island_Trees_School_District_v._Pico',
   },

@@ -178,11 +178,11 @@ export default function FirstAmendmentParadoxPage() {
             library. Brennan wrote that school officials may not remove books &ldquo;for
             the purpose of restricting access to the political ideas or social perspectives
             discussed in the books when that action is motivated simply by the
-            officials&apos; disapproval of the ideas involved.&rdquo; The Court drew a
+            officials&apos; disapproval of the ideas involved.&rdquo; The plurality drew a
             line: removal for vulgarity or educational unsuitability — fine, schools have
             wide discretion. Removal because the board doesn&apos;t like what a book says
             about race, religion, or politics — not fine. That second category is what the
-            Court called &ldquo;official suppression of ideas,&rdquo; and the First
+            plurality called &ldquo;official suppression of ideas,&rdquo; and the First
             Amendment forbids it.
           </p>
 
@@ -191,11 +191,16 @@ export default function FirstAmendmentParadoxPage() {
             Justice Brennan limited it explicitly to library books, not curriculum. The
             dissents argued, reasonably, that any selection necessarily reflects
             somebody&apos;s values. Lower courts have applied <em>Pico</em> inconsistently,
-            and the current Supreme Court has signalled little appetite to revisit the
-            question. But it remains the law. And it sets up something the curation defence
-            cannot wave away: the same act — a school board removing a specific book — can
-            be perfectly constitutional or directly unconstitutional depending entirely on
-            the motive. Vulgarity? Fine. Ideological disagreement? Not fine.
+            and its reach now depends
+            on where you live. In May 2025 the full Fifth Circuit, which covers Texas,
+            Louisiana and Mississippi, held in <em>Little v. Llano County</em> that{' '}
+            <em>Pico</em> carries no precedential weight there. That case concerned a public
+            library, but the court also overruled its own earlier school-library decision
+            that had relied on <em>Pico</em>. In December 2025 the Supreme Court declined to
+            hear the case. It has never overruled <em>Pico</em>, and it has not replaced it
+            with a clear rule either. Even so, the plurality&apos;s reasoning sets up
+            something the curation defence cannot wave away: the same act — a school board removing a specific book — can, on that
+            reasoning, be constitutional or unconstitutional depending on the motive. Vulgarity? Fine. Ideological disagreement? Not fine.
           </p>
 
           <p>
@@ -317,8 +322,9 @@ export default function FirstAmendmentParadoxPage() {
             rhetorical advantage of the free-speech frame. The free-speech frame allows
             book-removal advocates to claim the mantle of liberty while exercising state
             power to constrain access. It is rhetorically efficient. It is also, on the
-            specific terrain mapped out by <em>Pico</em>, legally vulnerable in exactly the
-            cases its defenders most want to win.
+            specific terrain mapped out by <em>Pico</em>, legally vulnerable, at least
+            in courts that still follow <em>Pico</em>, in exactly the cases its defenders most
+            want to win.
           </p>
 
           <p>
@@ -382,6 +388,13 @@ export default function FirstAmendmentParadoxPage() {
               <a href="https://firstamendment.mtsu.edu/article/board-of-education-island-trees-union-free-school-district-v-pico/" target="_blank" rel="noopener noreferrer">firstamendment.mtsu.edu</a>{' '}
               and Britannica{' '}
               <a href="https://www.britannica.com/topic/Board-of-Education-Island-Trees-Union-Free-School-District-No-26-v-Pico" target="_blank" rel="noopener noreferrer">britannica.com</a>.
+            </li>
+            <li>
+              <em>Little v. Llano County</em>, No. 23-50224 (5th Cir. May 23, 2025) (en
+              banc):{' '}
+              <a href="https://cases.justia.com/federal/appellate-courts/ca5/23-50224/23-50224-2025-05-23.pdf" target="_blank" rel="noopener noreferrer">opinion</a>;
+              review denied December 8, 2025:{' '}
+              <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-284.html" target="_blank" rel="noopener noreferrer">Supreme Court docket 25-284</a>.
             </li>
             <li>
               U.S. Department of Education statement ending the &ldquo;book ban hoax,&rdquo;

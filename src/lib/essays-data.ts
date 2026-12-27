@@ -87,7 +87,7 @@ export const ESSAYS: Essay[] = [
     title: 'In whose name: the reasons people give for banning books',
     dek: 'People who ban a book rarely say they want to hide it — they give a reason, and the reason usually names someone who must be protected. What the catalogue’s reason data reveals about the vocabulary of censorship.',
     publishedAt: '2026-06-03',
-    updatedAt: '2026-06-04',   // figures refreshed after the ban-reason cleanup
+    updatedAt: '2026-12-27',   // figures recomputed, plainer prose
     readingTimeMin: 11,
     relatedBookSlugs: ['1984', 'the-satanic-verses', 'the-decameron', 'and-tango-makes-three', 'gender-queer', 'brave-new-world'],
   },
@@ -142,6 +142,7 @@ export const ESSAYS: Essay[] = [
     title: 'The First Amendment paradox: when “free speech” is invoked to remove books from schools',
     dek: 'Some of the loudest invocations of “free speech” come from a movement that has sought to remove thousands of books from US school libraries. The contradiction is not incidental — it is the argument. A look at how the rhetoric collides with the First Amendment doctrine it claims to uphold.',
     publishedAt: '2026-05-24',
+    updatedAt: '2026-12-27',   // Pico: no majority; no precedential weight in the Fifth Circuit
     readingTimeMin: 12,
     relatedBookSlugs: ['slaughterhouse-five', 'gender-queer', 'all-boys-arent-blue', 'beloved', 'the-bluest-eye', 'looking-for-alaska'],
   },
