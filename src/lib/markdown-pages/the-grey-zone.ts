@@ -12,7 +12,7 @@ export const body = `# The grey zone where censorship debates actually live
 
 A secondary school in Antwerp [recently removed a graphic novel from its reading list](https://nos.nl/artikel/2613565-nederlandse-strip-met-gewelddadige-seksuele-fantasieen-van-leeslijst-belgische-school) after a parent complained about drawings depicting violent sexual fantasies. The book is *Iedereen op Claudia* by Dutch artist Sam Peeters, and it had been on the list — a curated selection of sixty graphic novels — for three years without a single complaint. The list itself was assembled in 2018 by Margreet de Heer, the Dutch *Stripmaker des Vaderlands* (roughly: the national comics laureate), alongside other contributors, specifically to give schools an alternative to *Donald Duck* and *Suske en Wiske* — the long-running Belgian–Dutch children's comic.
 
-When I started banned-books.org, I assumed cases like this would form the core of the database. They will not, and the reason says something about what this database is for.
+This case is not in the database on this site, and the reason says something about where a database like this draws its line.
 
 The Antwerp case looks like a banned-book story: a school removed a book after a parent asked whether it was suitable for a fourteen-year-old. The details are less simple.
 
@@ -28,13 +28,15 @@ De Heer, who put the list together, takes a different view. She argues that the 
 
 Both of them are arguing about institutional responsibility: how well a school prepares, how a reading list is curated, and who supervises what happens after a book is chosen.
 
-## Why this case will not enter the database
+## Why this case is not in the database
 
-The database documents books that were formally banned, challenged, or restricted in ways that are publicly verifiable and structurally significant — government bans, criminal prohibitions, system-wide removals, organised pressure campaigns, library policies that affect entire jurisdictions. A single school correcting a curatorial oversight, with the author's own backing, does not meet that threshold. If it did, the threshold would mean nothing. Every ordinary curriculum decision would count as a ban, and the archive would lose the ability to show readers what serious censorship actually looks like.
+This database does record decisions by a single school. Thousands of its entries name one school or one school district that took a book off the shelves or limited who could borrow it. It also records challenges, which are requests to remove or restrict a book, and marks them as such.
+
+The Antwerp case sits at the edge of that. NOS reports that the school apologised to the parent and no longer uses the comic. The list it was on is a set of recommendations, and the report does not say that any pupil was stopped from borrowing or reading the book. For that reason I have left it out. It is a judgement call: someone could reasonably record the parent's complaint as a challenge.
 
 Leaving the case out of the database does not mean ignoring it. Questions about cultural visibility rarely arrive as dramatic confrontations. They arrive as quiet institutional choices by people who believe they are acting responsibly, and who often are. Schools, publishers, libraries and prize juries make such choices all the time. Most are defensible and some are not, and a pattern shows only when you compare many of them.
 
-Historically, books that were later formally banned often disappeared first through smaller decisions of exactly this kind. That is worth taking seriously. But treating every removal as a step toward censorship turns each editorial judgement into a moral panic, and that is a mistake too.
+Small decisions like this can add up, and that is worth taking seriously. But treating every removal as a step toward censorship turns each editorial judgement into a moral panic, and that is a mistake too.
 
 ## The grey zone
 

@@ -79,9 +79,8 @@ export default function TheGreyZonePage() {
           </p>
 
           <p>
-            When I started banned-books.org, I assumed cases like this would
-            form the core of the database. They will not, and the reason
-            says something about what this database is for.
+            This case is not in the database on this site, and the reason
+            says something about where a database like this draws its line.
           </p>
 
           <p>
@@ -132,19 +131,24 @@ export default function TheGreyZonePage() {
             supervises what happens after a book is chosen.
           </p>
 
-          <h2>Why this case will not enter the database</h2>
+          <h2>Why this case is not in the database</h2>
 
           <p>
-            The database documents books that were formally banned, challenged,
-            or restricted in ways that are publicly verifiable and structurally
-            significant — government bans, criminal prohibitions, system-wide
-            removals, organised pressure campaigns, library policies that
-            affect entire jurisdictions. A single school correcting a
-            curatorial oversight, with the author&apos;s own backing, does not
-            meet that threshold. If it did, the threshold would mean nothing.
-            Every ordinary curriculum decision would count as a ban, and the
-            archive would lose the ability to show readers what serious
-            censorship actually looks like.
+            This database does record decisions by a single school. Thousands
+            of its entries name one school or one school district that took a
+            book off the shelves or limited who could borrow it. It also
+            records challenges, which are requests to remove or restrict a
+            book, and marks them as such.
+          </p>
+
+          <p>
+            The Antwerp case sits at the edge of that. NOS reports that the
+            school apologised to the parent and no longer uses the comic. The
+            list it was on is a set of recommendations, and the report does
+            not say that any pupil was stopped from borrowing or reading the
+            book. For that reason I have left it out. It is a judgement call:
+            someone could reasonably record the parent&apos;s complaint as a
+            challenge.
           </p>
 
           <p>
@@ -158,11 +162,10 @@ export default function TheGreyZonePage() {
           </p>
 
           <p>
-            Historically, books that were later formally banned often
-            disappeared first through smaller decisions of exactly this kind.
-            That is worth taking seriously. But treating every removal as a
-            step toward censorship turns each editorial judgement into a
-            moral panic, and that is a mistake too.
+            Small decisions like this can add up, and that is worth taking
+            seriously. But treating every removal as a step toward censorship
+            turns each editorial judgement into a moral panic, and that is a
+            mistake too.
           </p>
 
           <h2>The grey zone</h2>
