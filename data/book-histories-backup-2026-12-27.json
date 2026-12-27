@@ -1,0 +1,52 @@
+[
+ {
+  "id": 120,
+  "slug": "looking-for-alaska",
+  "censorship_context": "Its censorship history reflects the persistent discomfort around young adult novels that portray teenagers as complicated people rather than moral examples. Removing such books often avoids difficult subjects instead of helping readers discuss them responsibly. United States school ban context: Looking for Alaska by John Green has been one of the most frequently challenged books in the United States, appearing on American Library Association lists for years. In 2009, it was challenged in Depew High School, New York, and later in Tennessee school districts. The objections typically focus on sexual content and language, and the book is often cited in debates about age-appropriateness in high school curricula.",
+  "censorship_context_unsourced": null,
+  "censorship_context_sources": null,
+  "censorship_context_status": "pending_review",
+  "censorship_context_checked_at": "2026-11-11T09:29:39.045+00:00",
+  "censorship_context_check_note": "source_conflict: review 2026-11-11: the only quote (ncac.org) says the book was removed in Depew NY in 2008; ALA / Marshall University record the same challenge as retained. Not published."
+ },
+ {
+  "id": 608,
+  "slug": "melissa-alex-gino",
+  "censorship_context": null,
+  "censorship_context_unsourced": null,
+  "censorship_context_sources": null,
+  "censorship_context_status": "insufficient_evidence",
+  "censorship_context_checked_at": "2026-11-11T10:47:07.525+00:00",
+  "censorship_context_check_note": "no_checkable_claims: the old text states nothing specific enough to check"
+ },
+ {
+  "id": 5,
+  "slug": "the-bluest-eye",
+  "censorship_context": "Most prominently, Montgomery County, Maryland resident Christine Schwalm formally challenged The Bluest Eye before the Montgomery County School Board in 1998, citing Soaphead Church content and child molestation; the court upheld retention of the book in the curriculum. In Howell High School, Michigan, in February 2007, the Livingston Organization for Values in Education (LOVE) challenged the novel along with others, but the school board approved the curriculum (5–2), supported by authorities including the Attorney General, confirming no law was violated. In Northville, Michigan in 2016, a parent complaint led to a review committee that recommended retention in AP curriculum with an opt‑out alternative; the school board adopted this recommendation. Additionally, in December 2025, Redlands Unified School District in California restricted access to The Bluest Eye to students aged 18 and older with parental consent after a local challenge.",
+  "censorship_context_unsourced": null,
+  "censorship_context_sources": null,
+  "censorship_context_status": "pending_review",
+  "censorship_context_checked_at": "2026-11-11T09:31:26.903+00:00",
+  "censorship_context_check_note": "insufficient: The quotes described challenges and restrictions, but dated them only with relative terms or gave no date."
+ },
+ {
+  "id": 124,
+  "slug": "the-hate-u-give",
+  "censorship_context": "Challenges to The Hate U Give show how books about racial injustice are often contested when they connect personal grief to public power. Restricting the novel can turn a debate about language into a way of avoiding the realities it asks readers to face. United States school ban context: The Hate U Give by Angie Thomas has been challenged in multiple U.S. school districts, including Katy ISD (Texas) and St. Charles Parish (Louisiana). In some cases, police organizations and local officials objected to its portrayal of police violence. The book was also included on lists of titles targeted by political campaigns against “critical race theory,” making it part of broader national debates about race, policing, and education.",
+  "censorship_context_unsourced": null,
+  "censorship_context_sources": null,
+  "censorship_context_status": "pending_review",
+  "censorship_context_checked_at": "2026-11-11T09:30:58.539+00:00",
+  "censorship_context_check_note": "insufficient: The quotes describe a removal and a challenge involving The Hate U Give, but do not give a usable date for either event."
+ },
+ {
+  "id": 28,
+  "slug": "the-hunger-games",
+  "censorship_context": null,
+  "censorship_context_unsourced": null,
+  "censorship_context_sources": null,
+  "censorship_context_status": "insufficient_evidence",
+  "censorship_context_checked_at": null,
+  "censorship_context_check_note": null
+ }
+]

@@ -38,6 +38,10 @@ Melissa was not bought for district libraries by the Wichita school district, wh
 
 Bronnen: [cbldf.org](https://cbldf.org/2017/10/author-donates-copies-of-book-after-wichita-district-declines-to-shelve-it/), [lawrencekstimes.com](https://lawrencekstimes.com/2022/11/18/alex-gino-speaks-out/)
 
+## Status
+
+Gepubliceerd op 2026-12-27: alle boeken behalve to-kill-a-mockingbird.
+
 ## Vóór publicatie
 
 - to-kill-a-mockingbird: volgens zoekresultaten kwam de Hanover-raad in 1966 binnen een maand terug op het besluit. Dat staat nog niet in de tekst: de bronpagina's die dat melden kon ik niet ophalen. Niet publiceren zonder die zin of zonder bewuste keuze.
