@@ -862,6 +862,16 @@ function clusterBans(bans: Ban[]): BanCluster[] {
       c.by_state.set(ban.region, list)
     }
   }
+  // Two different documents can carry the same source name; listed bare they
+  // read as a duplicated line. Number the repeats so each link stays reachable.
+  for (const c of map.values()) {
+    const seen = new Map<string, number>()
+    c.sources = c.sources.map((s) => {
+      const n = (seen.get(s.source_name) ?? 0) + 1
+      seen.set(s.source_name, n)
+      return n === 1 ? s : { ...s, source_name: `${s.source_name} (${n})` }
+    })
+  }
   return [...map.values()].sort((a, b) => (a.year_started ?? 9999) - (b.year_started ?? 9999))
 }
 

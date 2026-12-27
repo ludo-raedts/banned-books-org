@@ -90,14 +90,22 @@ export function buildBanRowSummary(title: string, bans: SummaryBan[]): BanSummar
   )
   const shown = ordered.slice(0, MAX_PLACES)
 
-  const sentences = shown.map(group => {
+  // The title is named once; repeating it in every sentence read as machine
+  // text. Later sentences say "the book", then "it", and "that year" when the
+  // previous sentence already named the same single year.
+  let previousYears = ''
+  const sentences = shown.map((group, i) => {
+    const subject = i === 0 ? title : i === 1 ? 'The book' : 'It'
+    const object = i === 0 ? title : i === 1 ? 'the book' : 'it'
     const first = group[0]
     const action = group.reduce((best, b) =>
       (ACTION_RANK[b.action_type] ?? 0) > (ACTION_RANK[best] ?? 0) ? b.action_type : best, first.action_type)
     // Years and actor belong to the action named in the sentence: a 2021 challenge
     // must not read as a 2021 removal, nor lend the removal its origin.
     const acted = group.filter(b => b.action_type === action)
-    const years = formatYears(acted.map(b => b.year_started).filter((y): y is number => y != null))
+    const named = formatYears(acted.map(b => b.year_started).filter((y): y is number => y != null))
+    const years = named === previousYears && /^ in \d+$/.test(named) ? ' that year' : named
+    previousYears = named
     // Name an actor only when every row of that action gives the same one.
     const clauses = new Set(acted.map(b => actorClause(b.actor)))
     const actor = clauses.size === 1 ? [...clauses][0] : ''
@@ -109,10 +117,10 @@ export function buildBanRowSummary(title: string, bans: SummaryBan[]): BanSummar
 
     if (first.institution) {
       const Place = place.charAt(0).toUpperCase() + place.slice(1)
-      if (action === 'challenged') return `${title} was challenged at ${place}${years}.`
+      if (action === 'challenged') return `${subject} was challenged at ${place}${years}.`
       const verb = action === 'restricted' ? 'restricted access to' : 'removed'
       const tail = reversed ? ` The decision was reversed${endYear}.` : ''
-      return `${Place} ${verb} ${title}${years}${actor}.${tail}`
+      return `${Place} ${verb} ${object}${years}${actor}.${tail}`
     }
     const scope = first.scopes?.label_en
     const scopePhrase = !scope || scope === 'Government / national'
@@ -120,7 +128,7 @@ export function buildBanRowSummary(title: string, bans: SummaryBan[]): BanSummar
       : ` (${scope.toLowerCase()})`
     const verb = action === 'restricted' ? 'restricted' : action === 'challenged' ? 'challenged' : 'banned'
     const tail = reversed ? ` The ban was lifted${endYear}.` : ''
-    return `${title} was ${verb} in ${place}${scopePhrase}${years}${actor}.${tail}`
+    return `${subject} was ${verb} in ${place}${scopePhrase}${years}${actor}.${tail}`
   })
 
   const rest = ordered.length - shown.length

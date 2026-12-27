@@ -42,4 +42,13 @@ describe('buildBanRowSummary', () => {
   it('keeps same-named institutions in two countries apart', () => {
     expect(sentences(ban({}), ban({ country_code: 'CA', countries: { name_en: 'Canada' } }))).toHaveLength(2)
   })
+
+  it('names the title once and does not repeat the same year', () => {
+    const s = sentences(ban({ institution: 'A High' }), ban({ institution: 'B High' }), ban({ institution: 'C High' }))
+    expect(s).toEqual([
+      'The A High removed Example in 2023.',
+      'The B High removed the book that year.',
+      'The C High removed it that year.',
+    ])
+  })
 })
