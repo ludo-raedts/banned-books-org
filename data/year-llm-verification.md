@@ -1,14 +1,14 @@
 # LLM year verification (gpt-6-luna → gpt-6-sol cascade)
 
-- Processed: 13544
-- **Changed (existing year corrected): 820**
-- **Backfilled (NULL → year): 553**
-- Confirmed (DB year stands): 3414
-- Proposed (review — not high-confidence enough to auto-apply): 3056
-- Unresolved (LLM couldn't identify): 5701
+- Processed: 13692
+- **Changed (existing year corrected): 826**
+- **Backfilled (NULL → year): 585**
+- Confirmed (DB year stands): 3492
+- Proposed (review — not high-confidence enough to auto-apply): 3067
+- Unresolved (LLM couldn't identify): 5722
 - Errors: 0
 
-## Changed (820)
+## Changed (826)
 
 | id | slug | DB | new | senior conf/verdict | title | author | senior reasoning |
 |----|------|---:|----:|--------------------|-------|--------|------------------|
@@ -832,8 +832,14 @@
 | 27742 | the-swiss-family-robinson | 1979 | 1812 | high/model_correct | The Swiss Family Robinson | Johann David Wyss | Wyss’s novel was first published in German as Der Schweizerische Robinson in 1812; 1979 is a later edition. |
 | 27754 | the-twits | 1967 | 1980 | high/model_correct | The Twits | Roald Dahl | Roald Dahl’s The Twits was first published in 1980 by Jonathan Cape, with illustrations by Quentin Blake. |
 | 27815 | watcher-in-the-woods | 2009 | 2008 | high/other_year | Watcher in the Woods | Robert Liparulo | Robert Liparulo’s Watcher in the Woods is the second Dreamhouse Kings novel, first published by Thomas Nelson in 2008. |
+| 28197 | anastasia-again | 1988 | 1981 | high/model_correct | Anastasia Again | Lois Lowry | Lois Lowry’s Anastasia Again! was first published by Houghton Mifflin in 1981. |
+| 28258 | the-dust-of-100-dogs | 2017 | 2009 | high/other_year | The Dust of 100 Dogs | A. S. King | A. S. King’s The Dust of 100 Dogs was first published by Flux in 2009. |
+| 28280 | the-unhoneymooners | 2025 | 2019 | high/model_correct | The Unhoneymooners | Christina Lauren | Christina Lauren’s The Unhoneymooners was first published by Gallery Books in 2019. |
+| 33011 | the-citadel | 2022 | 1937 | high/model_correct | The Citadel | A. J. Cronin | A. J. Cronin’s The Citadel was first published in 1937 by Victor Gollancz in the UK. |
+| 33015 | und-die-bibel-hat-doch-recht | 1997 | 1955 | high/model_correct | Und die Bibel hat doch recht | Werner Keller | Werner Keller’s original German edition of “Und die Bibel hat doch recht” was published by Econ Verlag in 1955. |
+| 33029 | rumba-auf-einen-herbst | 1992 | 1963 | high/model_correct | Rumba auf einen Herbst | Irmtraud Morgner | I know Rumba auf einen Herbst as Morgner’s 1963 Aufbau-Verlag first edition; 1992 is a later edition. |
 
-## Backfilled (553)
+## Backfilled (585)
 
 | id | slug | DB | new | senior conf/verdict | title | author | senior reasoning |
 |----|------|---:|----:|--------------------|-------|--------|------------------|
@@ -1390,8 +1396,40 @@
 | 17054 | lives-of-girls-and-women |  | 1971 | high/model_correct | Lives of Girls and Women | Alice Munro | I know this work was first published by McGraw-Hill Ryerson in 1971. |
 | 17055 | the-wars |  | 1977 | high/model_correct | The Wars | Timothy Findley | I know 'The Wars' by Timothy Findley was first published in 1977 by Clarke, Irwin & Company. |
 | 17403 | zagadka-sionskikh-protokolov |  | 1903 | high/model_correct | Загадка сионских протоколов | Anonymous | I know this work, commonly referred to as 'The Protocols of the Elders of Zion', was first published in 1903 in Russia. |
+| 28196 | alanna-the-first-adventure |  | 1983 | high/model_correct | Alanna: The First Adventure | Tamora Pierce | Tamora Pierce’s Alanna: The First Adventure was first published by Atheneum in 1983. |
+| 28201 | dark-lord-the-early-years |  | 2011 | high/model_correct | Dark Lord: The Early Years | Jamie Thomson | Jamie Thomson’s Dark Lord: The Early Years was first published in 2011 by Orchard Books. |
+| 28218 | the-year-we-fell-from-space |  | 2019 | high/model_correct | The Year We Fell From Space | A. S. King | A. S. King’s The Year We Fell from Space was first published by Arthur A. Levine Books in 2019. |
+| 28225 | the-lemon-tree |  | 2006 | high/model_correct | The Lemon Tree | Sandy Tolan | Sandy Tolan’s The Lemon Tree: An Arab, a Jew, and the Heart of the Middle East was first published by Bloomsbury in 2006. |
+| 28228 | gamer-girl |  | 2008 | high/model_correct | Gamer Girl | Mari Mancusi | Mari Mancusi’s Gamer Girl was first published in 2008 by Dutton Children’s Books. |
+| 28230 | samurai-rising |  | 2016 | high/model_correct | Samurai Rising | Pamela S. Turner | Pamela S. Turner’s Samurai Rising: The Epic Life of Minamoto Yoshitsune was first published by Charlesbridge in 2016. |
+| 28237 | bang-mcmann |  | 2013 | high/model_correct | Bang | Lisa McMann | Lisa McMann’s Bang, the second Visions novel, was first published by Simon Pulse in 2013. |
+| 28239 | bird-by-bird-instructions-on-writing-and-life |  | 1994 | high/model_correct | Bird by Bird: Instructions on Writing and Life | Anne Lamott | Anne Lamott’s Bird by Bird: Some Instructions on Writing and Life was first published by Pantheon Books in 1994. |
+| 28240 | by-the-time-you-read-this-ill-be-dead |  | 2010 | high/other_year | By The Time You Read This I'll Be Dead | Julie Anne Peters | Julie Anne Peters’s novel was first published by Hyperion Books in 2010. |
+| 28241 | fatal-throne-the-wives-of-henry-viii-tell-all |  | 2018 | high/model_correct | Fatal Throne: The Wives of Henry VIII Tell All | M. T. Anderson | I know Fatal Throne: The Wives of Henry VIII Tell All as the 2018 Candlewick Press first edition, a collaborative novel that includes M. T. Anderson. |
+| 28242 | four-days-of-you-me |  | 2020 | high/other_year | Four Days of You & Me | Miranda Kenneally | Miranda Kenneally’s Four Days of You and Me was first published by Sourcebooks Fire in 2020. |
+| 28245 | hello-girls |  | 2019 | high/model_correct | Hello Girls | Brittany Cavallaro | Brittany Cavallaro and Emily Henry’s Hello Girls was first published by Katherine Tegen Books in 2019. |
+| 28246 | how-to-be-you |  | 2016 | high/model_correct | How to be You | Jeffrey Marsh | Jeffrey Marsh’s How to Be You was first published by TarcherPerigee in 2016. |
+| 28247 | how-to-save-a-life |  | 2011 | high/model_correct | How to Save a Life | Sara Zarr | Sara Zarr’s How to Save a Life was first published by Little, Brown Books for Young Readers in 2011. |
+| 28251 | notes-on-an-execution |  | 2022 | high/model_correct | Notes on an Execution | Danya Kukafka | Danya Kukafka’s Notes on an Execution was first published by William Morrow in 2022. |
+| 28254 | quarantine-the-loners-1 |  | 2012 | high/model_correct | Quarantine: The Loners #1 | Lex Thomas | Lex Thomas’s Quarantine: The Loners was first published by Egmont USA in 2012. |
+| 28257 | slasher-girls-monster-boys |  | 2015 | high/model_correct | Slasher Girls & Monster Boys | April Genevieve Tucholke | April Genevieve Tucholke’s anthology Slasher Girls & Monster Boys was first published by Dial Books in 2015. |
+| 28259 | the-fear |  | 2022 | high/model_correct | The Fear | Natasha Preston | Natasha Preston’s The Fear was first published in 2022 by Delacorte Press. |
+| 28264 | toil-and-trouble |  | 2018 | high/other_year | Toil & Trouble: 15 Tales of Women & Witchcraft | Tess Sharpe | The anthology edited by Tess Sharpe and Jessica Spotswood was first published by Harlequin Teen in 2018. |
+| 28265 | we-are-inevitable |  | 2021 | high/model_correct | We are Inevitable | Gayle Forman | Gayle Forman’s We Are Inevitable was first published in 2021 by Viking Books for Young Readers. |
+| 28271 | when-its-real |  | 2017 | high/model_correct | When It's Real | Erin Watt | Erin Watt’s young-adult novel When It’s Real was first published by Harlequin Teen in 2017. |
+| 33005 | der-tod-in-rom |  | 1954 | high/model_correct | Der Tod in Rom | Wolfgang Koeppen | Wolfgang Koeppen’s novel Der Tod in Rom was first published in 1954 by Scherz & Goverts. |
+| 33006 | 08-15 |  | 1954 | high/model_correct | 08/15 | Hans Hellmut Kirst | Hans Hellmut Kirst’s novel 08/15 was first published in German by Kurt Desch in 1954. |
+| 33007 | das-land-ohne-tod |  | 1937 | high/model_correct | Das Land ohne Tod | Alfred Döblin | Das Land ohne Tod is the first volume of Döblin’s Amazonas trilogy, first published by Querido Verlag in Amsterdam in 1937. |
+| 33009 | lamerique-au-jour-le-jour |  | 1948 | high/model_correct | L'Amérique au jour le jour | Simone de Beauvoir | Simone de Beauvoir’s L’Amérique au jour le jour was first published in French by Éditions Gallimard in 1948. |
+| 33010 | deutschland-deutschland-uber-alles |  | 1929 | high/model_correct | Deutschland, Deutschland über alles | Kurt Tucholsky | Tucholsky’s illustrated satirical book Deutschland, Deutschland über alles was first published by Neuer Deutscher Verlag in Berlin in 1929. |
+| 33013 | a-fable |  | 1954 | high/model_correct | A Fable | William Faulkner | William Faulkner’s A Fable was first published by Random House in 1954. |
+| 33014 | let-the-people-sing |  | 1939 | high/model_correct | Let the People Sing | J. B. Priestley | J. B. Priestley’s novel Let the People Sing was first published by Heinemann in 1939. |
+| 33016 | tauben-im-gras |  | 1951 | high/model_correct | Tauben im Gras | Wolfgang Koeppen | Wolfgang Koeppen’s Tauben im Gras was first published in German by Scherz & Goverts in 1951. |
+| 33018 | red-cavalry |  | 1926 | high/model_correct | Red Cavalry | Isaac Babel | Isaac Babel’s Red Cavalry (Konarmiya) was first published as a Russian-language book by Gosizdat in 1926, after its stories appeared in periodicals. |
+| 33023 | ehen-in-philippsburg |  | 1957 | high/other_year | Ehen in Philippsburg | Martin Walser | Martin Walser’s Ehen in Philippsburg was first published in German by Suhrkamp Verlag in 1957. |
+| 33024 | stiller |  | 1954 | high/model_correct | Stiller | Max Frisch | Max Frisch’s novel Stiller was first published in German by Suhrkamp Verlag in 1954. |
 
-## Proposed (needs review) (3056)
+## Proposed (needs review) (3067)
 
 | id | slug | DB | new | senior conf/verdict | title | author | senior reasoning |
 |----|------|---:|----:|--------------------|-------|--------|------------------|
@@ -4451,3 +4489,14 @@
 | 27830 | wish | 2010 |  | low/unsure | Wish | Joseph Monninger | I cannot independently identify the original publisher or first edition of Joseph Monninger’s Wish, so I cannot verify either year. |
 | 27879 | alexander-hamilton-jonathan-hennessey | 2017 |  | low/unsure | Alexander Hamilton | Jonathan Hennessey | I cannot identify the original edition of Jonathan Hennessey’s Alexander Hamilton with enough certainty to determine its first publication year. |
 | 27903 | the-cure-david-shobin | 2001 |  | low/unsure | The Cure | David Shobin | I cannot identify the original edition of David Shobin’s The Cure from specific knowledge, so I cannot verify either candidate year. |
+| 28202 | double-trouble | 2008 |  | low/unsure | Double Trouble | Franklin W. Dixon | I cannot identify the specific Franklin W. Dixon work titled Double Trouble or verify its original first edition from my own knowledge. |
+| 28206 | lila-and-hadley | 2019 |  | low/unsure | Lila and Hadley | Kody Keplinger | I cannot independently identify the original first edition of Kody Keplinger’s Lila and Hadley. |
+| 28213 | the-greatest-muhammad-ali | 2016 |  | low/unsure | The Greatest: Muhammad Ali | Walter Dean Myers | I cannot independently identify the original publisher and first edition of Walter Dean Myers’s The Greatest: Muhammad Ali. |
+| 33027 | sternschnuppenwunsche | 1969 |  | low/unsure | Sternschnuppenwünsche | Gerd Bieker | I do not know the original edition of Gerd Bieker’s Sternschnuppenwünsche well enough to verify its first publication year. |
+| 33033 | schnee-auf-dem-schornstein | 1969 |  | low/unsure | Schnee auf dem Schornstein | Helmut Richter | I cannot identify a specific first edition of Helmut Richter’s Schnee auf dem Schornstein from my own knowledge. |
+| 33036 | wo-der-regenbogen-steigt | 1970 |  | low/unsure | Wo der Regenbogen steigt | Karl Mundstock | I do not know the original edition of Karl Mundstock’s Wo der Regenbogen steigt well enough to verify its first publication year. |
+| 33039 | berliner-geschichten | 1995 |  | low/unsure | Berliner Geschichten | Ulrich Plenzdorf | I cannot identify the original first edition of Ulrich Plenzdorf’s Berliner Geschichten with enough certainty to distinguish it from later editions. |
+| 33046 | atemnot | 1978 |  | low/unsure | Atemnot | Klaus Poche | I cannot independently identify the original German first edition of Klaus Poche’s Atemnot or its publisher. |
+| 33047 | november | 1979 |  | low/unsure | November | Rolf Schneider | I cannot identify the original edition of Rolf Schneider’s November with enough certainty to determine its first publication year. |
+| 33052 | das-verbotene-zimmer | 1982 |  | low/unsure | Das verbotene Zimmer | Helga Schubert | I cannot identify the original edition of Helga Schubert’s Das verbotene Zimmer with enough certainty to determine its first publication year. |
+| 33053 | stimme-stimme | 1983 |  | low/unsure | Stimme Stimme | Wolfgang Hilbig | I cannot identify the original first edition of Wolfgang Hilbig’s Stimme Stimme with enough certainty to distinguish it from later editions. |

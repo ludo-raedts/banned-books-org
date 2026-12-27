@@ -1,0 +1,3296 @@
+[
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 51,
+  "id": 39162,
+  "slug": "the-pack",
+  "title": "The Pack",
+  "year": null,
+  "authors": [
+   "Brian Black",
+   "brian black"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Philip José Farmer\"",
+   "author: work by: \"Carole McDonnell\"",
+   "author: work by: \"Stanley G. Weinbaum\"",
+   "author: work by: \"Warren Lapine\"",
+   "author: work by: \"Nelson S. Bond\"",
+   "author: work by: \"Philip K. Dick\" (bekende auteur in DB)",
+   "author: work by: \"Cynthia Ward\"",
+   "author: work by: \"Theodore Sturgeon\"",
+   "author: work by: \"Jay O'Connell\"",
+   "author: work by: \"James S. Dorr\"",
+   "author: work by: \"Poul Anderson\" (bekende auteur in DB)",
+   "author: work by: \"Alfred Bester\"",
+   "author: work by: \"William R. Eakin\"",
+   "author: work by: \"Brenda W. Clough\"",
+   "author: work by: \"Mack Reynolds\" (bekende auteur in DB)",
+   "author: work by: \"H. Beam Piper\"",
+   "author: work by: \"Frederik Pohl\" (bekende auteur in DB)",
+   "author: work by: \"Edgar Pangborn\"",
+   "author: work by: \"Emil Petaja\"",
+   "author: work by: \"Alan E. Nourse\"",
+   "author: work by: \"Walter M. Miller\"",
+   "author: work by: \"Leigh Brackett\"",
+   "author: work by: \"Marion Zimmer Bradley\" (bekende auteur in DB)"
+  ],
+  "text": "The Cold Calculations - short story by Michael A. Burstein (variant of Cold Calculations)\r\nThey Twinkled Like Jewels - short story by Philip José Farmer\r\nLingua Franca - short story by Carole McDonnell\r\nDawn of Flame - novella by Stanley G. Weinbaum\r\nDon't Jump - short story by Warren Lapine [as by Jamie Wild]\r\nYouth - novelette by Isaac Asimov\r\nDigger Don't Take No Requests - novelette by John Teehan\r\nLighter Than You Think - short story by Nelson S. Bond [as by Nelson Bond]\r\nGarden of Souls - short fiction by M. Turville Heitz\r\nThe Variable Man - novella by Philip K. Dick\r\nStarwisps - novelette by Edward J. McFadden [as by Edward J. McFadden, III]\r\nGorgono and Slith - short fiction by Ray Bradbury\r\nI Was There When They Made the Video - short story by Cynthia Ward\r\nThe Perfect Host - novella by Theodore Sturgeon\r\nThat Universe We Both Dreamed Of - short story by Jay O'Connell\r\nThe Lake of Light - novelette by Jack Williamson\r\nLies, Truth, and the Color of Faith - short fiction by Gerri Leen\r\nThe Second Satellite - novelette by Edmond Hamilton\r\nHopscotch and Hottentots - short fiction by Lou Antonelli\r\nNo Place to Hide - short story by James S. Dorr [as by James Dorr]\r\nIndustrial Revolution - novella by Poul Anderson\r\nThe Visitor - short fiction by Ann Wilkes\r\nTravel Diary - short story by Alfred Bester\r\nEncounter in Redgunk - short story by William R. Eakin\r\nThe Indecorous Rescue of Clarinda Merwin - short story by Brenda W. Clough\r\nLost Paradise - novelette by C. L. Moore\r\nSiblings - short story by Warren Lapine\r\nGun for Hire - short story by Mack Reynolds\r\nThe Answer - short story by H. Beam Piper\r\nPythias - short story by Frederik Pohl\r\nArm of the Law - short story by Harry Harrison\r\nThe Good Neighbors - short story by Edgar Pangborn\r\nThe Intruder - short story by Emil Petaja\r\nThe Six Fingers of Time - novelette by R. A. Lafferty\r\nAn Ounce of Cure - short story by Alan E. Nourse [as by Alan Edward Nourse]\r\nThe Hoofer - short story by Walter M. Miller, Jr.\r\nThe Stellar Legion - short story by Leigh Brackett\r\nYear of the Big Thaw - short story by Marion Zimmer Bradley"
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 8,
+  "id": 18501,
+  "slug": "the-fire-this-time-a-new-generation-speaks-about-race",
+  "title": "The Fire This Time: A New Generation Speaks About Race",
+  "year": 2016,
+  "authors": [
+   "Jesmyn Ward",
+   "jesmyn ward"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"James Baldwin\" (bekende auteur in DB)",
+   "author: written by: \"Carol Anderson\" (bekende auteur in DB)",
+   "year: \"1963 essay collection\" vs 2016"
+  ],
+  "text": "The Fire This Time is a collection of essays and poems about race, collected by Jesmyn Ward and written by Carol Anderson, Jericho Brown, Edwidge Danticat, Kevin Young, Claudia Rankine, Honoree Jeffers, and others. Envisioned as a response to James Baldwin’s 1963 essay collection The Fire Next Time, the contributors reflect on the past, present, and future of race in America, addressing contemporary racism and imagining a better future."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 7,
+  "id": 6693,
+  "slug": "de-la-france",
+  "title": "De la France",
+  "year": 1833,
+  "authors": [
+   "Heinrich Heine",
+   "heinrich heine"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: work by: \"Miguel de Cervantes\" (bekende auteur in DB), eigen auteur ontbreekt",
+   "subject: openingsonderwerp \"Don Quixote\"",
+   "form: \"novel\" vs genres essay, political-non-fiction"
+  ],
+  "text": "Don Quixote is a Spanish novel by Miguel de Cervantes, originally published in two parts, in 1605 and 1615. It is considered a founding work of Western literature and is often described as the first modern novel."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 6,
+  "id": 3894,
+  "slug": "school-violence",
+  "title": "School Violence",
+  "year": 2025,
+  "authors": [
+   "Jeffrey P. Jones",
+   "jeffrey p jones"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Joseph Conrad\" (bekende auteur in DB), eigen auteur ontbreekt",
+   "year: \"Originally published in 1902\" vs 2025"
+  ],
+  "text": "Heart of Darkness (1899) is a novella by Polish-English novelist Joseph Conrad, about a voyage up the Congo River into the Congo Free State, in the heart of Africa, by the story's narrator Charles Marlow. Marlow tells his story to friends aboard a boat anchored on the River Thames. Joseph Conrad is one of the greatest English writers, and Heart of Darkness is considered his best.  His readers are brought to face our psychological selves to answer, ‘Who is the true savage?’. Originally published in 1902, Heart of Darkness remains one of this century’s most enduring works of fiction. Written several years after Joseph Conrad’s grueling sojourn in the Belgian Congo, the novel is a complex meditation on colonialism, evil, and the thin line between civilization and barbarity."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 6,
+  "id": 38716,
+  "slug": "lord-dismiss-us",
+  "title": "Lord Dismiss Us",
+  "year": 1967,
+  "authors": [
+   "Michael Campbell",
+   "michael campbell"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"José Lezama Lima\" (bekende auteur in DB), eigen auteur ontbreekt",
+   "subject: openingsonderwerp \"Paradiso\""
+  ],
+  "text": "Paradiso is a novel by Cuban writer José Lezama Lima, the only one completed and published during his lifetime. Written in an elaborately baroque style, the narrative follows the childhood and youth of José Cemí, and depicts many scenes which resonate with Lezama's own life as a young poet in Havana. Many of the characters reappear in Lezama's posthumous novel Oppiano Licario, which was published in Mexico in 1977.\r\n\r\nThe novel relates Cemí's struggles with a mysterious childhood illness, describes the death of his father, and explores his homosexuality and literary sensibilities. He lives in the world of pre-Castro Havana, and the Cuban Revolution only appears as a secondary plot. Some of the later chapters incorporate narrative experiments in which several alternating stories, set during widely divergent eras and having no immediately apparent connection with José Cemí, are interwoven and eventually merged. (In a letter to Julio Cortázar, Lezama explained that these chapters represent Cemí's dreams after the death of his father.[1]) Because of the graphic homosexual scenes and the novel's ambivalence towards the political situation of the day, Paradiso encountered controversy and publication problems. Today it is widely read in the Spanish-speaking world but has not achieved the same fame in English-speaking countries despite a translation by Gregory Rabassa."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 5,
+  "id": 837,
+  "slug": "niki-story-of-a-dog",
+  "title": "Niki: The Story of a Dog",
+  "year": 1956,
+  "authors": [
+   "Tibor Déry",
+   "tibor dery"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Katherine Kurtz\", eigen auteur ontbreekt",
+   "subject: openingsonderwerp \"Deryni Rising\""
+  ],
+  "text": "Deryni Rising is a historical fantasy novel by American-born author Katherine Kurtz. It was first published by Ballantine Books as the nineteenth volume of the Ballantine Adult Fantasy series in August 1970, and was reprinted at least ten times over the next three decades. In 2004, the author released a revised and updated edition of the novel that was published by Ace Books. Deryni Rising was the first of Kurtz' Deryni novels to be published, though some of her later works served as prequels, detailing events that occurred before the time period of Deryni Rising. As a result, the storyline of the Childe Morgan Trilogy immediately precedes Deryni Rising, despite the fact that it was published over thirty years after the first novel."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 5,
+  "id": 2934,
+  "slug": "between-the-world-and-me",
+  "title": "Between the World and Me",
+  "year": 2015,
+  "authors": [
+   "Ta-Nehisi Coates",
+   "ta nehisi coates"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"James Baldwin\" (bekende auteur in DB)",
+   "year: \"1963 epistolary book\" vs 2015"
+  ],
+  "text": "Between the World and Me is a 2015 nonfiction book written by American author Ta-Nehisi Coates and published by Spiegel & Grau. It was written by Coates as a letter to his then-teenage son about his perception of what the feelings, symbolism, and realities associated with being Black in the United States are. Coates recapitulates American history and explains to his son \"racist violence that has been woven into American culture.\" Coates draws from an abridged, autobiographical account of his youth in Baltimore, detailing his beliefs about the ways in which, to him, institutions like schools, the local police, and even \"the streets\" discipline, endanger, and threaten to \"disembody\" black men and women.\nThe work takes structural and thematic inspiration from James Baldwin's 1963 epistolary book The Fire Next Time. Unlike Baldwin, however, Coates views white supremacy as \"an indestructible force, one that Black Americans will never evade or erase, but will always struggle against.\"\nNobel laureate Toni Morrison praised the book, in that Coates \"filled an intellectual gap in succession to James Baldwin.\" Editors of The New York Times and The New Yorker described the book as \"exceptional..."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 5,
+  "id": 27289,
+  "slug": "i-never-saw-another-butterfly-childrens-drawings-an",
+  "title": "I Never Saw Another Butterfly: Children's Drawings an",
+  "year": 1959,
+  "authors": [
+   "Hana Volavková",
+   "hana volavkova"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Pavel Friedmann\"",
+   "year: \"1944 is a collection\" vs 1959",
+   "year: \"published in 1964\" vs 1959"
+  ],
+  "text": "I Never Saw Another Butterfly: Children's Drawings and Poems from Terezin Concentration Camp, 1942–1944 is a collection of works of art and poetry by Jewish children who lived in the concentration camp Theresienstadt. They were created at the camp in secret art classes taught by Austrian artist and educator Friedl Dicker-Brandeis. The book takes its title from a poem by Pavel Friedmann, a young man born in 1921 who was incarcerated at Theresienstadt and was later killed at Auschwitz. The works were compiled after World War II by Czech art historian Hana Volavková, the only curator of the Jewish Museum in Prague to survive the Holocaust. Where known, the fate of each young author is listed. Most died prior to the camp being liberated. The original Czech edition was published in 1959 for the State Jewish Museum in Prague; the first English edition was published in 1964 by the McGraw-Hill Book Company."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 687,
+  "slug": "my-century-aleksander-wat",
+  "title": "My Century",
+  "year": 1977,
+  "authors": [
+   "Aleksander Wat",
+   "aleksander wat"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Günter Grass\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "My Century (German: Mein Jahrhundert, 1999) is a novel written by German author Günter Grass. Having published many significant novels in the postwar period, he was awarded the 1999 Nobel Prize in Literature.\nEach chapter in My Century is only a few pages long. Each focuses on a single year from 1900 to 1999. The story of each year is told differently, expressed by changes in time, place, narrator and literary style."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 784,
+  "slug": "ye-burka-zemita",
+  "title": "Ye Burka Zemita",
+  "year": 1974,
+  "authors": [
+   "Daniachew Worku",
+   "daniachew worku"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Bealu Girma\" (bekende auteur in DB)",
+   "year: \"1984 Ethiopian novel\" vs 1974"
+  ],
+  "text": "Bealu Girma's 1984 Ethiopian novel — its title means \"The Silence of the Abyss\" — depicts the horrors of the Derg military dictatorship under Mengistu Haile Mariam through the story of characters disappeared, tortured, and killed by the regime. Girma, who worked for state media, was himself disappeared shortly after the book was published. He has never been heard from since. The novel circulated underground and in the Ethiopian diaspora."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 843,
+  "slug": "adama-turki-al-hamad",
+  "title": "Adama",
+  "year": 1998,
+  "authors": [
+   "Turki al-Hamad",
+   "turki al hamad"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Abdullah Thabit\"",
+   "author: author X: \"Abdullah Thabit's\""
+  ],
+  "text": "Saudi novelist Abdullah Thabit's work — along with that of Turki Al-Hamad, whose Adama trilogy depicting a young man's disillusionment with political Islam was banned in Saudi Arabia — represents the body of literature about Saudi society that the kingdom's censorship apparatus has systematically suppressed. Al-Hamad received death threats and was pressured to repudiate his novels; he was briefly imprisoned in 2012."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 1017,
+  "slug": "the-thing-wentworth-james",
+  "title": "The Thing",
+  "year": null,
+  "authors": [
+   "Gertie de S. Wentworth-James",
+   "gertie wentworth james"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Tim O'Brien\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "*The Things They Carried* (1990) is a collection of linked short stories by American novelist Tim O'Brien, about a platoon of American soldiers fighting on the ground in the Vietnam War. His third book about the war, it is based upon his experiences as a soldier in the 23rd Infantry Division."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 2066,
+  "slug": "dig",
+  "title": "Dig",
+  "year": 2019,
+  "authors": [
+   "A. S. King",
+   "a s king"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Mark Twain\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "Adventures of Huckleberry Finn or as it is known in more recent editions, The Adventures of Huckleberry Finn, is a novel by American author Mark Twain, which was first published in the United Kingdom in December 1884 and in the United States in February 1885.\r\n\r\nCommonly named among the Great American Novels, the work is among the first in major American literature to be written throughout in vernacular English, characterized by local color regionalism. It is told in the first person by Huckleberry \"Huck\" Finn, the narrator of two other Twain novels (Tom Sawyer Abroad and Tom Sawyer, Detective) and a friend of Tom Sawyer. It is a direct sequel to The Adventures of Tom Sawyer."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 2175,
+  "slug": "an-assassins-guide-to-love-and-treason",
+  "title": "An Assassin's Guide to Love and Treason",
+  "year": 2018,
+  "authors": [
+   "Virginia Boecker",
+   "virginia boecker"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"William Shakespeare\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "When Lady Katherine's father is killed for being an illegally practicing Catholic, she discovers he was also involved in a murder plot against the reigning Queen Elizabeth I. She disguises herself as a boy and travels to London to take it one step further: kill the queen herself. She is cast in William Shakespeare's newest play, which is to be performed in front of Her Majesty. But the play is a plot to destroy the rebellion, masterminded by fellow cast-member Toby Ellis, a young spy for the queen with secrets of his own. -- adapted from jacket"
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 3192,
+  "slug": "most-ardently-a-pride-prejudice-remix",
+  "title": "Most Ardently: A Pride & Prejudice Remix",
+  "year": 2024,
+  "authors": [
+   "Gabe Cole Novoa",
+   "gabe cole novoa"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"Jane Austen\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "In \"Most Ardently: A Pride & Prejudice Remix,\" a trans boy named Oliver Bennet navigates life in 1812 London, feeling trapped by societal expectations and forced to present as a girl. As he secretly explores his identity and finds love with Darcy, he faces the choice between conforming to societal norms or embracing his true self. This poignant reimagining of Jane Austen's classic story centers on themes of queerness and the struggle for personal freedom."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 5380,
+  "slug": "a-mouth-is-always-muzzled-six-dissidents-five-continents-and-the-art-of-resistance",
+  "title": "A Mouth is Always Muzzled: Six Dissidents, Five Continents, and the Art of Resistance",
+  "year": 2018,
+  "authors": [
+   "Natalie Hopkinson",
+   "natalie hopkinson"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Ruel Johnson\"",
+   "author: author X: \"John Berger\""
+  ],
+  "text": "As people consider how to respond to a resurgence of racist, xenophobic populism, A Mouth Is Always Muzzled tells an extraordinary story of the ways art brings hope in perilous times. Weaving disparate topics from sugar and British colonialism to attacks on free speech and Facebook activism and traveling a jagged path across the Americas, Africa, India, and Europe, Natalie Hopkinson, former culture writer for the Washington Post and The Root, argues that art is where the future is negotiated. Part post-colonial manifesto, part history of British Caribbean, part exploration of art in the modern world, A Mouth Is Always Muzzled is a dazzling analysis of the insistent role of art in contemporary politics and life. In crafted, well-honed prose, Hopkinson knits narratives of culture warriors: painter Bernadette Persaud, poet Ruel Johnson, historian Walter Rodney, novelist John Berger, and provocative African American artist Kara Walker, whose homage to the sugar trade Sugar Sphinx electrified American audiences. A Mouth Is Always Muzzled is a moving meditation documenting the artistic legacy generated in response to white supremacy, brutality, domination, and oppression. In the tradition of Paul Gilroy, it is a cri de coeur for the significance of politically bold--even dangerous--art to all people and nations."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 6248,
+  "slug": "how-the-red-sun-rose",
+  "title": "How the Red Sun Rose",
+  "year": 2000,
+  "authors": [
+   "Gao Hua",
+   "高华"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"1900 Book\" vs 2000",
+   "year: \"published in 2018\" vs 2000"
+  ],
+  "text": "How the Red Sun Rose: The Origins and Development of the Yan'an Rectification Movement, 1930–1945, is a history book written by Gao Hua and published by the Chinese University of Hong Kong Press in 2000. It documents the origins and consequences of the Yan'an Rectification Movement as well as the ascendance of Mao Zedong as the paramount leader of the Chinese Communist Party (CCP). The book is banned in the People's Republic of China.\nGao's book starts with Mao's elimination of the Anti-Bolshevik League and elaborates on the vicissitudes of Mao's career within the CCP, featuring his conflict with the Soviet-trained Wang Ming (1937–1941). After defeating Wang, Mao launched the Yan'an Rectification Movement (1942–1945)—the focus of Gao's book.\nGao's book moved scholarly understanding of the Yan'an Rectification Movement from the earlier Party-line narratives of Edgar Snow and other scholars. The book's English version, translated by Stacy Mosher and Guo Jian and published in 2018, received the Joseph Levenson Post-1900 Book Prize's Honorable Mention in 2020."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 7119,
+  "slug": "jiao-yu-yan",
+  "title": "Jiao yu yan",
+  "year": 1982,
+  "authors": [
+   "Zhong Mingxin",
+   "zhong mingxin"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"John Allen Paulos\", eigen auteur ontbreekt",
+   "year: \"1988 book\" vs 1982"
+  ],
+  "text": "Mathematical Illiteracy and its Consequences is a 1988 book by mathematician John Allen Paulos about innumeracy (deficiency of numeracy) as the mathematical equivalent of illiteracy: incompetence with numbers rather than words. Innumeracy is a problem with many otherwise educated and knowledgeable people."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 8239,
+  "slug": "crazy-messy-beautiful",
+  "title": "Crazy Messy Beautiful",
+  "year": 2017,
+  "authors": [
+   "Carrie Arcos",
+   "carrie arcos"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Pablo Neruda\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "Sixteen-year-old Neruda Diaz, influenced by his namesake, Chilean poet Pablo Neruda, yearns to fall in love but has yet to find the right girl."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 9943,
+  "slug": "dracula-in-love",
+  "title": "Dracula in Love",
+  "year": 2010,
+  "authors": [
+   "Karen Essex",
+   "karen essex"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"Bram Stoker\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "Mina Murray recounts the intimate details of what transpired between her and the Count: a passionate affair that has linked them through the centuries, and her rebellion against her frightening preternatural powers. Set in Victorian England, the story follows Mina through bedrooms, cemeteries, and asylum chambers as she faces a decision she has avoided for almost a millennium. It presents Mina’s side of the events recounted in Bram Stoker’s classic novel."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 10043,
+  "slug": "god-bless-you-mr-rosewater-or-pearls-before-swine",
+  "title": "God Bless You, Mr. Rosewater: or, Pearls Before Swine",
+  "year": 1965,
+  "authors": [
+   "Kurt Vonnegut",
+   "kurt vonnegut"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kilgore Trout\"",
+   "author: author X: \"Theodore Sturgeon\""
+  ],
+  "text": "Second only to Slaughterhouse-Five of Vonnegut's canon in its prominence and influence, God Bless You, Mr. Rosewater (1965) presents Eliot Rosewater, an itinerant, semi-crazed millionaire wandering the country in search of heritage and philanthropic outcome, introducing the science fiction writer Kilgore Trout to the world and Vonnegut to the collegiate audience which would soon make him a cult writer.\r\n\r\nTrout, modeled according to Vonnegut on the science fiction writer Theodore Sturgeon (with whom Vonnegut had an occasional relationship) is a desperate, impoverished but visionary hack writer who functions for Eliot Rosewater as both conscience and horrid example. Rosewater, seeking to put his inheritance to some meaningful use (his father was an entrepreneur), tries to do good within the context of almost illimitable cynicism and corruption.\r\n\r\nIt is in this novel that Rosewater wanders into a science fiction conference – an actual annual event in Milford, Pennsylvania – and at the motel delivers his famous monologue evoked by science fiction writers and critics for almost half a century: \"None of you can write for sour apples... but you're the only people trying to come to terms with the really terrific things which are happening today.\" Money does not drive Mr. Rosewater (or the corrupt lawyer who tries to shape the Rosewater fortune) so much as outrage at the human condition.\r\n\r\nThe novel was adapted for a 1979 Alan Menken musical. The novel is told mostly thru a collection of short stories dealing with Eliot's interactions with the citizens of Rosewater County, usually with the last sentence serving as a punch line. The antagonist's tale, Mushari's, is told in a similar short essay fashion. The stories reveal different hypocrisies of humankind in a darkly humorous fashion."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 10974,
+  "slug": "one-step-forward-two-steps-back",
+  "title": "One Step Forward, Two Steps Back",
+  "year": 1947,
+  "authors": [
+   "Vladimir Lenin",
+   "lenin"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1907\" vs 1947",
+   "year: \"originally published in 1904\" vs 1947"
+  ],
+  "text": "Lenin devoted several months to the writing of One Step Forward Two Steps Back (The Crisis in Our Party), making a careful study of the minutes and resolutions of the Second Party Congress, of the speeches of each of the delegates and the political groupings at the Congress, and of the Central Committee and Party Council documents.\r\n\r\nThe book evoked fury among the Mensheviks. Plekhanov demanded that the Central Committee disavow it. The conciliators on the Central Committee tried to prevent its publication and circulation.\r\n\r\nThough published abroad, One Step Forward, Two Steps Back had a wide circulation among advanced workers in Russia. Copies of the book were found during arrests and house-searches in Moscow St. Petersburg, Riga, Saratov, Tula, Orel, Ufa, Perm, Kostroma Shchigri, Shavli (Kovno Gubernia), and elsewhere. Lenin included the book in the Twelvee Years collection published in 1907 (the date on the title-page is 1908), omitting sections J, K, L, M, O, and P making abridgements in other sections, and adding a few explanatory notes.\r\n\r\nThe present edition contains the full text as originally published in 1904 and all the additions made by the author in 1907. (from The Internet Marxist Archive Marxists.org)"
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 16459,
+  "slug": "married-giftas",
+  "title": "Married (Giftas)",
+  "year": 1884,
+  "authors": [
+   "August Strindberg",
+   "august strindberg"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Henrik Ibsen\" (bekende auteur in DB)",
+   "year: \"1879 play\" vs 1884"
+  ],
+  "text": "Getting Married (Swedish: Giftas) is a collection of short stories by the Swedish writer August Strindberg. The first volume was first published on 27 September 1884 and contained twelve stories depicting \"twenty marriages of every variety,\" some of which present women in an egalitarian light. The volume also contained a long preface, in which, in addition to his support for women's rights, Strindberg offered criticisms of the campaign (such as its class bias), as well as of Henrik Ibsen's 1879 play A Doll's House (the collection contains a story entitled \"A Doll's House\"). Strindberg finished a second volume of stories, dealing in part with \"all the less common forms of 'marriage'\" such as \"pederasty and lesbianism,\" in the summer of 1885. After a delay caused by the unwillingness of printers and distributors to handle such a controversial volume, it was published in October 1886. While the first two stories are as sympathetic to women as some of those in the first volume, many border on misogyny. Its preface blamed women for religious persecution, war, and all of history's other misfortunes. Both volumes were written at a time when Strindberg was still married to Siri von Essen, though..."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 16719,
+  "slug": "taiwans-400-year-history",
+  "title": "Taiwan's 400 Year History",
+  "year": 1962,
+  "authors": [
+   "Su Beng",
+   "su beng"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1986\" vs 1962",
+   "year: \"published in 2004\" vs 1962"
+  ],
+  "text": "Taiwan's 400 Year History: The Origins and Continuing Development of the Taiwanese Society and People (Chinese: 台灣人四百年史; pinyin: Táiwān Rén Sìbǎi Nián Shǐ; Pe̍h-ōe-jī: Tâi-oân-lâng 400 Nî Sú; lit. 'Taiwanese people's 400-year history', also known as Modern History of Taiwanese in 400 Years) is a book about the people's history of Taiwan, written by Su Beng, one of the pioneers of Taiwan independence movement.\nSu Beng wrote in the forewords to the Japanese edition that he chose to title the book after \"Taiwanese people\" as opposed to \"Taiwan\" itself because the oral history he received was too different from existing literature written from a \"colonizer perspective\". Su Beng felt many advocators of the Taiwan independence movement did not understand the history of Taiwan well, and spent three years writing, in Japanese, the original version of Modern History of Taiwanese in 400 Years in 1962. After another six years, he finished the Chinese version, and the English version was published in 1986. In 1999, he added an appendix for Chinese version. A revised Chinese edition was published in 2004.\nA third of the book criticizes the ruling characteristics of Kuomintang. The book also analyzes..."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 23998,
+  "slug": "city-of-thieves-london",
+  "title": "City of Thieves",
+  "year": 2022,
+  "authors": [
+   "Alex London",
+   "alex london"
+  ],
+  "source": "manual",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"David Benioff\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "The first Battle Dragons novel (Scholastic, 2022), a middle-grade fantasy set in Drakopolis, a city where criminal gangs run night-time dragon battles. Abel has always loved dragons, but after a disastrous dragon-rider exam he seems destined never to fly one — until the night his sister appears at his window with a secret and a stolen dragon. Not to be confused with David Benioff's novel of the same title."
+ },
+ {
+  "field": "description_book",
+  "tier": "strong",
+  "score": 4,
+  "id": 25541,
+  "slug": "moby-dick-or-the-whale-a-literary-classic-told-in-tweets-for-the-21st-century-audience",
+  "title": "#Moby-Dick, or, the whale: a literary classic told in tweets for the 21st-Century audience",
+  "year": null,
+  "authors": [
+   "Mike Bezemek",
+   "mike bezemek"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Herman Melville\" (bekende auteur in DB), eigen auteur ontbreekt"
+  ],
+  "text": "Moby Dick is regularly hailed as one of the greatest works of American literature. But suppose Ishmael had instead shared his tale in tweets? #Moby-Dick or The Whale in Tweets hilariously reimagines Herman Melville's classic whaling novel in just 200 tweets, each 140 characters or less. Ishmael here! Went broke in NYC, Super bored with land (damp drizzly soul,) I'm going to sea! #callme #whalingvoyage In this witty abridgment, mad captain Ahab's quest for vengeance upon a white whale is retold with Internet acronyms. The plight of the Pequod and its motley crew is punctuated by the occasional emoji. And Ishmael ponders whaling and humanity with hashtags. Including an appendix that presents the original passages upon which each tweet is derived, #Moby Dick offers modern readers an entertaining and accessible companion to a great American classic."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 101,
+  "slug": "shame-taslima-nasrin",
+  "title": "Shame",
+  "year": 1993,
+  "authors": [
+   "Taslima Nasrin",
+   "taslima nasrin"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Salman Rushdie\" (bekende auteur in DB)"
+  ],
+  "text": "The animosity and bloodletting between Muslim and Hindu extremists on the Indian subcontinent are centuries old. But when the 450-year-old Babri mosque in Ayodhya (southeast of Delhi) was destroyed by Hindu fundamentalists in 1992, it let loose a worldwide wave of Muslim reprisals against all Hindus - a reign of terror that extended even to Bangladesh's small Hindu community.\n\nThese incidents form the background to Taslima Nasrin's explosive and courageous novel, Shame (Lajja in Bengali), describing the nightmarish fate of one family. Not since Salman Rushdie's Satanic Verses has a book provoked such mob violence, public outcries, and calls for the author's death. Following the initial appearance of Shame in Bangladesh, Dr. Nasrin was physically attacked and made the object of hate campaigns.\n\nHer book so angered Muslim leaders that they placed her under a fatwa, or holy judgment, offering thousands of dollars to anyone who would kill her. Dr. Nasrin went into hiding until, with the aid of American and European Union authorities, she was offered asylum in Sweden, where she currently lives. The fatwa, however, remains in effect.\n\nThe novel's title, Lajja, bespeaks the author's shame at human degradation, her shame both for a government which could not protect the Hindu minority, and for her fellow citizens. It is the indictment of a nation - indeed, an entire religion. Dr. Nasrin calls Shame the \"testament\" of a writer determined, despite the danger she faces, to speak out in favor of Islamic reform, religious tolerance, and freedom of expression, and against Muslim extremism and other forms of fanaticism."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 619,
+  "slug": "daring-to-drive",
+  "title": "Daring to Drive",
+  "year": 2017,
+  "authors": [
+   "Manal al-Sharif",
+   "manal al sharif"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Saudi Arabian\", eigen auteur ontbreekt"
+  ],
+  "text": "A memoir by a Saudi Arabian woman who became the unexpected leader of a movement to support women's rights describes how fundamentalism influenced her radical religious beliefs until her education, a job, and legal contradictions changed her perspectives."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 695,
+  "slug": "the-power-of-the-powerless",
+  "title": "The Power of the Powerless",
+  "year": 1978,
+  "authors": [
+   "Václav Havel",
+   "vaclav havel"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: written by: \"Arthur Miller\" (bekende auteur in DB)"
+  ],
+  "text": "The Power of the Powerless (Czech: Moc bezmocných) is an expansive political essay written in October 1978 by the Czech dramatist, political dissident, and later statesman, Václav Havel.\nThe essay dissects the nature of communist regimes of the time, life within such a regime, and how by their very nature, such regimes can create dissidents of ordinary citizens. The essay goes on to discuss ideas and possible actions by loose communities of individuals linked by a common cause, such as human-rights petition Charter 77.\nOfficially suppressed, the essay was circulated in samizdat form and translated into multiple languages. It became a manifesto for dissidents in Czechoslovakia, Poland, and other communist states.\nThe essay was first translated into English by Paul Wilson and published by Ladislav Matejka and Benjamin Stolz in the University of Michigan Department of Slavic Languages and Literature's 1983 edition of Cross Currents. The essay appeared alongside a monologue written by Arthur Miller titled \"I Think About You A Great Deal\" to be performed at the Festival d'Avignon as an expression of solidarity with Havel. \nIn 1985 the essay was published as part of a volume of essays edited..."
+ },
+ {
+  "field": "description_ban",
+  "tier": "weak",
+  "score": 3,
+  "id": 1046,
+  "slug": "the-bargaining-for-israel",
+  "title": "The Bargaining for Israel: In the Shadow of Armageddon",
+  "year": 1996,
+  "authors": [
+   "Anonymous",
+   "anonymous"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Mona Johulan\", eigen auteur ontbreekt"
+  ],
+  "text": "Mona Johulan's book on Israel and Christian eschatology, banned in Malaysia in 2007 by the Home Ministry under the Printing Presses and Publications Act 1984 as part of a wave of 18 books dealing with Islam and interfaith matters. ARTICLE 19 documented the ban as a restriction on freedom of expression."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 1503,
+  "slug": "finders-keepers",
+  "title": "Finders Keepers",
+  "year": 2014,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"John Rothstein\", eigen auteur ontbreekt"
+  ],
+  "text": "Overview: Wake up, genius. So announces deranged fan Morris Bellamy to iconic author John Rothstein, who once created the famous character Jimmy Gold and hasn't released anything since. Morris is livid, not just because his favorite writer has stopped publishing, but because Jimmy Gold ended up as a sellout. Morris kills his idol and empties his safe of cash, but the real haul is a collection of notebooks containing John Rothstein's unpublished work - including at least one more Jimmy Gold novel. Morris hides everything away before being locked up for another horrific crime. But upon Morris's release thirty-five years later, he's about to discover that teenager Pete Saubers has already found the stolen treasure-and no one but former police detective Bill Hodges, along with his trusted associates Holly Gibney and Jerome Robinson, stands in the way of his vengeance."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 2521,
+  "slug": "stargazer",
+  "title": "Stargazer",
+  "year": 2010,
+  "authors": [
+   "Claudia Gray",
+   "claudia gray"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Robert Bly\", eigen auteur ontbreekt"
+  ],
+  "text": "The great Persian poet Hafez is so beloved in Iran that almost every family there keeps his Divan close at hand. For some fifteen years, esteemed American poet and author Robert Bly has worked with the great Islamic scholar Leonard Lewisohn to produce this translation, which for the first time captures Hafez's nimbleness, his fierce humor, his astonishing range of thought, and his delight in love — enabling English speakers to fully appreciate the true genius of this master of the ghazal form, one of the greatest inventions in the history of poetry."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 2916,
+  "slug": "atrocities-in-action",
+  "title": "Atrocities in Action",
+  "year": 2021,
+  "authors": [
+   "Kevin P. Winn",
+   "kevin p winn"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kelisa Wing\", eigen auteur ontbreekt"
+  ],
+  "text": "The Racial Justice in America: Histories series explores moments and eras in America's history that have been ignored or misrepresented in education due to racial bias. Atrocities in Action explores the various forms of violent and cruel oppression Black people have endured over the years in a comprehensive, honest, and age-appropriate way. Developed in conjunction with educator, advocate, and author Kelisa Wing to reach children of all races and encourage them to approach our history with open eyes and minds. Books include 21st Century Skills and content, as well as activities created by Wing. Also includes a table of contents, glossary, index, author biography, sidebars, educational matter, and activities."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 3090,
+  "slug": "how-can-i-be-an-ally",
+  "title": "How Can I Be An Ally",
+  "year": 2021,
+  "authors": [
+   "El-Mekki Fatima",
+   "el mekki fatima"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kelisa Wing\", eigen auteur ontbreekt"
+  ],
+  "text": "Race in America has been avoided in children's education for too long. How Can I Be an Ally? explores the idea of how people can use their privilege to advance the culture of inclusion in a comprehensive, honest, and age-appropriate way. Developed in conjunction with educator, advocate, and author Kelisa Wing to reach children of all races and encourage them to approach race issues with open eyes and minds. Includes 21st Century Skills and content, as well as a PBL activity across the Racial Justice in America series. Also includes a table of contents, glossary, index, author biography, sidebars, educational matter, and activities."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 3227,
+  "slug": "racial-justice-in-america-topics-for-change",
+  "title": "Racial Justice in America: Topics for Change",
+  "year": 2021,
+  "authors": [
+   "Hedreich Nichols",
+   "hedreich nichols"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kelisa Wing\", eigen auteur ontbreekt"
+  ],
+  "text": "Topics on race in America have been avoided in children's education for too long--allowing racist systems to continue to thrive. Racial Justice in America: Topics for Change explores current questions around race in comprehensive, honest, and age-appropriate ways. Developed in conjunction with educator, advocate, and author Kelisa Wing to reach children of all races and encourage them to approach race issues with open eyes and minds."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 3273,
+  "slug": "the-feminism-book",
+  "title": "The Feminism Book",
+  "year": null,
+  "authors": [
+   "Georgie Carroll",
+   "georgie carroll"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Mary Wollstonecraft\", eigen auteur ontbreekt"
+  ],
+  "text": "From Goodreads:\r\nWriting in an age when the call for the rights of man had brought revolution to America and France, Mary Wollstonecraft produced her own declaration of female independence in 1792. Passionate and forthright, A Vindication of the Rights of Woman attacked the prevailing view of docile, decorative femininity, and instead laid out the principles of emancipation: an equal education for girls and boys, an end to prejudice, and for women to become defined by their profession, not their partner. Mary Wollstonecraft's work was received with a mixture of admiration and outrage - Walpole called her 'a hyena in petticoats' - yet it established her as the mother of modern feminism."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 3328,
+  "slug": "what-is-white-privilege",
+  "title": "What Is White Privilege?",
+  "year": 2021,
+  "authors": [
+   "Leigh Ann Erickson",
+   "leigh ann erickson"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kelisa Wing\", eigen auteur ontbreekt"
+  ],
+  "text": "Race in America has been avoided in children's education for too long. What Is White Privilege? explores the concept of systemic and intrinsic racism in a comprehensive, honest, and age-appropriate way. Developed in conjunction with educator, advocate, and author Kelisa Wing to reach children of all races and encourage them to approach race issues with open eyes and minds. Includes 21st Century Skills and content, as well as a PBL activity across the Racial Justice in America series. Also includes a table of contents, glossary, index, author biography, sidebars, educational matter, and activities."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 4233,
+  "slug": "jean-michel-basquiat",
+  "title": "Jean-Michel Basquiat",
+  "year": 2015,
+  "authors": [
+   "Eleanor Nairne",
+   "eleanor nairne"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Glenn O'Brien\", eigen auteur ontbreekt"
+  ],
+  "text": "Basquiat first came to prominence when he collaborated with Al Diaz to spray-paint enigmatic statements under a pseudonym. He went on to work on collages, Xerox art, postcards, performances, and music before establishing his reputation as one of the most important painters of his generation. Accompanying a major exhibition at the Barbican Art Gallery, this book opens with introductory essays from the curators, which place his practice in a wider art historical context and look at his career through the lens of performance. Six thematic chapters offer new research, with essays from poet Christian Campbell; curator Carlo McCormick on New York/New Wave; writer Glenn O'Brien on the downtown scene; academic Jordana Moore Saggese on Basquiat's relationship to film and television; and music scholar Francesco Martinelli on Basquiat's obsession with jazz."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 4490,
+  "slug": "beginnings-the-fall-of-gilead",
+  "title": "Beginnings - The Fall of Gilead",
+  "year": 2024,
+  "authors": [
+   "Robin Furth",
+   "robin furth"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: author X: \"Peter David\" (bekende auteur in DB)"
+  ],
+  "text": "Enter once more the world of Roland Deschain—and the world of the Dark Tower...now presented in a stunning graphic novel form that will unlock the doorways to terrifying secrets and bold storytelling as part of the dark fantasy masterwork and magnum opus from #1 New York Times bestselling author Stephen King. “The man in black fled across the desert, and the gunslinger followed.” With these unforgettable words, millions of readers were introduced to Stephen King’s iconic character Roland Deschain of Gilead. Roland is the last of his kind, a “gunslinger” charged with protecting whatever goodness and light remains in his world—a world that “moved on,” as they say. In this desolate reality—a dangerous land filled with ancient technology and deadly magic, and yet one that mirrors our own in frightening ways—Roland is on a spellbinding and soul-shattering quest to locate and somehow save the mystical nexus of all worlds, all universes: the Dark Tower. Now, in the graphic novel series Stephen King’s The Dark Tower: Beginnings, originally published by Marvel Comics in single-issue form and creatively overseen by Stephen King himself, the full story of Roland's troubled past and coming-of-age is revealed. Sumptuously drawn by Jae Lee and Richard Isanove, plotted by longtime Stephen King expert Robin Furth, and scripted by New York Times bestselling author Peter David, Beginnings is an extraordinary and terrifying journey into Roland’s origins—ultimately serving as the perfect introduction for new readers to Stephen King’s modern literary classic The Dark Tower, while giving longtime fans thrilling adventures merely hinted at in his blockbuster novels. This boxed set includes the complete graphic novel series BEGINNINGS: THE GUNSLINGER BORN  THE LONG ROAD HOME  TREACHERY  THE FALL OF GILEAD  THE BATTLE OF JERICHO HILL"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 4743,
+  "slug": "the-drawing-of-the-three-bitter-medicine",
+  "title": "The Drawing of the Three - Bitter Medicine",
+  "year": 2024,
+  "authors": [
+   "Robin Furth",
+   "robin furth"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Stephen King's\", eigen auteur ontbreekt"
+  ],
+  "text": "\"Marvel's exploration of author Stephen King's dark fantasy world continues, with a brand new chapter in the story of Susannah Dean! The Gunslinger has taken Odetta Holmes to Midworld to join his quest to reach the Dark Tower. But little do Roland and Eddie know that Odetta has a dark side that poses a threat to everything!\"--Amazon."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 6529,
+  "slug": "pierre-joseph-proudhon-all-works",
+  "title": "Pierre-Joseph Proudhon — All works",
+  "year": null,
+  "authors": [
+   "Pierre-Joseph Proudhon",
+   "pierre joseph proudhon"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: work by: \"Karl Marx\" (bekende auteur in DB)"
+  ],
+  "text": "The Poverty of Philosophy (French: Misère de la philosophie) is a book by Karl Marx published in Paris and Brussels in 1847, where he lived in exile from 1843 until 1849. It was originally written in French as a critique of the economic and philosophical arguments of French anarchist Pierre-Joseph Proudhon set forth in his 1846 book The System of Economic Contradictions, or The Philosophy of Poverty.\n\n(Source: Wikipedia)"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 7358,
+  "slug": "c-o-s-hansard",
+  "title": "C. O.'s Hansard",
+  "year": 1916,
+  "authors": [
+   "Central Board for Conscientious Objectors",
+   "central board for conscientious objectors"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1800\" vs 1916",
+   "form: \"novel\" vs genres political-non-fiction"
+  ],
+  "text": "A politically-charged satire on Anglo-Irish landlords, Castle Rackrent is a critically-acclaimed and thoroughly enjoyable novel. The social commentary critiques not only class but also gender roles, acutely discussing the marginalization of women in the eighteenth century. In Castle Rackrent, published in 1800, the Irish Catholic bourgeoisie rise to power."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 7746,
+  "slug": "thats-not-what-happened",
+  "title": "That's Not What Happened",
+  "year": 2018,
+  "authors": [
+   "Kody Keplinger",
+   "kody keplinger"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Now Sarah\", eigen auteur ontbreekt"
+  ],
+  "text": "It's been three years since the Virgil County High School Massacre. Three years since my best friend, Sarah, was killed in a bathroom stall during the mass shooting. Everyone knows Sarah's story--that she died proclaiming her faith.\r\n\r\nBut it's not true.\r\n\r\nI know because I was with her when she died. I didn't say anything then, and people got hurt because of it. Now Sarah's parents are publishing a book about her, so this might be my last chance to set the record straight...but I'm not the only survivor with a story to tell about what did--and didn't--happen that day.\r\n\r\nExcept Sarah's martyrdom is important to a lot of people, people who don't take kindly to what I'm trying to do. And the more I learn, the less certain I am about what's right. I don't know what will be worse: the guilt of staying silent or the consequences of speaking up..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 7783,
+  "slug": "in-the-wild-light",
+  "title": "In the Wild Light",
+  "year": 2021,
+  "authors": [
+   "Jeff Zentner",
+   "jeff zentner"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Brittany Cavallaro\" (bekende auteur in DB)"
+  ],
+  "text": "In the Wild Light is a 2021 coming-of-age novel by award-winning American author Jeff Zentner. In 2022, In the Wild Light won the Amelia Elizabeth Walden Award for young adult novels. It was also in the 2021 Cybils Young Adult fiction finalists, the 2021 AML award Young Adult Novel finalists, and the 2021 Earphone Award for its audiobook read by Michael Crouch. The Young Adult Library Services Association listed it in the Top Ten Best Fiction for Young Adults in 2022. The novel is described as a spiritual sequel to his previous award-winning book The Serpent King.\nThe writing of this book, including writing poetry the characters write and reflect on, consequently inspired Zentner to write a novel of verse Sunrise Nights with author Brittany Cavallaro who has a M.F.A in poetry from the University of Wisconsin-Madison."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 8125,
+  "slug": "the-dharma-bums",
+  "title": "The Dharma Bums",
+  "year": 1950,
+  "authors": [
+   "Jack Kerouac",
+   "jack kerouac"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Beat Generation\"",
+   "year: \"1958 novel\" vs 1950"
+  ],
+  "text": "The Dharma Bums is a 1958 novel by Beat Generation author Jack Kerouac. The basis for the novel's semi-fictional accounts are events occurring years after the events of On the Road. The main characters are the narrator Ray Smith, based on Kerouac, and Japhy Ryder, based on the poet and essayist Gary Snyder, who was instrumental in Kerouac's introduction to Buddhism in the mid-1950s.\r\n\r\nThe book concerns duality in Kerouac's life and ideals, examining the relationship of the outdoors, mountaineering, hiking, and hitchhiking through the west US with his \"city life\" of jazz clubs, poetry readings, and drunken parties. The protagonist's search for a \"Buddhist\" context to his experiences (and those of others he encounters) recurs throughout the story. The book had a significant influence on the Hippie counterculture of the 1960s."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 9606,
+  "slug": "the-secret-garden-on-81st-street-a-modern-graphic-retelling-of-the-secret-garden",
+  "title": "The Secret Garden on 81st Street: A Modern Graphic Retelling of The Secret Garden",
+  "year": 2023,
+  "authors": [
+   "Ivy Noelle Weir",
+   "ivy noelle weir"
+  ],
+  "source": "ai_consensus",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"Frances Hodgson Burnett\", eigen auteur ontbreekt"
+  ],
+  "text": "The Secret Garden on 81st Street: A Modern Graphic Retelling of The Secret Garden is a graphic novel adaptation of Frances Hodgson Burnett's classic work. Set in contemporary New York City, the story follows Mary Lennox, who is sent to live with her uncle after the death of her parents. While adjusting to her new life, Mary discovers a hidden garden in her uncle's apartment building. The narrative includes characters Martha and Colin, who play significant roles in Mary's journey."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 10242,
+  "slug": "the-thirteenth-tale",
+  "title": "The Thirteenth Tale",
+  "year": 2006,
+  "authors": [
+   "Diane Setterfield",
+   "diane setterfield"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Vida Winter\", eigen auteur ontbreekt"
+  ],
+  "text": "Sometimes, when you open the door to the past, what you confront is your destiny.\r\nReclusive author Vida Winter, famous for her collection of twelve enchanting stories, has spent the past six decades penning a series of alternate lives for herself. Now old and ailing, she is ready to reveal the truth about her extraordinary existence and the violent and tragic past she has kept secret for so long. Calling on Margaret Lea, a young biographer troubled by her own painful history, Vida disinters the life she meant to bury for good. Margaret is mesmerized by the author's tale of gothic strangeness -- featuring the beautiful and willful Isabelle, the feral twins Adeline and Emmeline, a ghost, a governess,a topiary garden and a devastating fire. Together, Margaret and Vida confront the ghosts that have haunted them while becoming, finally, transformed by the truth themselves."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 10608,
+  "slug": "memoirs-of-a-russian-princess",
+  "title": "Memoirs of a Russian Princess",
+  "year": 1967,
+  "authors": [
+   "Katoumbah Pasha",
+   "katoumbah pasha"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"1890 erotic novel\" vs 1967",
+   "form: \"novel\" vs genres memoir"
+  ],
+  "text": "Memoirs of a Russian Princess is an 1890 erotic novel written by an anonymous author known as \"Katoumbah Pasha\" or \"Pasha Katoumbah.\" The book is set in Russia during the late 18th century and is purportedly based on the intimate diary of \"Vavara Softa\", the daughter of a powerful Russian boyar named \"Dimitri\".\nIt was also published in French, Spanish, Japanese and Dutch and was reprinted in English in 1907 and in the 1930s. It was reprinted in 1967 by Grove Press.\nIt is included in a Dutch anthology or erotic fiction in 1983."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 14751,
+  "slug": "retour-de-lu-r-s-s",
+  "title": "Retour de l’U.R.S.S.",
+  "year": 1936,
+  "authors": [
+   "André Gide",
+   "andre gide"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Maxim Gorky\" (bekende auteur in DB)"
+  ],
+  "text": "Retour de l’U.R.S.S. is a travel narrative by André Gide, published in November 1936, where he shares his critical impressions of the Soviet Union under Stalin. The book reflects Gide's initial enthusiasm for communism, which turned into criticism as he observed the regime's repression of dissenting voices. Accompanied by several leftist writers, Gide arrived in Moscow shortly before the funeral of the prominent writer Maxim Gorky."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 16513,
+  "slug": "time-forward",
+  "title": "Time, Forward!",
+  "year": 1932,
+  "authors": [
+   "Valentin Kataev",
+   "valentin kataev"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Vladimir Mayakovsky\" (bekende auteur in DB)"
+  ],
+  "text": "Time, Forward! (Russian: Время, вперёд!, Vremya, vperyod!) is a 1965 Soviet part industrial drama film directed by Sofiya Milkina and Mikhail Schweitzer based on the 1932 novel and a screenplay by Valentin Kataev. The film was produced by Mosfilm, a unit of the State Committee for Cinematography (Goskino). The famous musical score was composed by Georgy Sviridov.\nThe title is derived from Vladimir Mayakovsky's play The Bathhouse (Russian: Баня).\nThe film is set in the 1930s, depicting one day of the construction work of Magnitogorsk Iron and Steel Works (or Magnitka). The characters are construction workers and Komsomol members who are eager to work. Learning that their colleagues in Kharkov have set a record, they are mobilized in order to beat them. Everyone at the construction site has embraced socialist competition. They are ready to win at any cost to speed up construction and complete the work on time. A Moscow journalist comes to cover the scope of the great construction project, seeking a hero for his story."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 17053,
+  "slug": "the-godfather",
+  "title": "The Godfather",
+  "year": 1969,
+  "authors": [
+   "Mario Puzo",
+   "mario puzo"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Honoré de Balzac\" (bekende auteur in DB)"
+  ],
+  "text": "The Godfather is a crime novel by American author Mario Puzo. Originally published in 1969 by G. P. Putnam's Sons, the novel details the story of a fictional Mafia family in New York City (and Long Beach, New York), headed by Vito Corleone. Puzo's dedication for The Godfather is \"For Anthony Cleri\". The novel's epigraph is by the French author Honoré de Balzac: \"Behind every great fortune there is a crime.\" The novel covers the years 1945 to 1955 and includes the back story of Vito Corleone from early childhood to adulthood.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n\r\n - [The Godfather / The Fortunate Pilgrim](https://openlibrary.org/works/OL7920005W)\r\n - [The Godfather / The Last Don](https://openlibrary.org/works/OL1673242W)"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 18951,
+  "slug": "considering-hate-violence-goodness-and-justice-in-american-culture-and-politics",
+  "title": "Considering Hate: Violence, Goodness, and Justice in American Culture and Politics",
+  "year": 2015,
+  "authors": [
+   "Kay Whitlock",
+   "kay whitlock"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Michael Bronski\" (bekende auteur in DB)"
+  ],
+  "text": "Considering Hate: Violence, Goodness, and Justice in American Culture and Politics by Kay Whitlock critiques the prevalent \"hate frame\" in American society, which simplifies the complex motivations behind violence against marginalized groups. The book argues that this framework distorts our understanding of violence, obscures its root causes, and leads to ineffective remedies like increased policing and harsher punishments. Whitlock and co-author Michael Bronski invite readers to rethink justice through a lens of community and collective responsibility."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 19983,
+  "slug": "manner-die-im-keller-husten",
+  "title": "Männer, die im Keller husten",
+  "year": 1929,
+  "authors": [
+   "Hans Reimann",
+   "hans reimann"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Edgar Wallace\", eigen auteur ontbreekt"
+  ],
+  "text": "Männer, die im Keller husten, published in 1929, is a witty and knowledgeable parody of the works of British crime writer Edgar Wallace. The book contains seven texts, including stories and amusing essays, that retain their clever humor even after 90 years."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 23812,
+  "slug": "white-like-me-reflections-on-race-from-a-privileged-son",
+  "title": "White Like Me: Reflections On Race From A Privileged Son",
+  "year": null,
+  "authors": [
+   "Tim Wise",
+   "tim wise"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: written by: \"John Howard Griffin\" (bekende auteur in DB)"
+  ],
+  "text": "White Like Me: Reflections on Race from a Privileged Son is a book by activist and writer Tim Wise. It is a personal account examining white privilege and his conception of racism in American society through his experiences with his family and in his community. The title is based on the book Black Like Me written by John Howard Griffin."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 24227,
+  "slug": "now-that-were-men",
+  "title": "Now That We’re Men",
+  "year": 2016,
+  "authors": [
+   "Katie Cappiello",
+   "katie cappiello"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Jonathan Marc Sherman\", eigen auteur ontbreekt"
+  ],
+  "text": "A companion play to SLUT, Now That We're Men explores misogyny, double standards, and harmful expectations of masculinity through the perspectives of teenage boys on the cusp of adulthood. It examines how sexist culture harms young people and includes an afterword by playwright Jonathan Marc Sherman."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 24299,
+  "slug": "landline",
+  "title": "Landline",
+  "year": 2014,
+  "authors": [
+   "Rainbow Rowell",
+   "rainbow rowell"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Georgie McCool\", eigen auteur ontbreekt"
+  ],
+  "text": "\"Two days before they're supposed to visit his family in Omaha for Christmas, TV writer Georgie McCool tells her husband, Neal, that she has to stay in Los Angeles. She knows Neal will be upset -- but she doesn't expect him to pack up the kids and go without her. That night, Georgie discovers a way to communicate with Neal in the past. Is this an opportunity to fix her marriage before it starts...or should it never have happened?\"--"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 24389,
+  "slug": "i-didnt-stand-up",
+  "title": "I Didn't Stand Up",
+  "year": 2018,
+  "authors": [
+   "Lucy Falcone",
+   "lucy falcone"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: written by: \"Martin Miemoller\", eigen auteur ontbreekt"
+  ],
+  "text": "First they went after Jalal.But I'm not black -So I didn't stand up for him.Then they went after Mariana.I was born in this country -So I didn't stand up for her.A picture book inspired by the iconic poem \"First they came for Socialists\" written by Martin Miemoller in opposition to the oppressive Nazi regime, I Didn't Stand Up looks at common circumstances of oppression that children encounter through the eyes of the bystander - until he or she becomes the victim.Includes a history of Niemoller's poem and associated backmatter."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 24650,
+  "slug": "pop-art",
+  "title": "Pop Art",
+  "year": 2007,
+  "authors": [
+   "Christian Demilly",
+   "christian demilly"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Jasper Johns\", eigen auteur ontbreekt"
+  ],
+  "text": "Large, colorful, and bold, Pop Art is particularly appealing to younger viewers. This engaging introduction to the Pop Art movement--from its inception in the 1960s through the 1980s--takes readers on a colorful journey in which Coca Cola bottles, tubes of toothpaste, soup cans, shower curtains, movie stars, comic books, and cartoon characters are the stuff of creativity and inspiration. The book considers work by artists such as Jasper Johns, Roy Lichtenstein, Claes Oldenburg, Robert Rauschenberg, James Rosenquist, Edward Ruscha, and Andy Warhol. An inviting text and dynamic format reveals to young readers how art reflects the world around them and how they can create their own art through observations they make in their daily lives."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 24845,
+  "slug": "you-are-here-connecting-flights",
+  "title": "You Are Here: Connecting Flights",
+  "year": 2023,
+  "authors": [
+   "Ellen Oh",
+   "ellen oh"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: written by: \"Linda Sue Park\" (bekende auteur in DB)"
+  ],
+  "text": "An incident at a TSA security check point sows chaos and rumors, creating a chain of events that impacts twelve young Asian Americans in a crowded and restless airport. As their disrupted journeys crisscross and collide, they encounter fellow travelers--some helpful, some hostile--as they discover the challenges of friendship, the power of courage, the importance of the right word at the right time, and the unexpected significance of a blue Stratocaster electric guitar.\r\n\r\nTwelve powerhouse Asian American authors explore themes of identity and belonging in the entwined experiences of young people whose family roots may extend to East and Southeast Asia, but who are themselves distinctly American.\r\n\r\nWritten by Linda Sue Park, Erin Entrada Kelly, Grace Lin, Traci Chee, Mike Chen, Meredith Ireland, Mike Jung, Minh Le, Ellen Oh, Randy Ribay, Christina Soontornvat, and Susan Tan, and edited by Ellen Oh."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 24921,
+  "slug": "daemon-hall",
+  "title": "Daemon Hall",
+  "year": 2007,
+  "authors": [
+   "Andrew Nance",
+   "andrew nance"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: author X: \"R. U. Tremblin\", eigen auteur ontbreekt"
+  ],
+  "text": "Famous horror writer R. U. Tremblin visits Maplewood to hold a short-story contest. He invites the five finalists to spend a terrifying and deadly night with him in a haunted house."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 25704,
+  "slug": "chasing-chopin-a-musical-journey-across-three-centuries-four-countries-and-a-half-dozen-revolutions",
+  "title": "Chasing Chopin: A Musical Journey Across Three Centuries, Four Countries, and a Half-dozen Revolutions",
+  "year": null,
+  "authors": [
+   "Annik LaFarge",
+   "annik lafarge"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"George Sand\" (bekende auteur in DB)"
+  ],
+  "text": "A modern take on a classical icon: this original, entertaining, well-researched book uses the story of when, where, and how Chopin composed his most famous work, uncovering many surprises along the way and showing how his innovative music still animates popular culture centuries later. The Frédéric Chopin Annik LaFarge presents here is not the melancholy, sickly, romantic figure so often portrayed. The artist she discovered is, instead, a purely independent spirit: an innovator who created a new musical language, an autodidact who became a spiritually generous, trailblazing teacher, a stalwart patriot during a time of revolution and exile. In Chasing Chopin she follows in his footsteps during the three years, 1837–1840, when he composed his iconic “Funeral March”—dum dum da dum—using its composition story to illuminate the key themes of his life: a deep attachment to his Polish homeland; his complex relationship with writer George Sand; their harrowing but consequential sojourn on Majorca; the rapidly developing technology of the piano, which enabled his unique tone and voice; social and political revolution in 1830s Paris; friendship with other artists, from the famous Eugène Delacroix to the lesser known, yet notorious in his time, Marquis de Custine. Each of these threads—musical, political, social, personal—is woven through the “Funeral March” in Chopin’s Opus 35 sonata, a melody so famous it’s known around the world even to people who know nothing about classical music. But it is not, as LaFarge discovered, the piece of music we think we know. As part of her research into Chopin’s world, then and now, LaFarge visited piano makers, monuments, churches, and archives; she talked to scholars, jazz musicians, video game makers, software developers, music teachers, theater directors, and of course dozens of pianists. The result is extraordinary: an engrossing, page-turning work of musical discovery and an artful portrayal of a man whose work and life continue to inspire artists and cultural innovators in astonishing ways. A companion website, WhyChopin, presents links to each piece of music mentioned in the book, organized by chapter in the order in which it appears, along with photos, resources, videos, and more."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 26194,
+  "slug": "street-legal",
+  "title": "Street Legal",
+  "year": 2006,
+  "authors": [
+   "Bill Kent",
+   "bill kent"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Shep Ladderback\", eigen auteur ontbreekt"
+  ],
+  "text": "When Andy Cosicki is summoned to describe a murder she discovered, she finds a police lieutenant and the paper's lawyer, Michael McSloan, waiting to hear her story. Attorney Charles Muckler was trapped in his car while a truckload of wet sand was pumped into it. Soon McSloan is found dead at the foot of his high-rise apartment building, and Andy investigates which of his many enemies pushed him. Her concern for his disabled young son and for a boy who wrote to her \"Mr. Action\" column complicates the case. Obituary writer Shep Ladderback helps point her toward the killer."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 26889,
+  "slug": "the-woman-in-cabin-10",
+  "title": "The Woman in Cabin 10",
+  "year": 2016,
+  "authors": [
+   "Ruth Ware",
+   "ruth ware"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Lo Blacklock\", eigen auteur ontbreekt"
+  ],
+  "text": "Travel magazine writer Lo Blacklock has just been given the assignment of a lifetime: one week on a luxury cruise with only a handful of cabins. The sky is clear, the waters calm, and the elite guests jovial as the exclusive cruise ship, the Aurora, begins her voyage in the picturesque North Sea.\r\n\r\nAt first, Lo’s voyage is perfect, with a plush cabin, elegant dinner parties, and plenty of relaxation. But as the week wears on, frigid winds whip the deck, gray skies fall, and Lo witnesses what she can only describe as a dark and terrifying nightmare: a woman being thrown overboard. The problem? All passengers remain accounted for—and so, the ship sails on as if nothing has happened, despite Lo’s desperate attempts to convey that something has gone terribly, terribly wrong…"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 38192,
+  "slug": "godfather",
+  "title": "Godfather",
+  "year": null,
+  "authors": [
+   "M. Puzo",
+   "m puzo"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Honoré de Balzac\" (bekende auteur in DB)"
+  ],
+  "text": "The Godfather is a crime novel by American author Mario Puzo. Originally published in 1969 by G. P. Putnam's Sons, the novel details the story of a fictional Mafia family in New York City (and Long Beach, New York), headed by Vito Corleone. Puzo's dedication for The Godfather is \"For Anthony Cleri\". The novel's epigraph is by the French author Honoré de Balzac: \"Behind every great fortune there is a crime.\" The novel covers the years 1945 to 1955 and includes the back story of Vito Corleone from early childhood to adulthood.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n\r\n - [The Godfather / The Fortunate Pilgrim](https://openlibrary.org/works/OL7920005W)\r\n - [The Godfather / The Last Don](https://openlibrary.org/works/OL1673242W)"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 3,
+  "id": 38617,
+  "slug": "lady-chatterleys-daughter",
+  "title": "Lady Chatterley's Daughter",
+  "year": 1961,
+  "authors": [
+   "Patricia Robins",
+   "patricia robins"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"D. H. Lawrence\" (bekende auteur in DB)"
+  ],
+  "text": "Clare Mellors is the daughter of Constance, the former Lady Chatterley. Mysterious and attractive, Clare is a wartime VAD nurse, and is engaged to Robin Claye, an army officer. On the surface Clare appears to be happy. Like her contemporaries, she wants to love and be loved; to find the right man with whom to share her future after the war has ended. And it is what her parents want for her too. However, will the scandalous past of her parents, Oliver and Constance Mellors, continue to haunt her? What was the guilty secret which help her on the edge of a surging passion?\r\n\r\nThe sensational modern sequel to D. H. Lawrence's famous novel."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 4,
+  "slug": "1984",
+  "title": "1984",
+  "year": 1949,
+  "authors": [
+   "George Orwell",
+   "george orwell"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "subject: openingsonderwerp \"Nineteen Eighty-Four\""
+  ],
+  "text": "Nineteen Eighty-Four, commonly known as 1984, is a dystopian novel by George Orwell, published on June 8, 1949. Set in a totalitarian superstate called Oceania, the story explores themes of mass surveillance, government control, and the manipulation of truth, reflecting Orwell's concerns about authoritarianism and the consequences of a centralized economy. The novel is recognized as a significant work in twentieth-century literature."
+ },
+ {
+  "field": "description_ban",
+  "tier": "weak",
+  "score": 2,
+  "id": 132,
+  "slug": "sold-patricia-mccormick",
+  "title": "Sold",
+  "year": 2006,
+  "authors": [
+   "Patricia McCormick",
+   "patricia mccormick"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"2021 wave despite its National Book\" vs 2006"
+  ],
+  "text": "Sold, Patricia McCormick's novel about a Nepali girl trafficked into an Indian brothel, was placed on the ALA's Top 10 Most Challenged Books list in 2023 and 2024 for being \"claimed to be sexually explicit\" and for its depiction of rape. PEN America records removals from school libraries in 7 districts in 2021–22, 24 in 2022–23, 85 in 2023–24 and 20 in 2024–25 — making it one of the most-removed titles of the post-2021 wave despite its National Book Award finalist status."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 167,
+  "slug": "prisoner-of-the-state",
+  "title": "Prisoner of the State",
+  "year": 2009,
+  "authors": [
+   "Zhao Ziyang",
+   "赵紫阳"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: work by: \"General Secretary\""
+  ],
+  "text": "Prisoner of the State: The Secret Journal of Premier Zhao Ziyang is a memoir by the former General Secretary of the Chinese Communist Party, detailing his experiences and thoughts during the 1989 Tiananmen Square protests. Based on audio tapes recorded during his house arrest, the book reveals Zhao's attempts to advocate for dialogue with protesters and his opposition to the military crackdown, ultimately leading to his removal from power. It was published in English in May 2009, coinciding with the twentieth anniversary of the events."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 178,
+  "slug": "by-grand-central-station-i-sat-down-and-wept",
+  "title": "By Grand Central Station I Sat Down and Wept",
+  "year": 1945,
+  "authors": [
+   "Elizabeth Smart",
+   "elizabeth smart"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"George Barker\""
+  ],
+  "text": "By Grand Central Station I Sat Down and Wept is a 1945 novel in prose poetry by the Canadian author Elizabeth Smart (1913–1986). The work was inspired by Smart's passionate affair with the British poet George Barker (1913–1991)."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 227,
+  "slug": "the-handmaids-tale-the-graphic-novel",
+  "title": "The Handmaid's Tale: The Graphic Novel",
+  "year": 2019,
+  "authors": [
+   "Margaret Atwood",
+   "margaret atwood"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1985\" vs 2019"
+  ],
+  "text": "The Handmaid's Tale is a dystopian novel by Canadian author Margaret Atwood, published in 1985. It is set in a near-future New England, in a strongly patriarchal, totalitarian theonomic state, known as the Republic of Gilead, which has overthrown the United States government. The central character and narrator is a woman named Offred, one of the group known as \"handmaids\", who are forcibly assigned to produce children for the \"commanders\" — the ruling class of men in Gilead.\r\n\r\nThe novel explores themes of subjugated women in a patriarchal society, loss of female agency and individuality, and the various means by which they resist and attempt to gain individuality and independence.\r\n\r\nThe Handmaid's Tale won the 1985 Governor General's Award and the first Arthur C. Clarke Award in 1987; it was also nominated for the 1986 Nebula Award, the 1986 Booker Prize, and the 1987 Prometheus Award.\r\n\r\n\r\n----------\r\nAlso contained in:\r\n[Novels](https://openlibrary.org/works/OL24301311W)"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 372,
+  "slug": "lets-talk-about-it-the-teens-guide-to-sex-relationships-and-being-a-human-a-grap",
+  "title": "Let's Talk About It: The Teen's Guide to Sex, Relationships, and Being a Human (A Graphic Novel)",
+  "year": 2000,
+  "authors": [
+   "Erika Moen",
+   "erika moen"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"2021 non-fiction graphic novel\" vs 2000"
+  ],
+  "text": "Let's Talk About It: The Teen's Guide to Sex, Relationships, and Being a Human is a 2021 non-fiction graphic novel by Erika Moen and Matthew Nolan, designed as a comprehensive sex education guide for teenagers. The book features conversations between teen characters to address various topics related to sex and relationships. It has received positive reviews for its inclusivity but has also faced challenges and attempts to ban it from libraries and schools."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 374,
+  "slug": "the-testaments",
+  "title": "The Testaments",
+  "year": 2019,
+  "authors": [
+   "Margaret Atwood",
+   "margaret atwood"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"Best Fiction\""
+  ],
+  "text": "The Testaments is a 2019 novel by Margaret Atwood, serving as a sequel to The Handmaid's Tale. Set 15 years after the original, it is narrated by Aunt Lydia, Agnes Jemima, and Daisy, and explores their lives in the theocratic Republic of Gilead and Canada. The novel won the 2019 Booker Prize and was also recognized as the 'Best Fiction' novel in the Goodreads Choice Awards."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 428,
+  "slug": "slaughterhouse-five-the-graphic-novel",
+  "title": "Slaughterhouse-Five: The Graphic Novel",
+  "year": 2000,
+  "authors": [
+   "Kurt Vonnegut",
+   "kurt vonnegut"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"1969 science fiction novel\" vs 2000"
+  ],
+  "text": "Slaughterhouse-Five: The Graphic Novel is an adaptation of Kurt Vonnegut's 1969 science fiction novel, which explores the experiences of Billy Pilgrim, an American soldier and prisoner of war during the bombing of Dresden in 1945. The narrative intertwines elements of autobiography, dark humor, and science fiction, including time travel and extraterrestrial encounters, making it a significant work in American postmodern literature."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 455,
+  "slug": "you-a-novel-of-dark-obsession",
+  "title": "You: A Novel of Dark Obsession",
+  "year": 2014,
+  "authors": [
+   "Caroline Kepnes",
+   "caroline kepnes"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Guinevere Beck\""
+  ],
+  "text": "\"Love hurts... When aspiring writer Guinevere Beck strides into the East Village bookstore where Joe works, he's instantly smitten. Beck is everything Joe has ever wanted: She's gorgeous, tough, razor-smart, and as sexy as his wildest dreams. Beck doesn't know it yet, but she's perfect for him, and soon she can't resist her feelings for a guy who seems custom made for her. But there's more to Joe than Beck realizes, and much more to Beck than her oh-so-perfect facade. Their mutual obsession quickly spirals into a whirlwind of deadly consequences. A chilling account of unrelenting passion, Caroline Kepnes's You is a perversely romantic thriller that's more dangerously clever than any you've read before\"--"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 526,
+  "slug": "four-past-midnight",
+  "title": "Four Past Midnight",
+  "year": 1990,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Mort Rainey\""
+  ],
+  "text": "Four Past Midnight is a collection of novellas written by Stephen King in 1988 and 1989 and published in August 1990. It is his second book of this type, the first one being Different Seasons. The collection won the Bram Stoker Award in 1990 for Best Collection and was nominated for a Locus Award in 1991.\r\n    \r\nOne Past Midnight: \"[The Langoliers][1]\" takes a red-eye flight from L.A. to Boston into a most unfriendly sky. Only eleven passengers survive, but landing in an eerily empty world makes them wish they hadn't. Something's waiting for them, you see....\r\n    \r\nTwo Past Midnight: \"[Secret Window, Secret Garden][2]\" enters the suddenly strange life of writer Mort Rainey, recently divorced, depressed, and alone on the shore of Tashmore Lake. Alone, that is, until a figure named John Shooter arrives, pointing an accusing finger.\r\n    \r\nThree Past Midnight: \"[The Library Policeman][3]\" is set in Junction City, Iowa, an unlikely place for evil to be hiding. But for small businessman Sam Peebles, who thinks he may be losing his mind, another enemy is hiding there as well--the truth. If he can find it in time, he might stand a chance.\r\n    \r\nFour Past Midnight: The flat surface of a Polaroid photograph becomes for fifteen-year-old Kevin Delevan an invitation to the supernatural. Old Pop Merrill, Castle Rock's sharpest trader, wants to crash the party for profit, but \"[The Sun Dog][4],\" a creature that shouldn't exist at all, is a very dangerous investment.\r\n    \r\n\r\n  [1]: https://openlibrary.org/works/OL149138W/The_Langoliers\r\n  [2]: https://openlibrary.org/works/OL14917476W/Secret_Window_Secret_Garden\r\n  [3]: https://openlibrary.org/works/OL14917299W/The_Library_Policeman\r\n  [4]: https://openlibrary.org/works/OL14916850W/The_Sun_Dog"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 568,
+  "slug": "misery-stephen-king",
+  "title": "Misery",
+  "year": 1987,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Paul Sheldon\""
+  ],
+  "text": "Novelist Paul Sheldon has plans to make the difficult transition from writing historical romances featuring heroine Misery Chastain to publishing literary fiction. Annie Wilkes, Sheldon's number one fan, rescues the author from the scene of a car accident. The former nurse takes care of him in her remote house, but becomes irate when she discovers that the author has killed Misery off in his latest book. Annie keeps Sheldon prisoner while forcing him to write a book that brings Misery back to life.\r\n\r\n[Source][1]\r\n\r\n\r\n  [1]: https://stephenking.com/library/novel/misery.html"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 576,
+  "slug": "the-story-of-o",
+  "title": "The Story of O",
+  "year": 1954,
+  "authors": [
+   "Pauline Réage",
+   "pauline reage"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Anne Desclos\""
+  ],
+  "text": "Story of O (French: Histoire d'O, IPA: [istwaʁ do]) is an erotic novel written by French author Anne Desclos under the pen name Pauline Réage, with the original French text published in 1954 by Jean-Jacques Pauvert.\nDesclos did not reveal herself as the author until 1994, 40 years after the initial publication. Desclos stated she wrote the novel as a series of love letters to her lover Jean Paulhan, who had admired the work of the Marquis de Sade. The novel shares with the latter themes such as love, dominance, and submission."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 579,
+  "slug": "one-thousand-and-one-nights",
+  "title": "One Thousand and One Nights",
+  "year": 1706,
+  "authors": [
+   "Anonymous",
+   "anonymous"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1856\" vs 1706"
+  ],
+  "text": "Reprint of the original, first published in 1856. The Antigonos publishing house specialises in the publication of reprints of historical books. We make sure that these works are made available to the public in good condition in order to preserve their cultural heritage."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 584,
+  "slug": "heart-of-a-dog",
+  "title": "Heart of a Dog",
+  "year": 1968,
+  "authors": [
+   "Mikhail Bulgakov",
+   "mikhail bulgakov"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"published in 1987\" vs 1968"
+  ],
+  "text": "Heart of a Dog is a novella by Mikhail Bulgakov, written in 1925, that serves as a biting satire of Bolshevism and the Russian Revolution. The story follows a Moscow professor who, after transplanting human organs into a stray dog, unleashes a creature that disrupts his orderly life, reflecting the chaotic transformation of society during the New Economic Policy. Initially banned in the Soviet Union, it gained popularity through samizdat and was officially published in 1987, becoming a cultural phenomenon in Russia."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 617,
+  "slug": "taseer-of-lahore",
+  "title": "Taseer of Lahore",
+  "year": 2011,
+  "authors": [
+   "Jugnu Mohsin",
+   "jugnu mohsin"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1959\" vs 2011"
+  ],
+  "text": "When first published in 1959, this book revolutionized contemporary thinking about science and knowledge. It remains the one of the most widely read books about science to come out of the twentieth century."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 679,
+  "slug": "the-forty-rules-of-love",
+  "title": "The Forty Rules of Love",
+  "year": 2010,
+  "authors": [
+   "Elif Şafak",
+   "elif shafak"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Aziz Zahara\""
+  ],
+  "text": "In this lyrical, exuberant tale, acclaimed Turkish author Elif Shafak, author of The Island of Missing Trees (a Reese's Book Club Pick), incarnates Rumi's timeless message of love\r\n\r\nThe Forty Rules of Love unfolds two tantalizing parallel narratives—one contemporary and the other set in the thirteenth century, when Rumi encountered his spiritual mentor, the whirling dervish known as Shams of Tabriz—that together explore the enduring power of Rumi's work. \r\n\r\nElla Rubenstein is forty years old and unhappily married when she takes a job as a reader for a literary agent. Her first assignment is to read and report on Sweet Blasphemy, a novel written by a man named Aziz Zahara. Ella is mesmerized by his tale of Shams's search for Rumi and the dervish's role in transforming the successful but unhappy cleric into a committed mystic, passionate poet, and advocate of love. She is also taken with Shams's lessons, or rules, that offer insight into an ancient philosophy based on the unity of all people and religions, and the presence of love in each and every one of us. As she reads on, she realizes that Rumi's story mir­rors her own and that Zahara—like Shams—has come to set her free."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 786,
+  "slug": "for-bread-alone",
+  "title": "For Bread Alone",
+  "year": 1973,
+  "authors": [
+   "Mohamed Choukri",
+   "mohamed choukri"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Abdelaziz Mouride\""
+  ],
+  "text": "For Bread Alone (Arabic: الخبز الحافي, al-Khubz al-Hafi) is a controversial autobiographical work by Mohammed Choukri. It was written in Arabic in 1972 and translated into English by Paul Bowles in 1973. In 1980, it was published in French as Le Pain Nu in a translation by Tahar Ben Jelloun. The novel has been translated into 39 foreign languages and adapted into a French graphic novel by Abdelaziz Mouride."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 869,
+  "slug": "tessa-a-gata",
+  "title": "Tessa, a Gata",
+  "year": 1965,
+  "authors": [
+   "Cassandra Rios",
+   "cassandra rios"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "year: \"1948 Brazilian novel\" vs 1965"
+  ],
+  "text": "Cassandra Rios's 1948 Brazilian novel — one of her more than forty books depicting lesbian relationships — was banned under the military dictatorship for its explicit lesbian content. Rios was the first Brazilian author to write openly about lesbian desire, reaching enormous readerships in a country whose dictatorships banned her repeatedly but whose publishers kept printing her because she sold."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 933,
+  "slug": "1000-years-of-joys-and-sorrows",
+  "title": "1000 Years of Joys and Sorrows",
+  "year": 2021,
+  "authors": [
+   "Ai Weiwei",
+   "艾未未"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Ai Qing\""
+  ],
+  "text": "In this memoir, Ai Weiwei recounts his life and the legacy of his father, poet Ai Qing, against the history of China over the last century. He describes his childhood in exile after his father was branded a rightist during the Cultural Revolution, his decision to study art in America, and his return to China, where he became an artist and human rights activist. He also discusses how life under a totalitarian regime shaped his work and political beliefs, and recounts his secret detention in 2011."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 983,
+  "slug": "i-am-not-a-hero-wong",
+  "title": "I Am Not a Hero",
+  "year": 2018,
+  "authors": [
+   "Joshua Wong",
+   "黃之鋒"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "author: work by: \"Hong Kong\""
+  ],
+  "text": "A follow-up memoir by Hong Kong democracy activist Joshua Wong, reflecting on his evolving role in the pro-democracy movement and the personal cost of political activism. Wong was sentenced to prison under Hong Kong's National Security Law in 2021, making his books politically sensitive and leading to their removal from public libraries."
+ },
+ {
+  "field": "description_ban",
+  "tier": "weak",
+  "score": 2,
+  "id": 1123,
+  "slug": "brazen-rebel-ladies-who-rocked-the-world",
+  "title": "Brazen: Rebel Ladies Who Rocked the World",
+  "year": 2018,
+  "authors": [
+   "Pénélope Bagieu",
+   "penelope bagieu"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Phoolan Devi\""
+  ],
+  "text": "In 2025, 'Brazen: Rebel Ladies Who Rocked the World' by Pénélope Bagieu was banned at a school in the United States due to concerns over its portrayal of race and colonialism, political content, and perceived immorality. Specific objections included the depiction of Phoolan Devi's story, which involves the rape of a ten-year-old girl by her husband, leading to its removal from the English edition. Additionally, the book's feminist themes and candid discussions of women's rights and sexuality were cited as reasons for the ban."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 1348,
+  "slug": "the-waste-lands",
+  "title": "The Waste Lands",
+  "year": 1992,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"T. S. Eliot\""
+  ],
+  "text": "The Waste Lands is a dark fantasy novel by Stephen King and the third book of the Dark Tower series. It was first published in 1991 as a limited-edition hardcover with colour illustrations by Ned Dameron. The title comes from T. S. Eliot's poem \"The Waste Land\", whose lines open the book and name its two main sections. The novel was nominated for the 1991 Bram Stoker Award for Novel."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 1484,
+  "slug": "1922",
+  "title": "1922",
+  "year": 2010,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"1922 is a novella\" vs 2010"
+  ],
+  "text": "1922 is a novella by Stephen King, included in his collection \"Full Dark, No Stars,\" published in November 2010. Set in Hemingford Home, Nebraska, the story explores themes of retribution and was nominated for the 2011 British Fantasy Award for Best Novella. The collection itself won the Bram Stoker Award and the British Fantasy Award for Best Collection."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 1541,
+  "slug": "memnoch-the-devil",
+  "title": "Memnoch the Devil",
+  "year": 1995,
+  "authors": [
+   "Anne Rice",
+   "anne rice"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Charles Maturin\""
+  ],
+  "text": "Memnoch the Devil (1995) is a horror novel by American writer Anne Rice, the fifth in her Vampire Chronicles series, following The Tale of the Body Thief. Many of the themes of this novel and in large part the title are re-borrowed from the 19th-century gothic novel Melmoth the Wanderer by Irish author Charles Maturin. In this story, Lestat is approached by the Devil and offered a job at his side."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 1569,
+  "slug": "salems-lot",
+  "title": "Salem's Lot",
+  "year": 1975,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Ben Mears\""
+  ],
+  "text": "Author Ben Mears returns to ‘Salem's Lot to write a book about a house that has haunted him since childhood only to find his isolated hometown infested with vampires. While the vampires claim more victims, Mears convinces a small group of believers to combat the undead.\r\n([source][1])\r\n\r\n\r\n  [1]: https://stephenking.com/library/novel/_salem_s_lot.html\r\n\r\n\r\n----------\r\nAlso contained in:\r\n\r\n - [Night Shift / Carrie / 'Salem's Lot / Shining](https://openlibrary.org/works/OL19558521W/Night_Shift_Carrie_'Salem's_Lot_Shining)\r\n - ['Salem's Lot: Illustrated Edition](https://openlibrary.org/works/OL19859438W)\r\n - [Works (Danse Macabre / Salem's Lot / Shining)](https://openlibrary.org/works/OL24233994W)"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 1605,
+  "slug": "the-gunslinger",
+  "title": "The Gunslinger",
+  "year": 1976,
+  "authors": [
+   "Stephen King",
+   "stephen king"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"1982 as a fix-up novel\" vs 1976",
+   "year: \"first published in 1982\" vs 1976"
+  ],
+  "text": "[The Dark Tower][1] I\r\n\r\nThe Gunslinger is a dark-fantasy by American author Stephen King. It is the first volume in the Dark Tower series.\r\n\r\nThe Gunslinger was first published in 1982 as a fix-up novel, joining five short stories that had been published between 1978 and 1981. King substantially revised the novel in 2003; this version has remained in print ever since, with the subtitle RESUMPTION.\r\n\r\nThe story centers upon Roland Deschain, the last gunslinger, who has been chasing his adversary, \"the man in black,\" for many years. The novel fuses Western fiction with fantasy, science fiction, and horror, following Roland's trek through a vast desert and beyond in search of the man in black. Roland meets several people along his journey, including a boy named Jake Chambers, who travels with him part of the way.\r\n\r\n\"The Gunslinger\" (October 1978)\r\n\"The Way Station\" (April 1980)\r\n\"The Oracle and the Mountains\" (February 1981)\r\n\"The Slow Mutants\" (July 1981)\r\n\"The Gunslinger and the Dark Man\" (November 1981)\r\n\r\n  [1]: https://openlibrary.org/works/OL81600W/The_Dark_Tower_1-7"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 1945,
+  "slug": "the-one-true-me-and-you",
+  "title": "The One True Me and You",
+  "year": 2022,
+  "authors": [
+   "Remi K. England",
+   "remi k england"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kaylee Beaumont\""
+  ],
+  "text": "Most Anticipated by: Buzzfeed * Lambda Literary * LGBTQ Reads * Bustle * Book Riot * Autostraddle * The Nerd Daily * Epic Reads * Frolic \"A breezy, snappy story about fandom, friendships, and being true to yourself.\"—TJ Klune One small fandom convention. One teen beauty pageant. One meet cute waiting to happen. Up and coming fanfic author Kaylee Beaumont is internally screaming at the chance to finally meet her fandom friends in real life and spend a weekend at GreatCon. She also has a side quest for the weekend: · Try out they/them pronouns to see how it feels · Wear more masculine-presenting cosplay · Kiss a girl for the first time It's...a lot, and Kay mostly wants to lie face down on the hotel floor. Especially when her hometown bully, Miss North Carolina, shows up in the very same hotel. But there's this con-sponsored publishing contest, and the chance to meet her fandom idols...and then, there's Teagan. Pageant queen Teagan Miller (Miss Virginia) has her eye on the much-needed prize: the $25,000 scholarship awarded to the winner of the Miss Cosmic Teen USA pageant. She also has secrets: · She loves the dresses but hates the tiaras · She's a giant nerd for everything GreatCon · She's gay af If Teagan can just keep herself wrapped up tight for one more weekend, she can claim the scholarship and go off to college out and proud. If she's caught, she could lose everything she's worked for. If her rival, Miss North Carolina, has anything to do with it, that's exactly how it'll go down. When Teagan and Kay bump into one another the first night, sparks fly. Their connection is intense—as is their shared enemy. If they're spotted, the safe space of the con will be shattered, and all their secrets will follow them home. The risks are great...but could the reward of embracing their true selves be worth it? A big-hearted, joyful romance and a love letter to all things geek, Remi K. England's The One True Me and You is a *witness me* celebration of standing up for, and being, yourself. \"A love letter to the support of online communities, to the friendships that define you, and to the ongoing, lifelong challenge to define yourself.\"—Emma Lord \"This geeky rom-com is fan-tastic and i-con-ic.\" - Buzzfeed \"Wonderfully explores the alienation and confusion felt by many LGBTQ+ teens without verging into hopelessness...heartwarming and immensely relatable.\" — Kirkus Reviews"
+ },
+ {
+  "field": "description_ban",
+  "tier": "weak",
+  "score": 2,
+  "id": 2758,
+  "slug": "secrets-of-the-mummies",
+  "title": "Secrets of the Mummies",
+  "year": 1998,
+  "authors": [
+   "Harriet Griffey",
+   "harriet griffey"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"published in 2023\" vs 1998"
+  ],
+  "text": "In 2024, 'Secrets of the Mummies' by Harriet Griffey was banned at the school level in the United States for unspecified reasons. The book, published in 2023, is a Level 4 Reader that introduces readers to the world of Egyptian and Incan mummies, exploring ancient burial processes and related themes."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 2792,
+  "slug": "foundations-in-personal-finance-2022-4th-edition",
+  "title": "Foundations in Personal Finance, 2022, 4th Edition",
+  "year": 2025,
+  "authors": [
+   "Ramsey Solutions",
+   "ramsey solutions"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 2004\" vs 2025"
+  ],
+  "text": "Ramsey shows you how to be responsible to God and family, sacrifice the unnecessary to gain the necessary, get rid of debt, and build a financially peaceful future. A lot has changed since this book was first published in 2004 -- but the basics are still the basics."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 3587,
+  "slug": "the-lover-ghassan-kanafani",
+  "title": "The Lover",
+  "year": 1966,
+  "authors": [
+   "Ghassan Kanafani",
+   "ghassan kanafani"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"1987 collection\" vs 1966"
+  ],
+  "text": "The Lover is a 1987 collection of three incomplete novels by the Palestinian writer Ghassan Kanfani. The novels were published for the first time after Kanafani's assassination in the Palestinian magazine titled 'Shu'oon'. Despite that, the collection is one of the main books that universalized Kanafani's writing."
+ },
+ {
+  "field": "description_ban",
+  "tier": "weak",
+  "score": 2,
+  "id": 3784,
+  "slug": "kite",
+  "title": "Kite",
+  "year": 1985,
+  "authors": [
+   "Ed Minus",
+   "ed minus"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "year: \"2025 novel\" vs 1985"
+  ],
+  "text": "Ed Minus's 2025 novel 'Kite' was banned at the school level in the United States in 2025 due to unspecified content concerns. The author or publisher did not release a statement regarding the ban."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 3857,
+  "slug": "mysteries-of-history",
+  "title": "Mysteries of History",
+  "year": 2025,
+  "authors": [
+   "Robert Stewart",
+   "robert stewart"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1930\" vs 2025"
+  ],
+  "text": "KIDNAPPED is an adventure story that has become the model for any thriller of escape and suspense. \r\n\r\nSet in 1751, the flight of David Balfour and Alan Breck across the Highlands of Scotland is based on real events. Though he wrote the book to make money, while living as an invalid in Bournemouth. Stevenson was proud of it; he inscribed a presentation copy with the couplet. Here is the one sound page of all my writing. The one I'm proud of and that I delight in. Rowland Hilder is famous for his paintings of the English countryside but his work in book illustration covered a much wider canvas. His drawing for KIDNAPPED were first published in 1930 and have undeservedly, been long out of print.\r\n\r\nA sixteen-year-old orphan is kidnapped by his villainous uncle, but later escapes and becomes involved in the struggle of the Scottish highlanders against English rule."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 3993,
+  "slug": "the-poetry-of-the-negro-1746-1970",
+  "title": "The Poetry of the Negro: 1746-1970",
+  "year": 1970,
+  "authors": [
+   "Langston Hughes",
+   "langston hughes"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "subject: openingsonderwerp \"Here\""
+  ],
+  "text": "Here, for the first time, is a complete collection of Langston Hughes's poetry - 860 poems that sound the heartbeat of black life in America during five turbulent decades, from the 1920s through the 1960s. The editors, Arnold Rampersad and David Roessel, have aimed to recover all of the poems that Hughes published in his lifetime - in newspapers, magazines, and literary journals, and in his books of verse. They present the poems in the general order in which Hughes wrote them, and also provide illuminating notes and a chronology of the poet's life. Arnold Rampersad, the author of the esteemed two-volume biography of Langston Hughes, has written a perceptive and moving introduction that throws light on Langston Hughes's distinctive voice as a poet and the world in which he lived."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 4093,
+  "slug": "all-you-need-is-kill-book-1",
+  "title": "All You Need is Kill, Book 1",
+  "year": 2025,
+  "authors": [
+   "Takeshi Obata",
+   "takeshi obata"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: work by: \"Hiroshi Sakurazaka\""
+  ],
+  "text": "All You Need Is Kill is a Japanese light novel by Hiroshi Sakurazaka, illustrated by Yoshitoshi ABe, first published in December 2004. The story follows Keiji Kiriya, a new recruit in the Earth Defense Army, who is killed in battle against alien invaders known as Mimics, only to find himself caught in a time loop, reliving his death repeatedly. The novel has been adapted into a manga illustrated by Takeshi Obata and a film titled Edge of Tomorrow."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 4151,
+  "slug": "contemporary-african-art",
+  "title": "Contemporary African Art",
+  "year": 1999,
+  "authors": [
+   "Sidney Littlefield Kasfir",
+   "sidney littlefield kasfir"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: work by: \"El Anatsui\""
+  ],
+  "text": "A revised edition of this seminal title, surveying the diverse, ever-evolving field of contemporary African art from the 1950s to today, illustrated in color throughout. Contemporary African art has grown out of the diverse histories and cultural heritage of the African continent and its diaspora. It is not characterized by one particular style, technique, or theme, but by a bricolage-like attitude toward art making, incorporating and building upon the structures from which older, pre- colonial and colonial genres were made. In this revised and updated edition of Contemporary African Art, Sidney Littlefield Kasfir examines the major themes, developments, and accomplishments in African art of the twentieth and twenty-first centuries. Organized thematically, the book includes new chapters on the history of African photography and the growth of the global art market, alongside significant discussions of patronage, mediation, artistic training, and national and diaspora identities. Generously illustrated throughout, including work by artists such as El Anatsui, Yinka Shonibare, William Kentridge, and Ibrahim El-Salahi, the book draws on interviews with many contemporary artists and art world professionals. Contemporary African Art is a fascinating, comprehensive survey of art from the African continent and its global diaspora."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 4493,
+  "slug": "beginnings-treachery",
+  "title": "Beginnings - Treachery",
+  "year": 2024,
+  "authors": [
+   "Robin Furth",
+   "robin furth"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "subject: openingsonderwerp \"The Metamorphoses\""
+  ],
+  "text": "The Metamorphoses is a narrative poem penned by the Roman poet Ovid. Widely considered to be his ultimate work, comprising fifteen books and over 250 myths. The poem portrays a history of the world from creation up to the deification of Julius Caesar. Metamorphoses is viewed as one of the most influential works in Western culture, inspiring authors such as Dante, Shakespeare, Chaucer, and Boccaccio. It has also inspired countless works of art from various artists throughout the centuries."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 5340,
+  "slug": "the-faceless-ghost-and-other-macabre-tales-from-japan",
+  "title": "The Faceless Ghost and Other Macabre Tales from Japan",
+  "year": 2024,
+  "authors": [
+   "Seán Michael Wilson",
+   "sean michael wilson"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Lafcadio Hearn\""
+  ],
+  "text": "Over one hundred years ago, the writer Lafcadio Hearn gathered and translated into English a selection of traditional Japanese ghost/mystery stories. They were published as Kwaidan: Stories and Studies of Strange Things. In this new graphic novel, acclaimed manga creator Sean Michael Wilson retells six of these stories. All of them are very well known in Japan, where ghosts and demons are often called yokai, meaning \"the mysterious and weird.\""
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6148,
+  "slug": "art-of-the-story",
+  "title": "Art of the Story",
+  "year": 1999,
+  "authors": [
+   "Daniel Halpern",
+   "daniel halpern"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"First published in 1950\" vs 1999"
+  ],
+  "text": "The Story of Art, by E. H. Gombrich, is a survey of the history of art from ancient times to the modern era. First published in 1950 by Phaidon, the book is widely regarded both as a seminal work of criticism and as one of the most accessible introductions to the visual arts"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6428,
+  "slug": "my-brother-sam-is-dead",
+  "title": "My Brother Sam Is Dead",
+  "year": 2005,
+  "authors": [
+   "James Lincoln Collier",
+   "james lincoln collier"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"1974 young-adult historical fiction novel\" vs 2005"
+  ],
+  "text": "My Brother Sam Is Dead is a 1974 young-adult historical fiction novel by James Lincoln Collier and Christopher Collier, set in Redding, Connecticut during the American Revolution. The story is narrated by 12-year-old Timothy Meeker, who faces a moral dilemma as his brother Samuel joins the Patriots against their father's anti-war stance, highlighting the family's struggle amidst the conflict in a Loyalist town."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6430,
+  "slug": "the-new-joy-of-gay-sex",
+  "title": "The New Joy of Gay Sex",
+  "year": 1992,
+  "authors": [
+   "Charles Silverstein",
+   "charles silverstein"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"first published in 1977\" vs 1992"
+  ],
+  "text": "The New Joy of Gay Sex is a sex manual for men who have sex with men, authored by Charles Silverstein and Edmund White. It serves as a comprehensive guide, featuring chapters on various sexual practices, as well as discussions on coming out and gay culture, reflecting a sex-positive approach. The book is a sequel to the original The Joy of Gay Sex, which was first published in 1977."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6465,
+  "slug": "final-exit",
+  "title": "Final Exit",
+  "year": 1991,
+  "authors": [
+   "Derek Humphry",
+   "derek humphry"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"published in 2010\" vs 1991"
+  ],
+  "text": "Final Exit: The Practicalities of Self-Deliverance and Assisted Suicide for the Dying, often shortened to just Final Exit, is a 1991 book written by Derek Humphry, a British-born American journalist, author, and assisted suicide advocate who co-founded the (defunct) Hemlock Society in 1980 and co-founded the Final Exit Network in 2004. The book was published in 1991 by the Hemlock Society US in hardback. The following year, its 2nd edition was published by Dell in trade paperback.  An updated edition was published in 2010.\nThe book, often described as a \"suicide manual\", describes the means that the terminally ill may use to end their lives. The book outlines relevant laws, techniques, and living wills. Final Exit was perceived as controversial, and it drove debate regarding the right to die. Another concern was that people who were mentally ill could use information in the book to end their lives. Despite the controversy, Final Exit reached #1 on The New York Times Best Seller list in August 1991.\nFinal Exit Network claims that approximately 750,000 copies have been sold in the United States and Canada and approximately 500,000 elsewhere.  The book is banned in France. Final Exit is..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6598,
+  "slug": "david-hume-all-works",
+  "title": "David Hume — All works",
+  "year": null,
+  "authors": [
+   "David Hume",
+   "david hume"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "subject: openingsonderwerp \"Dialogues Concerning Natural Religion\""
+  ],
+  "text": "Dialogues Concerning Natural Religion is a philosophical work by the Scottish philosopher David Hume. Through dialogue, three fictional characters named Demea, Philo, and Cleanthes debate the nature of God's existence. While all three agree that a god exists, they differ sharply in opinion on God's nature or attributes and how, or if, humankind can come to knowledge of a deity.\n\nIn the Dialogues, Hume's characters debate a number of arguments for the existence of God, and arguments through which we may come to know the nature of God. Such topics debated include the argument from design -- for which Hume uses the example of a house -- and whether there is more suffering or good in the world."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6605,
+  "slug": "karl-marx-in-his-earlier-writings",
+  "title": "Karl Marx in his Earlier Writings",
+  "year": 1965,
+  "authors": [
+   "H. P. Adams",
+   "h p adams"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "year: \"originally published in 1940\" vs 1965"
+  ],
+  "text": "This book, originally published in 1940, is primarily intended to tell the English reader what is contained in the earlier works of Marx, with emphasis on what seemed to throw most light on the man and his systematic thought. As such, it is an invaluable contribution to the study of Marx and Marxism."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6681,
+  "slug": "deontology-or-the-science-of-morality",
+  "title": "Deontology, or The science of morality",
+  "year": 1834,
+  "authors": [
+   "Jeremy Bentham",
+   "jeremy bentham"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"1930 book\" vs 1834"
+  ],
+  "text": "In moral philosophy, deontological ethics or deontology (from Ancient Greek  δέον (déon) 'duty, obligation' and  -λογία (-logía) 'study of') is the normative ethical theory that the morality of an action should be based on whether that action itself is right or wrong under a series of rules and principles, rather than based on the consequences of the action. It is sometimes described as duty-, obligation-, or rule-based ethics. Deontological ethics is commonly contrasted to utilitarianism and other consequentialist theories, virtue ethics, and pragmatic ethics. In the deontological approach, the inherent rightfulness of actions is considered more important than their consequences.\nThe term deontological was first used to describe the current, specialised definition by C. D. Broad in his 1930 book, Five Types of Ethical Theory. Older usage of the term goes back to Jeremy Bentham, who coined it prior to 1816 as a synonym of dicastic or censorial ethics (i.e., ethics based on judgement). The more general sense of the word is retained in French, especially in the term code de déontologie (ethical code), in the context of professional ethics.\nDepending on the system of deontological ethics..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6688,
+  "slug": "de-lallemagne",
+  "title": "De l'Allemagne",
+  "year": 1835,
+  "authors": [
+   "Heinrich Heine",
+   "heinrich heine"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1866\" vs 1835"
+  ],
+  "text": "De l'Allemagne by Heinrich Heine. This book is a reproduction of the original book published in 1866 and may have some imperfections such as marks or hand-written notes."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 6689,
+  "slug": "contes-et-nouvelles",
+  "title": "Contes et Nouvelles",
+  "year": 1685,
+  "authors": [
+   "Jean de La Fontaine",
+   "jean de la fontaine"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"published in 1665\" vs 1685"
+  ],
+  "text": "Contes et nouvelles en vers is an anthology of ribald short stories and novellas by Jean de La Fontaine, published in 1665. The collection features tales adapted from various French and Italian works, including Boccaccio's The Decameron and Ariosto's Orlando Furioso, showcasing La Fontaine's skill in versifying prose."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 7289,
+  "slug": "coming-to-power",
+  "title": "Coming to Power",
+  "year": 1981,
+  "authors": [
+   "Samois",
+   "samois"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1996\" vs 1981"
+  ],
+  "text": "Coming to Power: Writings and Graphics on Lesbian S/M is a 1981 book edited by members of the lesbian feminist S/M organisation Samois. It is an anthology of lesbian S/M writings. It was a founding work of the lesbian BDSM movement. It was quickly out-of-print and reached a worldwide audience the following year when it was reprinted by Alyson Publications. The book alternates short stories with advice on techniques, a model that has been used by various other BDSM books since then. A sequel The Second Coming: A Leatherdyke Reader was published in 1996, edited by Pat Califia and Robin Sweeney. Many of the authors in Coming to Power characterise sadomasochism as the epitome of eroticism. It is described in Coming on Strong: Gay Politics and Culture as containing lesbian erotica."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 7304,
+  "slug": "sex-marchers",
+  "title": "Sex Marchers",
+  "year": 2007,
+  "authors": [
+   "Jefferson Poland",
+   "jefferson poland"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "year: \"Originally published in 1968\" vs 2007"
+  ],
+  "text": "Sex Marchers is a revolutionary work that explores the organization of sex orgies, rooted in the context of the 1960s Sex Revolution at the University of California at Berkeley. Originally published in 1968, it serves as a manual for today's students to initiate a new sex revolution."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 7335,
+  "slug": "happy-new-year",
+  "title": "Happy New Year",
+  "year": 2007,
+  "authors": [
+   "Rubem Fonseca",
+   "rubem fonseca"
+  ],
+  "source": "ai_consensus",
+  "ai": true,
+  "signals": [
+   "year: \"first published in 1975\" vs 2007"
+  ],
+  "text": "\"Happy New Year\" is a collection of short stories by Brazilian author Rubem Fonseca, first published in 1975. The title story depicts a group of criminals invading a wealthy family's home on New Year's Eve. The collection examines themes of violence, crime, and urban decay, reflecting the complexities of life in contemporary society."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 7561,
+  "slug": "berserk",
+  "title": "Berserk",
+  "year": 2024,
+  "authors": [
+   "Kenaro Miura",
+   "kenaro miura"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "year: \"first published in 1989\" vs 2024"
+  ],
+  "text": "Berserk is a fantasy manga by Kentarō Miura, first published in 1989, that follows the story of the mercenary Guts in a fictional world reminiscent of late medieval Europe and the Renaissance, infused with fantastical elements. The narrative is non-linear and explores themes ranging from pulp adventure to metaphysical questions. After Miura's passing in 2021, fellow mangaka Kouji Mori took over the series in 2022."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 7875,
+  "slug": "the-bourne-supremacy",
+  "title": "The Bourne Supremacy",
+  "year": 2004,
+  "authors": [
+   "Robert Ludlum",
+   "robert ludlum"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1986\" vs 2004"
+  ],
+  "text": "The Bourne Supremacy is the second Jason Bourne novel written by Robert Ludlum, first published in 1986. It is the sequel to Ludlum's bestseller The Bourne Identity (1980) and precedes Ludlum's final Bourne novel, The Bourne Ultimatum (1990).\nThe Bourne Supremacy gave its name to the second Bourne film, The Bourne Supremacy, starring Matt Damon in 2004; however, the movie adaptation has a completely different plot from the novel."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 8170,
+  "slug": "lost-boy-lost-girl",
+  "title": "Lost Boy Lost Girl",
+  "year": 2003,
+  "authors": [
+   "Peter Straub",
+   "peter straub"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Timothy Underhill\""
+  ],
+  "text": "A woman commits suicide for no apparent reason. A week later, her son--beautiful, troubled fifteen-year-old Mark Underhill--vanishes from the face of the earth. To his uncle, horror novelist Timothy Underhill, Mark's inexplicable absence feels like a second death. After his sister-in-law's funeral, Tim searches his hometown of Millhaven for clues that might help him unravel this mystery of death and disappearance. He soon learns that a pedophilic murderer is on the loose in the vicinity, and that shortly before his mother's suicide Mark had become obsessed with an abandoned house where he imagined the killer might have taken refuge. No mere empty building, the house on Michigan Street whispers from attic to basement with the echoes of a long-hidden true-life horror story, and Tim Underhill comes to fear that in investigating its unspeakable history, Mark stumbled across its last and greatest secret: a ghostly lost girl who may have coaxed the needy, suggestible boy into her mysterious domain.With lost boy lost girl, Peter Straub affirms once again that he is the master of literary horror.From the Hardcover edition."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 8435,
+  "slug": "hunting-by-stars",
+  "title": "Hunting by Stars",
+  "year": 2021,
+  "authors": [
+   "Cherie Dimaline",
+   "cherie dimaline"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Métis Canadian\""
+  ],
+  "text": "Hunting by Stars is a 2021 dystopian young adult novel by Métis Canadian writer Cherie Dimaline and the sequel to her 2017 novel The Marrow Thieves. It was placed in the \"honor\" category for best young adult book of 2022 in the American Indian Youth Literature Awards."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 8517,
+  "slug": "guinness-book-of-world-records-2000",
+  "title": "Guinness Book of World Records, 2000",
+  "year": 2023,
+  "authors": [
+   "Craig Glenday",
+   "craig glenday"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "year: \"2006 Guinness Book\" vs 2023"
+  ],
+  "text": "Presents the 2006 Guinness Book of World Records containing trading cards and giant fold-out features."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 8656,
+  "slug": "that-hideous-strength-a-modern-fairy-tale-for-grown-ups",
+  "title": "That Hideous Strength: A Modern Fairy-Tale for Grown-Ups",
+  "year": 1945,
+  "authors": [
+   "C. S. Lewis",
+   "c s lewis"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: work by: \"David Lyndsay\""
+  ],
+  "text": "That Hideous Strength: A Modern Fairy-Tale for Grown-Ups (also released under the title The Tortured Planet in an abridged format) is a 1945 novel by C. S. Lewis, the final book in Lewis's theological science fiction Space Trilogy. The events of this novel follow those of Out of the Silent Planet and Perelandra (also titled Voyage to Venus) and once again feature the philologist Elwin Ransom. Yet unlike the principal events of those two novels, the story takes place on Earth rather than elsewhere in the Solar System. The story involves an ostensibly scientific institute, the National Institute for Co-ordinated Experiments (N.I.C.E.), which is a front for sinister supernatural forces.\nThe novel was heavily influenced by the writing of Lewis's friend and fellow Inkling Charles Williams, and is markedly dystopian in style. In the foreword, Lewis states that the novel's point is the same as that of his 1943 non-fiction work The Abolition of Man, which argues that there are natural laws and objective values that education should teach children to recognise.\nThe novel's title is taken from a poem written by David Lyndsay in 1555, Ane Dialog betuix Experience and ane Courteour, also known..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9088,
+  "slug": "suzannes-diary-for-nicholas",
+  "title": "Suzanne's Diary for Nicholas",
+  "year": 2001,
+  "authors": [
+   "James Patterson",
+   "james patterson"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Matthew Harrison\""
+  ],
+  "text": "Suzanne's Diary for Nicholas is a 2001 novel by James Patterson that intertwines the stories of Katie Wilkinson, a New York City book editor, and Suzanne, a mother writing a diary for her son Nicholas. After Katie's relationship with poet Matthew Harrison abruptly ends, she discovers Suzanne's diary, which reveals the emotional complexities of love and loss, ultimately leading her to confront the past and the future of her own romance. The novel explores themes of heartbreak, hope, and the importance of balance in life."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9205,
+  "slug": "unspeakable",
+  "title": "Unspeakable",
+  "year": 1998,
+  "authors": [
+   "Sandra Brown",
+   "sandra brown"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"Anna Corbett\""
+  ],
+  "text": "In \"Unspeakable\" by Sandra Brown, drifter Jack Sawyer arrives at Anna Corbett's ranch seeking work, but his true intention is to protect her and her son from the vengeful psychopath Carl Herbold. As Herbold, a cold-blooded killer, returns to settle scores, Anna faces the challenge of saving her ranch while Jack confronts his own troubled past. The story unfolds with suspense and twists as all characters grapple with their inner demons."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9338,
+  "slug": "the-graduate",
+  "title": "The Graduate",
+  "year": 2000,
+  "authors": [
+   "Terry Johnson",
+   "terry johnson"
+  ],
+  "source": "ai_consensus",
+  "ai": true,
+  "signals": [
+   "author: work by: \"Charles Webb\""
+  ],
+  "text": "\"The Graduate\" is a play adapted by Terry Johnson from the original novel by Charles Webb and the film. Set in the 1960s, the plot centers on Benjamin Braddock, who is seduced by an older woman named Mrs. Robinson. Key scenes include Benjamin's meetings with Mrs. Robinson and his pursuit of her daughter, Elaine Robinson."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9444,
+  "slug": "sideways-the-shooting-script",
+  "title": "Sideways: The Shooting Script",
+  "year": 2004,
+  "authors": [
+   "Alexander Payne",
+   "alexander payne"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: work by: \"Rex Pickett\""
+  ],
+  "text": "Sideways: The Shooting Script is the screenplay of the 2004 film directed by Alexander Payne, based on the novel by Rex Pickett. The story follows Miles, a depressed English teacher and wine enthusiast, who takes his friend Jack on a week-long trip through California's wine country before Jack's wedding. Their journey leads to unexpected encounters and challenges, particularly as Jack seeks a last fling before settling down."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9462,
+  "slug": "the-family",
+  "title": "The Family",
+  "year": 1969,
+  "authors": [
+   "Mario Puzo",
+   "mario puzo"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"2001 novel\" vs 1969"
+  ],
+  "text": "The Family is a 2001 novel by Mario Puzo that explores the life of Pope Alexander VI and his notorious family, the Borgias, during the Renaissance in Italy. This work, which Puzo spent over twenty years developing, delves into themes of loyalty, power, and betrayal within the context of one of history's most infamous crime families. The novel was completed by Puzo's longtime girlfriend, Carol Gino, and is considered a culmination of his literary career."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9464,
+  "slug": "the-cute-girl-network",
+  "title": "The Cute Girl Network",
+  "year": 2013,
+  "authors": [
+   "M. K. Reed",
+   "m k reed"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Greg Means\""
+  ],
+  "text": "The Cute Girl Network is a 2013 graphic novel written by Greg Means and M. K. Reed, with art by Joe Flood. It was published by First Second Books."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9535,
+  "slug": "montana-1948",
+  "title": "Montana 1948",
+  "year": 1993,
+  "authors": [
+   "Larry Watson",
+   "larry watson"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"David Hayden\""
+  ],
+  "text": "\"From the summer of my twelfth year I carry a series of images more vivid and lasting than any others of my boyhood and indelible beyond all attempts the years make to erase or fade them ...\" So begins David Hayden' s story of what happened in Montana in 1948. The events of that cataclysmic summer permanently alter twelve-year-old David' s understanding of his family: his father, a small-town sheriff; his remarkably strong mother; David' s uncle Frank, a war hero and respected doctor; and the Haydens' Sioux housekeeper, Marie Little Soldier, whose revelations turn the family' s life upside down as she relates how Frank has been molesting his female Indian patients. As their story unravels around David, he learns that truth is not what one believes it to be, that power is abused, and that sometimes one has to choose between family loyalty and justice."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 9843,
+  "slug": "can-you-see-me",
+  "title": "Can You See Me?",
+  "year": 2019,
+  "authors": [
+   "Libby Scott",
+   "libby scott"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"REbecca Westcott\""
+  ],
+  "text": "Tally is autistic, but she hides it as much as she can. She knows how uncomfortable people feel around her - they don't understand autism. They don't understand her.\r\n\r\nBy masking her autism, Tally is hiding her real self, but when your real self is fierce and wonderful, it can't stay hidden forever.\r\n\r\n*With mobing diary entries written by 11-year-old Libby Scott, based on her own experience with autism, \"Can You See Me?\" is an authentic, powerful and truly memorable collaboration with esteemed author REbecca Westcott that will change the way you think about autism.*"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 10042,
+  "slug": "breakfast-of-champions",
+  "title": "Breakfast of Champions",
+  "year": 1973,
+  "authors": [
+   "Kurt Vonnegut",
+   "kurt vonnegut"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Kilgore Trout\""
+  ],
+  "text": "Breakfast Of Champions is vintage Vonnegut. One of his favorite characters, aging writer Kilgore Trout, finds to his horror that a Midwest car dealer is taking his fiction as truth. The result is murderously funny satire as Vonnegut looks at war, sex, racism, success, politics, and pollution in America and reminds us how to see the truth.From the Trade Paperback edition."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 10577,
+  "slug": "history-of-relationship-between-individual-masses",
+  "title": "History of Relationship Between Individual & Masses",
+  "year": null,
+  "authors": [
+   "Constantine",
+   "constantine"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "subject: openingsonderwerp \"Excerpta Historica\""
+  ],
+  "text": "Excerpta Historica is a comprehensive collection of historical documents compiled at the behest of Byzantine Emperor Constantine VII Porphyrogenitus. This particular volume covers documents 1-23, providing insights into the history and culture of the Byzantine Empire. This work has been selected by scholars as being culturally important, and is part of the knowledge base of civilization as we know it. This work is in the \"public domain in the United States of America, and possibly other nations. Within the United States, you may freely copy and distribute this work, as no entity (individual or corporate) has a copyright on the body of the work. Scholars believe, and we concur, that this work is important enough to be preserved, reproduced, and made generally available to the public. We appreciate your support of the preservation process, and thank you for being an important part of keeping this knowledge alive and relevant."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 10600,
+  "slug": "the-life-and-amours-of-kate-percival",
+  "title": "The Life and Amours of Kate Percival",
+  "year": 2010,
+  "authors": [
+   "Kate Percival",
+   "kate percival"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "year: \"1864 erotic novel\" vs 2010"
+  ],
+  "text": "\"The Life and Amours of the Beautiful, Gay and Dashing Kate Percival, The Belle of the Delaware, Written by Herself, Voluptuous, Exciting, Amorous and Delighting\" is a 1864 erotic novel of anonymous authorship. Presented as an autobiography, the story entails the recounting of the narrator's life and her varied, numerous, and risque sexual encounters in a bawdy and frank manner. Humerous at times, shocking at others, this volume is not to be missed by fans and collectors of Victorian erotic fiction. Many vintage books such as this are becoming increasingly scarce and expensive. We are republishing this volume now in a modern, high-quality edition complete with a specially commissioned new introduction on the history of erotic literature."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 11033,
+  "slug": "on-the-colonial-question",
+  "title": "On the Colonial Question",
+  "year": 1967,
+  "authors": [
+   "Vladimir Lenin",
+   "lenin"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "year: \"Originally published 1934\" vs 1967"
+  ],
+  "text": "Originally published 1934, a collection of articles and speeches on the nationalities question in the Soviet Union. Before the 1917 revolution, Stalin was the Communist Party's expert on the \"nationalities problem\"; after the revolution he became Commissar for the Nationalities in the early years of the Soviet Union. The nationalities problem was a debate over which national groups of the old Russian Empire were to remain a part of the new Soviet Union and which should form independent nations. The material in this book covers Finland, Georgia, Poland, and Ukraine; the national question in Yugoslavia; and many related topics."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 11039,
+  "slug": "war-and-second-international",
+  "title": "War and Second International",
+  "year": 1931,
+  "authors": [
+   "Vladimir Lenin",
+   "lenin"
+  ],
+  "source": "ai_consensus",
+  "ai": true,
+  "signals": [
+   "year: \"published in 1916\" vs 1931"
+  ],
+  "text": "\"War and Second International\" is a book written by Vladimir Lenin, published in 1916. The work critiques the positions of socialist parties during World War I and discusses what Lenin perceives as the betrayal of socialist principles by the Second International. Through this analysis, Lenin addresses the implications of the war on socialist ideology and the actions of socialist organizations at the time."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 12811,
+  "slug": "forbidden-flowers",
+  "title": "Forbidden Flowers",
+  "year": 1975,
+  "authors": [
+   "Nancy Friday",
+   "nancy friday"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"published in 1991\" vs 1975"
+  ],
+  "text": "Forbidden Flowers by Nancy Friday is a 1975 book which explores women's sexual fantasies. It can be read as a feminist analysis of the development of women's fantasies against a background of sexual liberation, or simply as a series of candid, erotic fantasies. It is part of a series of three books beginning in 1968 with My Secret Garden, with this second book, its sequel, begun in 1973. It compares how the fantasies have changed over the five-year period, and notes women's reactions to the first book. A third book, Women on Top, was published in 1991.\nIn addition to this series, Friday has written a number of other books examining male and female sexuality. These are entitled My Mother/My Self, Men in Love, Jealousy, and The Power of Beauty."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 12817,
+  "slug": "best-american-gay-fiction",
+  "title": "Best American Gay Fiction",
+  "year": 1996,
+  "authors": [
+   "Brian Bouldrey",
+   "brian bouldrey"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Andrew Holleran\""
+  ],
+  "text": "Following the success of last year's debut volume, this Best American Gay Fiction collection broadens the range of contributors, styles, and genres. Here is outstanding new work by such well-known writers as Andrew Holleran, Dale Peck, Michael Nava, and David Wojnarowicz alongside fresh talents who capture the full spectrum of gay life today -- African Americans, Latinos, and Asian Americans. The impressive writing presented here -- all drawn from works published in 1996 -- reflects this diversity as well, and ranges from coming-of-age narratives to reflections on growing older, from edgy 'zine fiction to elegant tales wrought with lapidary precision.\r\n\r\nUnified only by their excellence, these twenty-one selections are resounding proof of yet another banner year for gay fiction."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 13005,
+  "slug": "war-terror-peace-in-the-quran-and-in-islam-insights-for-military-goverment-leaders",
+  "title": "War, Terror & Peace in the Qur'an and in Islam: Insights for Military & Goverment Leaders",
+  "year": null,
+  "authors": [
+   "T.P.Schwartz Barcott",
+   "t p schwartz barcott"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Claire Dederer\""
+  ],
+  "text": "Bruce Barcott is an American editor, environmental journalist and author. He is a contributing editor of Outside and has written articles for The New York Times Magazine, National Geographic, Mother Jones, Sports Illustrated, Harper's Magazine, Legal Affairs, Utne Reader and others. He has also written a number of books, including The Measure of a Mountain: Beauty and Terror on Mount Rainier (1997) and The Last Flight of the Scarlet Macaw: One Woman's Fight to Save the World's Most Beautiful Bird (2008). In 2009 he was named a Guggenheim Fellow in nonfiction. Barcott was born in Everett, Washington, and raised in Alaska, California and Washington. After graduating from the University of Washington, he worked for Seattle Weekly for ten years as a writer and editor. He and his ex-wife, writer Claire Dederer, have two children. He was a Ted Scripps Fellow in Environmental Journalism at the University of Colorado at Boulder. In 2004 his cover story about the Bush Administration's changes to the Clean Air Act for The New York Times Magazine was judged the year's best piece of explanatory reporting by the Society of Environmental Journalists. He is also a co-host of Leafly's news podcast..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 13552,
+  "slug": "thirty-three-abominations",
+  "title": "Thirty-Three Abominations",
+  "year": 1907,
+  "authors": [
+   "Lydia Zinovieva-Annibal",
+   "lydia zinovieva annibal"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Viacheslav Ivanov\""
+  ],
+  "text": "Lydia Zinovieva-Annibal (1866-1907) was a Russian prose writer and dramatist. Zinovieva-Annibal was associated with the Silver Age of Russian Poetry. She hosted a literary salon, 'The Tower', with her husband, the poet Viacheslav Ivanov. Her short novel Thirty-Three Abominations was one of the few works of its day to openly discuss lesbianism."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 13556,
+  "slug": "life-for-sale",
+  "title": "Life for Sale",
+  "year": 1968,
+  "authors": [
+   "Yukio Mishima",
+   "yukio mishima"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"published in 2019\" vs 1968"
+  ],
+  "text": "Life for Sale is a 1968 novel by Yukio Mishima, first serialized in Weekly Playboy and later published in hardcover. The story follows Hanio Yamada, a 27-year-old man who, feeling his life lacks value, puts it up for sale in a Tokyo newspaper, leading him into a chaotic world filled with mobsters, a vampire woman, and unexpected adventures that challenge his understanding of life's worth. The novel was translated into English and published in 2019."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 14024,
+  "slug": "la-vida-entera",
+  "title": "La vida entera",
+  "year": 1981,
+  "authors": [
+   "Martini, Juan Carlos",
+   "martini juan carlos"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "author: written by: \"Leonardo Padrón\""
+  ],
+  "text": "La vida entera (English title: For a Lifetime) is a Venezuelan telenovela written by Leonardo Padrón, produced by Venevisión, and aired from November 12, 2008, to May 12, 2009. The series stars Anastasia Mazzone and Jorge Reyes as the protagonists, with Marlene De Andrade as the antagonist, and features performances by Carlos Mata, Beatriz Valdés, and Carlos Montilla."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 14027,
+  "slug": "critica-de-la-economia-politica",
+  "title": "Crítica de la Economía Política",
+  "year": 1859,
+  "authors": [
+   "Marx, Carlos",
+   "marx carlos"
+  ],
+  "source": null,
+  "ai": false,
+  "signals": [
+   "subject: openingsonderwerp \"Das Kapital\""
+  ],
+  "text": "Das Kapital, Karl Marx's seminal work, is the book that above all others formed the twentieth century. From Kapital sprung the economic and political systems that at one time dominated half the earth and for nearly a century kept the world on the brink of war."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 14682,
+  "slug": "revolution-et-contre-revolution-en-allemagne",
+  "title": "Révolution et contre-révolution en Allemagne",
+  "year": 1850,
+  "authors": [
+   "F. Engels",
+   "f engels"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "year: \"published in 1896\" vs 1850"
+  ],
+  "text": "Révolution et contre-révolution en Allemagne is a book by Friedrich Engels, with contributions from Karl Marx, that discusses the March Revolution and the subsequent counter-revolution in Germany. Originally a series of articles published in the New-York Tribune between 1851 and 1852, it was posthumously published in 1896 by Eleanor Marx. The authorship of Engels was only publicly recognized in 1913, although some editions continued to incorrectly attribute the work to Marx until 1971."
+ },
+ {
+  "field": "description_ban",
+  "tier": "weak",
+  "score": 2,
+  "id": 14682,
+  "slug": "revolution-et-contre-revolution-en-allemagne",
+  "title": "Révolution et contre-révolution en Allemagne",
+  "year": 1850,
+  "authors": [
+   "F. Engels",
+   "f engels"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "year: \"originally published in 1935\" vs 1850"
+  ],
+  "text": "In 1940, \"Révolution et contre-révolution en Allemagne\" by F. Engels was banned in occupied France under the German occupation, as listed in the 3rd edition of the Liste Otto — \"Ouvrages littéraires non désirables en France,\" compiled by the Syndicat des éditeurs at the direction of the German Propaganda-Abteilung. The official reason for the ban was its political content. The book was originally published in 1935 by Éditions Sociales Internationales."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 15038,
+  "slug": "double-crime-sur-la-ligne-maginot",
+  "title": "Double crime sur la ligne Maginot",
+  "year": 1951,
+  "authors": [
+   "Pierre Nord",
+   "pierre nord"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"1936 novel\" vs 1951"
+  ],
+  "text": "Double Crime sur la ligne Maginot is a 1936 novel by Pierre Nord that inspired a 1937 French mystery crime film directed by Félix Gandéra. The story follows Captain Bruchot, who becomes the prime suspect in the murder of Commandant D'Espinac after a quarrel, prompting him to investigate and clear his name, with suspicions falling on three other officers in his unit."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 15129,
+  "slug": "apocalypse-de-notre-temps",
+  "title": "Apocalypse de notre temps",
+  "year": 1939,
+  "authors": [
+   "Henri Rollin",
+   "henri rollin"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: X's work: \"Maurice Joly\""
+  ],
+  "text": "L'Apocalypse de notre temps, published in 1939 by Henri Rollin, is a significant study on the infamous forged document known as the Protocols of the Elders of Zion, which served as a tool for antisemitic propaganda. Rollin, who had access to numerous unpublished documents due to his work with French intelligence, explores the origins of the Protocols and their manipulation by the Nazis, highlighting their dissemination and the plagiarism from Maurice Joly's work."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 15205,
+  "slug": "peril-exterieur-lhitlerisme",
+  "title": "Péril extérieur : l’hitlérisme",
+  "year": 1939,
+  "authors": [
+   "Gaston Sorbets",
+   "gaston sorbets"
+  ],
+  "source": "manual",
+  "ai": false,
+  "signals": [
+   "author: work by: \"F. Sorlot\""
+  ],
+  "text": "Le Péril extérieur : l'hitlérisme is a political pamphlet by the French journalist Gaston Sorbets, then editor-in-chief of L'Illustration. Built around extracts from Mein Kampf and from Hitler's speeches and declarations, it presents Hitlerism as the \"external peril\" facing France; a companion fascicle, Le Péril intérieur : le communisme, treats communism as the \"internal peril\". The text first appeared in November 1938 in La Petite Illustration (nos. 895–897) as the two-part series De Charybde en Scylla, and was republished as a 128-page book by F. Sorlot in Paris in 1939."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 16625,
+  "slug": "philippine-society-and-revolution",
+  "title": "Philippine Society and Revolution",
+  "year": 1970,
+  "authors": [
+   "Jose Maria Sison",
+   "jose maria sison"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Filipino Maoist\""
+  ],
+  "text": "Philippine Society and Revolution (translated in Filipino as Lipunan at Rebolusyong Pilipino), first published in 1971, is a book written by Filipino Maoist revolutionary and founder of the Communist Party of the Philippines Jose Maria Sison, under his nom de guerre Amado Guerrero. Regarded as one of the CPP's principal references, PSR has also influenced the Filipino mass movement since its first publication. It applied Maoist analysis to contemporary Filipino society, describing its class structure, its basic problems, and the \"class logic of the revolutionary solution — which is the people's democratic revolution.\"\nThe book was first written in the aftermath of the First Quarter Storm in 1970 and the reestablishment of the Communist Party of the Philippines in 1968. It first appeared in The Philippine Collegian under the title Philippine Crisis and Revolution. In it, Guerrero applied Marxist class analysis to Filipino society, and described Philippine history from a historical materialist lens. Guerrero then summarized the \"basic problems of the Filipino people\" as US imperialism, feudalism, and bureaucrat capitalism. In the last part, Guerrero advocates for a stage of people's democratic..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 16932,
+  "slug": "druckender-tango",
+  "title": "Drückender Tango",
+  "year": 1984,
+  "authors": [
+   "Herta Müller",
+   "herta muller"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Paul Celan's Todesfuge\""
+  ],
+  "text": "Drückender Tango (Oppressive Tango) is a collection of short stories by Nobel Prize-winning author Herta Müller. It was Müller's second book, published in 1984 in Bucharest. After its publication, Müller was no longer allowed to publish her work in Romania and she moved to Germany. Reviews in Germany had been positive for Drückender Tango, by contrast with the criticism it received in the Romanian press. Today, it has been described as one of Muller's best-known books.\nThe stories are mainly about the harshness of life in a small village in the Socialist Republic of Romania, which was still under the control of Nicolae Ceaușescu at the time they were written. Urban life is also featured. The name of the collection may be in reference to Romanian-born German poet Paul Celan's Todesfuge (1948), which was translated as Tangoul mortii (Death Tango) in Romania."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 18002,
+  "slug": "who-was-rachel-carson",
+  "title": "Who Was Rachel Carson?",
+  "year": 2014,
+  "authors": [
+   "Sarah Fabiny",
+   "sarah fabiny"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "year: \"1962 book\" vs 2014"
+  ],
+  "text": "Rachel Carson grew up in rural Pennsylvania and dreamed of the sea. She began work with the Bureau of Fisheries in 1936 and later published Under the Sea Wind, her first nature book. Her 1962 book Silent Spring warned of the dangers of DDT and other pesticides. Carson helped awaken global consciousness for conservation and preservation."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 18147,
+  "slug": "little-legends-exceptional-men-in-black-history",
+  "title": "Little Legends: Exceptional Men in Black History",
+  "year": 2019,
+  "authors": [
+   "Vashti Harrison",
+   "vashti harrison"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Dwayne McDuffie\""
+  ],
+  "text": "Analytische annotatie: Learn all about the exceptional black men who broke barriers and fought injustice to realise their dreams and make the world a better place. With Vashti Harrison's beautiful illustrations and illuminating writing, discover the stories of black men from all walks of life, including: Doctor Harold Moody, Diplomat Kofi Annan, Activist Paul Stephenson, Architect Sir David Adjaye, Comic book author Dwayne McDuffie, Musician Prince"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 18551,
+  "slug": "the-hobbit",
+  "title": "The Hobbit",
+  "year": 1990,
+  "authors": [
+   "J.R.R. Tolkien",
+   "jrr tolkien"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"published in 1937\" vs 1990"
+  ],
+  "text": "The Hobbit, or There and Back Again, is a children's fantasy novel by J.R.R. Tolkien, published in 1937. It follows Bilbo Baggins, a hobbit who is reluctantly drawn into an adventure with the wizard Gandalf and thirteen dwarves to reclaim their treasure from the dragon Smaug. Throughout his journey, Bilbo encounters various creatures and challenges, ultimately discovering his own courage and resourcefulness."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 20144,
+  "slug": "die-last",
+  "title": "Die Last",
+  "year": 1922,
+  "authors": [
+   "Georg Engel",
+   "georg engel"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "year: \"originally published in 1898\" vs 1922"
+  ],
+  "text": "Die Last is a novel by Georg Engel, originally published in 1898. This is a complete new edition edited by Karl-Maria Guth."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 20772,
+  "slug": "grazyna",
+  "title": "Grazyna",
+  "year": 1935,
+  "authors": [
+   "Adam Mickiewicz",
+   "adam mickiewicz"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"1823 poem\" vs 1935"
+  ],
+  "text": "Grażyna [ɡraˈʐɨna] is a Polish feminine given name. The name was created by the Polish poet Adam Mickiewicz for the main character of his 1823 poem Grażyna. The name is derived from the Lithuanian adjective gražus, meaning \"pretty\", \"beautiful\". Diminutives/hypocoristics include Grasia, Grazia, Grażynka, Grażka, Grażusia. In Polish tradition, the name days for Grażyna are April 1 and July 26."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 21355,
+  "slug": "begebenheiten-des-enkolp",
+  "title": "Begebenheiten des Enkolp",
+  "year": 1926,
+  "authors": [
+   "Arbiter Titus Petronius",
+   "arbiter titus petronius"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "subject: openingsonderwerp \"Satyricon\""
+  ],
+  "text": "Satyricon is a partially preserved satirical novel that appeared during Nero's time. The work is notable for its alternation between prose and verse, as well as the author's eloquence in embellishing characters and situations."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 21695,
+  "slug": "pybrac",
+  "title": "Pybrac",
+  "year": 1930,
+  "authors": [
+   "Pierre Louys",
+   "Pierre Louýs"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Guy Du Faur\""
+  ],
+  "text": "Pybrac is a collection of 313 rhymed alexandrine quatrains by Pierre Louÿs, first published posthumously in 1927. The poems mock the moralizing style of sixteenth-century poet Guy Du Faur, Seigneur de Pibrac, and explore themes of eroticism and societal taboos, presenting a dizzying array of dislikes from lesbianism to incest."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 23341,
+  "slug": "trabalho-assalariado-e-capital",
+  "title": "Trabalho Assalariado e Capital",
+  "year": 1971,
+  "authors": [
+   "Karl Marx",
+   "karl marx"
+  ],
+  "source": "ai_consensus",
+  "ai": true,
+  "signals": [
+   "year: \"originally published in 1847\" vs 1971"
+  ],
+  "text": "'Trabalho Assalariado e Capital' (Wage Labour and Capital) is a book written by Karl Marx, originally published in 1847. The text explores the relationship between wage labor and capital, providing a critique of the capitalist system. It addresses the exploitation that is inherent in wage labor, examining how this dynamic affects workers and the economy."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 23447,
+  "slug": "august-is-a-wicked-month",
+  "title": "August Is a Wicked Month",
+  "year": 1965,
+  "authors": [
+   "Edna O'Brien",
+   "edna obrien"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"2012 memoir\" vs 1965"
+  ],
+  "text": "August Is a Wicked Month is the 1965 novel by Edna O'Brien, her fourth. The New York Times claims it featured \"one of the best author photographs of the 20th century.\" That cover was reprinted on the cover of her 2012 memoir Country Girl. Upon publication August Is a Wicked Month, as with most of O'Brien's early books, was banned in several jurisdictions, including by Ireland's strict Catholic rulers. The title is regularly mentioned to this day by commentators on topics ranging from business and politics to fashion and weather."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 23728,
+  "slug": "the-hidden-case-of-ewan-forbes-and-the-unwritten-history-of-the-trans-experience",
+  "title": "The Hidden Case Of Ewan Forbes: and The Unwritten History Of The Trans Experience",
+  "year": null,
+  "authors": [
+   "Zoe Playdon",
+   "zoe playdon"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: written by: \"Sukey Fisher\""
+  ],
+  "text": "The Hidden Case of Ewan Forbes: And the Unwritten History of the Trans Experience is a nonfiction historical book written by Zoë Playdon and published by Scribner on 2 November 2021. A UK version of the book with the alternative subtitle The Transgender Trial that Threatened to Upend the British Establishment was published by Bloomsbury Publishing on 11 November 2021. The book discusses Sir Ewan Forbes, 11th Baronet, and the 1968 Scottish legal case over his being transgender and the inheritance of his baronetcy. The impacts of his case, how the results were suppressed by the government due to the potential impact on inheritance across the country, and the subsequent English case involving a trans individual, Corbett v Corbett, that had a direct forced ignorance of the evidence are main focuses of the book. The rights were bought by production company Brazen Productions, who partnered with Synchronicity Films in 2021 to create a mini-series written by Sukey Fisher. The book was named as one of the 2022 Israel Fishman Non-Fiction Award Honor Books as a part of the annual Stonewall Book Awards presented by the American Library Association. The book was also nominated for the 34th annual..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 25454,
+  "slug": "superman-in-the-seventies",
+  "title": "Superman in the Seventies",
+  "year": null,
+  "authors": [
+   "Elliot S! Maggin",
+   "elliot s maggin"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Jack Kirby\""
+  ],
+  "text": "A classic collected edition returns, just in time for the Man of Steel's biggest year yet! In this collection of Superman tales from the '70s, the Man of Steel finds himself facing more realistic challenges and issues that are representative of the era. Although he fought against some of his greatest enemies-such as Lex Luthor, Brainiac, and the Parasite-Superman also began to address societal issues and philosophical questions in these stories. In these tales of social conscience, Superman loses his vulnerability to Kryptonite and questions his role as Earth's protector, and the Man of Steel also revisits Smallville and looks back at his boyhood with older and wiser eyes. Originally published in 2000, this collection includes work by comics legends Jack Kirby, Dennis O'Neil, Elliot S! Maggin, Neal Adams, Curt Swan, Jose Luis Garcia-L pez, and more, and an introduction by Superman film star Christopher Reeve. This volume collects Superman #233, #247, #248, #249, #270, #271, #276, #286, #287, Action Comics #484, DC Comics Presents #14, Superman's Pal, Jimmy Olsen #133, and Superman's Girl Friend, Lois Lane #106."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 25744,
+  "slug": "darkdawn-nevernight-chronice-book-3",
+  "title": "Darkdawn (Nevernight Chronice, Book 3)",
+  "year": null,
+  "authors": [
+   "Jay Kristoff",
+   "jay kristoff"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Mia Corvere\""
+  ],
+  "text": "The epic fantasy continues from New York Times bestselling author Jay Kristoff. Discover the bloody end of Mia Corvere's story in the final chapter of The Nevernight Chronicle."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 25793,
+  "slug": "dreaming-in-code",
+  "title": "Dreaming in Code",
+  "year": 2019,
+  "authors": [
+   "Emily McCully",
+   "emily mccully"
+  ],
+  "source": "llm_grounded_single",
+  "ai": true,
+  "signals": [
+   "author: author X: \"Lord Byron\""
+  ],
+  "text": "This biography follows Ada Byron Lovelace, daughter of poet Lord Byron, from an isolated upbringing under her strict mother to her studies in mathematics and science. At seventeen, she meets inventor Charles Babbage, and their collaborations produce ideas that presage computer programming. The book portrays Lovelace’s intellect as shaped and constrained by history, social norms, and family dysfunction."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 25861,
+  "slug": "getting-started-with-littlebits",
+  "title": "Getting started with Littlebits",
+  "year": null,
+  "authors": [
+   "Ayah Bdeir",
+   "ayah bdeir"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Matt Richardson\""
+  ],
+  "text": "littleBits are electronic building blocks with over 60 modules and trillions of combinations. With littleBits, anyone can harness the power of electronics, microcontrollers, and the cloud--regardless of age, gender, technical ability, or educational background. You can combine these simple, snap-together, magnetic bricks to make simple electronic circuits, or build robots and devices that combine sensors, microcontrollers, and cloud connectivity. This book, co-authored by littleBits founder Ayah Bdeir, along with top-selling author Matt Richardson (Getting Started with Raspberry Pi), teaches you just enough electronics to start making things with littleBits and takes you on up through connecting littleBits to the cloud and programming with its Arduino-compatible module."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 26084,
+  "slug": "outcast",
+  "title": "Outcast",
+  "year": null,
+  "authors": [
+   "Rafael Albuquerque",
+   "rafael albuquerque"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: author X: \"Mike Johnson\""
+  ],
+  "text": "Welcome to the Meld, an inhospitable dimension in time where Joshua, a chrononaut, finds himself trapped. With no memory or feedback from the team of scientists that sent him, he can't count on anything but his heart and a stranger's voice to guide him to his destiny. This book collects issues #1-#5 of the thrilling time-traveling adventures created and beautifully rendered by acclaimed artist Rafael Albuquerque (American Vampire) and expertly cowritten by Mike Johnson (Supergirl). \"Rafa's art in this series looks unlike anything else on the stands, and he's bringing a level of visual invention to the story that is stunning. We really want to give readers a setting and characters they've never seen before, and we hope this is just the start of the stories that can be told in this world.\" - Co-writer Mike Johnson on Ei8ht"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 26129,
+  "slug": "rising-out-of-hatred-the-awakening-of-a-former-white-nationalist",
+  "title": "Rising Out of Hatred: The Awakening of a Former White Nationalist",
+  "year": null,
+  "authors": [
+   "Eli Saslow",
+   "eli saslow"
+  ],
+  "source": "google_books",
+  "ai": false,
+  "signals": [
+   "author: X's work: \"Derek Black\""
+  ],
+  "text": "The powerful story of how a prominent white supremacist changed his heart and mind. From the Pulitzer Prize-winning reporter, this is a book to help us understand the American moment and to help us better understand one another. “Rising Out of Hatred proclaims if the successor to the white nationalist movement can forsake his ideological upbringing, can rebirth himself in antiracism, then we can too no matter the personal cost. This book is an inspiration.” —Ibram X. Kendi, bestselling author of How to Be An Antiracist Derek Black grew up at the epicenter of white nationalism. His father founded Stormfront, the largest racist community on the Internet. His godfather, David Duke, was a KKK Grand Wizard. By the time Derek turned nineteen, he had become an elected politician with his own daily radio show—already regarded as the \"the leading light\" of the burgeoning white nationalist movement. \"We can infiltrate,\" Derek once told a crowd of white nationalists. \"We can take the country back.\" Then he went to college. At New College of Florida, he continued to broadcast his radio show in secret each morning, living a double life until a classmate uncovered his identity and sent an email to the entire school. \"Derek Black ... white supremacist, radio host ... New College student???\" The ensuing uproar overtook one of the most liberal colleges in the country. Some students protested Derek's presence on campus, forcing him to reconcile for the first time with the ugliness of his beliefs. Other students found the courage to reach out to him, including an Orthodox Jew who invited Derek to attend weekly Shabbat dinners. It was because of those dinners—and the wide-ranging relationships formed at that table—that Derek started to question the science, history, and prejudices behind his worldview. As white nationalism infiltrated the political mainstream, Derek decided to confront the damage he had done. Rising Out of Hatred tells the story of how white-supremacist ideas migrated from the far-right fringe to the White House through the intensely personal saga of one man who eventually disavowed everything he was taught to believe, at tremendous personal cost. With great empathy and narrative verve, Eli Saslow asks what Derek Black's story can tell us about America's increasingly divided nature."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 26229,
+  "slug": "the-annotated-brothers-grimm",
+  "title": "The Annotated Brothers Grimm",
+  "year": 2004,
+  "authors": [
+   "Maria Tatar",
+   "maria tatar"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1857\" vs 2004"
+  ],
+  "text": "\"Drawing from the authoritative version first published in 1857, Tatar, a leading scholar in the field of folklore and children's literature, has gathered over forty Grimm stories, judiciously selecting tales that both resonate with a modern audience and reveal the broad thematic range of the Grimm canon. Readers - parents, children, students - will come to see old favorites anew, including \"Little Red Riding Hood,\" \"Cinderella,\" \"Snow White,\" and \"Rapunzel,\" while discovering some of the lesser-known yet equally captivating stories such as \"The Star Talers,\" \"Mother Holle,\" and \"The Seven Ravens.\"\" \"The stories - newly translated by Tatar - are accompanied by her insightful annotations, hundreds in all, which cover the tales' historical origins, their cultural complexities, and their psychological effects. Over 150 absorbing illustrations - many of them in color - by painters and illustrators such as George Cruikshank, Walter Crane, Kay Nielsen, and Arthur Rackham are reproduced alongside the stories. Including an introduction by A. S. Byatt, the original prefaces of the editions published by the Grimms, a collection of reminiscences about \"The Magic of Fairy Tales,\" and two essays by Tatar - one tracing the lives of the Brothers Grimm, the other examining the history and cultural effects of their collection - The Annotated Brothers Grimm captures the magic and irresistible pull of the tales while unlocking the potent mysteries many of them contain.\"--BOOK JACKET."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 26275,
+  "slug": "the-fall-of-the-house-of-usher",
+  "title": "The Fall of the House of Usher",
+  "year": 1965,
+  "authors": [
+   "Edgar Allan Poe",
+   "edgar allan poe"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1839\" vs 1965"
+  ],
+  "text": "\"The Fall of the House of Usher\" is a short story by American writer Edgar Allan Poe, first published in 1839 in Burton's Gentleman's Magazine, then included in the collection Tales of the Grotesque and Arabesque in 1840. The short story, a work of Gothic fiction, includes themes of madness, family, isolation, and metaphysical identities."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 26460,
+  "slug": "walden-and-other-writings",
+  "title": "Walden and Other Writings",
+  "year": 1937,
+  "authors": [
+   "Henry David Thoreau",
+   "henry david thoreau"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "year: \"first published in 1854\" vs 1937"
+  ],
+  "text": "Walden first published in 1854 as Walden; or, Life in the Woods) is a book by American transcendentalist writer Henry David Thoreau. The text is a reflection upon the author's simple living in natural surroundings. The work is part personal declaration of independence, social experiment, voyage of spiritual discovery, satire, and—to some degree—a manual for self-reliance.\r\n\r\nWalden details Thoreau's experiences over the course of two years, two months, and two days in a cabin he built near Walden Pond amidst woodland owned by his friend and mentor Ralph Waldo Emerson, near Concord, Massachusetts.\r\n\r\nThoreau makes precise scientific observations of nature as well as metaphorical and poetic uses of natural phenomena. He identifies many plants and animals by both their popular and scientific names, records in detail the color and clarity of different bodies of water, precisely dates and describes the freezing and thawing of the pond, and recounts his experiments to measure the depth and shape of the bottom of the supposedly \"bottomless\" Walden Pond.\r\n\r\n(Source: [Wikipedia](https://en.wikipedia.org/wiki/Walden))"
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 27059,
+  "slug": "bud-not-buddy",
+  "title": "Bud, Not Buddy",
+  "year": 1999,
+  "authors": [
+   "Christopher Paul Curtis",
+   "christopher paul curtis"
+  ],
+  "source": "llm_grounded_multi",
+  "ai": true,
+  "signals": [
+   "year: \"1936 Flint, Michigan, this novel\" vs 1999"
+  ],
+  "text": "Set in 1936 Flint, Michigan, this novel follows ten-year-old Bud, a motherless boy who sets out to find his father using flyers left by his mother. His journey unfolds against the Great Depression and the world of jazz."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 34854,
+  "slug": "komisario-palmun-erehdys",
+  "title": "Komisario Palmun erehdys",
+  "year": 1976,
+  "authors": [
+   "Mika Waltari",
+   "mika waltari"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "year: \"1940 novel\" vs 1976"
+  ],
+  "text": "Komisario Palmun erehdys (Swedish title: Mysteriet Rygseck; international titles: Inspector Palmu's Mistake or Inspector Palmu's Error; US DVD title: The Rygseck Mystery) is a 1960 Finnish crime comedy film directed by Matti Kassila for Suomen Filmiteollisuus. It is set in 1930s Helsinki and centers on Inspector Palmu's investigation of the murder of rich and decadent Bruno Rygseck. It is based on Mika Waltari's 1940 novel of the same name, and was the first film adaptation of his Inspector Palmu novels. The film was premiered on September 9, 1960, and at the time of its premiere, the film was already a great success with both audiences and critics. It has enjoyed great popularity over the years, and in 2012, it was voted the best Finnish film of all time by Finnish film critics, journalists and bloggers in a poll organized by Yle Uutiset. The film was also shown at the Tampere Film Festival in 1999. The film was followed by three sequels, Gas, Inspector Palmu! (1961), The Stars Will Tell, Inspector Palmu (1962) and Vodka, Inspector Palmu (1969), which were produced by a different studio, Fennada-Filmi, but directed by Kassila and featured the same core cast."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 39204,
+  "slug": "a-patch-of-blue",
+  "title": "A Patch of Blue",
+  "year": 1961,
+  "authors": [
+   "Elizabeth Kata",
+   "elizabeth kata"
+  ],
+  "source": "wikipedia",
+  "ai": false,
+  "signals": [
+   "author: written by: \"Guy Green\""
+  ],
+  "text": "A Patch of Blue is a 1965 American drama film directed and written by Guy Green about the friendship between an educated black man (played by Sidney Poitier) and an illiterate, blind, white 18-year-old girl (played by Elizabeth Hartman in her film debut), and the problems that plague their friendship in a racially divided America. Made in 1965 against the backdrop of the growing civil rights movement, the film explores racism while playing on the idea that \"love is blind.\" Shelley Winters won the Academy Award for Best Supporting Actress, her second win for the award, following her victory in 1959 for The Diary of Anne Frank. It was the final screen appearance for veteran actor Wallace Ford. Scenes of Poitier and Hartman kissing were cut from the film when it was shown in film theaters in the Southern United States. These scenes are intact in the DVD version. According to the DVD audio commentary, it was the decision of director Guy Green that A Patch of Blue be filmed in black and white although color was available. The film was adapted by Guy Green from the 1961 book Be Ready with Bells and Drums by the Australian author Elizabeth Kata. The book later won a Writers Guild of America..."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 39957,
+  "slug": "tristessa",
+  "title": "Tristessa",
+  "year": 1960,
+  "authors": [
+   "Jack Kerouac",
+   "jack kerouac"
+  ],
+  "source": "openlibrary",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Beat Generation\""
+  ],
+  "text": "Tristessa is a novella by Beat Generation writer Jack Kerouac set in Mexico City. It is based on his relationship with a Mexican prostitute (the title character). The woman's real name was Esperanza (\"hope\" in Spanish); Kerouac changed her name to Tristessa (\"tristeza\" means sadness in Spanish and Portuguese)."
+ },
+ {
+  "field": "description_book",
+  "tier": "weak",
+  "score": 2,
+  "id": 40566,
+  "slug": "proof-of-the-man",
+  "title": "Proof of the Man",
+  "year": 1976,
+  "authors": [
+   "Seiichi Morimura",
+   "森村誠一"
+  ],
+  "source": "manual",
+  "ai": false,
+  "signals": [
+   "author: work by: \"Saijō Yaso\""
+  ],
+  "text": "Proof of the Man (人間の証明, Ningen no Shōmei) is a full-length detective novel by Seiichi Morimura, serialised in 1975 in Kadokawa Shoten's magazine Yasei Jidai and published as a book by Kadokawa in 1976. It won the third Kadokawa Novel Prize and has sold at least 7.7 million copies, counting the hardcover and the paperback editions of several publishers. A young Black man from Harlem, Johnny Hayward, dies in the lift of a Tokyo hotel with a stab wound to the chest. A mysterious word he spoke in a taxi and a worn volume of Saijō Yaso's poems lead Detective Munesue of the Kōjimachi police station to a hot-spring resort in Gunma and, with help from investigators in the United States, to the hidden past of a prominent commentator on family affairs, the wife of a politician. Morimura took his starting point from a line in a poem by Saijō Yaso. The novel introduced Munesue, the hero of his best-known series, and forms the \"Proof\" trilogy with Seishun no Shōmei and Yasei no Shōmei; it was filmed in 1977 by Junya Satō and has been adapted for television several times."
+ }
+]
