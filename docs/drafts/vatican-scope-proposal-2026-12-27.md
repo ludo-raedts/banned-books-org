@@ -24,3 +24,8 @@ Alle 5.520 regels naar `church`. De Index is een kerkelijk verbod. Tegenargument
 - Samenvattingen op boekpagina's krijgen "(church)".
 - De aantallen op de twee scope-pagina's verschuiven sterk; de dataset neemt het mee bij de volgende uitgave.
 - In Whose Name: de tabel per scope moet daarna opnieuw worden berekend (de verschuiving van staat naar school wordt kleiner).
+
+## Uitgevoerd op 2026-12-27
+- 5.520 regels van `government` naar `church`; backup: `data/vatican-scope-backup-2026-12-27.json`.
+- VA nu: 5.529 kerk, 0 overheid. Boeken per scope-pagina: kerk 34 → 5.536, overheid 23.486 → 18.171.
+- Audit exit 0 (3 drift-metrieken boven de basislijn). Live gecontroleerd: /scope/church, /scope/government, /countries/VA.

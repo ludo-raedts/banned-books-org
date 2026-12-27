@@ -52,7 +52,7 @@ export type Index1938Row = {
   country_code: 'VA'
   year: number | null
   decree_years: number[]
-  scope_slug: 'government'
+  scope_slug: 'church'
   action_type: 'banned' | 'restricted'
   reason_slug: 'religious'
   is_blanket_works: boolean
@@ -217,7 +217,7 @@ export function buildIndex1938(text: string): Index1938Row[] {
       country_code: 'VA',
       year: scope === 'new' ? years[0] : null,
       decree_years: years,
-      scope_slug: 'government',
+      scope_slug: 'church',
       action_type: /\bPermittitur\b|\bDonec\s+corr/i.test(body) ? 'restricted' : 'banned',
       reason_slug: 'religious',
       is_blanket_works: cls === 'blanket-author',

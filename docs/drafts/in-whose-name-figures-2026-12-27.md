@@ -34,7 +34,8 @@ Opnieuw berekend met `scripts/essay-reason-figures.ts` (alleen lezen). Boeken zi
 | lgbtq | 54 / 2.366 | 44 / 2.906 |
 | violence | 117 / 1.960 | 102 / 4.129 |
 | obscenity | 397 / 223 | 545 / 455 |
-| overheid (scope) | 5.259 / 2.170 | 18.680 / 2.660 |
+| overheid (scope) | 5.259 / 2.170 | 14.475 / 2.660 |
+| kerk (scope) | niet in de tabel | 4.253 / 0 |
 | school (scope) | 187 / 6.516 | 89 / 12.087 |
 
 Meest voorkomende paren nu: moral+sexual 3.845, moral+violence 2.520, sexual+violence 1.548, lgbtq+moral 1.459, lgbtq+sexual 1.424. Essay: moral+sexual 1.563, lgbtq+sexual 1.097, moral+violence 953, lgbtq+moral 859.
@@ -45,7 +46,7 @@ Meest voorkomende paren nu: moral+sexual 3.845, moral+violence 2.520, sexual+vio
 2. "Exactly one reason shrinks across the line: obscenity": nu krimpen political, religious, other en obscenity.
 3. And Tango Makes Three: China komt niet meer voor; wel Hong Kong en Canada.
 4. "Religious in sixteen countries" (The Satanic Verses): nu meer landen.
-5. "A century and a hundred countries" en de kerk als scope: de Vaticaanse Index staat vrijwel geheel als overheid geregistreerd (5.520 overheid, 9 kerk). Dat beïnvloedt de tabel per scope en lijkt een datakwestie die eerst beslist moet worden.
+5. "A century and a hundred countries": de kerk ontbreekt als scope. De Vaticaanse Index is op 27-12 van overheid naar kerk verplaatst (nu 5.529 kerk); de tabel hierboven is daarna opnieuw berekend.
 
 ## Blijft staan
 

@@ -58,7 +58,7 @@ export type Index1877Row = {
   country_code: 'VA'
   year: number | null
   year_basis: 'decree' | 'decree_group' | 'index_trid_1564' | 'index_clem_1596' | 'llm_decree' | null
-  scope_slug: 'government'
+  scope_slug: 'church'
   action_type: 'banned' | 'restricted'
   reason_slug: 'religious'
   is_blanket_works: boolean
@@ -315,7 +315,7 @@ export function buildIndex1877(text: string): Index1877Row[] {
       country_code: 'VA',
       year,
       year_basis: basis,
-      scope_slug: 'government',
+      scope_slug: 'church',
       action_type: restricted ? 'restricted' : 'banned',
       reason_slug: 'religious',
       is_blanket_works: cls === 'blanket-author',

@@ -332,7 +332,7 @@ async function main() {
   if (!APPLY) { await pg.query('rollback'); await pg.end(); console.log('\nDRY-RUN — nothing written. Re-run with --apply.'); return }
 
   // --- apply -----------------------------------------------------------------------
-  const common = { country_code: 'VA', scope_slug: 'government', ban_status: 'historical' as const, reason_slug: 'religious', source_url: INDEX_1877_SOURCE_URL, source_name: INDEX_1877_SOURCE_NAME, source_type: 'government' }
+  const common = { country_code: 'VA', scope_slug: 'church', ban_status: 'historical' as const, reason_slug: 'religious', source_url: INDEX_1877_SOURCE_URL, source_name: INDEX_1877_SOURCE_NAME, source_type: 'government' }
   for (const a of attach) {
     await commitNewBanForBook({ ...common, book_id: a.book_id, action_type: a.r.action_type, year: a.r.year!, description_ban: banDescription(a.r) }, pg)
   }

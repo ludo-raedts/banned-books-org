@@ -38,7 +38,7 @@ async function main() {
       await pg.query('begin')
       try {
         const res = await commitParsedRow({
-          country_code: 'VA', scope_slug: 'government', ban_status: 'historical', reason_slug: 'religious',
+          country_code: 'VA', scope_slug: 'church', ban_status: 'historical', reason_slug: 'religious',
           source_url: INDEX_1877_SOURCE_URL, source_name: SOURCE_NAME, source_type: 'government',
           title: 'Istituzione di arte poetica', slug_override: 'istituzione-di-arte-poetica', original_language: 'it',
           authors: ['Franc. Prudenzano'], year: 1854, action_type: 'restricted',
