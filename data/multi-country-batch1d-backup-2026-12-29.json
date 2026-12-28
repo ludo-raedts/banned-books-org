@@ -1,0 +1,96 @@
+{
+ "bans": [
+  {
+   "id": "121",
+   "book_id": "113",
+   "country_code": "IE",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1941,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-04-24T16:06:27.426Z"
+  },
+  {
+   "id": "13071",
+   "book_id": "793",
+   "country_code": "BE",
+   "scope_id": "4",
+   "action_type": "challenged",
+   "status": "rescinded",
+   "region": "Brussels",
+   "institution": null,
+   "year_started": 2007,
+   "year_ended": 2012,
+   "actor": "Brussels civil court (lawsuit by Bienvenu Mbutu Mondondo)",
+   "description": "In August 2007 Congolese student Bienvenu Mbutu Mondondo filed a complaint in Brussels demanding the book be banned as an insult to the Congolese people. The case was transferred to civil court in April 2010; in February 2012 the court ruled the book would not be banned.",
+   "confidence": "verified",
+   "created_at": "2026-05-21T17:07:21.487Z"
+  },
+  {
+   "id": "27955",
+   "book_id": "6450",
+   "country_code": "GB",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "rescinded",
+   "region": null,
+   "institution": null,
+   "year_started": 1920,
+   "year_ended": 1931,
+   "actor": null,
+   "description": "UK national-level prosecution or injunction under obscenity, blasphemy, or state-secrets law. Effectively unpublishable in the UK for 11 years after publication owing to its depictions of sex and female sexuality. Source: Wikipedia — Obscene Publications Act 1959 / Censorship in the United Kingdom / Whitehouse v Lemon / Spycatcher.",
+   "confidence": "verified",
+   "created_at": "2026-05-28T05:39:04.207Z"
+  }
+ ],
+ "source_links": [
+  {
+   "ban_id": "121",
+   "source_id": "111",
+   "locator": null
+  },
+  {
+   "ban_id": "13071",
+   "source_id": "2075",
+   "locator": null
+  },
+  {
+   "ban_id": "27955",
+   "source_id": "2172",
+   "locator": null
+  }
+ ],
+ "reason_links": [
+  {
+   "ban_id": "121",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "121",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "13071",
+   "reason_id": "6",
+   "basis": null
+  },
+  {
+   "ban_id": "27955",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "27955",
+   "reason_id": "4",
+   "basis": null
+  }
+ ]
+}
