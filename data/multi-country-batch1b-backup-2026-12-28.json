@@ -1,0 +1,90 @@
+{
+ "bans": [
+  {
+   "id": "1163",
+   "book_id": "576",
+   "country_code": "DK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1967,
+   "year_ended": null,
+   "actor": null,
+   "description": "Unconfirmed: this entry cites Wikipedia’s “List of books banned by governments”, but we have not found a record that supports this ban.",
+   "confidence": "unverified",
+   "created_at": "2026-04-25T11:06:06.182Z"
+  },
+  {
+   "id": "13085",
+   "book_id": "64",
+   "country_code": "CZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1929,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Czechoslovakia from its military libraries.",
+   "confidence": "verified",
+   "created_at": "2026-05-22T05:23:35.398Z"
+  },
+  {
+   "id": "13102",
+   "book_id": "297",
+   "country_code": "TR",
+   "scope_id": "5",
+   "action_type": "restricted",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2021,
+   "year_ended": null,
+   "actor": "Turkey's Ministry of Family, Labor and Social Services",
+   "description": "In September 2021, Turkey's Ministry of Family, Labor and Social Services labeled the publication 'harmful' and concluded that 'some elements in the books might have harmful effects on the morality of those aged below 18.'",
+   "confidence": "verified",
+   "created_at": "2026-05-22T05:23:40.332Z"
+  },
+  {
+   "id": "29138",
+   "book_id": "64",
+   "country_code": "CZ",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1933,
+   "year_ended": null,
+   "actor": null,
+   "description": "Forbidden in the schools and military libraries of Czechoslovakia in the 1930s. Year approximate.",
+   "confidence": "reported",
+   "created_at": "2026-05-29T12:53:38.374Z"
+  }
+ ],
+ "source_links": [
+  {
+   "ban_id": "1163",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "13085",
+   "source_id": "62",
+   "locator": null
+  },
+  {
+   "ban_id": "13102",
+   "source_id": "2092",
+   "locator": null
+  },
+  {
+   "ban_id": "29138",
+   "source_id": "3243",
+   "locator": null
+  }
+ ]
+}
