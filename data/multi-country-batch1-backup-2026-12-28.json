@@ -1,0 +1,382 @@
+{
+ "books": [
+  {
+   "id": "14036",
+   "slug": "manifiesto-comunista",
+   "title": "Manifiesto comunista",
+   "original_language": null,
+   "first_published_year": 1848,
+   "isbn13": "9788466348249",
+   "openlibrary_work_id": "OL24178106W",
+   "cover_url": "https://covers.openlibrary.org/b/id/10601290-L.jpg",
+   "ai_drafted": true,
+   "created_at": "2026-05-27T14:39:15.070Z",
+   "genres": [
+    "political-non-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "The \"Manifiesto Comunista,\" co-authored by Karl Marx and Friedrich Engels, is a seminal political treatise commissioned by the League of Communists and first published in London on February 21, 1848. This influential document analyzes the societal conditions of the time, highlighting the exploitation of workers by the bourgeoisie and advocating for the overthrow of existing social conditions, thus laying the groundwork for communist movements worldwide.",
+   "description_ban": null,
+   "censorship_context": null,
+   "cover_status": "valid",
+   "cover_checked_at": "2026-06-02T21:38:19.751Z",
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in Argentina during the military dictatorship (1976-1983) for its political content regarding class struggle and communism, and cataloged in the 'Biblioteca de Libros Prohibidos'.",
+   "extended_context": null,
+   "bookshop_status": "not_found",
+   "bookshop_checked_at": "2026-06-22T13:01:12.139Z",
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-12-26T11:29:24.932Z",
+   "data_quality_status": "confident",
+   "data_quality_evaluated_at": "2026-09-01T13:06:22.221Z",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-05-27T16:15:15.481Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-27T18:36:44.122Z",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-06-06T08:07:36.371Z",
+   "description_source_url": "http://books.google.nl/books?id=1zK9DAEACAAJ&dq=intitle:Manifiesto+comunista+inauthor:Marx,+Karl&hl=&source=gbs_api",
+   "description_source_type": "llm_grounded_multi",
+   "censorship_context_status": "pending_review",
+   "description_ban_status": "auto_rejected_low_quality",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T22:10:24.324Z",
+   "native_title_checked_at": null,
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  },
+  {
+   "id": "14037",
+   "slug": "manifiesto-del-partido-comunista",
+   "title": "Manifiesto del partido comunista",
+   "original_language": "es",
+   "first_published_year": 1848,
+   "isbn13": "9789709087314",
+   "openlibrary_work_id": "OL24447561W",
+   "cover_url": "https://archive.org/services/img/manifiestodelpar0000marx",
+   "ai_drafted": false,
+   "created_at": "2026-05-27T14:39:15.285Z",
+   "genres": [
+    "political-non-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "Available under a Creative Commons Attribution-ShareAlike License:\nhttp://www.marxists.org/archive/marx/works/1848/communist-manifesto/\n\nOne of the most influential political tracts ever published this short book succinctly explains the aims and purpose of the Communist League of the 19th century, giving the author’s theories of the class struggle which they assumed would inevitably lead to world wide communism.  \n\nFull text available at Project Gutenberg too:\nhttp://www.gutenberg.org/files/61/61.txt",
+   "description_ban": null,
+   "censorship_context": null,
+   "cover_status": "valid",
+   "cover_checked_at": "2026-05-28T07:23:24.928Z",
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in Argentina during the military dictatorship from 1976 to 1983 for its political content, cataloged in the Biblioteca de Libros Prohibidos.",
+   "extended_context": null,
+   "bookshop_status": "not_found",
+   "bookshop_checked_at": "2026-09-10T06:08:18.581Z",
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-12-26T11:29:24.932Z",
+   "data_quality_status": "confident",
+   "data_quality_evaluated_at": "2026-09-01T13:06:22.221Z",
+   "archive_org_id": "manifiestodelpar0000marx",
+   "archive_org_status": "valid",
+   "archive_org_checked_at": "2026-05-27T16:15:17.084Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-27T18:36:45.212Z",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-08-04T12:52:30.813Z",
+   "description_source_url": null,
+   "description_source_type": null,
+   "censorship_context_status": "pending_review",
+   "description_ban_status": "auto_rejected_low_quality",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T22:10:25.660Z",
+   "native_title_checked_at": "2026-11-03T10:22:46.060Z",
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  }
+ ],
+ "book_authors": [
+  {
+   "book_id": "14036",
+   "author_id": "9373",
+   "role": "author"
+  },
+  {
+   "book_id": "14036",
+   "author_id": "9374",
+   "role": "author"
+  },
+  {
+   "book_id": "14037",
+   "author_id": "9373",
+   "role": "author"
+  },
+  {
+   "book_id": "14037",
+   "author_id": "9374",
+   "role": "author"
+  }
+ ],
+ "bans": [
+  {
+   "id": "1021",
+   "book_id": "8",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "restricted",
+   "status": "unclear",
+   "region": null,
+   "institution": null,
+   "year_started": 2018,
+   "year_ended": null,
+   "actor": null,
+   "description": "In 2018 Chinese authorities censored online posts mentioning Animal Farm, but the book itself remained on sale in mainland China (The Atlantic, 2019). No earlier ban has been found; the year 1949 given before had no source.",
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:47:42.007Z"
+  },
+  {
+   "id": "590",
+   "book_id": "557",
+   "country_code": "NL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1974,
+   "year_ended": null,
+   "actor": null,
+   "description": "Sale and printing of the unannotated text are reported as prohibited in the Netherlands (reported start 1974; some sources give the 1980s). The prohibition has been narrowed by case law rather than repealed: on 14 February 2017 the Supreme Court (ECLI:NL:HR:2017:220) finally acquitted an antiquarian seller, and an annotated edition ('Mijn Strijd', Prometheus) appeared in 2018.",
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:15:57.773Z"
+  },
+  {
+   "id": "13127",
+   "book_id": "11",
+   "country_code": "IN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "unclear",
+   "region": "Nagaland",
+   "institution": null,
+   "year_started": 2006,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Nagaland: on 22 May 2006 the state cabinet prohibited selling, distributing and reading the novel, citing offence to Christians (The Telegraph, 24 May 2006).",
+   "confidence": "reported",
+   "created_at": "2026-05-22T05:23:47.472Z"
+  },
+  {
+   "id": "58968",
+   "book_id": "557",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1934,
+   "year_ended": null,
+   "actor": null,
+   "description": "On 18 June 1934 the Commercial Court of the Seine ruled in favour of Hitler's publisher Franz Eher Verlag against the Paris publisher Fernand Sorlot over an unauthorised French translation (Mon Combat): the stock was to be destroyed and further publication was barred under penalty. This was a copyright ruling, not a content ban.",
+   "confidence": "reported",
+   "created_at": "2026-12-14T13:13:49.070Z"
+  },
+  {
+   "id": "62676",
+   "book_id": "14037",
+   "country_code": "CL",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1973,
+   "year_ended": null,
+   "actor": null,
+   "description": "Editions of 'Manifiesto del Partido Comunista' were seized, destroyed and burned in private and public libraries after the 1973 coup, according to multiple testimonies collected by the Chilean research catalogue Libros destruidos y prohibidos en dictadura (1973–1989).",
+   "confidence": "reported",
+   "created_at": "2026-12-22T12:29:40.077Z"
+  },
+  {
+   "id": "27681",
+   "book_id": "14036",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": 1983,
+   "actor": null,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Marx, Karl – Engels, Frederich. The catalogue gives no date for the ban.",
+   "confidence": "reported",
+   "created_at": "2026-05-27T14:39:15.156Z"
+  },
+  {
+   "id": "27682",
+   "book_id": "14037",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": 1983,
+   "actor": null,
+   "description": "Banned during the Argentine military dictatorship \"Proceso de Reorganización Nacional\" (1976-1983). Cataloged by the Comisión Provincial de la Memoria, Córdoba, in their \"Biblioteca de Libros Prohibidos\" (2012). Author: Marx, Karl – Engels, Frederich. The catalogue gives no date for the ban.",
+   "confidence": "reported",
+   "created_at": "2026-05-27T14:39:15.381Z"
+  },
+  {
+   "id": "1816",
+   "book_id": "63",
+   "country_code": "AR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": null,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned by military junta as communist literature.",
+   "confidence": "reported",
+   "created_at": "2026-05-03T07:53:27.097Z"
+  }
+ ],
+ "source_links": [
+  {
+   "ban_id": "1021",
+   "source_id": "10",
+   "locator": null
+  },
+  {
+   "ban_id": "1021",
+   "source_id": "29277",
+   "locator": null
+  },
+  {
+   "ban_id": "590",
+   "source_id": "2101",
+   "locator": null
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "7",
+   "locator": null
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "710",
+   "locator": "Nagaland, 2006 (list entry cites Telegraph India, 24 May 2006)"
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "29333",
+   "locator": null
+  },
+  {
+   "ban_id": "13127",
+   "source_id": "30325",
+   "locator": null
+  },
+  {
+   "ban_id": "58968",
+   "source_id": "25976",
+   "locator": null
+  },
+  {
+   "ban_id": "58968",
+   "source_id": "25977",
+   "locator": null
+  },
+  {
+   "ban_id": "62676",
+   "source_id": "29854",
+   "locator": null
+  },
+  {
+   "ban_id": "27681",
+   "source_id": "2169",
+   "locator": "p.20 entry"
+  },
+  {
+   "ban_id": "27682",
+   "source_id": "2169",
+   "locator": "p.20 entry"
+  },
+  {
+   "ban_id": "1816",
+   "source_id": "643",
+   "locator": null
+  }
+ ],
+ "reason_links": [
+  {
+   "ban_id": "1021",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "590",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "590",
+   "reason_id": "6",
+   "basis": null
+  },
+  {
+   "ban_id": "13127",
+   "reason_id": "3",
+   "basis": null
+  },
+  {
+   "ban_id": "58968",
+   "reason_id": "8",
+   "basis": null
+  },
+  {
+   "ban_id": "62676",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "27681",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "27682",
+   "reason_id": "2",
+   "basis": null
+  },
+  {
+   "ban_id": "1816",
+   "reason_id": "2",
+   "basis": null
+  }
+ ]
+}
