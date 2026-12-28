@@ -1,0 +1,186 @@
+{
+ "books": [
+  {
+   "id": "819",
+   "slug": "justine-or-misfortunes-of-virtue",
+   "title": "Justine, or the Misfortunes of Virtue",
+   "original_language": "fr",
+   "first_published_year": 1791,
+   "isbn13": "9781536803136",
+   "openlibrary_work_id": "OL962240W",
+   "cover_url": "https://covers.openlibrary.org/b/id/12975462-L.jpg",
+   "ai_drafted": true,
+   "created_at": "2026-04-24T21:27:34.554Z",
+   "genres": [
+    "literary-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "Justine, or the Misfortunes of Virtue, is a novel by Marquis de Sade written in 1787 during his imprisonment in the Bastille. The story follows Justine and her sister Juliette, who choose opposing paths after their mother's death; while Juliette becomes a successful prostitute, Justine adheres to virtue, facing numerous misfortunes and ultimately meeting a tragic end. The novel explores themes of morality, suffering, and the consequences of one's choices.",
+   "description_ban": "Suppressed in France and elsewhere because of explicit depictions of sexuality, cruelty, and moral transgression.",
+   "censorship_context": null,
+   "cover_status": "valid",
+   "cover_checked_at": null,
+   "warning_level": "none",
+   "inclusion_rationale": "Banned in France in 1801 for sexual content deemed obscene, reflecting historical suppression of literature containing explicit depictions of sexuality and moral transgressions.",
+   "extended_context": null,
+   "bookshop_status": "valid",
+   "bookshop_checked_at": "2026-07-02T10:38:32.134Z",
+   "bookshop_isbn13": "9780199572847",
+   "title_native": "Justine, or the Misfortunes of Virtue",
+   "title_native_script": "latin",
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-09-01T13:06:23.360Z",
+   "data_quality_status": "confident",
+   "data_quality_evaluated_at": "2026-09-01T13:06:22.221Z",
+   "archive_org_id": "bwb_Y0-ARW-158",
+   "archive_org_status": "valid",
+   "archive_org_checked_at": "2026-05-19T19:30:20.759Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-19T19:52:39.522Z",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-05-20T08:07:57.617Z",
+   "description_source_url": "https://openlibrary.org/works/OL962240W",
+   "description_source_type": "llm_grounded_multi",
+   "censorship_context_status": "insufficient_evidence",
+   "description_ban_status": null,
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": "https://www.kobo.com/gb/en/ebook/justine-or-the-misfortunes-of-virtue-2",
+   "kobo_checked_at": "2026-07-02T12:00:04.058Z",
+   "native_title_checked_at": null,
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  }
+ ],
+ "book_authors": [
+  {
+   "book_id": "819",
+   "author_id": "577",
+   "role": "author"
+  }
+ ],
+ "bans": [
+  {
+   "id": "857",
+   "book_id": "788",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1791,
+   "year_ended": null,
+   "actor": null,
+   "description": "Sade was arrested in March 1801 and the stock of the expanded La Nouvelle Justine seized; the works were repeatedly suppressed in 19th-c. France.",
+   "confidence": "unverified",
+   "created_at": "2026-04-24T21:21:43.919Z"
+  },
+  {
+   "id": "891",
+   "book_id": "819",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": "Paris police; Cour royale de Paris",
+   "year_started": 1801,
+   "year_ended": null,
+   "actor": null,
+   "description": "Police seized whole editions of Justine in 1797 and 1801, and the Cour royale de Paris ordered its destruction on 19 May 1815.",
+   "confidence": "reported",
+   "created_at": "2026-04-24T21:27:34.664Z"
+  },
+  {
+   "id": "29849",
+   "book_id": "819",
+   "country_code": "FR",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": "Cour Royale de Paris",
+   "year_started": 1815,
+   "year_ended": null,
+   "actor": null,
+   "description": "The book's destruction was ordered by the Cour Royale de Paris on May 19, 1815.",
+   "confidence": "verified",
+   "created_at": "2026-06-04T07:07:59.305Z"
+  }
+ ],
+ "source_links": [
+  {
+   "ban_id": "857",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "857",
+   "source_id": "21241",
+   "locator": "Final imprisonment section"
+  },
+  {
+   "ban_id": "891",
+   "source_id": "554",
+   "locator": null
+  },
+  {
+   "ban_id": "891",
+   "source_id": "30405",
+   "locator": null
+  },
+  {
+   "ban_id": "29849",
+   "source_id": "3947",
+   "locator": null
+  }
+ ],
+ "reason_links": [
+  {
+   "ban_id": "857",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "857",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "891",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "891",
+   "reason_id": "9",
+   "basis": null
+  },
+  {
+   "ban_id": "29849",
+   "reason_id": "4",
+   "basis": null
+  },
+  {
+   "ban_id": "29849",
+   "reason_id": "5",
+   "basis": null
+  },
+  {
+   "ban_id": "29849",
+   "reason_id": "11",
+   "basis": null
+  },
+  {
+   "ban_id": "29849",
+   "reason_id": "9",
+   "basis": null
+  }
+ ]
+}
