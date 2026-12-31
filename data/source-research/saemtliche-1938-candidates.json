@@ -1,0 +1,4548 @@
+{
+ "exact": [
+  {
+   "line": "Engels, Friedrich: Sämtliche Schriften.",
+   "page": 32,
+   "name": "Friedrich Engels",
+   "authors": [
+    {
+     "id": 61,
+     "name": "Friedrich Engels",
+     "slug": "friedrich-engels",
+     "books": 7,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1820,
+     "died": 1895
+    },
+    {
+     "id": 9374,
+     "name": "Friedrich Engels",
+     "slug": "engels-frederich",
+     "books": 3,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1820,
+     "died": 1895
+    }
+   ]
+  },
+  {
+   "line": "Sacher-Masoch, Leopold von: Sämtliche Schriften.",
+   "page": 124,
+   "name": "Leopold von Sacher-Masoch",
+   "authors": [
+    {
+     "id": 5543,
+     "name": "Leopold von Sacher-Masoch",
+     "slug": "leopold-von-sacher-masoch",
+     "books": 3,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1836,
+     "died": 1895
+    }
+   ]
+  },
+  {
+   "line": "Baum, Vicki: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Vicki Baum",
+   "authors": [
+    {
+     "id": 10683,
+     "name": "Vicki Baum",
+     "slug": "vicki-baum",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Hegemann, Werner: Sämtliche Schriften.",
+   "page": 55,
+   "name": "Werner Hegemann",
+   "authors": [
+    {
+     "id": 10107,
+     "name": "Werner Hegemann",
+     "slug": "werner-hegemann",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1881,
+     "died": 1936
+    }
+   ]
+  },
+  {
+   "line": "Zweig, Arnold: Sämtliche Schriften.",
+   "page": 169,
+   "name": "Arnold Zweig",
+   "authors": [
+    {
+     "id": 11550,
+     "name": "Arnold Zweig",
+     "slug": "arnold-zweig",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1887,
+     "died": 1968
+    }
+   ]
+  },
+  {
+   "line": "Bauer, Otto: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Otto Bauer",
+   "authors": [
+    {
+     "id": 31149,
+     "name": "Otto Bauer",
+     "slug": "otto-bauer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1881,
+     "died": 1938
+    }
+   ]
+  },
+  {
+   "line": "Werner, Max: Sämtliche Schriften.",
+   "page": 161,
+   "name": "Max Werner",
+   "authors": [
+    {
+     "id": 30398,
+     "name": "Max Werner",
+     "slug": "max-werner",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Mann, Thomas: Sämtliche Schriften.",
+   "page": 91,
+   "name": "Thomas Mann",
+   "authors": [
+    {
+     "id": 4314,
+     "name": "Thomas Mann",
+     "slug": "thomas-mann",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": true,
+     "born": 1875,
+     "died": 1955
+    }
+   ]
+  },
+  {
+   "line": "Schickele, René: Sämtliche Schriften.",
+   "page": 127,
+   "name": "René Schickele",
+   "authors": [
+    {
+     "id": 11419,
+     "name": "René Schickele",
+     "slug": "rene-schickele",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Fischer, Ernst: Sämtliche Schriften.",
+   "page": 37,
+   "name": "Ernst Fischer",
+   "authors": [
+    {
+     "id": 30865,
+     "name": "Ernst Fischer",
+     "slug": "ernst-fischer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1899,
+     "died": 1972
+    }
+   ]
+  },
+  {
+   "line": "Rolland, Romain: Sämtliche Schriften.",
+   "page": 121,
+   "name": "Romain Rolland",
+   "authors": [
+    {
+     "id": 10436,
+     "name": "Romain Rolland",
+     "slug": "romain-rolland",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1866,
+     "died": 1944
+    }
+   ]
+  },
+  {
+   "line": "Rathenau, Walther: Sämtliche Schriften.",
+   "page": 114,
+   "name": "Walther Rathenau",
+   "authors": [
+    {
+     "id": 11327,
+     "name": "Walther Rathenau",
+     "slug": "walther-rathenau",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1867,
+     "died": 1922
+    }
+   ]
+  },
+  {
+   "line": "Hodann, Max: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Max Hodann",
+   "authors": [
+    {
+     "id": 30929,
+     "name": "Max Hodann",
+     "slug": "max-hodann",
+     "books": 3,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1894,
+     "died": 1946
+    }
+   ]
+  },
+  {
+   "line": "Olden, Rudolf: Sämtliche Schriften.",
+   "page": 105,
+   "name": "Rudolf Olden",
+   "authors": [
+    {
+     "id": 10354,
+     "name": "Rudolf Olden",
+     "slug": "rudolf-olden",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1885,
+     "died": 1940
+    }
+   ]
+  },
+  {
+   "line": "Mehring, Franz: Sämtliche Schriften.",
+   "page": 94,
+   "name": "Franz Mehring",
+   "authors": [
+    {
+     "id": 35241,
+     "name": "Franz Mehring",
+     "slug": "franz-mehring",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1846,
+     "died": 1919
+    }
+   ]
+  },
+  {
+   "line": "Margueritte, Victor: Sämtliche Schriften.",
+   "page": 92,
+   "name": "Victor Margueritte",
+   "authors": [
+    {
+     "id": 31034,
+     "name": "Victor Margueritte",
+     "slug": "victor-margueritte",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1866,
+     "died": 1942
+    }
+   ]
+  },
+  {
+   "line": "Luxemburg, Rosa: Sämtliche Schriften von und über ~.",
+   "page": 89,
+   "name": "Rosa Luxemburg",
+   "authors": [
+    {
+     "id": 11205,
+     "name": "Rosa Luxemburg",
+     "slug": "rosa-luxemburg",
+     "books": 4,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1871,
+     "died": 1919
+    }
+   ]
+  },
+  {
+   "line": "Marx, Karl: Sämtliche Schriften von und über ~.",
+   "page": 93,
+   "name": "Karl Marx",
+   "authors": [
+    {
+     "id": 60,
+     "name": "Karl Marx",
+     "slug": "karl-marx",
+     "books": 21,
+     "de_books": 2,
+     "has_de_blanket": true,
+     "born": 1818,
+     "died": 1883
+    },
+    {
+     "id": 9373,
+     "name": "Karl Marx",
+     "slug": "marx-karl",
+     "books": 9,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1818,
+     "died": 1883
+    }
+   ]
+  },
+  {
+   "line": "Wassermann, Jakob: Sämtliche Schriften.",
+   "page": 157,
+   "name": "Jakob Wassermann",
+   "authors": [
+    {
+     "id": 11527,
+     "name": "Jakob Wassermann",
+     "slug": "jakob-wassermann",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Kautsky, Karl: Sämtliche Schriften.",
+   "page": 70,
+   "name": "Karl Kautsky",
+   "authors": [
+    {
+     "id": 17468,
+     "name": "Karl Kautsky",
+     "slug": "karl-kautsky",
+     "books": 4,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1854,
+     "died": 1938
+    }
+   ]
+  },
+  {
+   "line": "Strasser, Otto: Sämtliche Schriften.",
+   "page": 144,
+   "name": "Otto Strasser",
+   "authors": [
+    {
+     "id": 11465,
+     "name": "Otto Strasser",
+     "slug": "otto-strasser",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Reed, John: Sämtliche Schriften.",
+   "page": 115,
+   "name": "John Reed",
+   "authors": [
+    {
+     "id": 12325,
+     "name": "John Reed",
+     "slug": "john-reed",
+     "books": 2,
+     "de_books": 1,
+     "has_de_blanket": true,
+     "born": 1887,
+     "died": 1920
+    }
+   ]
+  },
+  {
+   "line": "Remmele, Hermann: Sämtliche Schriften.",
+   "page": 117,
+   "name": "Hermann Remmele",
+   "authors": [
+    {
+     "id": 29981,
+     "name": "Hermann Remmele",
+     "slug": "hermann-remmele",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1880,
+     "died": 1939
+    }
+   ]
+  },
+  {
+   "line": "Roth, Joseph: Sämtliche Schriften.",
+   "page": 123,
+   "name": "Joseph Roth",
+   "authors": [
+    {
+     "id": 4317,
+     "name": "Joseph Roth",
+     "slug": "joseph-roth",
+     "books": 3,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1894,
+     "died": 1939
+    }
+   ]
+  },
+  {
+   "line": "Dreiser, Theodore: Sämtliche Schriften.",
+   "page": 27,
+   "name": "Theodore Dreiser",
+   "authors": [
+    {
+     "id": 96,
+     "name": "Theodore Dreiser",
+     "slug": "theodore-dreiser",
+     "books": 3,
+     "de_books": 2,
+     "has_de_blanket": false,
+     "born": 1871,
+     "died": 1945
+    }
+   ]
+  },
+  {
+   "line": "Mann, Klaus: Sämtliche Schriften.",
+   "page": 91,
+   "name": "Klaus Mann",
+   "authors": [
+    {
+     "id": 34885,
+     "name": "Klaus Mann",
+     "slug": "klaus-mann",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": true,
+     "born": 1906,
+     "died": 1949
+    }
+   ]
+  },
+  {
+   "line": "Thomas, Adrienne: Sämtliche Schriften.",
+   "page": 148,
+   "name": "Adrienne Thomas",
+   "authors": [
+    {
+     "id": 10543,
+     "name": "Adrienne Thomas",
+     "slug": "adrienne-thomas",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Einstein, Albert: Sämtliche Schriften.",
+   "page": 30,
+   "name": "Albert Einstein",
+   "authors": [
+    {
+     "id": 9986,
+     "name": "Albert Einstein",
+     "slug": "albert-einstein",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1879,
+     "died": 1955
+    }
+   ]
+  },
+  {
+   "line": "Beck, Maximilian: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Maximilian Beck",
+   "authors": [
+    {
+     "id": 9753,
+     "name": "Maximilian Beck",
+     "slug": "maximilian-beck",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Stekel, Wilhelm: Sämtliche Schriften.",
+   "page": 143,
+   "name": "Wilhelm Stekel",
+   "authors": [
+    {
+     "id": 34117,
+     "name": "Wilhelm Stekel",
+     "slug": "wilhelm-stekel",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Bettauer, Hugo: Sämtliche Schriften.",
+   "page": 11,
+   "name": "Hugo Bettauer",
+   "authors": [
+    {
+     "id": 10721,
+     "name": "Hugo Bettauer",
+     "slug": "hugo-bettauer",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Sinclair, Upton: Sämtliche Schriften.",
+   "page": 137,
+   "name": "Upton Sinclair",
+   "authors": [
+    {
+     "id": 95,
+     "name": "Upton Sinclair",
+     "slug": "upton-sinclair",
+     "books": 3,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1878,
+     "died": 1968
+    }
+   ]
+  },
+  {
+   "line": "Varga, Eugen: Sämtliche Schriften.",
+   "page": 152,
+   "name": "Eugen Varga",
+   "authors": [
+    {
+     "id": 29683,
+     "name": "Eugen Varga",
+     "slug": "eugen-varga",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1879,
+     "died": 1964
+    }
+   ]
+  },
+  {
+   "line": "Hirschfeld, Magnus: Sämtliche Schriften.",
+   "page": 59,
+   "name": "Magnus Hirschfeld",
+   "authors": [
+    {
+     "id": 481,
+     "name": "Magnus Hirschfeld",
+     "slug": "magnus-hirschfeld",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1868,
+     "died": 1935
+    }
+   ]
+  },
+  {
+   "line": "Andersen-Nexö, Martin: Sämtliche Schriften.",
+   "page": 3,
+   "name": "Martin Andersen-Nexö",
+   "authors": [
+    {
+     "id": 31063,
+     "name": "Martin Andersen Nexø",
+     "slug": "martin-andersen-nexo",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1869,
+     "died": 1954
+    }
+   ]
+  },
+  {
+   "line": "Kafka, Franz: Sämtliche Schriften.",
+   "page": 67,
+   "name": "Franz Kafka",
+   "authors": [
+    {
+     "id": 53,
+     "name": "Franz Kafka",
+     "slug": "franz-kafka",
+     "books": 2,
+     "de_books": 2,
+     "has_de_blanket": false,
+     "born": 1883,
+     "died": 1924
+    }
+   ]
+  },
+  {
+   "line": "Freud, Sigmund: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Sigmund Freud",
+   "authors": [
+    {
+     "id": 711,
+     "name": "Sigmund Freud",
+     "slug": "sigmund-freud",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": true,
+     "born": 1856,
+     "died": 1939
+    }
+   ]
+  },
+  {
+   "line": "Heiden, Konrad: Sämtliche Schriften.",
+   "page": 55,
+   "name": "Konrad Heiden",
+   "authors": [
+    {
+     "id": 11042,
+     "name": "Konrad Heiden",
+     "slug": "konrad-heiden",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Ewers, Hanns Heinz: Sämtliche Schriften ausser: Horst Wessel u. Reiter in deutscher Nacht.",
+   "page": 34,
+   "name": "Hanns Heinz Ewers",
+   "authors": [
+    {
+     "id": 28086,
+     "name": "Hanns Heinz Ewers",
+     "slug": "hanns-heinz-ewers",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1871,
+     "died": 1943
+    }
+   ]
+  },
+  {
+   "line": "Schnitzler, Arthur: Sämtliche Schriften.",
+   "page": 130,
+   "name": "Arthur Schnitzler",
+   "authors": [
+    {
+     "id": 11420,
+     "name": "Arthur Schnitzler",
+     "slug": "arthur-schnitzler",
+     "books": 4,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1862,
+     "died": 1931
+    }
+   ]
+  },
+  {
+   "line": "Hoernle, Edwin: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Edwin Hoernle",
+   "authors": [
+    {
+     "id": 29564,
+     "name": "Edwin Hoernle",
+     "slug": "edwin-hoernle",
+     "books": 3,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Remarque, Erich Maria: Sämtliche Schriften.",
+   "page": 117,
+   "name": "Erich Maria Remarque",
+   "authors": [
+    {
+     "id": 62,
+     "name": "Erich Maria Remarque",
+     "slug": "erich-maria-remarque",
+     "books": 3,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1898,
+     "died": 1970
+    }
+   ]
+  },
+  {
+   "line": "Scharrer, Adam: Sämtliche Schriften.",
+   "page": 127,
+   "name": "Adam Scharrer",
+   "authors": [
+    {
+     "id": 10480,
+     "name": "Adam Scharrer",
+     "slug": "adam-scharrer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1889,
+     "died": 1948
+    }
+   ]
+  },
+  {
+   "line": "Kisch, Egon Erwin: Sämtliche Schriften.",
+   "page": 72,
+   "name": "Egon Erwin Kisch",
+   "authors": [
+    {
+     "id": 11112,
+     "name": "Egon Erwin Kisch",
+     "slug": "egon-erwin-kisch",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1885,
+     "died": 1948
+    }
+   ]
+  },
+  {
+   "line": "Plivier, Theodor: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Theodor Plivier",
+   "authors": [
+    {
+     "id": 10377,
+     "name": "Theodor Plivier",
+     "slug": "theodor-plivier",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Kropotkin, Peter: Sämtliche Schriften.",
+   "page": 78,
+   "name": "Peter Kropotkin",
+   "authors": [
+    {
+     "id": 29600,
+     "name": "Peter Kropotkin",
+     "slug": "peter-kropotkin",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1887,
+     "died": 1966
+    }
+   ]
+  },
+  {
+   "line": "Figner, Vera: Sämtliche Schriften.",
+   "page": 37,
+   "name": "Vera Figner",
+   "authors": [
+    {
+     "id": 29521,
+     "name": "Vera Figner",
+     "slug": "vera-figner",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Beer, Max: Sämtliche Schriften.",
+   "page": 9,
+   "name": "Max Beer",
+   "authors": [
+    {
+     "id": 9755,
+     "name": "Max Beer",
+     "slug": "max-beer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1864,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Gunther, John: Sämtliche Schriften.",
+   "page": 51,
+   "name": "John Gunther",
+   "authors": [
+    {
+     "id": 10083,
+     "name": "John Gunther",
+     "slug": "john-gunther",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Mann, Erika: Sämtliche Schriften.",
+   "page": 90,
+   "name": "Erika Mann",
+   "authors": [
+    {
+     "id": 34886,
+     "name": "Erika Mann",
+     "slug": "erika-mann",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": true,
+     "born": 1905,
+     "died": 1969
+    }
+   ]
+  },
+  {
+   "line": "Barbusse, Henri: Sämtliche Schriften.",
+   "page": 7,
+   "name": "Henri Barbusse",
+   "authors": [
+    {
+     "id": 32833,
+     "name": "Henri Barbusse",
+     "slug": "henri-barbusse",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Ludwig, Emil: Sämtliche Schriften.",
+   "page": 89,
+   "name": "Emil Ludwig",
+   "authors": [
+    {
+     "id": 11202,
+     "name": "Emil Ludwig",
+     "slug": "emil-ludwig",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Erckner, S.: Sämtliche Schriften.",
+   "page": 32,
+   "name": "S. Erckner",
+   "authors": [
+    {
+     "id": 9993,
+     "name": "S. Erckner",
+     "slug": "s-erckner",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Mann, Heinrich: Sämtliche Schriften.",
+   "page": 91,
+   "name": "Heinrich Mann",
+   "authors": [
+    {
+     "id": 11216,
+     "name": "Heinrich Mann",
+     "slug": "heinrich-mann",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": true,
+     "born": 1871,
+     "died": 1950
+    }
+   ]
+  },
+  {
+   "line": "Pitigrilli: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Pitigrilli",
+   "authors": [
+    {
+     "id": 16817,
+     "name": "Pitigrilli",
+     "slug": "pitigrilli",
+     "books": 7,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Gide, André: Sämtliche Schriften.",
+   "page": 46,
+   "name": "André Gide",
+   "authors": [
+    {
+     "id": 4835,
+     "name": "André Gide",
+     "slug": "andre-gide",
+     "books": 4,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1869,
+     "died": 1951
+    }
+   ]
+  },
+  {
+   "line": "Illes, Bela: Samtliche Schriften.",
+   "page": 65,
+   "name": "Bela Illes",
+   "authors": [
+    {
+     "id": 15635,
+     "name": "Béla Illés",
+     "slug": "bela-illes",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": true,
+     "born": 1895,
+     "died": 1974
+    }
+   ]
+  },
+  {
+   "line": "Silone, Ignazio: Sämtliche Schriften.",
+   "page": 137,
+   "name": "Ignazio Silone",
+   "authors": [
+    {
+     "id": 564,
+     "name": "Ignazio Silone",
+     "slug": "ignazio-silone",
+     "books": 4,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1900,
+     "died": 1978
+    }
+   ]
+  },
+  {
+   "line": "Klotz, Helmut: Sämtliche Schriften.",
+   "page": 73,
+   "name": "Helmut Klotz",
+   "authors": [
+    {
+     "id": 30966,
+     "name": "Helmut Klotz",
+     "slug": "helmut-klotz",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Speyer, Wilhelm: Sämtliche Schriften.",
+   "page": 140,
+   "name": "Wilhelm Speyer",
+   "authors": [
+    {
+     "id": 10518,
+     "name": "Wilhelm Speyer",
+     "slug": "wilhelm-speyer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Lewinsohn, Richard: Sämtliche Schriften.",
+   "page": 84,
+   "name": "Richard Lewinsohn",
+   "authors": [
+    {
+     "id": 10246,
+     "name": "Richard Lewinsohn",
+     "slug": "richard-lewinsohn",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Bauer, Ludwig: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Ludwig Bauer",
+   "authors": [
+    {
+     "id": 9747,
+     "name": "Ludwig Bauer",
+     "slug": "ludwig-bauer",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1876,
+     "died": 1935
+    }
+   ]
+  },
+  {
+   "line": "Langhoff, Wolfgang: Sämtliche Schriften.",
+   "page": 81,
+   "name": "Wolfgang Langhoff",
+   "authors": [
+    {
+     "id": 31000,
+     "name": "Wolfgang Langhoff",
+     "slug": "wolfgang-langhoff",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Hasek, Jaroslav: Sämtliche Schriften.",
+   "page": 54,
+   "name": "Jaroslav Hasek",
+   "authors": [
+    {
+     "id": 4315,
+     "name": "Jaroslav Hašek",
+     "slug": "jaroslav-hasek",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1883,
+     "died": 1923
+    }
+   ]
+  },
+  {
+   "line": "Aretino, Pietro: Sämtliche Schriften.",
+   "page": 4,
+   "name": "Pietro Aretino",
+   "authors": [
+    {
+     "id": 22984,
+     "name": "Pietro Aretino",
+     "slug": "pietro-aretino",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1492,
+     "died": 1556
+    }
+   ]
+  },
+  {
+   "line": "Radek, Karl: Sämtliche Schriften.",
+   "page": 114,
+   "name": "Karl Radek",
+   "authors": [
+    {
+     "id": 31099,
+     "name": "Karl Radek",
+     "slug": "karl-radek",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Foerster, Friedrich Wilhelm: Sämtliche Schriften.",
+   "page": 39,
+   "name": "Friedrich Wilhelm Foerster",
+   "authors": [
+    {
+     "id": 10950,
+     "name": "Friedrich Wilhelm Foerster",
+     "slug": "friedrich-wilhelm-foerster",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1869,
+     "died": 1966
+    }
+   ]
+  },
+  {
+   "line": "Renn, Ludwig: Sämtliche Schriften.",
+   "page": 118,
+   "name": "Ludwig Renn",
+   "authors": [
+    {
+     "id": 11342,
+     "name": "Ludwig Renn",
+     "slug": "ludwig-renn",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Dekobra, Maurice: Sämtliche Schriften.",
+   "page": 24,
+   "name": "Maurice Dekobra",
+   "authors": [
+    {
+     "id": 9924,
+     "name": "Maurice Dekobra",
+     "slug": "maurice-dekobra",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1885,
+     "died": 1973
+    }
+   ]
+  },
+  {
+   "line": "Werfel, Franz: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Franz Werfel",
+   "authors": [
+    {
+     "id": 11979,
+     "name": "Franz Werfel",
+     "slug": "franz-werfel",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1890,
+     "died": 1945
+    }
+   ]
+  },
+  {
+   "line": "Toller, Ernst: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Ernst Toller",
+   "authors": [
+    {
+     "id": 485,
+     "name": "Ernst Toller",
+     "slug": "ernst-toller",
+     "books": 2,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1893,
+     "died": 1939
+    }
+   ]
+  },
+  {
+   "line": "Barth, Karl: Sämtliche Schriften.",
+   "page": 7,
+   "name": "Karl Barth",
+   "authors": [
+    {
+     "id": 9740,
+     "name": "Karl Barth",
+     "slug": "karl-barth",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Gumbel, Emil Julius: Sämtliche Schriften.",
+   "page": 51,
+   "name": "Emil Julius Gumbel",
+   "authors": [
+    {
+     "id": 11016,
+     "name": "Emil Julius Gumbel",
+     "slug": "emil-julius-gumbel",
+     "books": 0,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1891,
+     "died": 1966
+    }
+   ]
+  },
+  {
+   "line": "Glaeser, Ernst: Sämtliche Schriften (bis 1933).",
+   "page": 47,
+   "name": "Ernst Glaeser",
+   "authors": [
+    {
+     "id": 10064,
+     "name": "Ernst Glaeser",
+     "slug": "ernst-glaeser",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1902,
+     "died": 1963
+    }
+   ]
+  },
+  {
+   "line": "Feuchtwanger, Lion: Sämtliche Schriften.",
+   "page": 37,
+   "name": "Lion Feuchtwanger",
+   "authors": [
+    {
+     "id": 4316,
+     "name": "Lion Feuchtwanger",
+     "slug": "lion-feuchtwanger",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1884,
+     "died": 1958
+    }
+   ]
+  },
+  {
+   "line": "Bredel, Willi: Sämtliche Schriften.",
+   "page": 16,
+   "name": "Willi Bredel",
+   "authors": [
+    {
+     "id": 9834,
+     "name": "Willi Bredel",
+     "slug": "willi-bredel",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  }
+ ],
+ "near": [
+  {
+   "line": "Stalin, Josif Vissarionovič: Sämtliche Schriften von und über ~.",
+   "page": 141,
+   "name": "Josif Vissarionovič Stalin",
+   "authors": [
+    {
+     "id": 5759,
+     "name": "Joseph Stalin",
+     "slug": "joseph-stalin",
+     "books": 3,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1878,
+     "died": 1953
+    },
+    {
+     "id": 31251,
+     "name": "Josef Stalin",
+     "slug": "josef-stalin",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Schneider, Josef: Sämtliche Schriften.",
+   "page": 130,
+   "name": "Josef Schneider",
+   "authors": [
+    {
+     "id": 13683,
+     "name": "Josef Bernhard Schneider",
+     "slug": "josef-bernhard-schneider",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Halle, Felix: Sämtliche Schriften.",
+   "page": 53,
+   "name": "Felix Halle",
+   "authors": [
+    {
+     "id": 14440,
+     "name": "Fannina W. Halle",
+     "slug": "fannina-w-halle",
+     "books": 2,
+     "de_books": 2,
+     "has_de_blanket": false,
+     "born": 1881,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Marx, Magdeleine: Sämtliche Schriften.",
+   "page": 93,
+   "name": "Magdeleine Marx",
+   "authors": [
+    {
+     "id": 16800,
+     "name": "Marx",
+     "slug": "marx",
+     "books": 5,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Bucharin, Nikolaj Ivanovič: Sämtliche Schriften.",
+   "page": 19,
+   "name": "Nikolaj Ivanovič Bucharin",
+   "authors": [
+    {
+     "id": 30803,
+     "name": "N. Bucharin",
+     "slug": "n-bucharin",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Wolf, Arthur: Sämtliche Schriften.",
+   "page": 164,
+   "name": "Arthur Wolf",
+   "authors": [
+    {
+     "id": 13467,
+     "name": "Alfred Wolf",
+     "slug": "alfred-wolf",
+     "books": 6,
+     "de_books": 6,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Fischer, Ruth: Sämtliche Schriften.",
+   "page": 38,
+   "name": "Ruth Fischer",
+   "authors": [
+    {
+     "id": 13109,
+     "name": "Rusty Fischer",
+     "slug": "rusty-fischer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    },
+    {
+     "id": 14150,
+     "name": "Rudolf Fischer",
+     "slug": "rudolf-fischer",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    },
+    {
+     "id": 14584,
+     "name": "Richard Fischer",
+     "slug": "richard-fischer",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Balk, Theodor: Sämtliche Schriften.",
+   "page": 6,
+   "name": "Theodor Balk",
+   "authors": [
+    {
+     "id": 9726,
+     "name": "T. Balk",
+     "slug": "t-balk",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Kesten, Hermann: Sämtliche Schriften.",
+   "page": 71,
+   "name": "Hermann Kesten",
+   "authors": [
+    {
+     "id": 10174,
+     "name": "H. Kesten",
+     "slug": "h-kesten",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Mueller, Emil Reinhard: Sämtliche Schriften.",
+   "page": 99,
+   "name": "Emil Reinhard Mueller",
+   "authors": [
+    {
+     "id": 13464,
+     "name": "Erich Mueller",
+     "slug": "erich-mueller",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    },
+    {
+     "id": 13542,
+     "name": "Emil Mueller",
+     "slug": "emil-mueller",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Dietzgen, Josef: Sämtliche Schriften.",
+   "page": 26,
+   "name": "Josef Dietzgen",
+   "authors": [
+    {
+     "id": 7475,
+     "name": "Joseph Dietzgen",
+     "slug": "joseph-dietzgen",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Henry, Ernst: Sämtliche Schriften.",
+   "page": 57,
+   "name": "Ernst Henry",
+   "authors": [
+    {
+     "id": 1663,
+     "name": "Emily Henry",
+     "slug": "emily-henry",
+     "books": 7,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1991,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Wolff, Theodor: Sämtliche Schriften.",
+   "page": 164,
+   "name": "Theodor Wolff",
+   "authors": [
+    {
+     "id": 5988,
+     "name": "Tracy Wolff",
+     "slug": "tracy-wolff",
+     "books": 7,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Stern, Maurice Reinhold von: Sämtliche Schriften.",
+   "page": 143,
+   "name": "Maurice Reinhold von Stern",
+   "authors": [
+    {
+     "id": 32543,
+     "name": "Michael Stern",
+     "slug": "michael-stern",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Epstein, Julius: Sämtliche Schriften.",
+   "page": 32,
+   "name": "Julius Epstein",
+   "authors": [
+    {
+     "id": 6662,
+     "name": "Jennifer Cody Epstein",
+     "slug": "jennifer-cody-epstein",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1965,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Unruh, Fritz von: Sämtliche Schriften.",
+   "page": 151,
+   "name": "Fritz von Unruh",
+   "authors": [
+    {
+     "id": 13328,
+     "name": "Friedrich Franz Unruh",
+     "slug": "friedrich-franz-unruh",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1893,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Babel, Isaak: Sämtliche Schriften.",
+   "page": 6,
+   "name": "Isaak Babel",
+   "authors": [
+    {
+     "id": 27495,
+     "name": "Isaac Babel",
+     "slug": "isaac-babel",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1894,
+     "died": 1940
+    }
+   ]
+  },
+  {
+   "line": "Reich, Wilhelm: Sämtliche Schriften.",
+   "page": 115,
+   "name": "Wilhelm Reich",
+   "authors": [
+    {
+     "id": 2274,
+     "name": "Warren T. Reich",
+     "slug": "warren-t-reich",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    },
+    {
+     "id": 16919,
+     "name": "W. Reich",
+     "slug": "w-reich",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Braun, Adolf: Sämtliche Gewerkschaftsschriften.",
+   "page": 15,
+   "name": "Adolf Braun",
+   "authors": [
+    {
+     "id": 15063,
+     "name": "Alfred Braun",
+     "slug": "alfred-braun",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Apfel, Alfred: Sämtliche Schriften.",
+   "page": 4,
+   "name": "Alfred Apfel",
+   "authors": [
+    {
+     "id": 9709,
+     "name": "Apfel",
+     "slug": "apfel",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Frank, Bruno: Sämtliche Schriften.",
+   "page": 40,
+   "name": "Bruno Frank",
+   "authors": [
+    {
+     "id": 10030,
+     "name": "B. Frank",
+     "slug": "b-frank",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Sills-Fuchs, Martha: Sämtliche Schriften.",
+   "page": 137,
+   "name": "Martha Sills-Fuchs",
+   "authors": [
+    {
+     "id": 10044,
+     "name": "Martin Fuchs",
+     "slug": "martin-fuchs",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Loewenstein, Kurt: Sämtliche Schriften.",
+   "page": 87,
+   "name": "Kurt Loewenstein",
+   "authors": [
+    {
+     "id": 13356,
+     "name": "Kurt Kerloew-Loewenstein",
+     "slug": "kurt-kerloew-loewenstein",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Weiss, Friedrich: Sämtliche Schriften.",
+   "page": 159,
+   "name": "Friedrich Weiss",
+   "authors": [
+    {
+     "id": 27477,
+     "name": "François-Rodolphe de Weiss",
+     "slug": "francois-rodolphe-de-weiss",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1751,
+     "died": 1818
+    }
+   ]
+  },
+  {
+   "line": "Muehsam, Kreszentia: Sämtliche Schriften.",
+   "page": 98,
+   "name": "Kreszentia Muehsam",
+   "authors": [
+    {
+     "id": 15497,
+     "name": "Kurt Muehsam",
+     "slug": "kurt-muehsam",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Graf, Oskar Maria: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Oskar Maria Graf",
+   "authors": [
+    {
+     "id": 10069,
+     "name": "Oscar-Maria Graf",
+     "slug": "oscar-maria-graf",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Leviné, Eugen: Sämtliche Schriften.",
+   "page": 84,
+   "name": "Eugen Leviné",
+   "authors": [
+    {
+     "id": 12935,
+     "name": "Ellen Levine",
+     "slug": "ellen-levine",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1939,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Coudenhove-Kalergi, Richard Nikolaus: Sämtliche Schriften.",
+   "page": 22,
+   "name": "Richard Nikolaus Coudenhove-Kalergi",
+   "authors": [
+    {
+     "id": 29401,
+     "name": "Richard Coudenhove-Kalergi",
+     "slug": "richard-coudenhove-kalergi",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Fuchs, Rudolf: Sämtliche Schriften.",
+   "page": 42,
+   "name": "Rudolf Fuchs",
+   "authors": [
+    {
+     "id": 7736,
+     "name": "Renaud Fuchs",
+     "slug": "renaud-fuchs",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    },
+    {
+     "id": 15351,
+     "name": "Richard Fuchs",
+     "slug": "richard-fuchs",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Koch, Adolf: Sämtliche Schriften über Körper- u. Nacktkultur.",
+   "page": 74,
+   "name": "Adolf Koch",
+   "authors": [
+    {
+     "id": 16546,
+     "name": "Anton Koch",
+     "slug": "anton-koch",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Fink, Georg: Sämtliche Schriften.",
+   "page": 37,
+   "name": "Georg Fink",
+   "authors": [
+    {
+     "id": 10008,
+     "name": "Georges Fink",
+     "slug": "georges-fink",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Becker, Bernhard: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Bernhard Becker",
+   "authors": [
+    {
+     "id": 34272,
+     "name": "Beril Becker",
+     "slug": "beril-becker",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Hirsch, Paul: Sämtliche Schriften.",
+   "page": 59,
+   "name": "Paul Hirsch",
+   "authors": [
+    {
+     "id": 32148,
+     "name": "Phil Hirsch",
+     "slug": "phil-hirsch",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Gorki, Maxim: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Maxim Gorki",
+   "authors": [
+    {
+     "id": 10067,
+     "name": "Maxime Gorki",
+     "slug": "maxime-gorki",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    },
+    {
+     "id": 17243,
+     "name": "Máximo Gorki",
+     "slug": "maximo-gorki",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Kollontay, Alexandra M.: Sämtliche Schriften.",
+   "page": 75,
+   "name": "Alexandra M. Kollontay",
+   "authors": [
+    {
+     "id": 30974,
+     "name": "Alexandra Kollontay",
+     "slug": "alexandra-kollontay",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Grossmann, Rudolf [Sozialist. Schriftsteller]: Sämtliche Schriften.",
+   "page": 50,
+   "name": "Rudolf [Sozialist. Schriftsteller] Grossmann",
+   "authors": [
+    {
+     "id": 16703,
+     "name": "Rudolf Grossmann",
+     "slug": "rudolf-grossmann",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Frank, Leonhard: Sämtliche Schriften.",
+   "page": 40,
+   "name": "Leonhard Frank",
+   "authors": [
+    {
+     "id": 10032,
+     "name": "Léonard Frank",
+     "slug": "leonard-frank",
+     "books": 4,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Zweig, Stephan: Sämtliche Schriften.",
+   "page": 169,
+   "name": "Stephan Zweig",
+   "authors": [
+    {
+     "id": 162,
+     "name": "Stefan Zweig",
+     "slug": "stefan-zweig",
+     "books": 2,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1881,
+     "died": 1942
+    }
+   ]
+  },
+  {
+   "line": "Kolb, Annette: Sämtliche Schriften.",
+   "page": 75,
+   "name": "Annette Kolb",
+   "authors": [
+    {
+     "id": 10185,
+     "name": "Annetie Kolb",
+     "slug": "annetie-kolb",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Bakunin, Michael: Sämtliche Schriften.",
+   "page": 6,
+   "name": "Michael Bakunin",
+   "authors": [
+    {
+     "id": 30059,
+     "name": "Mikhail Bakunin",
+     "slug": "mikhail-bakunin",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1814,
+     "died": 1876
+    }
+   ]
+  },
+  {
+   "line": "Hermes, Gertrud: Sämtliche Schriften.",
+   "page": 57,
+   "name": "Gertrud Hermes",
+   "authors": [
+    {
+     "id": 24777,
+     "name": "Georg Hermes",
+     "slug": "georg-hermes",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1775,
+     "died": 1831
+    }
+   ]
+  },
+  {
+   "line": "Goldschmidt, Alfons: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Alfons Goldschmidt",
+   "authors": [
+    {
+     "id": 30892,
+     "name": "A. Goldschmidt",
+     "slug": "a-goldschmidt",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Dos Passos, John Roderigo: Sämtliche Schriften.",
+   "page": 27,
+   "name": "John Roderigo Dos Passos",
+   "authors": [
+    {
+     "id": 16765,
+     "name": "John dos Passos",
+     "slug": "john-dos-passos",
+     "books": 3,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1896,
+     "died": 1970
+    }
+   ]
+  },
+  {
+   "line": "Wells, Herbert George: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Herbert George Wells",
+   "authors": [
+    {
+     "id": 165,
+     "name": "H. G. Wells",
+     "slug": "h-g-wells",
+     "books": 9,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1866,
+     "died": 1946
+    },
+    {
+     "id": 10599,
+     "name": "H. Wells",
+     "slug": "h-wells",
+     "books": 2,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1866,
+     "died": 1946
+    }
+   ]
+  },
+  {
+   "line": "Bruegel, Fritz: Sämtliche Schriften.",
+   "page": 18,
+   "name": "Fritz Bruegel",
+   "authors": [
+    {
+     "id": 13380,
+     "name": "Fritz u. Benedikt Kautsky Bruegel",
+     "slug": "fritz-u-benedikt-kautsky-bruegel",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Bauer, Max: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Max Bauer",
+   "authors": [
+    {
+     "id": 5657,
+     "name": "Marion Dane Bauer",
+     "slug": "marion-dane-bauer",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1938,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Rubinstein, Alexander: Sämtliche Schriften.",
+   "page": 123,
+   "name": "Alexander Rubinstein",
+   "authors": [
+    {
+     "id": 2544,
+     "name": "Amnon Rubinstein",
+     "slug": "amnon-rubinstein",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1931,
+     "died": 2024
+    }
+   ]
+  },
+  {
+   "line": "Winter, Max: Sämtliche Schriften.",
+   "page": 162,
+   "name": "Max Winter",
+   "authors": [
+    {
+     "id": 16285,
+     "name": "Maria Winter",
+     "slug": "maria-winter",
+     "books": 2,
+     "de_books": 2,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Latzko, Adolf Andreas: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Adolf Andreas Latzko",
+   "authors": [
+    {
+     "id": 10216,
+     "name": "Andréas Latzko",
+     "slug": "andreas-latzko",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": 1876,
+     "died": 1943
+    }
+   ]
+  },
+  {
+   "line": "Frey, Alexander Moritz: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Alexander Moritz Frey",
+   "authors": [
+    {
+     "id": 13637,
+     "name": "Arthur Frey",
+     "slug": "arthur-frey",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1897,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Heller, Artur: Sämtliche Schriften.",
+   "page": 56,
+   "name": "Artur Heller",
+   "authors": [
+    {
+     "id": 16243,
+     "name": "Abraham Heller",
+     "slug": "abraham-heller",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Moreck, Kurt: Sämtliche Schriften.",
+   "page": 97,
+   "name": "Kurt Moreck",
+   "authors": [
+    {
+     "id": 15399,
+     "name": "Kind, Alfred, und Curt Moreck",
+     "slug": "kind-alfred-und-curt-moreck",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Adler, Friedrich (Wolfgang): Sämtliche Schriften.",
+   "page": 2,
+   "name": "Friedrich (Wolfgang) Adler",
+   "authors": [
+    {
+     "id": 14909,
+     "name": "Felix Adler",
+     "slug": "felix-adler",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Brentano, Bernard von: Sämtliche Schriften.",
+   "page": 17,
+   "name": "Bernard von Brentano",
+   "authors": [
+    {
+     "id": 9836,
+     "name": "Bernard De Brentano",
+     "slug": "bernard-de-brentano",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Martin, Kurt: Sämtliche Schriften.",
+   "page": 92,
+   "name": "Kurt Martin",
+   "authors": [
+    {
+     "id": 31932,
+     "name": "Kay Martin",
+     "slug": "kay-martin",
+     "books": 5,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Mueller, Richard: Sämtliche Schriften.",
+   "page": 99,
+   "name": "Richard Mueller",
+   "authors": [
+    {
+     "id": 15159,
+     "name": "Robert Mueller",
+     "slug": "robert-mueller",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Oppenheimer, Franz: Sämtliche Schriften.",
+   "page": 106,
+   "name": "Franz Oppenheimer",
+   "authors": [
+    {
+     "id": 15620,
+     "name": "Friedrich Oppenheimer",
+     "slug": "friedrich-oppenheimer",
+     "books": 1,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Stern, Josef Luitpold: Sämtliche Schriften.",
+   "page": 143,
+   "name": "Josef Luitpold Stern",
+   "authors": [
+    {
+     "id": 18749,
+     "name": "Jerome Stern",
+     "slug": "jerome-stern",
+     "books": 1,
+     "de_books": 0,
+     "has_de_blanket": false,
+     "born": null,
+     "died": null
+    }
+   ]
+  },
+  {
+   "line": "Brecht, Bertold: Sämtliche Schriften.",
+   "page": 16,
+   "name": "Bertold Brecht",
+   "authors": [
+    {
+     "id": 163,
+     "name": "Bertolt Brecht",
+     "slug": "bertolt-brecht",
+     "books": 2,
+     "de_books": 1,
+     "has_de_blanket": false,
+     "born": 1898,
+     "died": 1956
+    }
+   ]
+  }
+ ],
+ "none": [
+  {
+   "line": "Friedlaender, Salomo: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Salomo Friedlaender"
+  },
+  {
+   "line": "Asch, Schalom: Sämtliche Schriften.",
+   "page": 5,
+   "name": "Schalom Asch"
+  },
+  {
+   "line": "Lipinski, Richard: Sämtliche Schriften.",
+   "page": 86,
+   "name": "Richard Lipinski"
+  },
+  {
+   "line": "Winsloe, Christa: Sämtliche Schriften.",
+   "page": 162,
+   "name": "Christa Winsloe"
+  },
+  {
+   "line": "Bienstock, Gregor: Sämtliche Schriften.",
+   "page": 11,
+   "name": "Gregor Bienstock"
+  },
+  {
+   "line": "Heller, Otto: Sämtliche Schriften.",
+   "page": 56,
+   "name": "Otto Heller"
+  },
+  {
+   "line": "Loewenstein-Wertheim-Freudenberg, Hubertus Prinz zu: Sämtliche Schriften.",
+   "page": 87,
+   "name": "Hubertus Prinz zu Loewenstein-Wertheim-Freudenberg"
+  },
+  {
+   "line": "Tretjakow, Sergej Michajlovič: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Sergej Michajlovič Tretjakow"
+  },
+  {
+   "line": "Freuchen, Peter: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Peter Freuchen"
+  },
+  {
+   "line": "Grosz, George: Sämtliche Schriften.",
+   "page": 50,
+   "name": "George Grosz"
+  },
+  {
+   "line": "Calwer, Richard: Sämtliche Schriften.",
+   "page": 20,
+   "name": "Richard Calwer"
+  },
+  {
+   "line": "Lunatscharskij, Anatolij: Sämtliche Schriften.",
+   "page": 89,
+   "name": "Anatolij Lunatscharskij"
+  },
+  {
+   "line": "Adler, Bruno: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Bruno Adler"
+  },
+  {
+   "line": "Bernhardt, Oskar Ernst: Sämtliche Schriften.",
+   "page": 10,
+   "name": "Oskar Ernst Bernhardt"
+  },
+  {
+   "line": "Schwarzschild, Leopold: Sämtliche Schriften.",
+   "page": 133,
+   "name": "Leopold Schwarzschild"
+  },
+  {
+   "line": "Koerber, Lenka von: Sämtliche Schriften.",
+   "page": 74,
+   "name": "Lenka von Koerber"
+  },
+  {
+   "line": "Liebknecht, Karl: Sämtliche Schriften von und über ~.",
+   "page": 86,
+   "name": "Karl Liebknecht"
+  },
+  {
+   "line": "Bebel, August: Sämtliche Schriften.",
+   "page": 8,
+   "name": "August Bebel"
+  },
+  {
+   "line": "Frey, Lothar: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Lothar Frey"
+  },
+  {
+   "line": "Otten, Karl: Sämtliche Schriften.",
+   "page": 106,
+   "name": "Karl Otten"
+  },
+  {
+   "line": "Marcuse, Ludwig: Sämtliche Schriften.",
+   "page": 92,
+   "name": "Ludwig Marcuse"
+  },
+  {
+   "line": "Maslowski, Peter: Sämtliche Schriften.",
+   "page": 93,
+   "name": "Peter Maslowski"
+  },
+  {
+   "line": "Behrend, Alice: Sämtliche Schriften.",
+   "page": 9,
+   "name": "Alice Behrend"
+  },
+  {
+   "line": "Schirokauer, Alfred: Sämtliche Schriften.",
+   "page": 128,
+   "name": "Alfred Schirokauer"
+  },
+  {
+   "line": "Wegner, Armin Theophil: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Armin Theophil Wegner"
+  },
+  {
+   "line": "Werneke, Heinrich: Sämtliche Schriften.",
+   "page": 161,
+   "name": "Heinrich Werneke"
+  },
+  {
+   "line": "Roche, Karl: Sämtliche Schriften.",
+   "page": 120,
+   "name": "Karl Roche"
+  },
+  {
+   "line": "Walden, Herwarth: Sämtliche Schriften.",
+   "page": 156,
+   "name": "Herwarth Walden"
+  },
+  {
+   "line": "Blum, Edmund: Sämtliche Schriften.",
+   "page": 13,
+   "name": "Edmund Blum"
+  },
+  {
+   "line": "Achrem, Sergej: Sämtliche Schriften.",
+   "page": 1,
+   "name": "Sergej Achrem"
+  },
+  {
+   "line": "Tureck, Ludwig: Sämtliche Schriften.",
+   "page": 150,
+   "name": "Ludwig Tureck"
+  },
+  {
+   "line": "Kuh, Anton: Sämtliche Schriften.",
+   "page": 79,
+   "name": "Anton Kuh"
+  },
+  {
+   "line": "Pieck, Wilhelm: Sämtliche Schriften.",
+   "page": 110,
+   "name": "Wilhelm Pieck"
+  },
+  {
+   "line": "Korsch, Karl: Sämtliche Schriften. Korst, Knud: Der Faszismus.",
+   "page": 76,
+   "name": "Korsch, Karl"
+  },
+  {
+   "line": "Senski, Oskar: Sämtliche Schriften.",
+   "page": 135,
+   "name": "Oskar Senski"
+  },
+  {
+   "line": "Hillquit, Morris: Sämtliche Schriften.",
+   "page": 59,
+   "name": "Morris Hillquit"
+  },
+  {
+   "line": "Blos, Wilhelm: Sämtliche Schriften.",
+   "page": 13,
+   "name": "Wilhelm Blos"
+  },
+  {
+   "line": "Kornicker, Kurt: Sämtliche Schriften.",
+   "page": 76,
+   "name": "Kurt Kornicker"
+  },
+  {
+   "line": "Doeblin (Döblin), Alfred: Sämtliche Schriften.",
+   "page": 26,
+   "name": "Alfred Doeblin"
+  },
+  {
+   "line": "Stein, Hans Wilhelm: Sämtliche Schriften.",
+   "page": 142,
+   "name": "Hans Wilhelm Stein"
+  },
+  {
+   "line": "Preuss, Hugo: Sämtliche Schriften.",
+   "page": 112,
+   "name": "Hugo Preuss"
+  },
+  {
+   "line": "Schoenstedt, Walter: Sämtliche Schriften.",
+   "page": 130,
+   "name": "Walter Schoenstedt"
+  },
+  {
+   "line": "Dobert, Eitel Wolf: Sämtliche Schriften.",
+   "page": 26,
+   "name": "Eitel Wolf Dobert"
+  },
+  {
+   "line": "Ihrer, Emma: Sämtliche Schriften.",
+   "page": 64,
+   "name": "Emma Ihrer"
+  },
+  {
+   "line": "Kuttner, Erich: Sämtliche Schriften.",
+   "page": 78,
+   "name": "Erich Kuttner"
+  },
+  {
+   "line": "Tuerk, Werner: Sämtliche Schriften.",
+   "page": 150,
+   "name": "Werner Tuerk"
+  },
+  {
+   "line": "Bobinska, Elena: Sämtliche Schriften.",
+   "page": 13,
+   "name": "Elena Bobinska"
+  },
+  {
+   "line": "Hoffmann, Adolf: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Adolf Hoffmann"
+  },
+  {
+   "line": "Kranold, Albert: Sämtliche Schriften.",
+   "page": 76,
+   "name": "Albert Kranold"
+  },
+  {
+   "line": "Roehm, Ernst: Sämtliche Schriften von und über ~.",
+   "page": 121,
+   "name": "Ernst Roehm"
+  },
+  {
+   "line": "Deutsch, Julius: Sämtliche Schriften.",
+   "page": 25,
+   "name": "Julius Deutsch"
+  },
+  {
+   "line": "Trotzki, Leo: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Leo Trotzki"
+  },
+  {
+   "line": "Herman, Lazar: Sämtliche Schriften.",
+   "page": 57,
+   "name": "Lazar Herman"
+  },
+  {
+   "line": "Hermann, Georg: Sämtliche Schriften.",
+   "page": null,
+   "name": "Georg Hermann"
+  },
+  {
+   "line": "Blos, Anna: Sämtliche Schriften.",
+   "page": 13,
+   "name": "Anna Blos"
+  },
+  {
+   "line": "Henel, Hans Otto: Sämtliche Schriften.",
+   "page": 56,
+   "name": "Hans Otto Henel"
+  },
+  {
+   "line": "Luschnat, David: Sämtliche Schriften.",
+   "page": 89,
+   "name": "David Luschnat"
+  },
+  {
+   "line": "Puettmann, Eduard Oskar: Sämtliche Schriften.",
+   "page": 113,
+   "name": "Eduard Oskar Puettmann"
+  },
+  {
+   "line": "Braun, Otto: Sämtliche Schriften.",
+   "page": 16,
+   "name": "Otto Braun"
+  },
+  {
+   "line": "Polgar, Alfred: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Alfred Polgar"
+  },
+  {
+   "line": "Weltsch, Felix: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Felix Weltsch"
+  },
+  {
+   "line": "Kanitz, Otto Felix: Sämtliche Schriften.",
+   "page": 69,
+   "name": "Otto Felix Kanitz"
+  },
+  {
+   "line": "Bloch, Ernst: Sämtliche Schriften.",
+   "page": 12,
+   "name": "Ernst Bloch"
+  },
+  {
+   "line": "Schaxel, Julius: Sämtliche Schriften.",
+   "page": 127,
+   "name": "Julius Schaxel"
+  },
+  {
+   "line": "Zietz, Luise: Sämtliche Schriften.",
+   "page": 167,
+   "name": "Luise Zietz"
+  },
+  {
+   "line": "Pjatnitzki, Osip: Sämtliche Schriften.",
+   "page": 110,
+   "name": "Osip Pjatnitzki"
+  },
+  {
+   "line": "Coudenhove-Kalergi, Heinrich: Sämtliche Schriften.",
+   "page": 22,
+   "name": "Heinrich Coudenhove-Kalergi"
+  },
+  {
+   "line": "Diószeghy, Tibor: Sämtliche Schriften. Diotima: Schule der Liebe. Jena: Diederichs 1930.",
+   "page": 26,
+   "name": "Tibor Diószeghy"
+  },
+  {
+   "line": "Ottwalt, Ernst: Sämtliche Schriften.",
+   "page": 106,
+   "name": "Ernst Ottwalt"
+  },
+  {
+   "line": "Greulich, Hermann: Sämtliche Schriften.",
+   "page": 49,
+   "name": "Hermann Greulich"
+  },
+  {
+   "line": "Wandt, Heinrich: Sämtliche Schriften.",
+   "page": 157,
+   "name": "Heinrich Wandt"
+  },
+  {
+   "line": "Herrmann-Neisse, Max: Sämtliche Werke.",
+   "page": 57,
+   "name": "Max Herrmann-Neisse"
+  },
+  {
+   "line": "Issaieff, A. A.: Sämtliche Schriften.",
+   "page": 66,
+   "name": "A. A. Issaieff"
+  },
+  {
+   "line": "Losowsky, Alexander: Sämtliche Schriften.",
+   "page": 88,
+   "name": "Alexander Losowsky"
+  },
+  {
+   "line": "Marcu, Valeriu: Sämtliche Schriften.",
+   "page": 92,
+   "name": "Valeriu Marcu"
+  },
+  {
+   "line": "Zwing, Karl: Sämtliche Schriften.",
+   "page": 169,
+   "name": "Karl Zwing"
+  },
+  {
+   "line": "Grzesinski, Albert: Sämtliche Schriften.",
+   "page": 51,
+   "name": "Albert Grzesinski"
+  },
+  {
+   "line": "Friedrich, Ernst [sozialist. Schriftsteller]: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Ernst [sozialist. Schriftsteller] Friedrich"
+  },
+  {
+   "line": "Rocker, Rudolf: Sämtliche Schriften.",
+   "page": 121,
+   "name": "Rudolf Rocker"
+  },
+  {
+   "line": "Hirsch, Werner: Sämtliche Schriften.",
+   "page": 59,
+   "name": "Werner Hirsch"
+  },
+  {
+   "line": "Schlamm, Willi: Sämtliche Schriften.",
+   "page": 128,
+   "name": "Willi Schlamm"
+  },
+  {
+   "line": "Erdmann, August: Sämtliche Schriften.",
+   "page": 32,
+   "name": "August Erdmann"
+  },
+  {
+   "line": "Wehberg, Hans: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Hans Wehberg"
+  },
+  {
+   "line": "Alsberg, Max: Sämtliche Schriften.",
+   "page": 3,
+   "name": "Max Alsberg"
+  },
+  {
+   "line": "Siemsen, Anna: Sämtliche Schriften.",
+   "page": 136,
+   "name": "Anna Siemsen"
+  },
+  {
+   "line": "Frischauer, Paul: Sämtliche Schriften.",
+   "page": 42,
+   "name": "Paul Frischauer"
+  },
+  {
+   "line": "Jaroslawski, Emelian E.: Sämtliche Schriften.",
+   "page": 63,
+   "name": "Emelian E. Jaroslawski"
+  },
+  {
+   "line": "Haenisch, Konrad: Sämtliche Schriften.",
+   "page": 52,
+   "name": "Konrad Haenisch"
+  },
+  {
+   "line": "Masereel, Franz: Sämtliche Schriften.",
+   "page": 93,
+   "name": "Franz Masereel"
+  },
+  {
+   "line": "Adler, Georg: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Georg Adler"
+  },
+  {
+   "line": "Kantorowicz, Alfred: Sämtliche Schriften.",
+   "page": 69,
+   "name": "Alfred Kantorowicz"
+  },
+  {
+   "line": "Fontana, Oskar Maurus: Sämtliche Schriften.",
+   "page": 39,
+   "name": "Oskar Maurus Fontana"
+  },
+  {
+   "line": "Berdiajew, Nikolai: Sämtliche Schriften.",
+   "page": 9,
+   "name": "Nikolai Berdiajew"
+  },
+  {
+   "line": "Nicolai, Georg Friedrich: Sämtliche Schriften.",
+   "page": 102,
+   "name": "Georg Friedrich Nicolai"
+  },
+  {
+   "line": "Panferow, Fedor: Sämtliche Schriften.",
+   "page": 107,
+   "name": "Fedor Panferow"
+  },
+  {
+   "line": "Hallgarten, Wolfgang: Sämtliche Schriften.",
+   "page": 53,
+   "name": "Wolfgang Hallgarten"
+  },
+  {
+   "line": "Harden, Maximilian: Sämtliche Schriften.",
+   "page": 54,
+   "name": "Maximilian Harden"
+  },
+  {
+   "line": "Seehof, Arthur: Sämtliche Schriften.",
+   "page": 134,
+   "name": "Arthur Seehof"
+  },
+  {
+   "line": "Wittfogel, Karl August: Sämtliche Schriften.",
+   "page": 163,
+   "name": "Karl August Wittfogel"
+  },
+  {
+   "line": "Domela Nieuwenhuis, Ferdinand: Sämtliche Schriften.",
+   "page": 27,
+   "name": "Ferdinand Domela Nieuwenhuis"
+  },
+  {
+   "line": "Krantz, Paul: Sämtliche Schriften.",
+   "page": 76,
+   "name": "Paul Krantz"
+  },
+  {
+   "line": "Nelson, Leonhard: Sämtliche Schriften.",
+   "page": 101,
+   "name": "Leonhard Nelson"
+  },
+  {
+   "line": "Heitsch, Walter: Sämtliche Schriften.",
+   "page": 56,
+   "name": "Walter Heitsch"
+  },
+  {
+   "line": "Adler, Otto: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Otto Adler"
+  },
+  {
+   "line": "Tschitscherin, G. V.: Sämtliche Schriften.",
+   "page": 149,
+   "name": "G. V. Tschitscherin"
+  },
+  {
+   "line": "Paneth, Philipp: Sämtliche Schriften.",
+   "page": 107,
+   "name": "Philipp Paneth"
+  },
+  {
+   "line": "Marchionini, Karl: Sämtliche Schriften.",
+   "page": 91,
+   "name": "Karl Marchionini"
+  },
+  {
+   "line": "Hilferding, Rudolf: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Rudolf Hilferding"
+  },
+  {
+   "line": "Kramer, Theodor: Sämtliche Schriften.",
+   "page": 76,
+   "name": "Theodor Kramer"
+  },
+  {
+   "line": "Breitscheid, Rudolf: Sämtliche Schriften.",
+   "page": 16,
+   "name": "Rudolf Breitscheid"
+  },
+  {
+   "line": "Tschuppik, Karl: Sämtliche Schriften.",
+   "page": 150,
+   "name": "Karl Tschuppik"
+  },
+  {
+   "line": "Popp, Adelheid: Sämtliche Schriften.",
+   "page": 112,
+   "name": "Adelheid Popp"
+  },
+  {
+   "line": "Edel, Oskar: Sämtliche Schriften.",
+   "page": 29,
+   "name": "Oskar Edel"
+  },
+  {
+   "line": "Tucholski, Kurt: Sämtliche Schriften.",
+   "page": 150,
+   "name": "Kurt Tucholski"
+  },
+  {
+   "line": "Eisner, Kurt: Sämtliche Schriften.",
+   "page": 30,
+   "name": "Kurt Eisner"
+  },
+  {
+   "line": "Thaelmann, Ernst: Sämtliche Schriften.",
+   "page": 147,
+   "name": "Ernst Thaelmann"
+  },
+  {
+   "line": "Becher, Johannes Robert: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Johannes Robert Becher"
+  },
+  {
+   "line": "Rubiner, Frida: Sämtliche Schriften.",
+   "page": 123,
+   "name": "Frida Rubiner"
+  },
+  {
+   "line": "Langenscheidt, Paul: Sämtliche Schriften.",
+   "page": 81,
+   "name": "Paul Langenscheidt"
+  },
+  {
+   "line": "Ollenhauer, Erich: Sämtliche Schriften.",
+   "page": 105,
+   "name": "Erich Ollenhauer"
+  },
+  {
+   "line": "Kind, Alfred: Sämtliche Schriften.",
+   "page": 71,
+   "name": "Alfred Kind"
+  },
+  {
+   "line": "Heine, Thomas Theodor: Sämtliche Schriften.",
+   "page": 55,
+   "name": "Thomas Theodor Heine"
+  },
+  {
+   "line": "Seydewitz, Max: Sämtliche Schriften.",
+   "page": 136,
+   "name": "Max Seydewitz"
+  },
+  {
+   "line": "Hertz, Friedrich: Sämtliche Schriften.",
+   "page": 57,
+   "name": "Friedrich Hertz"
+  },
+  {
+   "line": "Westheim, Paul: Sämtliche Schriften.",
+   "page": 161,
+   "name": "Paul Westheim"
+  },
+  {
+   "line": "Sawinkow, Boris: Sämtliche Schriften.",
+   "page": 126,
+   "name": "Boris Sawinkow"
+  },
+  {
+   "line": "Sochaczewer, Hans: Sämtliche Schriften.",
+   "page": 138,
+   "name": "Hans Sochaczewer"
+  },
+  {
+   "line": "Jacob, Heinrich Eduard: Sämtliche Schriften.",
+   "page": 63,
+   "name": "Heinrich Eduard Jacob"
+  },
+  {
+   "line": "Mueller(-Franken), Hermann: Sämtliche Schriften.",
+   "page": 99,
+   "name": "Hermann Mueller(-Franken)"
+  },
+  {
+   "line": "Faldi, Heinz: Sämtliche Schriften.",
+   "page": 35,
+   "name": "Heinz Faldi"
+  },
+  {
+   "line": "Klaeber, Kurt: Sämtliche Schriften.",
+   "page": 72,
+   "name": "Kurt Klaeber"
+  },
+  {
+   "line": "Neumann, Robert: Sämtliche Schriften.",
+   "page": 102,
+   "name": "Robert Neumann"
+  },
+  {
+   "line": "Bogdanow, Nikolai: Sämtliche Schriften.",
+   "page": 13,
+   "name": "Nikolai Bogdanow"
+  },
+  {
+   "line": "Iwanow, Wsjowolod: Sämtliche Schriften.",
+   "page": 67,
+   "name": "Wsjowolod Iwanow"
+  },
+  {
+   "line": "Zetkin, Klara: Sämtliche Schriften.",
+   "page": 167,
+   "name": "Klara Zetkin"
+  },
+  {
+   "line": "Kaganowitsch, Lazar M.: Sämtliche Schriften.",
+   "page": 67,
+   "name": "Lazar M. Kaganowitsch"
+  },
+  {
+   "line": "Hildebrand, Dietrich von: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Dietrich von Hildebrand"
+  },
+  {
+   "line": "Most, Johann: Sämtliche Schriften.",
+   "page": 98,
+   "name": "Johann Most"
+  },
+  {
+   "line": "Gitta, Fritz: Sämtliche Schriften.",
+   "page": 47,
+   "name": "Fritz Gitta"
+  },
+  {
+   "line": "Kawerau, Siegfried: Sämtliche Schriften.",
+   "page": 70,
+   "name": "Siegfried Kawerau"
+  },
+  {
+   "line": "Haringer, Jacob: Sämtliche Schriften.",
+   "page": 54,
+   "name": "Jacob Haringer"
+  },
+  {
+   "line": "Pertinax (Pseud.): Sämtliche Schriften.",
+   "page": 109,
+   "name": "Pertinax (Pseud.)"
+  },
+  {
+   "line": "Kaus, Gina: Sämtliche Schriften.",
+   "page": 70,
+   "name": "Gina Kaus"
+  },
+  {
+   "line": "Paillot, Fortuné: Sämtliche Schriften.",
+   "page": 107,
+   "name": "Fortuné Paillot"
+  },
+  {
+   "line": "Ott, August: Sämtliche Schriften.",
+   "page": 106,
+   "name": "August Ott"
+  },
+  {
+   "line": "Wendler, Otto Bernhard: Sämtliche Schriften (bis 1933) ausser: Jochen sucht den Sender ROK. — Zirkuspaul. — Peter macht das Rennen.",
+   "page": 158,
+   "name": "Otto Bernhard Wendler"
+  },
+  {
+   "line": "Sternberg, Fritz: Sämtliche Schriften.",
+   "page": 143,
+   "name": "Fritz Sternberg"
+  },
+  {
+   "line": "Sinowjew, Georg: Sämtliche Schriften.",
+   "page": 137,
+   "name": "Georg Sinowjew"
+  },
+  {
+   "line": "Jellinek, Oskar: Sämtliche Schriften.",
+   "page": 64,
+   "name": "Oskar Jellinek"
+  },
+  {
+   "line": "Pohl, Gerhart: Sämtliche Schriften (vor 1933).",
+   "page": 111,
+   "name": "Gerhart Pohl"
+  },
+  {
+   "line": "Jenssen, Otto: Sämtliche Schriften.",
+   "page": 64,
+   "name": "Otto Jenssen"
+  },
+  {
+   "line": "Stilgebauer, Edward: Sämtliche Schriften.",
+   "page": 143,
+   "name": "Edward Stilgebauer"
+  },
+  {
+   "line": "Hoelz, Max: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Max Hoelz"
+  },
+  {
+   "line": "Jaurès, Jean: Sämtliche Schriften.",
+   "page": 63,
+   "name": "Jean Jaurès"
+  },
+  {
+   "line": "Hiller, Kurt: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Kurt Hiller"
+  },
+  {
+   "line": "Seeliger, Ewald Gerhard: Sämtliche Schriften.",
+   "page": 134,
+   "name": "Ewald Gerhard Seeliger"
+  },
+  {
+   "line": "Rutherford, John Frédérick: Sämtliche Schriften.",
+   "page": 124,
+   "name": "John Frédérick Rutherford"
+  },
+  {
+   "line": "Lohmann, Richard: Sämtliche Schriften.",
+   "page": 87,
+   "name": "Richard Lohmann"
+  },
+  {
+   "line": "Molotow, W. M.: Sämtliche Schriften.",
+   "page": 97,
+   "name": "W. M. Molotow"
+  },
+  {
+   "line": "Dodel, Arnold: Sämtliche Schriften.",
+   "page": 26,
+   "name": "Arnold Dodel"
+  },
+  {
+   "line": "Meyrink, Gustav: Sämtliche Schriften.",
+   "page": 95,
+   "name": "Gustav Meyrink"
+  },
+  {
+   "line": "Stroh, Heinz: Sämtliche Schriften.",
+   "page": 145,
+   "name": "Heinz Stroh"
+  },
+  {
+   "line": "Philipp, Rudolf: Sämtliche Schriften.",
+   "page": 110,
+   "name": "Rudolf Philipp"
+  },
+  {
+   "line": "Kerr, Alfred: Sämtliche Schriften.",
+   "page": 70,
+   "name": "Alfred Kerr"
+  },
+  {
+   "line": "Auer, Erhard: Sämtliche Schriften.",
+   "page": 5,
+   "name": "Erhard Auer"
+  },
+  {
+   "line": "Rosenfeld, Kurt: Sämtliche Schriften.",
+   "page": 122,
+   "name": "Kurt Rosenfeld"
+  },
+  {
+   "line": "Kabaktschieff, Christian: Sämtliche Schriften.",
+   "page": 67,
+   "name": "Christian Kabaktschieff"
+  },
+  {
+   "line": "Tschumandrin, Michael F.: Sämtliche Schriften.",
+   "page": 150,
+   "name": "Michael F. Tschumandrin"
+  },
+  {
+   "line": "Katzenstein, Julius: Sämtliche Schriften.",
+   "page": 70,
+   "name": "Julius Katzenstein"
+  },
+  {
+   "line": "Jung, Franz: Sämtliche Schriften.",
+   "page": 66,
+   "name": "Franz Jung"
+  },
+  {
+   "line": "Freud, Anna: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Anna Freud"
+  },
+  {
+   "line": "Sonnenschein, Hugo: Sämtliche Schriften.",
+   "page": 139,
+   "name": "Hugo Sonnenschein"
+  },
+  {
+   "line": "Falk, Alfred: Sämtliche Schriften.",
+   "page": 35,
+   "name": "Alfred Falk"
+  },
+  {
+   "line": "Pokrowski, Michail N.: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Michail N. Pokrowski"
+  },
+  {
+   "line": "Sander, Martin Christian: Sämtliche Schriften.",
+   "page": 125,
+   "name": "Martin Christian Sander"
+  },
+  {
+   "line": "Jerusalem, Else: Sämtliche Schriften.",
+   "page": 64,
+   "name": "Else Jerusalem"
+  },
+  {
+   "line": "Ruehle, Otto: Sämtliche Schriften.",
+   "page": 124,
+   "name": "Otto Ruehle"
+  },
+  {
+   "line": "Herzfeld, Helmut: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Helmut Herzfeld"
+  },
+  {
+   "line": "Levy-Lenz, Ludwig: Sämtliche Schriften.",
+   "page": 84,
+   "name": "Ludwig Levy-Lenz"
+  },
+  {
+   "line": "Pfemfert, Franz: Sämtliche Schriften.",
+   "page": 109,
+   "name": "Franz Pfemfert"
+  },
+  {
+   "line": "Herzog, Wilhelm: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Wilhelm Herzog"
+  },
+  {
+   "line": "Wendel, Hermann: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Hermann Wendel"
+  },
+  {
+   "line": "Beisswanger, Konrad: Sämtliche Schriften.",
+   "page": 9,
+   "name": "Konrad Beisswanger"
+  },
+  {
+   "line": "Zur Muehlen, Hermynia: Sämtliche Schriften.",
+   "page": 168,
+   "name": "Hermynia Zur Muehlen"
+  },
+  {
+   "line": "Hoffmann, Richard: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Richard Hoffmann"
+  },
+  {
+   "line": "Broido, Vera: Sämtliche Schriften.",
+   "page": 17,
+   "name": "Vera Broido"
+  },
+  {
+   "line": "Seger, Gerhart: Sämtliche Schriften.",
+   "page": 134,
+   "name": "Gerhart Seger"
+  },
+  {
+   "line": "Marck, Siegfried: Sämtliche Schriften.",
+   "page": 91,
+   "name": "Siegfried Marck"
+  },
+  {
+   "line": "Jottka, Johannes: Sämtliche Schriften.",
+   "page": 65,
+   "name": "Johannes Jottka"
+  },
+  {
+   "line": "Renner, Paul: Sämtliche Schriften.",
+   "page": 118,
+   "name": "Paul Renner"
+  },
+  {
+   "line": "Lazarsfeld, Sofie: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Sofie Lazarsfeld"
+  },
+  {
+   "line": "Marès, Jolanthe: Sämtliche Schriften.",
+   "page": 92,
+   "name": "Jolanthe Marès"
+  },
+  {
+   "line": "Renner, Karl: Sämtliche Schriften.",
+   "page": 118,
+   "name": "Karl Renner"
+  },
+  {
+   "line": "Winder, Ludwig: Sämtliche Schriften.",
+   "page": 162,
+   "name": "Ludwig Winder"
+  },
+  {
+   "line": "Heymann, Robert: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Robert Heymann"
+  },
+  {
+   "line": "Rode, Walter: Sämtliche Schriften.",
+   "page": 121,
+   "name": "Walter Rode"
+  },
+  {
+   "line": "Crispien, Arthur: Sämtliche Schriften.",
+   "page": 22,
+   "name": "Arthur Crispien"
+  },
+  {
+   "line": "Scott, Franz: Sämtliche Schriften.",
+   "page": 134,
+   "name": "Franz Scott"
+  },
+  {
+   "line": "Wogau, W.: Sämtliche Schriften.",
+   "page": 163,
+   "name": "W. Wogau"
+  },
+  {
+   "line": "Geist, Rudolf: Sämtliche Schriften.",
+   "page": 44,
+   "name": "Rudolf Geist"
+  },
+  {
+   "line": "Kreutz, Rudolf Jeremias: Sämtliche Schriften.",
+   "page": 77,
+   "name": "Rudolf Jeremias Kreutz"
+  },
+  {
+   "line": "Salomon, Berthold Jacob: Sämtliche Schriften.",
+   "page": 125,
+   "name": "Berthold Jacob Salomon"
+  },
+  {
+   "line": "Bauer, Viktor: Sämtliche Schriften.",
+   "page": 8,
+   "name": "Viktor Bauer"
+  },
+  {
+   "line": "Wolf, Lothar: Sämtliche Schriften.",
+   "page": 164,
+   "name": "Lothar Wolf"
+  },
+  {
+   "line": "Zapp, Arthur: Sämtliche Schriften.",
+   "page": 166,
+   "name": "Arthur Zapp"
+  },
+  {
+   "line": "Schroeder, Karl: Sämtliche Schriften.",
+   "page": 131,
+   "name": "Karl Schroeder"
+  },
+  {
+   "line": "Goll, Claire: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Claire Goll"
+  },
+  {
+   "line": "Aléra, Don Brennus: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Don Brennus Aléra"
+  },
+  {
+   "line": "Scheitel, Ernst: Sämtliche Schriften.",
+   "page": 127,
+   "name": "Ernst Scheitel"
+  },
+  {
+   "line": "Brod, Max: Sämtliche Schriften.",
+   "page": 17,
+   "name": "Max Brod"
+  },
+  {
+   "line": "Graf, Georg Engelbert: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Georg Engelbert Graf"
+  },
+  {
+   "line": "Fischer, Zyrill: Sämtliche Schriften.",
+   "page": 38,
+   "name": "Zyrill Fischer"
+  },
+  {
+   "line": "Cohn, Willy: Sämtliche Schriften.",
+   "page": 21,
+   "name": "Willy Cohn"
+  },
+  {
+   "line": "Weinert, Erich: Sämtliche Schriften.",
+   "page": 159,
+   "name": "Erich Weinert"
+  },
+  {
+   "line": "Doberer, Kurt: Sämtliche Schriften.",
+   "page": 26,
+   "name": "Kurt Doberer"
+  },
+  {
+   "line": "Cassau, Theodor: Sämtliche Schriften.",
+   "page": 20,
+   "name": "Theodor Cassau"
+  },
+  {
+   "line": "Scheidemann, Philipp: Sämtliche Schriften.",
+   "page": 127,
+   "name": "Philipp Scheidemann"
+  },
+  {
+   "line": "Balabanoff, Angelica: Sämtliche Schriften.",
+   "page": 6,
+   "name": "Angelica Balabanoff"
+  },
+  {
+   "line": "Brunner, Konstantin: Sämtliche Schriften.",
+   "page": 18,
+   "name": "Konstantin Brunner"
+  },
+  {
+   "line": "Wangenheim, Gustav von: Sämtliche Schriften.",
+   "page": 157,
+   "name": "Gustav von Wangenheim"
+  },
+  {
+   "line": "Theilhaber, Felix Aaron: Sämtliche Schriften.",
+   "page": 147,
+   "name": "Felix Aaron Theilhaber"
+  },
+  {
+   "line": "Guidony, Alexander: Sämtliche Schriften.",
+   "page": 51,
+   "name": "Alexander Guidony"
+  },
+  {
+   "line": "Reese, Maria: Sämtliche Schriften (vor 1933).",
+   "page": 115,
+   "name": "Maria Reese"
+  },
+  {
+   "line": "Metzler, Franz: Sämtliche Schriften.",
+   "page": 95,
+   "name": "Franz Metzler"
+  },
+  {
+   "line": "Bettauer, Fritz Ernst: Sämtliche Schriften.",
+   "page": 11,
+   "name": "Fritz Ernst Bettauer"
+  },
+  {
+   "line": "Meyenberg, Anna: Sämtliche Schriften.",
+   "page": 95,
+   "name": "Anna Meyenberg"
+  },
+  {
+   "line": "Majakowsky, Wladimir: Sämtliche Schriften.",
+   "page": 90,
+   "name": "Wladimir Majakowsky"
+  },
+  {
+   "line": "Lorbeer, Hans: Sämtliche Schriften.",
+   "page": 88,
+   "name": "Hans Lorbeer"
+  },
+  {
+   "line": "Roland-Holst van der Schalk, Henriette: Sämtliche Schriften.",
+   "page": 121,
+   "name": "Henriette Roland-Holst van der Schalk"
+  },
+  {
+   "line": "Serner, Walter: Sämtliche Schriften.",
+   "page": 136,
+   "name": "Walter Serner"
+  },
+  {
+   "line": "Wendel, Friedrich: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Friedrich Wendel"
+  },
+  {
+   "line": "Mura (Pseud.): Sämtliche Schriften.",
+   "page": 100,
+   "name": "Mura (Pseud.)"
+  },
+  {
+   "line": "Reissner, Larissa: Sämtliche Schriften.",
+   "page": 117,
+   "name": "Larissa Reissner"
+  },
+  {
+   "line": "Snessareff, Nikolai V.: Sämtliche Schriften.",
+   "page": 138,
+   "name": "Nikolai V. Snessareff"
+  },
+  {
+   "line": "Olberg, Oda: Sämtliche Schriften.",
+   "page": 105,
+   "name": "Oda Olberg"
+  },
+  {
+   "line": "Hasenclever, Walter: Sämtliche Schriften.",
+   "page": 54,
+   "name": "Walter Hasenclever"
+  },
+  {
+   "line": "Alexan, Friedrich: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Friedrich Alexan"
+  },
+  {
+   "line": "Kautsky, Luise: Sämtliche Schriften.",
+   "page": 70,
+   "name": "Luise Kautsky"
+  },
+  {
+   "line": "Fuchs, Eduard: Sämtliche Schriften.",
+   "page": 42,
+   "name": "Eduard Fuchs"
+  },
+  {
+   "line": "Jarcho, Gregor: Sämtliche Schriften.",
+   "page": 63,
+   "name": "Gregor Jarcho"
+  },
+  {
+   "line": "Lengyel, Emil: Sämtliche Schriften.",
+   "page": 83,
+   "name": "Emil Lengyel"
+  },
+  {
+   "line": "Forster, Georg: Sämtliche Schriften.",
+   "page": 39,
+   "name": "Georg Forster"
+  },
+  {
+   "line": "Libedinsky, Jurij: Sämtliche Schriften.",
+   "page": 85,
+   "name": "Jurij Libedinsky"
+  },
+  {
+   "line": "Kessler, Harry Graf: Sämtliche Schriften.",
+   "page": 71,
+   "name": "Harry Graf Kessler"
+  },
+  {
+   "line": "Kaestner (Kästner), Erich: Sämtliche Schriften.",
+   "page": 67,
+   "name": "Erich Kaestner"
+  },
+  {
+   "line": "Sternheim, Karl: Sämtliche Schriften.",
+   "page": 143,
+   "name": "Karl Sternheim"
+  },
+  {
+   "line": "Woytinski, Wladimir: Sämtliche Schriften.",
+   "page": 165,
+   "name": "Wladimir Woytinski"
+  },
+  {
+   "line": "Scholochow, Michail: Sämtliche Schriften.",
+   "page": 131,
+   "name": "Michail Scholochow"
+  },
+  {
+   "line": "Blei, Franz: Sämtliche Schriften.",
+   "page": 12,
+   "name": "Franz Blei"
+  },
+  {
+   "line": "Ruehle-Gerstel, Alice: Sämtliche Schriften.",
+   "page": 124,
+   "name": "Alice Ruehle-Gerstel"
+  },
+  {
+   "line": "Credé(-Hoerder), Karl A.: Sämtliche Schriften.",
+   "page": 22,
+   "name": "Karl A. Credé(-Hoerder)"
+  },
+  {
+   "line": "Gerlach, Irene: Sämtliche Schriften.",
+   "page": 45,
+   "name": "Irene Gerlach"
+  },
+  {
+   "line": "Alsen, Ola: Sämtliche Schriften.",
+   "page": 3,
+   "name": "Ola Alsen"
+  },
+  {
+   "line": "Marty, André: Sämtliche Schriften.",
+   "page": 92,
+   "name": "André Marty"
+  },
+  {
+   "line": "Krische, Paul: Sämtliche Schriften.",
+   "page": 77,
+   "name": "Paul Krische"
+  },
+  {
+   "line": "Bernstein, Alfred: Sämtliche Schriften.",
+   "page": 10,
+   "name": "Alfred Bernstein"
+  },
+  {
+   "line": "Geyer, Kurt: Sämtliche Schriften.",
+   "page": 46,
+   "name": "Kurt Geyer"
+  },
+  {
+   "line": "Zarek, Otto: Sämtliche Schriften.",
+   "page": 166,
+   "name": "Otto Zarek"
+  },
+  {
+   "line": "Asch, Nathan: Sämtliche Schriften.",
+   "page": 5,
+   "name": "Nathan Asch"
+  },
+  {
+   "line": "Wels, Otto: Sämtliche Schriften.",
+   "page": 158,
+   "name": "Otto Wels"
+  },
+  {
+   "line": "Schoenlank, Bruno: Sämtliche Schriften.",
+   "page": 130,
+   "name": "Bruno Schoenlank"
+  },
+  {
+   "line": "Beimler, Hans: Sämtliche Schriften.",
+   "page": 9,
+   "name": "Hans Beimler"
+  },
+  {
+   "line": "Ameringer, Oskar: Sämtliche Schriften.",
+   "page": 3,
+   "name": "Oskar Ameringer"
+  },
+  {
+   "line": "Neumann, Alfred: Sämtliche Schriften.",
+   "page": 102,
+   "name": "Alfred Neumann"
+  },
+  {
+   "line": "Dolorosa (Pseud.): Sämtliche Schriften.",
+   "page": 27,
+   "name": "Dolorosa (Pseud.)"
+  },
+  {
+   "line": "Berendsohn, Walter Artur: Sämtliche Schriften.",
+   "page": 9,
+   "name": "Walter Artur Berendsohn"
+  },
+  {
+   "line": "Rubiner, Ludwig: Sämtliche Schriften.",
+   "page": 123,
+   "name": "Ludwig Rubiner"
+  },
+  {
+   "line": "Polano, Luigi: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Luigi Polano"
+  },
+  {
+   "line": "Abraham, Max: Sämtliche Schriften.",
+   "page": 1,
+   "name": "Max Abraham"
+  },
+  {
+   "line": "Radvanyi, Netty: Sämtliche Schriften.",
+   "page": 114,
+   "name": "Netty Radvanyi"
+  },
+  {
+   "line": "Lasker-Schueler, Else: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Else Lasker-Schueler"
+  },
+  {
+   "line": "Bernstein, Eduard: Sämtliche Schriften.",
+   "page": 11,
+   "name": "Eduard Bernstein"
+  },
+  {
+   "line": "Kraemer, Theodor: Sämtliche Schriften.",
+   "page": 76,
+   "name": "Theodor Kraemer"
+  },
+  {
+   "line": "Bjedny, Demian: Sämtliche Schriften.",
+   "page": 11,
+   "name": "Demian Bjedny"
+  },
+  {
+   "line": "Weiskopf, Franz Karl: Sämtliche Schriften.",
+   "page": 159,
+   "name": "Franz Karl Weiskopf"
+  },
+  {
+   "line": "Tagger, Theodor: Sämtliche Schriften.",
+   "page": 146,
+   "name": "Theodor Tagger"
+  },
+  {
+   "line": "Wieber, Georg: Sämtliche Schriften.",
+   "page": 162,
+   "name": "Georg Wieber"
+  },
+  {
+   "line": "Leitner, Emmy: Sämtliche Schriften. Leitner, Marie: Hotel Amerika. Berlin: Neuer dt. Verl. 1930.",
+   "page": 83,
+   "name": "Emmy Leitner"
+  },
+  {
+   "line": "Ziegler, Bernhard: Sämtliche Schriften.",
+   "page": 167,
+   "name": "Bernhard Ziegler"
+  },
+  {
+   "line": "Ferch, Johann: Sämtliche Schriften.",
+   "page": 36,
+   "name": "Johann Ferch"
+  },
+  {
+   "line": "Salten, Felix: Sämtliche Schriften.",
+   "page": 125,
+   "name": "Felix Salten"
+  },
+  {
+   "line": "Sollmann, Wilhelm: Sämtliche Schriften.",
+   "page": 139,
+   "name": "Wilhelm Sollmann"
+  },
+  {
+   "line": "Stoelting, Walter: Sämtliche Schriften.",
+   "page": 144,
+   "name": "Walter Stoelting"
+  },
+  {
+   "line": "Vanek, Karl: Sämtliche Schriften.",
+   "page": 152,
+   "name": "Karl Vanek"
+  },
+  {
+   "line": "Wiener, Oskar: Sämtliche Schriften.",
+   "page": 162,
+   "name": "Oskar Wiener"
+  },
+  {
+   "line": "Goll, Iwan: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Iwan Goll"
+  },
+  {
+   "line": "Uhse, Bodo: Sämtliche Schriften.",
+   "page": 150,
+   "name": "Bodo Uhse"
+  },
+  {
+   "line": "Marie Madeleine (Pseud.): Sämtliche Schriften.",
+   "page": 92,
+   "name": "Marie Madeleine (Pseud.)"
+  },
+  {
+   "line": "Wolf, Friedrich: Sämtliche Schriften.",
+   "page": 164,
+   "name": "Friedrich Wolf"
+  },
+  {
+   "line": "Traven, Bruno: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Bruno Traven"
+  },
+  {
+   "line": "Petzler, Johann: Sämtliche Schriften.",
+   "page": 109,
+   "name": "Johann Petzler"
+  },
+  {
+   "line": "Torberg, Friedrich: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Friedrich Torberg"
+  },
+  {
+   "line": "Hamburger, Ernst: Sämtliche Schriften.",
+   "page": 53,
+   "name": "Ernst Hamburger"
+  },
+  {
+   "line": "Gladkow, Fjodor: Sämtliche Schriften.",
+   "page": 47,
+   "name": "Fjodor Gladkow"
+  },
+  {
+   "line": "Gerlach, Hellmut von: Sämtliche Schriften.",
+   "page": 45,
+   "name": "Hellmut von Gerlach"
+  },
+  {
+   "line": "Friedrich, Otto: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Otto Friedrich"
+  },
+  {
+   "line": "Rohmer, Hans: Sämtliche Schriften.",
+   "page": 121,
+   "name": "Hans Rohmer"
+  },
+  {
+   "line": "Lenz, Josef: Sämtliche Schriften.",
+   "page": 84,
+   "name": "Josef Lenz"
+  },
+  {
+   "line": "Zern an, Kamil: Sämtliche Schriften.",
+   "page": 167,
+   "name": "Kamil Zern an"
+  },
+  {
+   "line": "Grossmann, Kurt: Sämtliche Schriften.",
+   "page": 50,
+   "name": "Kurt Grossmann"
+  },
+  {
+   "line": "Helphand, Alexander: Sämtliche Schriften.",
+   "page": 56,
+   "name": "Alexander Helphand"
+  },
+  {
+   "line": "Aufhaeuser, Siegfried: Sämtliche Schriften.",
+   "page": 5,
+   "name": "Siegfried Aufhaeuser"
+  },
+  {
+   "line": "Michaelis, Karin: Sämtliche Schriften.",
+   "page": 95,
+   "name": "Karin Michaelis"
+  },
+  {
+   "line": "Braunthal, Alfred: Sämtliche Schriften.",
+   "page": 16,
+   "name": "Alfred Braunthal"
+  },
+  {
+   "line": "Landsberger, Artur: Sämtliche Schriften.",
+   "page": 81,
+   "name": "Artur Landsberger"
+  },
+  {
+   "line": "Brupbacher, Fritz: Sämtliche Schriften.",
+   "page": 18,
+   "name": "Fritz Brupbacher"
+  },
+  {
+   "line": "Glaser, Georg: Sämtliche Schriften.",
+   "page": 47,
+   "name": "Georg Glaser"
+  },
+  {
+   "line": "Eichacker, Reinhold: Sämtliche Schriften.",
+   "page": 30,
+   "name": "Reinhold Eichacker"
+  },
+  {
+   "line": "Lassalle, Ferdinand: Sämtliche Schriften von und über ~.",
+   "page": 82,
+   "name": "Ferdinand Lassalle"
+  },
+  {
+   "line": "Kraus, Karl: Sämtliche Schriften.",
+   "page": 77,
+   "name": "Karl Kraus"
+  },
+  {
+   "line": "Faerber, Heinrich: Sämtliche Schriften.",
+   "page": 34,
+   "name": "Heinrich Faerber"
+  },
+  {
+   "line": "Daudistel, Albert: Sämtliche Schriften bis 1933.",
+   "page": 23,
+   "name": "Albert Daudistel"
+  },
+  {
+   "line": "Hoellein, Emil: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Emil Hoellein"
+  },
+  {
+   "line": "David, Eduard: Sämtliche Schriften.",
+   "page": 23,
+   "name": "Eduard David"
+  },
+  {
+   "line": "Landauer, Gustav: Sämtliche Schriften von und über ~.",
+   "page": 81,
+   "name": "Gustav Landauer"
+  },
+  {
+   "line": "Zuckmayer, Karl: Sämtliche Schriften.",
+   "page": 168,
+   "name": "Karl Zuckmayer"
+  },
+  {
+   "line": "Neumann, Heinz: Sämtliche Schriften.",
+   "page": 102,
+   "name": "Heinz Neumann"
+  },
+  {
+   "line": "Schirokauer, Arno: Sämtliche Schriften.",
+   "page": 128,
+   "name": "Arno Schirokauer"
+  },
+  {
+   "line": "Piscator, Erwin: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Erwin Piscator"
+  },
+  {
+   "line": "Kersten, Kurt: Sämtliche Schriften.",
+   "page": 71,
+   "name": "Kurt Kersten"
+  },
+  {
+   "line": "Pol, Heinz: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Heinz Pol"
+  },
+  {
+   "line": "Steinfeld, Justin: Sämtliche Schriften.",
+   "page": 142,
+   "name": "Justin Steinfeld"
+  },
+  {
+   "line": "Liebknecht, Wilhelm: Sämtliche Schriften.",
+   "page": 86,
+   "name": "Wilhelm Liebknecht"
+  },
+  {
+   "line": "Lieb, Fritz: Sämtliche Schriften.",
+   "page": 85,
+   "name": "Fritz Lieb"
+  },
+  {
+   "line": "Lackner, Stephan: Sämtliche Schriften.",
+   "page": null,
+   "name": "Stephan Lackner"
+  },
+  {
+   "line": "Schlegel, Josef Carl: Sämtliche Schriften.",
+   "page": 128,
+   "name": "Josef Carl Schlegel"
+  },
+  {
+   "line": "Herzfelde, Wieland: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Wieland Herzfelde"
+  },
+  {
+   "line": "Weisengruen, Paul: Sämtliche Schriften.",
+   "page": 159,
+   "name": "Paul Weisengruen"
+  },
+  {
+   "line": "Lask, Berta: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Berta Lask"
+  },
+  {
+   "line": "Dimitroff, Georgi: Sämtliche Schriften.",
+   "page": 26,
+   "name": "Georgi Dimitroff"
+  },
+  {
+   "line": "Auernheimer, Raoul: Sämtliche Schriften.",
+   "page": 5,
+   "name": "Raoul Auernheimer"
+  },
+  {
+   "line": "Eça de Queiroz, José Maria: Sämtliche Schriften.",
+   "page": 29,
+   "name": "José Maria Eça de Queiroz"
+  },
+  {
+   "line": "Adler, Viktor: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Viktor Adler"
+  },
+  {
+   "line": "Cadivec, Edith: Sämtliche Schriften.",
+   "page": 20,
+   "name": "Edith Cadivec"
+  },
+  {
+   "line": "Werthauer, Johannes: Sämtliche Schriften.",
+   "page": 161,
+   "name": "Johannes Werthauer"
+  },
+  {
+   "line": "Plaettner, Karl: Sämtliche Schriften.",
+   "page": 111,
+   "name": "Karl Plaettner"
+  },
+  {
+   "line": "Schmitz, Alexander: Sämtliche Schriften.",
+   "page": 129,
+   "name": "Alexander Schmitz"
+  },
+  {
+   "line": "Lenin, Wladimir Iljitsch: Sämtliche Schriften von und über ~.",
+   "page": 83,
+   "name": "Wladimir Iljitsch Lenin"
+  },
+  {
+   "line": "Ehrenstein, Albert: Sämtliche Schriften.",
+   "page": 30,
+   "name": "Albert Ehrenstein"
+  },
+  {
+   "line": "Leviné, Rosa: Sämtliche Schriften.",
+   "page": 84,
+   "name": "Rosa Leviné"
+  },
+  {
+   "line": "Ebert, Friedrich: Sämtliche Schriften.",
+   "page": 29,
+   "name": "Friedrich Ebert"
+  },
+  {
+   "line": "Smedley, Agnes: Sämtliche Schriften.",
+   "page": 138,
+   "name": "Agnes Smedley"
+  },
+  {
+   "line": "Muenzenberg, Wilhelm: Sämtliche Schriften.",
+   "page": 100,
+   "name": "Wilhelm Muenzenberg"
+  },
+  {
+   "line": "Schneiderfranken, Josef Anton: Sämtliche Schriften.",
+   "page": 130,
+   "name": "Josef Anton Schneiderfranken"
+  },
+  {
+   "line": "Hotopp, Albert: Sämtliche Schriften.",
+   "page": 61,
+   "name": "Albert Hotopp"
+  },
+  {
+   "line": "Kenn, Irmgard: Sämtliche Schriften.",
+   "page": 71,
+   "name": "Irmgard Kenn"
+  },
+  {
+   "line": "Gurian, Waldemar: Sämtliche Schriften. Gurk, Paul: Tresoreinbruch. Berlin: Holle 1935.",
+   "page": 51,
+   "name": "Waldemar Gurian"
+  },
+  {
+   "line": "Ehrhardt, Justus: Sämtliche Schriften (vor 1933).",
+   "page": 30,
+   "name": "Justus Ehrhardt"
+  },
+  {
+   "line": "Nouissimbaum, Leo: Sämtliche Schriften.",
+   "page": 104,
+   "name": "Leo Nouissimbaum"
+  },
+  {
+   "line": "Heilbut, Iwan: Sämtliche Schriften.",
+   "page": 55,
+   "name": "Iwan Heilbut"
+  },
+  {
+   "line": "Trebitsch, Siegfried: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Siegfried Trebitsch"
+  },
+  {
+   "line": "Schacher, Gerhard: Sämtliche Schriften.",
+   "page": 126,
+   "name": "Gerhard Schacher"
+  },
+  {
+   "line": "Menne, Bernhard: Sämtliche Schriften.",
+   "page": 94,
+   "name": "Bernhard Menne"
+  },
+  {
+   "line": "Rosenfeld, Fritz: Sämtliche Schriften.",
+   "page": 122,
+   "name": "Fritz Rosenfeld"
+  },
+  {
+   "line": "Jacobsen, Otto: Sämtliche Schriften.",
+   "page": 63,
+   "name": "Otto Jacobsen"
+  },
+  {
+   "line": "Wollenberg, Erich: Sämtliche Schriften.",
+   "page": 164,
+   "name": "Erich Wollenberg"
+  },
+  {
+   "line": "Tesarek, Anton: Sämtliche Schriften.",
+   "page": 147,
+   "name": "Anton Tesarek"
+  },
+  {
+   "line": "Laufenberg, Heinrich: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Heinrich Laufenberg"
+  },
+  {
+   "line": "Liepmann, Heinz: Sämtliche Schriften.",
+   "page": 86,
+   "name": "Heinz Liepmann"
+  },
+  {
+   "line": "Bauer, Walter: Sämtliche Schriften (vor 1933).",
+   "page": 8,
+   "name": "Walter Bauer"
+  },
+  {
+   "line": "Lissagaray, Hippolyte Prosper Olivier: Sämtliche Schriften.",
+   "page": 87,
+   "name": "Hippolyte Prosper Olivier Lissagaray"
+  },
+  {
+   "line": "Strasser, Charlot: Sämtliche Schriften.",
+   "page": 144,
+   "name": "Charlot Strasser"
+  },
+  {
+   "line": "Mehring, Walter: Sämtliche Schriften.",
+   "page": 94,
+   "name": "Walter Mehring"
+  },
+  {
+   "line": "Quidde, Ludwig: Sämtliche Schriften.",
+   "page": 113,
+   "name": "Ludwig Quidde"
+  },
+  {
+   "line": "Hillmann, Karl: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Karl Hillmann"
+  },
+  {
+   "line": "Neufeld, Siegbert: Sämtliche Schriften.",
+   "page": 102,
+   "name": "Siegbert Neufeld"
+  },
+  {
+   "line": "Nielsen, Fritz Walter: Sämtliche Schriften.",
+   "page": 103,
+   "name": "Fritz Walter Nielsen"
+  },
+  {
+   "line": "Kampffmeyer, Paul: Sämtliche Schriften.",
+   "page": 69,
+   "name": "Paul Kampffmeyer"
+  },
+  {
+   "line": "Lessing, Theodor: Sämtliche Schriften.",
+   "page": 84,
+   "name": "Theodor Lessing"
+  },
+  {
+   "line": "Brandt, Paul: Sämtliche Schriften.",
+   "page": 15,
+   "name": "Paul Brandt"
+  },
+  {
+   "line": "Olden, Balder: Sämtliche Schriften.",
+   "page": 105,
+   "name": "Balder Olden"
+  },
+  {
+   "line": "Traenker, Heinrich: Sämtliche Schriften.",
+   "page": 149,
+   "name": "Heinrich Traenker"
+  },
+  {
+   "line": "Liebermann, Matjew: Sämtliche Schriften.",
+   "page": 85,
+   "name": "Matjew Liebermann"
+  },
+  {
+   "line": "Thorez, Maurice: Sämtliche Schriften.",
+   "page": 148,
+   "name": "Maurice Thorez"
+  },
+  {
+   "line": "Fried, Alfred Hermann: Sämtliche Schriften.",
+   "page": 41,
+   "name": "Alfred Hermann Fried"
+  },
+  {
+   "line": "Marchwitza, Hans: Sämtliche Schriften.",
+   "page": 91,
+   "name": "Hans Marchwitza"
+  },
+  {
+   "line": "La Boëtie, Etienne de: Sämtliche Schriften.",
+   "page": 78,
+   "name": "Etienne de La Boëtie"
+  },
+  {
+   "line": "Holitscher, Arthur: Sämtliche Schriften.",
+   "page": 61,
+   "name": "Arthur Holitscher"
+  },
+  {
+   "line": "Lothar, Ernst: Sämtliche Schriften.",
+   "page": 88,
+   "name": "Ernst Lothar"
+  },
+  {
+   "line": "Budzislawski, Hermann: Sämtliche Schriften.",
+   "page": 19,
+   "name": "Hermann Budzislawski"
+  },
+  {
+   "line": "Winter, Gustav: Sämtliche Schriften.",
+   "page": 162,
+   "name": "Gustav Winter"
+  },
+  {
+   "line": "Schiff, Victor: Sämtliche Schriften.",
+   "page": 127,
+   "name": "Victor Schiff"
+  },
+  {
+   "line": "Erzberger, Matthias: Sämtliche Schriften.",
+   "page": 34,
+   "name": "Matthias Erzberger"
+  },
+  {
+   "line": "Schueller, Richard: Sämtliche Schriften.",
+   "page": 132,
+   "name": "Richard Schueller"
+  },
+  {
+   "line": "Schuetzinger, Hermann: Sämtliche Schriften.",
+   "page": 132,
+   "name": "Hermann Schuetzinger"
+  },
+  {
+   "line": "Stahl, Herbert: Sämtliche Schriften.",
+   "page": 141,
+   "name": "Herbert Stahl"
+  },
+  {
+   "line": "Hoeltermann, Karl: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Karl Hoeltermann"
+  },
+  {
+   "line": "Weiskopf, Grete: Sämtliche Schriften.",
+   "page": 159,
+   "name": "Grete Weiskopf"
+  },
+  {
+   "line": "Adler, Max: Sämtliche Schriften.",
+   "page": 2,
+   "name": "Max Adler"
+  },
+  {
+   "line": "Danneberg, Robert: Sämtliche Schriften.",
+   "page": 23,
+   "name": "Robert Danneberg"
+  },
+  {
+   "line": "Weiss, Bernhard: Sämtliche Schriften, auch Vorworte zu Werken anderer Verfasser.",
+   "page": 159,
+   "name": "Bernhard Weiss"
+  },
+  {
+   "line": "Tetzner, Lisa: Sämtliche Schriften.",
+   "page": 147,
+   "name": "Lisa Tetzner"
+  },
+  {
+   "line": "Noske, Gustav: Sämtliche Schriften.",
+   "page": 103,
+   "name": "Gustav Noske"
+  },
+  {
+   "line": "Selke, Rudolf: Sämtliche Schriften.",
+   "page": 135,
+   "name": "Rudolf Selke"
+  },
+  {
+   "line": "Schmitt, Heinrich: Sämtliche Schriften.",
+   "page": 129,
+   "name": "Heinrich Schmitt"
+  },
+  {
+   "line": "Regler, Gustav: Sämtliche Schriften.",
+   "page": 115,
+   "name": "Gustav Regler"
+  },
+  {
+   "line": "Vogel, Bruno: Sämtliche Schriften.",
+   "page": 154,
+   "name": "Bruno Vogel"
+  },
+  {
+   "line": "Suttner, Bertha: Sämtliche Schriften.",
+   "page": 146,
+   "name": "Bertha Suttner"
+  },
+  {
+   "line": "Frucht, Berthold: Sämtliche Schriften.",
+   "page": 42,
+   "name": "Berthold Frucht"
+  },
+  {
+   "line": "Wolfenstein, Alfred: Sämtliche Schriften.",
+   "page": 164,
+   "name": "Alfred Wolfenstein"
+  },
+  {
+   "line": "Heartfield, John: Sämtliche Schriften.",
+   "page": 55,
+   "name": "John Heartfield"
+  },
+  {
+   "line": "Lennhoff, Eugen: Sämtliche Schriften.",
+   "page": 83,
+   "name": "Eugen Lennhoff"
+  },
+  {
+   "line": "Krupskaja, Nadezda K.: Sämtliche Schriften.",
+   "page": 78,
+   "name": "Nadezda K. Krupskaja"
+  },
+  {
+   "line": "Schippel, Max: Sämtliche Schriften.",
+   "page": 128,
+   "name": "Max Schippel"
+  },
+  {
+   "line": "Robitschek, Kurt: Sämtliche Schriften.",
+   "page": 120,
+   "name": "Kurt Robitschek"
+  },
+  {
+   "line": "Hochdorf, Max: Sämtliche Schriften.",
+   "page": 58,
+   "name": "Max Hochdorf"
+  },
+  {
+   "line": "Muehsam, Erich: Sämtliche Schriften.",
+   "page": 98,
+   "name": "Erich Muehsam"
+  },
+  {
+   "line": "Kun, Béla: Sämtliche Werke.",
+   "page": 79,
+   "name": "Béla Kun"
+  },
+  {
+   "line": "Decker, Georg: Sämtliche Schriften.",
+   "page": 24,
+   "name": "Georg Decker"
+  },
+  {
+   "line": "Lafargue, Paul: Sämtliche Schriften.",
+   "page": 78,
+   "name": "Paul Lafargue"
+  },
+  {
+   "line": "Bermann, Richard Arnold: Sämtliche Schriften.",
+   "page": 10,
+   "name": "Richard Arnold Bermann"
+  },
+  {
+   "line": "Lehmann-Russbueldt, Otto: Sämtliche Schriften.",
+   "page": 83,
+   "name": "Otto Lehmann-Russbueldt"
+  },
+  {
+   "line": "Blank, Herbert: Sämtliche Schriften.",
+   "page": 12,
+   "name": "Herbert Blank"
+  },
+  {
+   "line": "Stampfer, Friedrich: Sämtliche Schriften.",
+   "page": 141,
+   "name": "Friedrich Stampfer"
+  },
+  {
+   "line": "Urbantschitsch, Rudolf: Sämtliche Schriften.",
+   "page": 151,
+   "name": "Rudolf Urbantschitsch"
+  },
+  {
+   "line": "Koerber, Lilli: Sämtliche Schriften.",
+   "page": 74,
+   "name": "Lilli Koerber"
+  },
+  {
+   "line": "Bretholz, Wolfgang: Sämtliche Schriften.",
+   "page": 17,
+   "name": "Wolfgang Bretholz"
+  },
+  {
+   "line": "Efferoth, Hugo: Sämtliche Schriften.",
+   "page": 29,
+   "name": "Hugo Efferoth"
+  },
+  {
+   "line": "Tokunaga, Naoshi: Sämtliche Schriften.",
+   "page": 148,
+   "name": "Naoshi Tokunaga"
+  },
+  {
+   "line": "Lensch, Paul: Sämtliche Schriften.",
+   "page": 83,
+   "name": "Paul Lensch"
+  },
+  {
+   "line": "Laserstein, Botho: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Botho Laserstein"
+  },
+  {
+   "line": "Erenburg, Ilja: Sämtliche Schriften.",
+   "page": 33,
+   "name": "Ilja Erenburg"
+  },
+  {
+   "line": "Schoenaich, Paul Frh. von: Sämtliche Schriften.",
+   "page": 130,
+   "name": "Paul Frh. von Schoenaich"
+  },
+  {
+   "line": "Bernhard, Georg: Sämtliche Schriften.",
+   "page": 10,
+   "name": "Georg Bernhard"
+  },
+  {
+   "line": "Goehre, Paul: Sämtliche Schriften.",
+   "page": 47,
+   "name": "Paul Goehre"
+  },
+  {
+   "line": "Golding, Louis: Sämtliche Schriften.",
+   "page": 48,
+   "name": "Louis Golding"
+  },
+  {
+   "line": "Leder, Zenon: Sämtliche Schriften. Legien, Karl: Sämtliche Schriften.",
+   "page": 82,
+   "name": "Leder, Zenon"
+  },
+  {
+   "line": "Niekisch, Ernst: Sämtliche Schriften.",
+   "page": 103,
+   "name": "Ernst Niekisch"
+  },
+  {
+   "line": "Borchardt, Julian: Sämtliche Schriften.",
+   "page": 14,
+   "name": "Julian Borchardt"
+  }
+ ]
+}
