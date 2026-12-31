@@ -1,0 +1,150 @@
+{
+ "book": [
+  {
+   "id": "9633",
+   "slug": "the-holy-bible",
+   "title": "The Holy Bible",
+   "original_language": "en",
+   "first_published_year": 2017,
+   "isbn13": "9798616819130",
+   "openlibrary_work_id": "OL21965442W",
+   "cover_url": "https://covers.openlibrary.org/b/id/10993325-L.jpg",
+   "ai_drafted": false,
+   "created_at": "2026-05-22T08:00:30.901Z",
+   "genres": [
+    "literary-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "It was on an otherwise uneventful Sunday morning in early Spring when the minister of a small Methodist church in Appalachia provided a sermon based on the 23rd Psalm of the Holy Bible. He reminded his meager congregation that they should not fear the act of witnessing for Jesus Christ, even if it takes them into the proverbial Valley of Darkness. Little did the pastor realize that his routine sermon would result in the book that you now hold in your hands - a revolutionary approach not only to witnessing, but to modern day Christianity itself. As a curious reader, you will soon recognize why this manifesto was written anonymously and you may even come to the conclusion that you too can be considered an \"Anonymous Witness.\"",
+   "description_ban": "In 2023, the Volusia County Schools in Florida restricted \"The Holy Bible\" at the school level due to a formal challenge citing religious and blasphemy concerns. The specific outcome of any legal proceedings or public statements from the author or publisher regarding this ban has not been documented. The official reason given for the restriction was its religious content, which some deemed inappropriate for a school setting.",
+   "censorship_context": null,
+   "cover_status": "valid",
+   "cover_checked_at": "2026-05-22T10:52:39.729Z",
+   "warning_level": "none",
+   "inclusion_rationale": "Restricted in Volusia County Schools in Florida in 2023 due to formal challenges citing religious and blasphemy concerns regarding its content. This aligns with censorship of religious works in educational settings.",
+   "extended_context": null,
+   "bookshop_status": "not_found",
+   "bookshop_checked_at": "2026-06-22T12:36:59.826Z",
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-10-26T07:21:36.041Z",
+   "data_quality_status": "confident",
+   "data_quality_evaluated_at": "2026-09-01T13:06:22.221Z",
+   "archive_org_id": "isbn_9780692404867",
+   "archive_org_status": "valid",
+   "archive_org_checked_at": "2026-05-22T23:11:24.213Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-22T21:53:16.295Z",
+   "isbn_status": "valid",
+   "isbn_checked_at": "2026-05-22T11:37:50.507Z",
+   "description_source_url": "http://books.google.nl/books?id=be-CQgAACAAJ&dq=intitle:The+Holy+Bible+inauthor:Anonymous&hl=&source=gbs_api",
+   "description_source_type": "google_books",
+   "censorship_context_status": "insufficient_evidence",
+   "description_ban_status": "auto_rejected_low_quality",
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": false,
+   "awards": [],
+   "kobo_url": "https://www.kobo.com/gb/en/ebook/the-holy-bible-74",
+   "kobo_checked_at": "2026-07-02T20:33:25.988Z",
+   "native_title_checked_at": null,
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  }
+ ],
+ "authors": [
+  {
+   "book_id": "9633",
+   "author_id": "33",
+   "role": "author"
+  }
+ ],
+ "movedBans": [
+  {
+   "id": "22122"
+  },
+  {
+   "id": "32327"
+  },
+  {
+   "id": "32328"
+  }
+ ],
+ "bans": [
+  {
+   "id": "673",
+   "book_id": "615",
+   "country_code": "PK",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 2013,
+   "year_ended": null,
+   "actor": null,
+   "description": "In Nov 2013 the All Pakistan Private Schools Federation banned the book in its member schools (The Independent, 10 Nov 2013, via Wikipedia).",
+   "confidence": "reported",
+   "created_at": "2026-04-24T18:56:37.025Z"
+  },
+  {
+   "id": "1049",
+   "book_id": "935",
+   "country_code": "VN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "active",
+   "region": null,
+   "institution": null,
+   "year_started": 1956,
+   "year_ended": null,
+   "actor": null,
+   "description": "In early 1956 South Vietnam's president Ngo Dinh Diem banned importing or reading the novel.",
+   "confidence": "reported",
+   "created_at": "2026-04-25T06:53:42.331Z"
+  },
+  {
+   "id": "5776",
+   "book_id": "7232",
+   "country_code": "CN",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 2011,
+   "year_ended": null,
+   "actor": null,
+   "description": "In 2015, the Chinese Ministry of Culture listed Tokyo Ghoul √A among 38 anime and manga titles banned in China.",
+   "confidence": "verified",
+   "created_at": "2026-05-14T21:52:31.253Z"
+  }
+ ],
+ "years": [
+  {
+   "id": "25987",
+   "title": "Little Women",
+   "first_published_year": 1996
+  },
+  {
+   "id": "26461",
+   "title": "War and Peace",
+   "first_published_year": 1970
+  },
+  {
+   "id": "27348",
+   "title": "King Solomon's Mines",
+   "first_published_year": 2000
+  },
+  {
+   "id": "27670",
+   "title": "The hound of the Baskervilles",
+   "first_published_year": 1981
+  }
+ ]
+}
