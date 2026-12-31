@@ -1029,8 +1029,8 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
               const cc = [...new Set(blanketWorks.flatMap(b => b.bans.map(bn => bn.country_code)))]
               const names = cc.map(c => blanketWorks.flatMap(b => b.bans).find(bn => bn.country_code === c)?.countries?.name_en ?? c)
               return names.length > 0 ? ` in ${names.join(', ')}` : ''
-            })()}. This is recorded as an author-level ban; no individual titles are
-            catalogued for it.
+            })()}. This is recorded as an author-level ban
+            {realBooks.length > 0 ? ', separate from any bans on individual titles.' : '; no individual titles are catalogued for it.'}
           </p>
         </section>
       )}
