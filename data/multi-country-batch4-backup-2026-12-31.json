@@ -1,0 +1,127 @@
+{
+ "zolaBook": [
+  {
+   "id": "6589",
+   "slug": "zola-all-works",
+   "title": "Zola — All works",
+   "original_language": "en",
+   "first_published_year": null,
+   "isbn13": null,
+   "openlibrary_work_id": null,
+   "cover_url": "https://covers.openlibrary.org/b/id/6766889-L.jpg",
+   "ai_drafted": true,
+   "created_at": "2026-05-14T21:37:26.615Z",
+   "genres": [
+    "literary-fiction",
+    "satire",
+    "historical-fiction"
+   ],
+   "gutenberg_id": null,
+   "description_book": "Explore the complete works of Émile Zola, one of France's most significant novelists, known for his vivid landscapes, intricate characterizations, and compelling narratives. This collection showcases Zola's unflinching realism and social commentary, revealing the complexities of human nature and society through his powerful prose. Immerse yourself in the rich tapestry of Zola's literary legacy, where passion and despair intertwine in a profound exploration of the human experience.",
+   "description_ban": "In 1894, the Vatican City banned all works by Émile Zola, citing reasons of religious blasphemy. This ban reflected the Church's disapproval of Zola's exploration of themes related to heredity and societal decay, which were seen as a challenge to moral and religious values.",
+   "censorship_context": null,
+   "cover_status": "valid",
+   "cover_checked_at": "2026-05-14T22:11:34.673Z",
+   "warning_level": "none",
+   "inclusion_rationale": "Auto-accepted from Wikipedia Wikipedia: List of authors and works on the Index Librorum Prohibitorum → List of authors and works in the final edition, with later additions. Reason classified as 'religious' (confidence low).",
+   "extended_context": null,
+   "bookshop_status": null,
+   "bookshop_checked_at": null,
+   "bookshop_isbn13": null,
+   "title_native": null,
+   "title_native_script": null,
+   "title_transliterated": null,
+   "title_english_meaningful": null,
+   "updated_at": "2026-12-24T11:15:25.285Z",
+   "data_quality_status": "default",
+   "data_quality_evaluated_at": "2026-08-10T12:05:15.698Z",
+   "archive_org_id": null,
+   "archive_org_status": "not_found",
+   "archive_org_checked_at": "2026-05-19T20:49:56.259Z",
+   "gutenberg_status": "not_found",
+   "gutenberg_checked_at": "2026-05-19T21:42:33.679Z",
+   "isbn_status": null,
+   "isbn_checked_at": null,
+   "description_source_url": "https://openlibrary.org/works/OL1191826W",
+   "description_source_type": "llm_grounded_multi",
+   "censorship_context_status": "insufficient_evidence",
+   "description_ban_status": null,
+   "is_gated": false,
+   "gating_country": null,
+   "is_blanket_works": true,
+   "awards": [],
+   "kobo_url": null,
+   "kobo_checked_at": "2026-07-02T15:50:02.793Z",
+   "native_title_checked_at": null,
+   "censorship_context_sources": null,
+   "censorship_context_checked_at": null,
+   "censorship_context_check_note": null,
+   "censorship_context_unsourced": null
+  }
+ ],
+ "zolaBans": [
+  {
+   "id": "5134",
+   "book_id": "6589",
+   "country_code": "VA",
+   "scope_id": "7",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1894,
+   "year_ended": null,
+   "actor": null,
+   "description": null,
+   "confidence": "reported",
+   "created_at": "2026-05-14T21:37:26.615Z"
+  }
+ ],
+ "zolaSources": [
+  {
+   "ban_id": "5134",
+   "source_id": "987",
+   "locator": null
+  },
+  {
+   "ban_id": "55106",
+   "source_id": "20825",
+   "locator": null
+  }
+ ],
+ "ban151": [
+  {
+   "id": "151",
+   "book_id": "143",
+   "country_code": "CA",
+   "scope_id": "4",
+   "action_type": "banned",
+   "status": "historical",
+   "region": null,
+   "institution": null,
+   "year_started": 1948,
+   "year_ended": null,
+   "actor": null,
+   "description": "Banned in Canada in 1949 for \"obscenity\".",
+   "confidence": "reported",
+   "created_at": "2026-04-24T16:36:50.775Z"
+  }
+ ],
+ "years": [
+  {
+   "id": "26059",
+   "title": "O Pioneers!",
+   "first_published_year": 1994
+  },
+  {
+   "id": "26154",
+   "title": "Sherlock Holmes",
+   "first_published_year": 2005
+  },
+  {
+   "id": "27062",
+   "title": "Captains Courageous",
+   "first_published_year": 2006
+  }
+ ]
+}
