@@ -37,9 +37,11 @@
  */
 import type { Client } from 'pg'
 import { newPgClient } from '../src/lib/wikipedia/importer'
-import { isApply } from './lib/cli'
+import { flagValue, isApply } from './lib/cli'
 
 const APPLY = isApply()
+// --only=<book_id>: add one title without rewriting the descriptions of the others.
+const ONLY = Number(flagValue('only') ?? 0)
 
 const SCOPE_GOVERNMENT = 4 // matches the 2 pre-existing statewide records
 const INSTITUTION = 'Utah State Board of Education'
@@ -107,6 +109,8 @@ const ROWS: Row[] = [
   { id: 23993, title: 'Perfect',                                          surname: 'Hopkins',    date: '2026-09-28', districts: 'Davis, Jordan, Tooele' },
   { id: 300,  title: 'Storm and Fury',                                    surname: 'Armentrout', date: '2026-09-28', districts: 'Davis, Jordan, Tooele' },
   { id: 410,  title: 'The Invisible Life of Addie LaRue',                 surname: 'Schwab',     date: '2026-09-28', districts: 'Davis, Granite, Jordan' },
+  // 2026-12-31: sheet "Date threshold met" 2026-11-17 (45 titles).
+  { id: 212,  title: 'Kingdom of Ash',                                     surname: 'Maas',       date: '2026-11-17', districts: 'Davis, Jordan, Tooele' },
 ]
 
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
@@ -251,7 +255,7 @@ async function main() {
 
     // 3. Upsert one statewide ban per title.
     console.log('\n[bans] upserting statewide records …')
-    for (const r of ROWS) await upsertStatewideBan(pg, r, sourceIds)
+    for (const r of ROWS.filter(r => !ONLY || r.id === ONLY)) await upsertStatewideBan(pg, r, sourceIds)
 
     if (APPLY) { await pg.query('commit'); console.log('\nApplied (single transaction).') }
     else console.log('\nDry-run — re-run with --apply.')
