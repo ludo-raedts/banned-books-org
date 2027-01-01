@@ -895,7 +895,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
             </p>
           ) : a.bio ? (
             <div className="mt-1 max-w-2xl">
-              <p className="text-sm text-gray-700 leading-relaxed">{a.bio}</p>
+              <p className="text-sm text-gray-700 leading-relaxed whitespace-pre-line">{a.bio}</p>
               {PEN_NAME_OF[a.slug] && (
                 <p className="mt-2 text-sm text-gray-700">
                   See also:{' '}
