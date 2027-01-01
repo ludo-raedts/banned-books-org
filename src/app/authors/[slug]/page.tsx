@@ -308,6 +308,16 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
   // from the book grid/count; they render as a dedicated "complete works" note.
   const realBooks = books.filter(b => !b.is_blanket_works)
   const blanketWorks = books.filter(b => b.is_blanket_works)
+  // A blacklisting is not a ban decision: when every author-level entry is a
+  // restriction, the headline must not say "banned", and the note on the
+  // entry (who reports it, what is missing) is shown with it.
+  const onlyRestricted = blanketWorks.length > 0 &&
+    blanketWorks.every(b => b.bans.every(bn => bn.action_type === 'restricted'))
+  const blanketNotes = onlyRestricted
+    ? ((await supabase.from('books').select('description_ban').in('id', blanketWorks.map(b => b.id))).data ?? [])
+        .map(r => r.description_ban as string | null)
+        .filter((n): n is string => !!n)
+    : []
 
   const totalBans = books.reduce((sum, b) => sum + b.bans.length, 0)
   const countryCodes = [...new Set(books.flatMap(b => b.bans.map(bn => bn.country_code)))]
@@ -782,7 +792,7 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
             </p>
           ) : blanketWorks.length > 0 && countryCount > 0 ? (
             <p className="text-base sm:text-lg font-medium text-oxblood/90 leading-snug">
-              Complete works banned in{' '}
+              {onlyRestricted ? 'Complete works restricted in' : 'Complete works banned in'}{' '}
               {singleCountry ? (
                 <Link
                   href={`/countries/${singleCountry.code.toLowerCase()}`}
@@ -1021,17 +1031,20 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
       {blanketWorks.length > 0 && (
         <section className="mb-8 rounded-lg border border-oxblood/20 bg-oxblood/5 p-4">
           <h2 className="text-base font-semibold text-oxblood/90 mb-1">
-            Complete works banned
+            {onlyRestricted ? 'Complete works restricted' : 'Complete works banned'}
           </h2>
           <p className="text-sm text-gray-700">
             Rather than a single title, the entire body of work by {a.display_name} was
-            banned{(() => {
+            {' '}{onlyRestricted ? 'restricted' : 'banned'}{(() => {
               const cc = [...new Set(blanketWorks.flatMap(b => b.bans.map(bn => bn.country_code)))]
               const names = cc.map(c => blanketWorks.flatMap(b => b.bans).find(bn => bn.country_code === c)?.countries?.name_en ?? c)
               return names.length > 0 ? ` in ${names.join(', ')}` : ''
-            })()}. This is recorded as an author-level ban
+            })()}. This is recorded as an author-level {onlyRestricted ? 'restriction' : 'ban'}
             {realBooks.length > 0 ? ', separate from any bans on individual titles.' : '; no individual titles are catalogued for it.'}
           </p>
+          {blanketNotes.map(note => (
+            <p key={note} className="mt-2 text-sm text-gray-700">{note}</p>
+          ))}
         </section>
       )}
 
