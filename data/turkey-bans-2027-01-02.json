@@ -1,0 +1,6133 @@
+{
+ "rows": [
+  {
+   "idx": 0,
+   "title": "Kürdistan Devrim Manifestosu, Kürt Sorunu ve Demokratik Ulus Çözümü (Kültürel Soykırım Kıskacında Kürtleri Savunma)",
+   "printed_title": "Kürdistan Devrim Manifestosu, Kürt Sorunu ve Demokratik Ulus Çözümü (Kültürel Soykırım Kıskacında Kürtleri Savunma)",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2016,
+     "date": "2016-03-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Ceza Hakimliği on 4 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 1,
+   "title": "Martyrs, Traitors and Patriots: Kurdistan after the Gulf War",
+   "printed_title": "Şehitler Hainler ve Yurtseverler: Körfez Savaşından Günümüze Kürdistan",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Sheri Laizer"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-11-29",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Hakimliği on 29 November 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/avesta-yayinlarindan-cikan-bir-kitap-daha-yasaklandi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 2,
+   "title": "From the Ashes of Angels",
+   "printed_title": "Meleklerin Küllerinden – Günahkar Bir Irkın Yasaklanmış Mirası",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Andrew Collins"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-08-26",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Kars Sulh Ceza Hakimliği on 26 August 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "title": "Kapitalist Uygarlık, Maskesiz Tanrılar ve Çıplak Krallar Çağı",
+   "printed_title": "Kapitalist Uygarlık, Maskesiz Tanrılar ve Çıplak Krallar Çağı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2009,
+     "date": "2009-11-20",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Van 3. Ağır Ceza Mahkemesi on 20 November 2009.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 4,
+   "title": "The Daughters of Kobani",
+   "printed_title": "Kobani’nin Kızları İsyanın, Cesaretin ve Adaletin Hikayesi",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Gayle Tzemach Lemmon"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-09",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by İzmir 4. Sulh Ceza Mahkemesi in September 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2024",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2025/02/YO%CC%88R-2024_Web-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 5,
+   "title": "Good Night Stories for Rebel Girls",
+   "printed_title": "Asi Kızlara Uykudan Önce Hikâyeler (Olağanüstü 100 Hikâye)",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Francesca Cavallo",
+    "Elena Favilli"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-09-27",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "lgbtq",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 27 September 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/dort-cocuk-kitabinin-muzir-bulunma-gerekcesi-cocuklarda-transeksuelligi-ozendirme/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 6,
+   "title": "Demokratik Uygarlık Manifestosu 3 - Özgürlük Sosyolojisi",
+   "printed_title": "Demokratik Uygarlık Manifestosu 3 - Özgürlük Sosyolojisi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2009,
+     "date": "2009-10-19",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Siirt Sulh Ceza Hakimliği on 19 October 2009.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2016,
+     "date": "2016-03-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Ceza Hakimliği on 4 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 7,
+   "title": "Stories for Boys Who Dare to Be Different",
+   "printed_title": "Farklı Olmaya Cesaret Eden Erkek Çocuklarına Hikayeler",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Ben Brooks"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-05-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 22 May 2024, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2024",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2025/02/YO%CC%88R-2024_Web-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2024/05/20240522-4-4.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-cocuk-kitabi-muzir-yayin-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 8,
+   "title": "Burcu ve Berk / Cinsellik - Cinselliği Keşfediyoruz",
+   "printed_title": "Burcu ve Berk / Cinsellik - Cinselliği Keşfediyoruz",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Defne Ongun Müminoğlu"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-12-26",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 26 December 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-kitap-daha-muzir-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 9,
+   "title": "Delila - Bir Genç Kadın Gerillanın Dağ Günlükleri",
+   "printed_title": "Delila - Bir Genç Kadın Gerillanın Dağ Günlükleri",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Hasan Cemal"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 10,
+   "title": "Savaşta Barışta Özgürlükte Aşkta Dağın Kadın Hali",
+   "printed_title": "Savaşta Barışta Özgürlükte Aşkta Dağın Kadın Hali",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Arzu Demir"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İstanbul 3. / 6. Sulh Ceza Hakimlikleri in 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 11,
+   "title": "Uygarlık, Maskeli Tanrılar ve Örtük Krallar Çağı",
+   "printed_title": "Uygarlık, Maskeli Tanrılar ve Örtük Krallar Çağı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2009,
+     "date": "2009-11-20",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Van 3. Ağır Ceza Mahkemesi on 20 November 2009.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 12,
+   "title": "Ben De Okuyorum Öykü Dizisi 3 – Büyülü Gökkuşağı",
+   "printed_title": "Ben De Okuyorum Öykü Dizisi 3 – Büyülü Gökkuşağı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Aziz Sivaslıoğlu"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-01-03",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 3 January 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 13,
+   "title": "Burhan’ın Kitabı: Ruhumu O Topraklarda Bıraktım",
+   "printed_title": "Burhan’ın Kitabı: Ruhumu O Topraklarda Bıraktım",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Hüseyin Kalkan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2025,
+     "date": "2025-01-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 2. Sulh Ceza Hakimliği on 10 January 2025.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mahkeme-5-kitabin-toplatilmasina-karar-verdi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 14,
+   "title": "İbrahim- Ser Verip Sır Vermeyen Devrimci Önder",
+   "printed_title": "İbrahim- Ser Verip Sır Vermeyen Devrimci Önder",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Salih Aksoy"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by Refahiye Cumhuriyet Savcısı in 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/iki-kitap-imha-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 15,
+   "title": "Sürgünde Kürtler Kürt Sorunun Anlamak Üzere",
+   "printed_title": "Sürgünde Kürtler Kürt Sorunun Anlamak Üzere",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Burçin Demirtola Çelik"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 16,
+   "title": "Mahrem / Gizli Belgelerde Türkiye’nin Sırları",
+   "printed_title": "Mahrem / Gizli Belgelerde Türkiye’nin Sırları",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Barış Pehlivan",
+    "Barış Terkoğlu"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-09-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "Access to the book was restricted by İstanbul 1. Sulh Ceza Hakimliği on 22 September 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 17,
+   "title": "İlk Kurşunlu Yıllar 15 Ağustos 1984 Şemdinli",
+   "printed_title": "İlk Kurşunlu Yıllar 15 Ağustos 1984 Şemdinli",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Emin Sarı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 18,
+   "title": "Onlar Ermiş Muradına – En Güzel Türk Masalları",
+   "printed_title": "Onlar Ermiş Muradına – En Güzel Türk Masalları",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Erol Yıldız"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 19,
+   "title": "Devlet Bahçeli ve Ülkücüler Hakkında Her Şey",
+   "printed_title": "Devlet Bahçeli ve Ülkücüler Hakkında Her Şey",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Sabahattin Önkibar"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2023,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered in 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/yayincilik-dunyasindan-dayanismaya-davet/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 20,
+   "title": "Gurbetin Güncesi Yüreğimi Dağlara Nakşettim",
+   "printed_title": "Gurbetin Güncesi Yüreğimi Dağlara Nakşettim",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Gurbetelli Ersöz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Ceza Hakimliği on 4 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 21,
+   "title": "Anneanne Ben Aslında Diyarbakır'da Değildim",
+   "printed_title": "Anneanne Ben Aslında Diyarbakır'da Değildim",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Tuğçe Tatari"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 22,
+   "title": "1880 Kürt Ayaklanması Şeyh Ubeydullah Nehri",
+   "printed_title": "1880 Kürt Ayaklanması Şeyh Ubeydullah Nehri",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Celîlê Celîl"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-09-12",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Hakkâri Çukurca Sulh Ceza Hakimliği on 12 September 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/avesta-yayinlarinin-uc-kitabina-daha-yasak/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 23,
+   "title": "Şipşak Hikayeler – 1 Hayal Kurmak Yasak mı?",
+   "printed_title": "Şipşak Hikayeler – 1 Hayal Kurmak Yasak mı?",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Bernard Friot"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-12-10",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 10 December 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 24,
+   "title": "Gözlerinde Berivanın Gülüşleri Işıldıyordu",
+   "printed_title": "Gözlerinde Berivanın Gülüşleri Işıldıyordu",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ali Yılmaz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2013,
+     "date": "2013",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by İstanbul 3 No'lu Hakimliği in 2013.",
+     "year_conflict": true,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2013",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2013.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2014",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2014.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 25,
+   "title": "Auschwitz'den Diyarbakır'a 5 No'lu Cezaevi",
+   "printed_title": "Auschwitz'den Diyarbakır'a 5 No'lu Cezaevi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İrfan Welat"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-15",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 1. Sulh Ceza Mahkemesi on 15 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 26,
+   "title": "Özgürleşen Ruhlar: Kürt Gerilla Hareketi",
+   "printed_title": "Özgürleşen Ruhlar: Kürt Gerilla Hareketi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Gülçiçek Günel Tekin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Ceza Hakimliği on 4 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 27,
+   "title": "Demokratik Kurtuluş ve Özgür Yaşamı İnşa",
+   "printed_title": "Demokratik Kurtuluş ve Özgür Yaşamı İnşa",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 28,
+   "title": "Ezidiler: 73. Ferman Katliam ve Kurtuluş",
+   "printed_title": "Ezidiler: 73. Ferman Katliam ve Kurtuluş",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Nurcan Baysal"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-02",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Van Yüksek Güvenlikli Cezaevi in February 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/altan-ve-baysalin-kitaplari-cezaevinde-sakincali/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 29,
+   "title": "Demokratik Özerklik ve Demokratik Birey",
+   "printed_title": "Demokratik Özerklik ve Demokratik Birey",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ferhat Aksu"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-06-19",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by İstanbul 6. Sulh Ceza Hakimliği on 19 June 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 30,
+   "title": "Demokratik Devrimde Halk Serhildanları",
+   "printed_title": "Demokratik Devrimde Halk Serhildanları",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Ceza Hakimliği on 4 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 31,
+   "title": "Kırbaşı Baskını – PKK'nin Doğum Gecesi",
+   "printed_title": "Kırbaşı Baskını – PKK'nin Doğum Gecesi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mordem Delibaş"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2013,
+     "date": "2013-08-27",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 3 Nolu Hakimliği on 27 August 2013.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 32,
+   "title": "Kürdistan Fedaisi Muşlu Hilmi Yıldırım",
+   "printed_title": "Kürdistan Fedaisi Muşlu Hilmi Yıldırım",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Sedat Ulugana"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by police in April 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/kurtce-kitap-sitesi-pirtukakurdinin-standina-polis-baskisi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 34,
+   "title": "Good Night Stories for Rebel Girls 2",
+   "printed_title": "Asi Kızlara Uyumadan Önce Hikayeler 2",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Francesca Cavallo",
+    "Elena Favilli"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-11-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 22 November 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-kitap-daha-muzir-secme-ozgurlugu-ailededir/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 35,
+   "title": "Çözüm Sürecinde Kürdistan Günlükleri",
+   "printed_title": "Çözüm Sürecinde Kürdistan Günlükleri",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Hasan Cemal"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 36,
+   "title": "Abdullah Öcalan, Amara'dan İmralı'ya",
+   "printed_title": "Abdullah Öcalan, Amara'dan İmralı'ya",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Müslüm Yücel"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 37,
+   "title": "Morris Micklewhite and the Tangerine Dress",
+   "printed_title": "Morris Micklewhite ve Turuncu Elbise",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Christine Baldacchino"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2023,
+     "date": "2023-09-18",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 18 September 2023, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2023/09/20230918-4-2.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/morris-micklewhite-ve-turuncu-elbise-kitabi-muzir-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 38,
+   "title": "Demokratik Uygarlık Çözümü (5 Cilt)",
+   "printed_title": "Demokratik Uygarlık Çözümü (5 Cilt)",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 39,
+   "title": "Başkomser Nevzat Tapınak Fahişeleri",
+   "printed_title": "Başkomser Nevzat Tapınak Fahişeleri",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ahmet Ümit"
+   ],
+   "pin_book_id": 16703,
+   "events": [
+    {
+     "year": 2023,
+     "date": "2023-03-17",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2024,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 17 March 2023, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2023/03/20230317-4-6.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/tapinak-fahiseleri-kitabi-muzir-yayin/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 40,
+   "title": "Blood and Belief: The PKK and the Kurdish Fight for Independence",
+   "printed_title": "Kan ve İnanç: PKK ve Kürt Hareketi",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Aliza Marcus"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-01-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Şanlıurfa 4. Sulh Ceza Mahkemesi on 4 January 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 41,
+   "title": "Kafasında Sonsuzluğu Taşıyan Çocuk",
+   "printed_title": "Kafasında Sonsuzluğu Taşıyan Çocuk",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Berkant Kıray"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-11-19",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 19 November 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 42,
+   "title": "21. Yüzyılın Sömürgeciliği Toplum Kırım",
+   "printed_title": "21. Yüzyılın Sömürgeciliği Toplum Kırım",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Cemal Şerik"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 43,
+   "title": "Devlet Bahçeli ve Derin Ülkücüler",
+   "printed_title": "Devlet Bahçeli ve Derin Ülkücüler",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Sabahattin Önkibar"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-01-19",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Ankara 6. Asliye Hukuk Mahkemesi on 19 January 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2017",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2017.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 44,
+   "title": "İbrahim Kaypakkaya Bütün Yazıları",
+   "printed_title": "İbrahim Kaypakkaya Bütün Yazıları",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İbrahim Kaypakkaya"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-04-09",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İstanbul 9. Sulh Ceza Hakimliği on 9 April 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 45,
+   "title": "Yaşayan Kur’an Türkçe Meal-Tesfir",
+   "printed_title": "Yaşayan Kur’an Türkçe Meal-Tesfir",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İhsan Eliaçık"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2023,
+     "date": "2023-02",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "religious",
+     "description": "A ban on the book was ordered by İstanbul Sulh Ceza Hâkimliği in February 2023.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 46,
+   "title": "Gravity Falls: Journal 3",
+   "printed_title": "Disney Esrarengiz Kasaba Günlük 3",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Alex Hirsch"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-05-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 22 May 2024, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2024",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2025/02/YO%CC%88R-2024_Web-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2024/05/20240522-4-4.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-cocuk-kitabi-muzir-yayin-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 47,
+   "title": "Tilkiyle Vals: İhale, Rant, Para",
+   "printed_title": "Tilkiyle Vals: İhale, Rant, Para",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ergun Poyraz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-12-18",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2018,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Ankara 17. Asliye Hukuk Mahkemesi on 18 December 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 48,
+   "title": "Ser Verip Sır Vermeyen Bir Yiğit",
+   "printed_title": "Ser Verip Sır Vermeyen Bir Yiğit",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Nihat Behram"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin Sulh Ceza Mahkemesi in 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 49,
+   "title": "Geliye Zilan Jederka Jin u Jane",
+   "printed_title": "Geliye Zilan Jederka Jin u Jane",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Devrim Serhad"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 50,
+   "title": "Ayıntap Üstünde Kızıl Bir Zaman",
+   "printed_title": "Ayıntap Üstünde Kızıl Bir Zaman",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Dilzar Dilok"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 51,
+   "title": "Paradigmasal Değişimde Kuantum",
+   "printed_title": "Paradigmasal Değişimde Kuantum",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Sinan Şahin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2011,
+     "date": "2011-03-14",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Siirt Sulh Ceza Hakimliği on 14 March 2011.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 52,
+   "title": "Birakuji (Kürtlerin İç Savaşı)",
+   "printed_title": "Birakuji (Kürtlerin İç Savaşı)",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Faysal Dağlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 1994,
+     "date": "1994",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered in 1994.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2017,
+     "date": "2017-10-02",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Adıyaman Kahta Sulh Ceza Hakimliği on 2 October 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 53,
+   "title": "Declaration of the Rights of Boys",
+   "printed_title": "Erkek Çocuk Hakları Bildirgesi",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Elisabeth Brami"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-09-27",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2021,
+     "reason_slug": "lgbtq",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 27 September 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/dort-cocuk-kitabinin-muzir-bulunma-gerekcesi-cocuklarda-transeksuelligi-ozendirme/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 54,
+   "title": "Demokratik Modernitede Gençlik",
+   "printed_title": "Demokratik Modernitede Gençlik",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Sinan Şahin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 55,
+   "title": "Kalp Çarpıntısı (Cilt 1, 2, 3)",
+   "printed_title": "Kalp Çarpıntısı (Cilt 1, 2, 3)",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Alice Oseman"
+   ],
+   "pin_book_id": 297,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors in 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2021,
+     "date": "2021-09-09",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "lgbtq",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 9 September 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 56,
+   "title": "Hep Kavgaydı Yaşamım (3 Cilt)",
+   "printed_title": "Hep Kavgaydı Yaşamım (3 Cilt)",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Sakine Cansız"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 57,
+   "title": "Bu Kadınlar Yedi Bitirdi Beni",
+   "printed_title": "Bu Kadınlar Yedi Bitirdi Beni",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ersan Pekin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-02-03",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 3 February 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 58,
+   "title": "Yaramaz Evin Yeni Misafirleri",
+   "printed_title": "Yaramaz Evin Yeni Misafirleri",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Colleen Rowan Kosinski"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-05-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 22 May 2024, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2024",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2025/02/YO%CC%88R-2024_Web-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2024/05/20240522-4-4.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-cocuk-kitabi-muzir-yayin-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 59,
+   "title": "Gözyaşım Ağıydı Seni Beklemek",
+   "printed_title": "Gözyaşım Ağıydı Seni Beklemek",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Rojbin Perişan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 60,
+   "title": "Suriye: Yıkıl Git, Diren Kal!",
+   "printed_title": "Suriye: Yıkıl Git, Diren Kal!",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Fehim Taştekin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-02",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "The book was refused to prisoners by Denizli T Tipi Cezaevi in February 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/fehim-tastekinin-kitabina-cezaevi-yasagi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 61,
+   "title": "Declaration of the Rights of Girls",
+   "printed_title": "Kız Çocuk Hakları Bildirgesi",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Elisabeth Brami"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-09-27",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2021,
+     "reason_slug": "lgbtq",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 27 September 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/dort-cocuk-kitabinin-muzir-bulunma-gerekcesi-cocuklarda-transeksuelligi-ozendirme/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 62,
+   "title": "Ülkerler – Dost mu Düşman mı",
+   "printed_title": "Ülkerler – Dost mu Düşman mı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ergun Poyraz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-01",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered in January 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/ulker-ailesini-konu-alan-kitap-basilmadan-yasaklandi/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 63,
+   "title": "Yapraklar Açana Dek Satranç",
+   "printed_title": "Yapraklar Açana Dek Satranç",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "M. Sıraç Bilgin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-03-29",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Şırnak Sulh Ceza Hakimliği on 29 March 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 64,
+   "title": "Ortadoğu’yu Anlama Kılavuzu",
+   "printed_title": "Ortadoğu’yu Anlama Kılavuzu",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İbrahim Varlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-02-14",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Silivri Cezaevi on 14 February 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/ibrahim-varlinin-kitaplarina-cezaevinde-sansur/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 65,
+   "title": "Barbaros Hayreddin Geliyor",
+   "printed_title": "Barbaros Hayreddin Geliyor",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Feridun Fazıl Tülbentçi"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2012,
+     "date": "2012-06",
+     "action_type": "restricted",
+     "scope_slug": "school",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "obscenity",
+     "description": "Access to the book was restricted by Milli Eğitim Bakanlığı in June 2012.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2013",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2013.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 68,
+   "title": "Kürt Siyasetinin Mor Rengi",
+   "printed_title": "Kürt Siyasetinin Mor Rengi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Gültan Kışanak"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-09",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by İzmir 4. Sulh Ceza Mahkemesi in September 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2024",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2025/02/YO%CC%88R-2024_Web-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 69,
+   "title": "Güneşin Çocukları Êzidîler",
+   "printed_title": "Güneşin Çocukları Êzidîler",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mehmet Özcan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 70,
+   "title": "Rojava Kürtlerin Zamanı",
+   "printed_title": "Rojava Kürtlerin Zamanı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Fehim Taştekin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-06",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Silivri Cezaevi in June 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/tastekin-ve-turkun-kitaplarina-silivri-yasagi/",
+       "type": "news"
+      }
+     ]
+    },
+    {
+     "year": 2017,
+     "date": "2017-10-02",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Adıyaman Kahta Sulh Ceza Hakimliği on 2 October 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 71,
+   "title": "Basit Bir Demokrasi Örneği",
+   "printed_title": "Basit Bir Demokrasi Örneği",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Semih Altun"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Erzincan T Tipi Cezaevi in 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/yazdigi-kitabin-kendisine-verilmesi-sakincali-bulundu/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 72,
+   "title": "Hayatın Kıyısına Yolculuk",
+   "printed_title": "Hayatın Kıyısına Yolculuk",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Seyit Evran"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 73,
+   "title": "Gündelik Hayatta Direnmek",
+   "printed_title": "Gündelik Hayatta Direnmek",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Süreyya Karacabey"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Van cezaevi in 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/van-hapishanesinde-cok-sayida-keyfi-yasaklama/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 74,
+   "title": "Şaristani U Nijadperesti",
+   "printed_title": "Şaristani U Nijadperesti",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Osman Çelik"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-01-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Şanlıurfa 4. Sulh Ceza Hakimliği on 4 January 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 75,
+   "title": "Bir Değirmendir Bu Dünya",
+   "printed_title": "Bir Değirmendir Bu Dünya",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Cahit Zarifoğlu"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-09-25",
+     "action_type": "restricted",
+     "scope_slug": "school",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "Access to the book was restricted by Çanakkale İl Millî Eğitim Müdürlüğü on 25 September 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 76,
+   "title": "İşkencede Ölümün Güncesi",
+   "printed_title": "İşkencede Ölümün Güncesi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Nihat Behram"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 1988,
+     "date": "1988",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered in 1988.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 77,
+   "title": "Diktatörlük ve Demokrasi",
+   "printed_title": "Diktatörlük ve Demokrasi",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/gunisigi-kitapliginin-yedi-kitabina-muzir-nesriyat-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 81,
+   "title": "Mavidir Avaşinin Suları",
+   "printed_title": "Mavidir Avaşinin Suları",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Selçuk Şahan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 82,
+   "title": "Ölmek Kolaydır Sevmekten",
+   "printed_title": "Ölmek Kolaydır Sevmekten",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ahmet Altan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-02",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Van Yüksek Güvenlikli Cezaevi in February 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/altan-ve-baysalin-kitaplari-cezaevinde-sakincali/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 83,
+   "title": "Gerçeğin Dili ve Eylemi",
+   "printed_title": "Gerçeğin Dili ve Eylemi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-15",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 1. Sulh Ceza Hakimliği on 15 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 84,
+   "title": "Dersim’in Kayıp Kızları",
+   "printed_title": "Dersim’in Kayıp Kızları",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Kazım Gündoğan",
+    "Nezahat Gündoğan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by Refahiye Cumhuriyet Savcısı in 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/iki-kitap-imha-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 85,
+   "title": "Dağın Yüreği Mavi Derya",
+   "printed_title": "Dağın Yüreği Mavi Derya",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Hayati Kaytan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 86,
+   "title": "The Perks of Being a Wallflower",
+   "printed_title": "Saksı Olmanın Faydaları",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Stephen Chbosky"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-12",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors in December 2017, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 87,
+   "title": "Görücü-Bölücü Hikayeler",
+   "printed_title": "Görücü-Bölücü Hikayeler",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Oktay Candemir"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-04",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Van cezaevi in April 2021.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mizah-kitabina-kamu-guvenligi-tehlikeye-dusuyor-yasagi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 88,
+   "title": "Bebekler Nereden Gelir",
+   "printed_title": "Bebekler Nereden Gelir",
+   "original_language": "de",
+   "translated": true,
+   "authors": [
+    "Doris Rübel"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-07",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors in July 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 89,
+   "title": "Osmanlı’da Oğlancılık",
+   "printed_title": "Osmanlı’da Oğlancılık",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Rıza Zelyut"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-01-25",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2018,
+     "reason_slug": "lgbtq",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 25 January 2018, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 90,
+   "title": "Blue Is the Warmest Color",
+   "printed_title": "Mavi En Sıcak Renktir",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Jul Maroh"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-11-19",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 19 November 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mavi-en-sicak-renktir-kitabi-muzir-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 91,
+   "title": "Çürük Vişne III Viran",
+   "printed_title": "Çürük Vişne III Viran",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Emine Tavuz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-03-21",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 21 March 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2022/03/20220321-4-5.pdf",
+       "type": "government"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 92,
+   "title": "Blood and Guts in High School",
+   "printed_title": "Lisede Kan ve Cesaret",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Kathy Acker"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2023,
+     "date": "2023-10-13",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 13 October 2023, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2023/10/20231013-4-12.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/11-yildir-satista-olan-kathy-ackerin-lisede-kan-ve-cesaret-kitabi-muzir-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 93,
+   "title": "Efrin Direniş Günlüğü",
+   "printed_title": "Efrin Direniş Günlüğü",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Hatip Dicle"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-12-05",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by Diyarbakır 3. Sulh Ceza Hakimliği on 5 December 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/aram-yayinevi-davasinda-ceza-talebi/",
+       "type": "news"
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "date": "2025-01-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 2. Sulh Ceza Hakimliği on 10 January 2025.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2025",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2026/02/YOR-2025Raporu-WEB.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mahkeme-5-kitabin-toplatilmasina-karar-verdi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 94,
+   "title": "Elveda İki Yüzlü Umut",
+   "printed_title": "Elveda İki Yüzlü Umut",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Cezmi Ersöz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 95,
+   "title": "Mermer Kanatlı Kuşlar",
+   "printed_title": "Mermer Kanatlı Kuşlar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mahmut Yamalak"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 96,
+   "title": "Kurdistan (1919-1920)",
+   "printed_title": "Kurdistan (1919-1920)",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Seîd Veroj"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by police in April 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/kurtce-kitap-sitesi-pirtukakurdinin-standina-polis-baskisi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 98,
+   "title": "Devrimin Rojava Hali",
+   "printed_title": "Devrimin Rojava Hali",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Arzu Demir"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İstanbul 3. / 6. Sulh Ceza Hakimlikleri in 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 99,
+   "title": "Kürt Ulusal Hareketi",
+   "printed_title": "Kürt Ulusal Hareketi",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Chris Kutschera"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-09-12",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Hakkâri Çukurca Sulh Ceza Hakimliği on 12 September 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/avesta-yayinlarinin-uc-kitabina-daha-yasak/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 100,
+   "title": "Kürtler ve Kürdistan",
+   "printed_title": "Kürtler ve Kürdistan",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Abdurrahman Qasimlo"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-09-12",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Hakkâri Çukurca Sulh Ceza Hakimliği on 12 September 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/avesta-yayinlarinin-uc-kitabina-daha-yasak/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 101,
+   "title": "Mehmet Tunç ve Bekes",
+   "printed_title": "Mehmet Tunç ve Bekes",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mahmut Alınak"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-12-05",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İstanbul 2. Sulh Ceza Hakimliği on 5 December 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mahmut-alinakin-kitabina-yasak/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 102,
+   "title": "İçim Dışım Gökkuşağı",
+   "printed_title": "İçim Dışım Gökkuşağı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mehmet Güler"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-12-26",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 26 December 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-kitap-daha-muzir-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 103,
+   "title": "Küçükler ve Büyükler",
+   "printed_title": "Küçükler ve Büyükler",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/gunisigi-kitapliginin-yedi-kitabina-muzir-nesriyat-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 104,
+   "title": "Zamanın En Kısa Hali",
+   "printed_title": "Zamanın En Kısa Hali",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Cem Akaş"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2025,
+     "date": "2025-06-27",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 27 June 2025, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2025",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2026/02/YOR-2025Raporu-WEB.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2025/06/20250627-4-3.pdf",
+       "type": "government"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 105,
+   "title": "Dağın Ardına Bakmak",
+   "printed_title": "Dağın Ardına Bakmak",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Bejan Matur"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 3. Sulh Ceza Hakimliği on 4 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 106,
+   "title": "Ayın En Çıplak Günü",
+   "printed_title": "Ayın En Çıplak Günü",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Buket Uzuner"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-03-20",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 20 March 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 108,
+   "title": "Konuşan Fotoğraflar",
+   "printed_title": "Konuşan Fotoğraflar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Adil Okay"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "obscenity",
+     "description": "The book was refused to prisoners by Kocaeli 2 No’lu F Tipi Cezaevi in 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/fotograflardan-olusan-kitap-cezaevine-alinmadi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 109,
+   "title": "Rojnivisa Hevaltiye",
+   "printed_title": "Rojnivisa Hevaltiye",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Beritan Hilal"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 110,
+   "title": "Ülkemde Bir Yabancı",
+   "printed_title": "Ülkemde Bir Yabancı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Barzoo Eliassi"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-09-29",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İdil Sulh Ceza Hakimliği on 29 September 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/avesta-yayinlarinin-dokuz-kitabi-yasaklandi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 111,
+   "title": "Böğürtlen Zamanı 1",
+   "printed_title": "Böğürtlen Zamanı 1",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Murat Türk"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 112,
+   "title": "Böğürtlen Zamanı 2",
+   "printed_title": "Böğürtlen Zamanı 2",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Murat Türk"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Mersin 1. Sulh Ceza Mahkemesi on 10 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 113,
+   "title": "Ben Bir Sihirbazım",
+   "printed_title": "Ben Bir Sihirbazım",
+   "original_language": "nl",
+   "translated": true,
+   "authors": [
+    "Tedvan Lieshout"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-09-09",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 9 September 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/bakanlik-cocuk-kitabini-muzir-yayin-ilan-etti/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 114,
+   "title": "Keloğlan Ak Ülkede",
+   "printed_title": "Keloğlan Ak Ülkede",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Duran Yılmaz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-09-03",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 3 September 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 115,
+   "title": "Yıkılacak Duvarlar",
+   "printed_title": "Yıkılacak Duvarlar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Figen Yüksekdağ"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-09",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Antalya 5. Sulh Ceza Hakimliği in September 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/figen-yuksekdagin-kitabina-toplatma/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 116,
+   "title": "Oğlanlar ve Kızlar",
+   "printed_title": "Oğlanlar ve Kızlar",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/gunisigi-kitapliginin-yedi-kitabina-muzir-nesriyat-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 117,
+   "title": "Vişnenin Cinsiyeti",
+   "printed_title": "Vişnenin Cinsiyeti",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Jeanette Winterson"
+   ],
+   "pin_book_id": 16704,
+   "events": [
+    {
+     "year": 2023,
+     "date": "2023-02-21",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 21 February 2023, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2023/02/20230221-4-6.pdf",
+       "type": "government"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/visnenin-cinsiyeti-kitabina-muzir-yayin-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 118,
+   "title": "Dildarê Serkeftinê",
+   "printed_title": "Dildarê Serkeftinê",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Mahmut Aba"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-12-03",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by Diyarbakır 3. Sulh Ceza Hakimliği on 3 December 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/aram-yayinevi-davasinda-ceza-talebi/",
+       "type": "news"
+      }
+     ]
+    },
+    {
+     "year": 2025,
+     "date": "2025-01-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 2. Sulh Ceza Hakimliği on 10 January 2025.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2025",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2026/02/YOR-2025Raporu-WEB.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mahkeme-5-kitabin-toplatilmasina-karar-verdi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 119,
+   "title": "Kürdistan Hükümeti",
+   "printed_title": "Kürdistan Hükümeti",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Newşîrwan Mistefa Emîn"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2024,
+     "date": "2024-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was banned locally by police in April 2024.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/kurtce-kitap-sitesi-pirtukakurdinin-standina-polis-baskisi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 120,
+   "title": "Rüyası Bölünenler",
+   "printed_title": "Rüyası Bölünenler",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Yavuz Ekinci"
+   ],
+   "pin_book_id": 16697,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İstanbul 7. Sulh Ceza Mahkemesi in 2022.",
+     "year_conflict": true,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2024",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2025/02/YO%CC%88R-2024_Web-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/yavuz-ekinci-kitabina-yasak/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 121,
+   "title": "Yaşamın Kıyısında",
+   "printed_title": "Yaşamın Kıyısında",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mehmet Polatlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 122,
+   "title": "Mordemin Güncesi",
+   "printed_title": "Mordemin Güncesi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ayhan Kaya"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 123,
+   "title": "Gün Işığında Zap",
+   "printed_title": "Gün Işığında Zap",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ahmet Tahir"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 124,
+   "title": "Kasırga Taburu 2",
+   "printed_title": "Kasırga Taburu 2",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mehmet Sebatlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Mersin 1. Sulh Ceza Mahkemesi on 10 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 125,
+   "title": "Köprüdeki Düşman",
+   "printed_title": "Köprüdeki Düşman",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Murat Türk"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-06",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Silivri Cezaevi in June 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/tastekin-ve-turkun-kitaplarina-silivri-yasagi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 126,
+   "title": "Toprağın Şarkısı",
+   "printed_title": "Toprağın Şarkısı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Rojbin Perişan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-08-26",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Kars Sulh Ceza Hakimliği on 26 August 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 127,
+   "title": "Cesaret ve Korku",
+   "printed_title": "Cesaret ve Korku",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/gunisigi-kitapliginin-yedi-kitabina-muzir-nesriyat-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 128,
+   "title": "Dörtlerin Gecesi",
+   "printed_title": "Dörtlerin Gecesi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Fevzin Yetkin",
+    "Mehmet Yetkin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 129,
+   "title": "Hegemonya Savaşı",
+   "printed_title": "Hegemonya Savaşı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İbrahim Varlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-02-14",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Silivri Cezaevi on 14 February 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/ibrahim-varlinin-kitaplarina-cezaevinde-sansur/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 130,
+   "title": "Bohçadaki Sırlar",
+   "printed_title": "Bohçadaki Sırlar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Abdullah Ayata"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-03",
+     "action_type": "banned",
+     "scope_slug": "school",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Kayseri Valiliği in March 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/ogrenci-kitabi-uygunsuz-icerik-gerekcesiyle-toplatildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 131,
+   "title": "Rojhılata Navin",
+   "printed_title": "Rojhılata Navin",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Rüstem Cudi"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-15",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 1. Sulh Ceza Mahkemesi on 15 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 132,
+   "title": "Cudi Günlükleri",
+   "printed_title": "Cudi Günlükleri",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Dündar Sansur"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-04-11",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Şırnak Sulh Ceza Hakimliği on 11 April 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 133,
+   "title": "Eylül Kasırgası",
+   "printed_title": "Eylül Kasırgası",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Kemal Aktaş"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 134,
+   "title": "Dağlar Konuşsun",
+   "printed_title": "Dağlar Konuşsun",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Serbest Kıçı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 135,
+   "title": "Lilavlar Akacak",
+   "printed_title": "Lilavlar Akacak",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İlhami Çınar"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 136,
+   "title": "Bir Yarım Dağda",
+   "printed_title": "Bir Yarım Dağda",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Turan Uysal"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 137,
+   "title": "Kasırga Taburu",
+   "printed_title": "Kasırga Taburu",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mehmet Sebatlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 139,
+   "title": "Evde ve Uzakta",
+   "printed_title": "Evde ve Uzakta",
+   "original_language": "de",
+   "translated": true,
+   "authors": [
+    "Christine Nöstlinger"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-11-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": 2021,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 22 November 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-kitap-daha-muzir-secme-ozgurlugu-ailededir/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 140,
+   "title": "Kin Kanatlılar",
+   "printed_title": "Kin Kanatlılar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Adem Özbay"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-12-26",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 26 December 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-kitap-daha-muzir-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 141,
+   "title": "Aşk ve Dostluk",
+   "printed_title": "Aşk ve Dostluk",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/gunisigi-kitapliginin-yedi-kitabina-muzir-nesriyat-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 142,
+   "title": "Bizim Çocuklar",
+   "printed_title": "Bizim Çocuklar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Saadet Ferhat Dersim"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 143,
+   "title": "Korkunun Rengi",
+   "printed_title": "Korkunun Rengi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ruşen Tutku"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 144,
+   "title": "Gülen Azadiye",
+   "printed_title": "Gülen Azadiye",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Gahir Fırat"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2013,
+     "date": "2013",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by İstanbul 3 No'lu Hakimliği in 2013.",
+     "year_conflict": true,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2013",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2013.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2014",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2014.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 145,
+   "title": "Hayalci Çocuk",
+   "printed_title": "Hayalci Çocuk",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Halime Erdoğan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2019,
+     "date": "2019-07-10",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 10 July 2019, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 146,
+   "title": "Beden ve Akıl",
+   "printed_title": "Beden ve Akıl",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 147,
+   "title": "Bitmeyen Veda",
+   "printed_title": "Bitmeyen Veda",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Murat Kahraman"
+   ],
+   "pin_book_id": 16698,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-12-30",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Tunceli Sulh Ceza Hakimliği on 30 December 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/murat-kahramanin-iki-kitabina-yasak-ve-toplatma-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 148,
+   "title": "Suriye Kapanı",
+   "printed_title": "Suriye Kapanı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İbrahim Varlı"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-02-14",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Silivri Cezaevi on 14 February 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/ibrahim-varlinin-kitaplarina-cezaevinde-sansur/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 150,
+   "title": "Gül ve Düşün",
+   "printed_title": "Gül ve Düşün",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Musa Dinç"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-08-29",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 29 August 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 151,
+   "title": "Umut ve Mavi",
+   "printed_title": "Umut ve Mavi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Fırat Can"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by İzmir 2. Sulh Ceza Hakimliği in 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/aryen-yayinlarindan-cikan-iki-kitap-hakkinda-toplatma-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 152,
+   "title": "Em Bun Baran",
+   "printed_title": "Em Bun Baran",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Mizgin Ronak"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 153,
+   "title": "Gedeye Şirin",
+   "printed_title": "Gedeye Şirin",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Nizamettin Akkurt"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 154,
+   "title": "Bizim Mazlum",
+   "printed_title": "Bizim Mazlum",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "M. Emin Yıldırım"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 155,
+   "title": "Zarhathuştra",
+   "printed_title": "Zarhathuştra",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "M. Sıraç Bilgin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017",
+     "action_type": "banned",
+     "scope_slug": "public_library",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Kayapınar Belediyesi (kayyum) in 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/kayyum-kitaplari-toplatti/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 156,
+   "title": "Abdülcanbaz",
+   "printed_title": "Abdülcanbaz",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Turhan Selçuk"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2014,
+     "date": "2014-11",
+     "action_type": "banned",
+     "scope_slug": "school",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Şişli İlçe Milli Eğitim Müdürlüğü in November 2014.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2015",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2015.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 157,
+   "title": "Kürt Tarihi",
+   "printed_title": "Kürt Tarihi",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Aytekin Gezici"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-10-02",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Adıyaman Kahta Sulh Ceza Hakimliği on 2 October 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 158,
+   "title": "Bazı Günler",
+   "printed_title": "Bazı Günler",
+   "original_language": "de",
+   "translated": true,
+   "authors": [
+    "Heinz Janisch"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-11-22",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 22 November 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/uc-kitap-daha-muzir-secme-ozgurlugu-ailededir/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 159,
+   "title": "Yolsuz Dere",
+   "printed_title": "Yolsuz Dere",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Selma Aydın"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2020,
+     "date": "2020-08-29",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 29 August 2020, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/turkiyede-yasaklanan-kitaplari-listesi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 160,
+   "title": "Reasonable Doubt",
+   "printed_title": "Makul Şüphe",
+   "original_language": "en",
+   "translated": true,
+   "authors": [
+    "Whitney G."
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2021,
+     "date": "2021-02-26",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 26 February 2021, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2021",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2021.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/makul-suphe-isimli-kitap-muzir-yayin-ilan-edildi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 161,
+   "title": "Kiraz Ağacı",
+   "printed_title": "Kiraz Ağacı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Gökçer Tahincioğlu"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-03",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "The book was refused to prisoners by Van Yüksek Güvenlikli Cezaevi in March 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/cezaevinde-kitaba-orgut-propagandasi-sansuru/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 162,
+   "title": "Geçti Gitti",
+   "printed_title": "Geçti Gitti",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Atila Önder"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-03-28",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 28 March 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Resmî Gazete",
+       "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2022/03/20220328-4-2.pdf",
+       "type": "government"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 163,
+   "title": "İyi ve Kötü",
+   "printed_title": "İyi ve Kötü",
+   "original_language": "fr",
+   "translated": true,
+   "authors": [
+    "Brigitte Labbé"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-06-24",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 24 June 2022, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2022",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2023/04/yayinlama_ozgurlugu_raporu_2022_WEB-Son.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/gunisigi-kitapliginin-yedi-kitabina-muzir-nesriyat-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 164,
+   "title": "Kadın Olmak",
+   "printed_title": "Kadın Olmak",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Mekiye Derya Deniz"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2025,
+     "date": "2025-01-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 2. Sulh Ceza Hakimliği on 10 January 2025.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2025",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2026/02/YOR-2025Raporu-WEB.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mahkeme-5-kitabin-toplatilmasina-karar-verdi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 165,
+   "title": "Gün Işırken",
+   "printed_title": "Gün Işırken",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Nilüfer Şahin"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Eskişehir 2. Sulh Ceza Hakimliği in 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/aryen-yayinlarindan-cikan-iki-kitap-hakkinda-toplatma-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 166,
+   "title": "Dağın Ardı",
+   "printed_title": "Dağın Ardı",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "İsmail Biçen"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2018,
+     "date": "2018-03-23",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 4. Sulh Ceza Hakimliği on 23 March 2018.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 167,
+   "title": "Vakayiname",
+   "printed_title": "Vakayiname",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Musa Anter"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Mahkemesi on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/anterin-vakayiname-kitabina-cezaevi-yasagi/",
+       "type": "news"
+      },
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2019,
+     "date": "2019-01",
+     "action_type": "banned",
+     "scope_slug": "prison",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "The book was refused to prisoners by Van Yüksek Güvenlikli Cezaevi in January 2019.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/anterin-vakayiname-kitabina-cezaevi-yasagi/",
+       "type": "news"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 168,
+   "title": "Mavi Ring",
+   "printed_title": "Mavi Ring",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Fuat Kav"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2015,
+     "date": "2015-12-04",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Gaziantep 3. Sulh Ceza Hakimliği on 4 December 2015.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 169,
+   "title": "Wê Roj Bê",
+   "printed_title": "Wê Roj Bê",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Pirhat Amed"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2025,
+     "date": "2025-01-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 2. Sulh Ceza Hakimliği on 10 January 2025.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/mahkeme-5-kitabin-toplatilmasina-karar-verdi/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 170,
+   "title": "İdeoloji",
+   "printed_title": "İdeoloji",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Rüstem Cudi"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-03-15",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Mersin 1. Sulh Ceza Mahkemesi on 15 March 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2016",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2016.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 172,
+   "title": "Rengbej",
+   "printed_title": "Rengbej",
+   "original_language": "ku",
+   "translated": false,
+   "authors": [
+    "Yaşar Aslan"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-06-26",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Mersin Sulh Ceza Hakimliği on 26 June 2017.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 173,
+   "title": "Gözlük",
+   "printed_title": "Gözlük",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Koray Yerasüren"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2017,
+     "date": "2017-12-15",
+     "action_type": "restricted",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "moral",
+     "description": "Turkey's Board for the Protection of Minors from Harmful Publications (Law 1117) classed the book as harmful to minors on 15 December 2017, restricting its sale and display.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 174,
+   "title": "Çığlık",
+   "printed_title": "Çığlık",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Murat Kahraman"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2022,
+     "date": "2022-12-30",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Tunceli Sulh Ceza Hakimliği on 30 December 2022.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2023",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2024/02/Yayinlama-Ozgurlugu-Raporu-2023.pdf",
+       "type": "ngo"
+      },
+      {
+       "name": "Susma24",
+       "url": "https://susma24.com/murat-kahramanin-iki-kitabina-yasak-ve-toplatma-karari/",
+       "type": "news"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "idx": 175,
+   "title": "Hawar",
+   "printed_title": "Hawar",
+   "original_language": "tr",
+   "translated": false,
+   "authors": [
+    "Ali Oruç"
+   ],
+   "pin_book_id": null,
+   "events": [
+    {
+     "year": 2016,
+     "date": "2016-06-10",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 10 June 2016.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2018",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2018.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
+    {
+     "year": 2020,
+     "date": "2020-02-08",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "active",
+     "year_ended": null,
+     "reason_slug": "political",
+     "description": "A ban on the book was ordered by Diyarbakır 1. Sulh Ceza Hakimliği on 8 February 2020.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
