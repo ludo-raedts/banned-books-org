@@ -18,3 +18,10 @@ Sources: Turkish Publishers Association, Freedom to Publish reports 2013–2025 
 ## Open
 - Official Gazette (Law 1117): the daily notice index is searchable by board name; a scan since 2018 is the next step. The 27 June 2025 decision number 16422087 (2025/1) is confirmed in the gazette PDF.
 - Columbia Global Freedom of Expression: not started.
+
+## Sample check (2027-01-02)
+30 random bans drawn, 28 from this import, compared with the source text: 26 held, 2 did not.
+- A police seizure with no ban order had been recorded as a ban. The whole class was then checked: 3 police-seizure books and 2 books destroyed on a prosecutor's instruction were removed.
+- One Nihat Behram work stood under two titles and was merged.
+- After correction: books 37,605 (+150), bans 58,461 (+187), authors 22,787 (+122), Turkey 249.
+- Minor, not changed: a 2014 re-ban of an Aram title is folded into its 2013 ban; incitement grounds are stored as reason "other".

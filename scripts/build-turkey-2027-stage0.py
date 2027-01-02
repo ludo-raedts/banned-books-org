@@ -8,8 +8,8 @@ import json, re, sys
 
 works = json.load(open(sys.argv[1])); held = json.load(open(sys.argv[2]))
 
-MERGE = {97: 6, 67: 38, 33: 0, 66: 20, 171: 62, 78: 55, 79: 55, 80: 55, 107: 55}
-HOLD = {149: 'corporate/collective author', 138: 'weak evidence: prosecution, no board decision'}
+MERGE = {76: 48, 97: 6, 67: 38, 33: 0, 66: 20, 171: 62, 78: 55, 79: 55, 80: 55, 107: 55}
+HOLD = {14: 'copies destroyed on a prosecutor\'s instruction after a house raid, no court decision', 84: 'copies destroyed on a prosecutor\'s instruction after a house raid, no court decision', 32: 'police seizure at a book fair, no ban order', 96: 'police seizure at a book fair, no ban order', 119: 'police seizure at a book fair, no ban order', 149: 'corporate/collective author', 138: 'weak evidence: prosecution, no board decision'}
 PIN = {55: 297, 117: 16704, 39: 16703, 120: 16697, 147: 16698}  # existing book ids (TR records)
 # translated works: (catalogue title, original language)
 FOREIGN = {

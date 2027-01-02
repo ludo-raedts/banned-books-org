@@ -502,37 +502,6 @@
    ]
   },
   {
-   "idx": 14,
-   "title": "İbrahim- Ser Verip Sır Vermeyen Devrimci Önder",
-   "printed_title": "İbrahim- Ser Verip Sır Vermeyen Devrimci Önder",
-   "original_language": "tr",
-   "translated": false,
-   "authors": [
-    "Salih Aksoy"
-   ],
-   "pin_book_id": null,
-   "events": [
-    {
-     "year": 2019,
-     "date": "2019",
-     "action_type": "banned",
-     "scope_slug": "government",
-     "ban_status": "active",
-     "year_ended": null,
-     "reason_slug": "other",
-     "description": "The book was banned locally by Refahiye Cumhuriyet Savcısı in 2019.",
-     "year_conflict": false,
-     "sources": [
-      {
-       "name": "Susma24",
-       "url": "https://susma24.com/iki-kitap-imha-edildi/",
-       "type": "news"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "idx": 15,
    "title": "Sürgünde Kürtler Kürt Sorunun Anlamak Üzere",
    "printed_title": "Sürgünde Kürtler Kürt Sorunun Anlamak Üzere",
@@ -1153,37 +1122,6 @@
    ]
   },
   {
-   "idx": 32,
-   "title": "Kürdistan Fedaisi Muşlu Hilmi Yıldırım",
-   "printed_title": "Kürdistan Fedaisi Muşlu Hilmi Yıldırım",
-   "original_language": "tr",
-   "translated": false,
-   "authors": [
-    "Sedat Ulugana"
-   ],
-   "pin_book_id": null,
-   "events": [
-    {
-     "year": 2024,
-     "date": "2024-04",
-     "action_type": "banned",
-     "scope_slug": "government",
-     "ban_status": "active",
-     "year_ended": null,
-     "reason_slug": "other",
-     "description": "The book was banned locally by police in April 2024.",
-     "year_conflict": false,
-     "sources": [
-      {
-       "name": "Susma24",
-       "url": "https://susma24.com/kurtce-kitap-sitesi-pirtukakurdinin-standina-polis-baskisi/",
-       "type": "news"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "idx": 34,
    "title": "Good Night Stories for Rebel Girls 2",
    "printed_title": "Asi Kızlara Uyumadan Önce Hikayeler 2",
@@ -1705,6 +1643,24 @@
    ],
    "pin_book_id": null,
    "events": [
+    {
+     "year": 1988,
+     "date": "1988",
+     "action_type": "banned",
+     "scope_slug": "government",
+     "ban_status": "historical",
+     "year_ended": null,
+     "reason_slug": "other",
+     "description": "A ban on the book was ordered in 1988.",
+     "year_conflict": false,
+     "sources": [
+      {
+       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
+       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
+       "type": "ngo"
+      }
+     ]
+    },
     {
      "year": 2018,
      "date": "2018",
@@ -2662,37 +2618,6 @@
    ]
   },
   {
-   "idx": 76,
-   "title": "İşkencede Ölümün Güncesi",
-   "printed_title": "İşkencede Ölümün Güncesi",
-   "original_language": "tr",
-   "translated": false,
-   "authors": [
-    "Nihat Behram"
-   ],
-   "pin_book_id": null,
-   "events": [
-    {
-     "year": 1988,
-     "date": "1988",
-     "action_type": "banned",
-     "scope_slug": "government",
-     "ban_status": "historical",
-     "year_ended": null,
-     "reason_slug": "other",
-     "description": "A ban on the book was ordered in 1988.",
-     "year_conflict": false,
-     "sources": [
-      {
-       "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
-       "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
-       "type": "ngo"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "idx": 77,
    "title": "Diktatörlük ve Demokrasi",
    "printed_title": "Diktatörlük ve Demokrasi",
@@ -2834,38 +2759,6 @@
        "name": "Turkish Publishers Association, Freedom to Publish Report 2019",
        "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2019-1.pdf",
        "type": "ngo"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "idx": 84,
-   "title": "Dersim’in Kayıp Kızları",
-   "printed_title": "Dersim’in Kayıp Kızları",
-   "original_language": "tr",
-   "translated": false,
-   "authors": [
-    "Kazım Gündoğan",
-    "Nezahat Gündoğan"
-   ],
-   "pin_book_id": null,
-   "events": [
-    {
-     "year": 2019,
-     "date": "2019",
-     "action_type": "banned",
-     "scope_slug": "government",
-     "ban_status": "active",
-     "year_ended": null,
-     "reason_slug": "other",
-     "description": "The book was banned locally by Refahiye Cumhuriyet Savcısı in 2019.",
-     "year_conflict": false,
-     "sources": [
-      {
-       "name": "Susma24",
-       "url": "https://susma24.com/iki-kitap-imha-edildi/",
-       "type": "news"
       }
      ]
     }
@@ -3314,37 +3207,6 @@
        "name": "Turkish Publishers Association, Freedom to Publish Report 2020",
        "url": "https://turkyaybir.org.tr/wp-content/uploads/2021/03/Yayinlama-Ozgurlugu-Raporu-2020-1.pdf",
        "type": "ngo"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "idx": 96,
-   "title": "Kurdistan (1919-1920)",
-   "printed_title": "Kurdistan (1919-1920)",
-   "original_language": "tr",
-   "translated": false,
-   "authors": [
-    "Seîd Veroj"
-   ],
-   "pin_book_id": null,
-   "events": [
-    {
-     "year": 2024,
-     "date": "2024-04",
-     "action_type": "banned",
-     "scope_slug": "government",
-     "ban_status": "active",
-     "year_ended": null,
-     "reason_slug": "other",
-     "description": "The book was banned locally by police in April 2024.",
-     "year_conflict": false,
-     "sources": [
-      {
-       "name": "Susma24",
-       "url": "https://susma24.com/kurtce-kitap-sitesi-pirtukakurdinin-standina-polis-baskisi/",
-       "type": "news"
       }
      ]
     }
@@ -4070,37 +3932,6 @@
       {
        "name": "Susma24",
        "url": "https://susma24.com/mahkeme-5-kitabin-toplatilmasina-karar-verdi/",
-       "type": "news"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "idx": 119,
-   "title": "Kürdistan Hükümeti",
-   "printed_title": "Kürdistan Hükümeti",
-   "original_language": "tr",
-   "translated": false,
-   "authors": [
-    "Newşîrwan Mistefa Emîn"
-   ],
-   "pin_book_id": null,
-   "events": [
-    {
-     "year": 2024,
-     "date": "2024-04",
-     "action_type": "banned",
-     "scope_slug": "government",
-     "ban_status": "active",
-     "year_ended": null,
-     "reason_slug": "other",
-     "description": "The book was banned locally by police in April 2024.",
-     "year_conflict": false,
-     "sources": [
-      {
-       "name": "Susma24",
-       "url": "https://susma24.com/kurtce-kitap-sitesi-pirtukakurdinin-standina-polis-baskisi/",
        "type": "news"
       }
      ]
