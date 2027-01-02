@@ -25,3 +25,6 @@ Sources: Turkish Publishers Association, Freedom to Publish reports 2013–2025 
 - One Nihat Behram work stood under two titles and was merged.
 - After correction: books 37,605 (+150), bans 58,461 (+187), authors 22,787 (+122), Turkey 249.
 - Minor, not changed: a 2014 re-ban of an Aram title is folded into its 2013 ban; incitement grounds are stored as reason "other".
+
+## Official Gazette (2027-01-02)
+Daily notice indexes scanned back to 2018: 30 days carry a board notice (data/turkey-muzir-gazette-days.txt). 29 book notices with 46 title mentions (one repeated a day later); 44 matched existing bans, which now cite the gazette. No new books. Not imported, no author: "Tenimdeki İmza" (22 February 2018), "Sünnetçi Kız" (27 September 2019).
