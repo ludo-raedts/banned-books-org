@@ -1264,6 +1264,27 @@ const CATEGORIES: readonly Category[] = [
         match: ['globalvoices.org'],
       },
       {
+        name: 'Turkish Publishers Association — Freedom to Publish Reports',
+        url: 'https://turkyaybir.org.tr/documents/yayinlama-ozgurlugu-raporlari/',
+        description:
+          'Annual reports by Türkiye Yayıncılar Birliği (2013–2025, in Turkish) on court confiscation orders, sales bans and decisions that a book is harmful to minors. Where a report names no author or no year for a measure, the title is not imported.',
+        match: ['turkyaybir.org.tr'],
+      },
+      {
+        name: 'Susma24',
+        url: 'https://susma24.com',
+        description:
+          'Turkish platform against censorship and self-censorship. Its news reports are cited for court bans, prison refusals and restrictions on individual books in Turkey.',
+        match: ['susma24.com'],
+      },
+      {
+        name: 'Resmî Gazete — Official Gazette of Turkey',
+        url: 'https://www.resmigazete.gov.tr',
+        description:
+          'The state gazette, which publishes the decisions of the Board for the Protection of Minors from Harmful Publications (Law 1117) and earlier government bans.',
+        match: ['resmigazete.gov.tr'],
+      },
+      {
         name: 'Bianet',
         url: 'https://bianet.org',
         description:
